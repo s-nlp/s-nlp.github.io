@@ -207,7 +207,7 @@ if (byId('chart')) drawChart();
 if (byId('filters')) archive();
 
 if (byId('figure-viewer')) setupFigureViewer();
-for (const button of document.querySelectorAll('.figure-pair button')) {
+for (const button of document.querySelectorAll('.figure-pair button, .study-figure button')) {
   button.addEventListener('click', () => {
     const viewer = byId('figure-viewer');
     const thumbnail = button.querySelector('img');

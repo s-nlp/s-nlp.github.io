@@ -68,3 +68,5 @@ body:has(#figure-viewer[open]){overflow:hidden}
 @media(max-width:650px){.figure-pair{grid-template-columns:1fr}}
 
 .citation-list{max-width:84ch;padding-left:2rem;margin-bottom:2rem}.citation-list li{padding:.32rem 3.2rem .32rem 0;border-bottom:1px solid var(--line);position:relative}.citation-list span{position:absolute;right:0;top:.32rem;font-variant-numeric:tabular-nums;font-weight:650}
+
+@media (min-width:761px) and (max-width:1100px){header nav{flex-wrap:wrap;justify-content:flex-end;gap:.12rem 1rem}header nav a{padding:.45rem 0}}

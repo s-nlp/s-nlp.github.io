@@ -1271,7 +1271,7 @@ const publications = [
     "title": "BALI: Enhancing Biomedical Language Representations through Knowledge Graph and Language Model Alignment",
     "authors": "Andrey Sakhovskiy, Elena Tutubalina",
     "citation": "Andrey Sakhovskiy, Elena Tutubalina (2025): BALI: Enhancing Biomedical Language Representations through Knowledge Graph and Language Model Alignment. In Proceedings of SIGIR '25: Proceedings of the 48th International ACM SIGIR Conference on Research and Development in Information Retrieval.",
-    "venue": "Artem Vazhentsev, Lyudmila Rvanova, Gleb Kuzmin, Ekaterina Fadeeva, Ivan Lazichny, Alexander Panchenko, Maxim Panov, Mrinmaya Sachan, Preslav Nakov, Timothy Baldwin, Artem Shelmanov (2026): Efficient Hallucination Detection for LLMs Using Uncertainty-Aware Attention Heads. In Proceedings of the 43-rd International Conference on Machine Learning (ICML). Seoul, South Korea. PMLR",
+    "venue": "SIGIR",
     "rank": "A*",
     "topics": [
       "Lexical semantics & knowledge graphs"

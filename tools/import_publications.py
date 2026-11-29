@@ -55,6 +55,8 @@ def run(workbook):
         authors, title = parsed
         rank = get('Rank')
         venue = get('Short')
+        if title.startswith('BALI: Enhancing Biomedical Language Representations') and fields(venue):
+            venue = 'SIGIR'
         year = int(float(get('Year')))
         key = (year, (venue or citation).casefold(), ''.join(c for c in unicodedata.normalize('NFKC', title).casefold() if c.isalnum()))
         if not title or key in seen:

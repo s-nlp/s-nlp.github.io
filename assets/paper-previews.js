@@ -1191,7 +1191,7 @@ const paperPreviews = {
    "fullImage": "assets/figures/full/p088-fig1.webp"
   }
  },
- "[2025,\"Artem Vazhentsev, Lyudmila Rvanova, Gleb Kuzmin, Ekaterina Fadeeva, Ivan Lazichny, Alexander Panchenko, Maxim Panov, Mrinmaya Sachan, Preslav Nakov, Timothy Baldwin, Artem Shelmanov (2026): Efficient Hallucination Detection for LLMs Using Uncertainty-Aware Attention Heads. In Proceedings of the 43-rd International Conference on Machine Learning (ICML). Seoul, South Korea. PMLR\",\"BALI: Enhancing Biomedical Language Representations through Knowledge Graph and Language Model Alignment\",\"Andrey Sakhovskiy, Elena Tutubalina (2025): BALI: Enhancing Biomedical Language Representations through Knowledge Graph and Language Model Alignment. In Proceedings of SIGIR '25: Proceedings of the 48th International ACM SIGIR Conference on Research and Development in Information Retrieval.\"]": {
+ "[2025,\"SIGIR\",\"BALI: Enhancing Biomedical Language Representations through Knowledge Graph and Language Model Alignment\",\"Andrey Sakhovskiy, Elena Tutubalina (2025): BALI: Enhancing Biomedical Language Representations through Knowledge Graph and Language Model Alignment. In Proceedings of SIGIR '25: Proceedings of the 48th International ACM SIGIR Conference on Research and Development in Information Retrieval.\"]": {
   "url": "https://dl.acm.org/doi/10.1145/3726302.3729901",
   "text": "BALI pretrains biomedical knowledge graph and language representations jointly.",
   "textSource": "https://dl.acm.org/doi/10.1145/3726302.3729901",
@@ -1372,13 +1372,13 @@ const paperPreviews = {
   "textSource": "https://aclanthology.org/2024.findings-acl.558/",
   "proseLabel": "Paper summary",
   "visual": {
-   "image": "assets/figures/p102-fig2.webp",
+   "image": "assets/figures/p102-fig2.webp?v=2",
    "label": "Figure 2",
    "alt": "Example of CCP calculation for the word painting in a Vicuna 13b generation.",
    "source": "https://aclanthology.org/2024.findings-acl.558.pdf#page=4",
-   "width": 576,
-   "height": 99,
-   "fullImage": "assets/figures/full/p102-fig2.webp"
+   "width": 768,
+   "height": 346,
+   "fullImage": "assets/figures/top-102-2.webp"
   }
  },
  "[2024,\"ACL\",\"MERA: A Comprehensive LLM Evaluation in Russian\",\"Fenogenova, A., Chervyakov, A., Martynov, N., Kozlova, A., Tikhonova, M., Akhmetgareeva, A., Emelyanov, A., Shevelev, D., Lebedev, P., Sinev, P., Isaeva, U., Kolomeytseva, K., Moskovskiy, D., Goncharova, E., Savushkin, N., Mikhailova, P., Minaeva, A., Dimitrov, D., Panchenko, A., Markov, S. (2024): MERA: A Comprehensive LLM Evaluation in Russian. In Proceedings of the 62th Annual Meeting of the Association for Computational Linguistics. Bangkok, Thailand. Association for Computational Linguistics.\"]": {
