@@ -3,6 +3,16 @@
 @media(max-width:760px){.hero,.contact{grid-template-columns:1fr}.hero h1{max-width:none}.tiles,.links{grid-template-columns:1fr}.bar{flex-wrap:wrap}.chart{max-width:100%}form{grid-template-columns:repeat(2,minmax(0,1fr))}.search{grid-column:span 2}footer .bar{padding-block:1rem}.paper{grid-template-columns:3rem 1fr;gap:.55rem}}
 @media(max-width:420px){.bar{gap:.25rem}.brand{font-size:1.2rem}nav{gap:.65rem}nav a{font-size:.85rem}.chart #chart{gap:.25rem}}
 
+
+.areas-heading{
+  display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;
+  gap:.5rem 1.5rem;margin-bottom:1.5rem;
+}
+.areas-heading h2{margin:0}
+.areas-heading a{display:inline-flex;align-items:center;gap:.5rem;font-weight:600;text-decoration:none}
+.areas-heading a:hover,.areas-heading a:focus-visible{text-decoration:underline}
+.areas-heading svg{flex:none;width:1.125em;height:1.125em}
+
 .profile-links{display:flex;flex-wrap:wrap;gap:.55rem .85rem;margin-top:1rem}
 .profile-links a{background:white;border:1px solid #a6bbb9;border-radius:5px;padding:.4rem .8rem;font-weight:650}
 .bio-body{max-width:75ch}.bio-body section{margin-top:2rem;padding-top:1.5rem;border-top:1px solid var(--line)}
