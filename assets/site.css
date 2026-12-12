@@ -80,19 +80,19 @@ body:has(#figure-viewer[open]){overflow:hidden}
 .research-topics span{display:inline-block;max-width:100%;text-wrap:balance}
 .research-topics a{display:inline-block;text-decoration:none;font-size:.92rem;font-variant-numeric:tabular-nums;font-weight:550}
 .research-topics a:hover,.research-topics a:focus-visible{text-decoration:underline}
-.alumni .pubs{margin-top:.4rem;font-size:.94rem;max-width:56rem;overflow-wrap:anywhere}
-.alumni .pubs summary{width:fit-content;max-width:100%;color:var(--accent);font-weight:600;cursor:pointer;padding-block:.15rem}
+.pubs{margin-top:.4rem;font-size:.94rem;max-width:56rem;overflow-wrap:anywhere}
+.pubs summary{width:fit-content;max-width:100%;color:var(--accent);font-weight:600;cursor:pointer;padding-block:.15rem}
 .pubs summary:hover,.pubs summary:focus-visible{text-decoration:underline;text-underline-offset:.2em}
 .pubs summary span{font-weight:400}
 .pubs h4{margin:.75rem 0 .2rem}
 .pubs summary + h4{color:#666;font-weight:400}
 .pubs h4 span{font-size:.9rem;font-weight:400;color:var(--muted)}
 .pubs ol{margin:.4rem 0;padding:0;list-style:none;counter-reset:paper}
-.alumni .pubs li{display:grid;grid-template-columns:2.25rem minmax(0,1fr);gap:.3rem;align-items:baseline;border:0;padding:.32rem 0;counter-increment:paper;line-height:1.45}
+.pubs ol li{margin:0;display:grid;grid-template-columns:2.25rem minmax(0,1fr);gap:.3rem;align-items:baseline;border:0;padding:.32rem 0;counter-increment:paper;line-height:1.45}
 .pubs li::before{content:"[" counter(paper) "]";color:var(--muted);font-variant-numeric:tabular-nums}
 .pubs li a{text-decoration:none}
 .pubs li a:hover,.pubs li a:focus-visible{text-decoration:underline}
-.pubs li small{font-size:.85rem;display:inline-block;max-width:100%}
+.pubs li small{color:var(--muted);font-size:.85rem;display:inline-block;max-width:100%}
 .alumni .unlisted{font-size:.86rem;color:var(--muted);margin:.35rem 0 0}
 .alumni .thesis-year .pubs{margin-top:.2rem}
 .thesis-year > ul > li > div{min-width:0}
@@ -102,7 +102,7 @@ body:has(#figure-viewer[open]){overflow:hidden}
 .thesis-link{text-decoration:none}
 .thesis-link:is(:hover,:focus-visible){text-decoration:underline}
 .thesis-link + small{white-space:nowrap}
-.alumni .outbound{display:inline-block;width:.7em;height:.7em;background:currentColor;clip-path:polygon(0 86%,72% 14%,17% 14%,17% 0,100% 0,100% 83%,86% 83%,86% 28%,14% 100%,0 100%)}
+.outbound{display:inline-block;width:.7em;height:.7em;background:currentColor;clip-path:polygon(0 86%,72% 14%,17% 14%,17% 0,100% 0,100% 83%,86% 83%,86% 28%,14% 100%,0 100%)}
 .thesis-index nav a{white-space:nowrap}
 #masters .thesis-index nav{gap:.1rem 1.15rem}
 @media(max-width:540px){#masters .thesis-index nav{width:100%;justify-content:space-between;gap:.1rem .5rem}}

@@ -5,7 +5,7 @@
   display:grid;
   grid-template-columns:minmax(0, 1fr) minmax(0, 1.25fr);
   align-items:center;
-  gap:clamp(2rem,5vw,4.5rem);
+  column-gap:clamp(2rem,5vw,4.5rem);
   break-inside:avoid;
   scroll-margin-top:1.2rem;
 }
@@ -28,6 +28,17 @@
 .task .edition-links{margin-top:.85rem}
 .event-list > section > p{max-width:80ch}
 .event-list > section > p + .task{margin-top:1.5rem}
+/* Keep the diagram beside the task overview when a bibliography opens. */
+.task .pubs{grid-column:1 / -1;margin:0;counter-reset:paper;max-width:64rem}
+.task .pubs h4{font-size:.9rem;font-weight:600;color:var(--muted);margin:1rem 0 .2rem}
+.task .pubs ol{counter-reset:none;margin:.3rem 0 0}
+@media screen and (min-width:901px){
+  /* The summary sits beside the bottom of the illustration. The list spans both columns. */
+  .event-list .task{grid-template-rows:auto 2.5rem auto}
+  .task figure{grid-column:2;grid-row:1 / 3}
+  .task .pubs{grid-row:2 / 4;align-self:start;padding-top:.65rem}
+  .task .pubs summary{max-width:42%}
+}
 .task figure{
   container-type:inline-size;
   background:#fff;
