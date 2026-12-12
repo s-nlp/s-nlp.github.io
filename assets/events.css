@@ -9,14 +9,13 @@
   break-inside:avoid;
   scroll-margin-top:1.2rem;
 }
-.task + .task,.event-list .task + h3{
+.task + .task,.workshop{
   border-top:1px solid #e2e9e8;
   margin-top:1.85rem;
   padding-top:1.85rem;
 }
-.event-list .task + h3:not(:first-child){margin-top:1.85rem}
-.task h3{font-size:clamp(1.28rem,2vw,1.55rem);line-height:1.2;text-wrap:balance}
-.task h3 span{
+.task h3,.workshop h3{font-size:clamp(1.28rem,2vw,1.55rem);line-height:1.2;text-wrap:balance}
+.task h3 span,.workshop h3 span{
   display:block;
   font-size:.84rem;
   letter-spacing:.07em;
@@ -24,9 +23,26 @@
   text-transform:uppercase;
   color:var(--accent);
 }
-.task p{margin-top:.65rem;text-wrap:pretty}
-.task .edition-links{margin-top:.85rem}
-.event-list > section > p{max-width:80ch}
+.task p,.workshop p{margin-top:.65rem;text-wrap:pretty}
+.task .edition-links,.workshop .edition-links{margin-top:.85rem}
+.event-list > section > p,.workshop p{max-width:80ch}
+/* Logo sources
+   https://aistconf.github.io/assets/images/springer.png
+   https://aclanthology.org/images/acl-logo.svg
+   https://www.clef-initiative.eu/assets/img/clef-logo.png
+   https://dialogue-conf.org/wp-content/uploads/2024/09/favikon-180.png
+   https://ceur-ws.org/Vol-1624/logo-cla2016.png */
+.aist-heading,.event-heading{display:flex;align-items:center;gap:1rem}
+.aist-heading{justify-content:space-between;flex-wrap:wrap;margin-bottom:1.3rem}
+.aist-heading h2,.event-list .event-heading h3{margin:0}
+.springer-logo{width:clamp(7rem,15vw,10rem);height:auto}
+.venue-logo{flex:none;width:clamp(2.25rem,4vw,3rem);height:auto}
+#aist .edition-links a,#workshops .edition-links a{white-space:nowrap}
+@media(max-width:375px){
+  .aist-heading{gap:.5rem}
+  .aist-heading h2{font-size:clamp(1.75rem,8.75vw,2rem)}
+  .springer-logo{width:29vw}
+}
 .event-list > section > p + .task{margin-top:1.5rem}
 /* Keep the diagram beside the task overview when a bibliography opens. */
 .task .pubs{grid-column:1 / -1;margin:0;counter-reset:paper;max-width:64rem}
@@ -46,9 +62,9 @@
   border-radius:8px;
   overflow:hidden;
 }
-.task img{display:block;width:100%;height:auto;aspect-ratio:540/244}
+.task figure img{display:block;width:100%;height:auto;aspect-ratio:540/244}
 @container (max-width: 454px){
-  .task img{aspect-ratio:360/238}
+  .task figure img{aspect-ratio:360/238}
 }
 @media(max-width:900px){
   .event-list{max-width:42rem}
