@@ -70,6 +70,57 @@ body:has(#figure-viewer[open]){overflow:hidden}
 }
 
 .alumni section{margin-top:2.5rem}.alumni ul{list-style:none;padding:0;max-width:56rem}.alumni li{border-top:1px solid var(--line);padding:.85rem 0}.alumni li p{margin:.25rem 0;max-width:none}.alumni small{color:var(--muted)}
+.alumni section{scroll-margin-top:1.25rem}
+.alumni .alumni-intro{max-width:56rem}
+.alumni .person-line{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.4rem 1.5rem}
+#postdocs .person-line small{font-size:1rem;font-variant-numeric:tabular-nums;white-space:nowrap}
+.alumni .research-topics{margin:.7rem 0 .35rem}
+.alumni .research-topics p{margin:.13rem 0;line-height:1.65}
+.research-topics span{display:inline-block}
+.research-topics a{display:inline-block;text-decoration:none;font-size:.92rem;font-variant-numeric:tabular-nums;font-weight:550}
+.research-topics a:hover,.research-topics a:focus-visible{text-decoration:underline}
+.alumni .pubs{margin-top:.4rem;font-size:.94rem;max-width:56rem;overflow-wrap:anywhere}
+.alumni .pubs summary{width:fit-content;max-width:100%;color:var(--accent);font-weight:600;cursor:pointer;padding-block:.15rem}
+.pubs summary:hover,.pubs summary:focus-visible{text-decoration:underline;text-underline-offset:.2em}
+.pubs summary span{font-weight:400}
+.pubs h4{margin:.75rem 0 .2rem}
+.pubs summary + h4{color:#666;font-weight:400}
+.pubs h4 span{font-size:.9rem;font-weight:400;color:var(--muted)}
+.pubs ol{margin:.4rem 0;padding:0;list-style:none;counter-reset:paper}
+.alumni .pubs li{display:grid;grid-template-columns:2.25rem minmax(0,1fr);gap:.3rem;align-items:baseline;border:0;padding:.32rem 0;counter-increment:paper;line-height:1.45}
+.pubs li::before{content:"[" counter(paper) "]";color:var(--muted);font-variant-numeric:tabular-nums}
+.pubs li a{text-decoration:none}
+.pubs li a:hover,.pubs li a:focus-visible{text-decoration:underline}
+.pubs li small{font-size:.85rem;display:inline-block;max-width:100%}
+.alumni .unlisted{font-size:.86rem;color:var(--muted);margin:.35rem 0 0}
+.alumni .thesis-year .pubs{margin-top:.2rem}
+.thesis-year > ul > li > div{min-width:0}
+.alumni .thesis-year .pubs:first-child,.alumni .thesis-year .unlisted:first-child{margin-top:0}
+.alumni .thesis-year .pubs:first-child summary{padding-top:0}
+.thesis-year > ul > li > div > small{display:block;font-size:.88rem}
+.thesis-link{text-decoration:none}
+.thesis-link:is(:hover,:focus-visible){text-decoration:underline}
+.thesis-link + small{white-space:nowrap}
+.alumni .outbound{display:inline-block;width:.7em;height:.7em;background:currentColor;clip-path:polygon(0 86%,72% 14%,17% 14%,17% 0,100% 0,100% 83%,86% 83%,86% 28%,14% 100%,0 100%)}
+.thesis-index nav a{white-space:nowrap}
+#masters .thesis-index nav{gap:.1rem 1.15rem}
+@media(max-width:540px){#masters .thesis-index nav{width:100%;justify-content:space-between;gap:.1rem .5rem}}
+@media(max-width:365px){#masters .thesis-index nav{display:grid;grid-template-columns:auto repeat(3,1fr);column-gap:1rem}#masters .thesis-index nav a:nth-child(5){grid-column:2}}
+#masters{max-width:56rem;scroll-margin-top:2rem}
+.thesis-index{display:flex;align-items:baseline;justify-content:space-between;flex-wrap:wrap;gap:.4rem 1rem;margin:2rem 0 .75rem}
+.thesis-index nav{gap:1.25rem;flex-wrap:wrap}
+.thesis-index nav a{color:var(--accent);text-decoration:underline;padding:.25rem 0}
+.thesis-year{display:grid;grid-template-columns:4.5rem 1fr;gap:1rem;border-top:1px solid #77a59c;scroll-margin-top:1rem}
+.thesis-year > h4{margin:0;padding:.85rem 0;color:var(--accent);font-size:1.1rem;line-height:1.44}
+.thesis-year ul,.thesis-year li p{margin:0}
+.thesis-year > ul > li{display:grid;grid-template-columns:13rem 1fr;gap:.25rem 1rem}
+.thesis-year > ul > li:first-child{border:0}
+@media(max-width:800px){.thesis-year > ul > li{grid-template-columns:1fr}}
+@media(max-width:540px){
+  .thesis-year{grid-template-columns:1fr;gap:0}
+  .thesis-year > h4{padding-bottom:0}
+  .thesis-year > ul > li:first-child{padding-top:.45rem}
+}
 
 .top-papers article{border-top:1px solid var(--line);padding:1.4rem 0;scroll-margin-top:1rem}
 .top-papers article h2{margin:.2rem 0}.top-papers article p{max-width:83ch}
