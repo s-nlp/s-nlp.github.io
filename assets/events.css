@@ -1,0 +1,51 @@
+/* Shared-task examples on the Events page */
+.events .intro{max-width:74ch}
+.event-list{max-width:none}
+.event-list .task{
+  display:grid;
+  grid-template-columns:minmax(0, 1fr) minmax(0, 1.25fr);
+  align-items:center;
+  gap:clamp(2rem,5vw,4.5rem);
+  break-inside:avoid;
+  scroll-margin-top:1.2rem;
+}
+.task + .task,.event-list .task + h3{
+  border-top:1px solid #e2e9e8;
+  margin-top:1.85rem;
+  padding-top:1.85rem;
+}
+.event-list .task + h3:not(:first-child){margin-top:1.85rem}
+.task h3{font-size:clamp(1.28rem,2vw,1.55rem);line-height:1.2;text-wrap:balance}
+.task h3 span{
+  display:block;
+  font-size:.84rem;
+  letter-spacing:.07em;
+  margin-bottom:.42rem;
+  text-transform:uppercase;
+  color:var(--accent);
+}
+.task p{margin-top:.65rem;text-wrap:pretty}
+.task .edition-links{margin-top:.85rem}
+.event-list > section > p{max-width:80ch}
+.event-list > section > p + .task{margin-top:1.5rem}
+.task figure{
+  container-type:inline-size;
+  background:#fff;
+  border:1px solid var(--line);
+  border-radius:8px;
+  overflow:hidden;
+}
+.task img{display:block;width:100%;height:auto;aspect-ratio:540/244}
+@container (max-width: 454px){
+  .task img{aspect-ratio:360/238}
+}
+@media(max-width:900px){
+  .event-list{max-width:42rem}
+  .task figure{width:100%;max-width:37rem}
+  .event-list .task{grid-template-columns:minmax(0,1fr);gap:1.25rem}
+  .task p{max-width:none}
+}
+@media print{
+  .task figure{border-color:var(--line)}
+  .event-list .task{grid-template-columns:1fr 1.2fr;gap:1rem}
+}
