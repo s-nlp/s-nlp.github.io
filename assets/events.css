@@ -44,6 +44,29 @@
   .springer-logo{width:29vw}
 }
 .event-list > section > p + .task{margin-top:1.5rem}
+/* AIST main and companion volumes are paired by conference year. */
+.proceedings{margin-top:.65rem;max-width:46rem}
+.proceedings table{width:100%;border-collapse:collapse;text-align:left}
+.proceedings caption{text-align:left;margin:.75rem 0 .45rem;color:var(--muted)}
+.proceedings th,.proceedings td{padding:.45rem .6rem .45rem 0;border-bottom:1px solid var(--line);vertical-align:baseline}
+.proceedings th{font-weight:600}
+.proceedings th span,.proceedings small{font-weight:400;color:var(--muted)}
+.proceedings th span{margin-left:.4rem}
+.proceedings small{font-size:.85rem}
+.proceedings a{text-decoration:none;white-space:nowrap}
+.proceedings a:is(:hover,:focus-visible){text-decoration:underline}
+@media(max-width:620px){
+  .proceedings table{font-size:clamp(.8125rem,4vw,.875rem)}
+  .proceedings th span{display:block;margin:0}
+  .proceedings th,.proceedings td{padding-right:.35rem}
+  .proceedings tr > :last-child{padding-right:0}
+  .proceedings small{display:block}
+}
+@media(max-width:420px){
+  .proceedings th span{display:none}
+  .proceedings th:first-child{width:21%}
+  .proceedings td:nth-child(2){padding-right:.75rem}
+}
 /* Keep the diagram beside the task overview when a bibliography opens. */
 .task .pubs{grid-column:1 / -1;margin:0;counter-reset:paper;max-width:64rem}
 .task .pubs h4{font-size:.9rem;font-weight:600;color:var(--muted);margin:1rem 0 .2rem}
