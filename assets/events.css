@@ -10,7 +10,7 @@
   scroll-margin-top:1.2rem;
 }
 .task + .task,.workshop{
-  border-top:1px solid #e2e9e8;
+  border-top:1px solid var(--line);
   margin-top:1.85rem;
   padding-top:1.85rem;
 }
@@ -21,7 +21,7 @@
   letter-spacing:.07em;
   margin-bottom:.42rem;
   text-transform:uppercase;
-  color:var(--accent);
+  color:var(--red);
 }
 .task p,.workshop p{margin-top:.65rem;text-wrap:pretty}
 .task .edition-links,.workshop .edition-links{margin-top:.85rem}
