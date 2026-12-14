@@ -36,3 +36,33 @@
   .top-papers .figure-pair img {height: auto; max-height: 17.5rem}
   .top-papers .history {margin-inline-start: 0}
 }
+
+.top-papers .paper-pages {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem;
+  margin: 1.25rem 0;
+}
+.top-papers .paper-pages a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: .35rem .85rem;
+  border-radius: .4rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.top-papers .paper-pages a[aria-current] {
+  background: var(--ink);
+  color: white;
+  box-shadow: none;
+}
+.top-papers .paper-pages a:hover {text-decoration: underline}
+.top-papers details.meta summary {cursor: pointer}
+@media (max-width: 700px) {
+  .top-papers .paper-pages {display: grid; grid-template-columns: repeat(5, 1fr); gap: .1rem}
+  .top-papers .paper-pages a {justify-content: center; padding: .2rem; font-size: .82rem}
+  .top-papers .paper-pages [rel="prev"] {grid-area: 2 / 1 / 3 / 3; justify-content: start}
+  .top-papers .paper-pages [rel="next"] {grid-area: 2 / 4 / 3 / 6; justify-content: end}
+}

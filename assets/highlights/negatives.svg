@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="880" viewBox="0 0 800 440" font-family="Arial, sans-serif">
+<title>Choosing informative counterexamples</title>
+<defs>
+<marker id="tip" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3">
+<path d="M0 0L6 3L0 6Z" fill="#7294ae"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="800" height="440" rx="12" fill="white"/>
+<rect x="32" y="28" width="7" height="33" rx="3" fill="#b31e43"/>
+<text x="54" y="55" fill="#102e55" font-size="32" font-weight="700" text-anchor="start">Choosing informative counterexamples</text>
+<rect x="32" y="180" width="224" height="115" rx="12" fill="#eaf3fc"/>
+<text x="144" y="247" fill="#1366a2" font-size="28" font-weight="600" text-anchor="middle">car</text>
+<path d="M256 237 Q305 135 350 135" fill="none" stroke="#7294ae" stroke-width="3" marker-end="url(#tip)"/>
+<rect x="357" y="90" width="410" height="92" rx="12" fill="#def4ef"/>
+<text x="562" y="129" fill="#08776d" font-size="26" font-weight="600" text-anchor="middle">vehicle   ✓</text>
+<text x="562" y="162" fill="#48617e" font-size="22" font-weight="400" text-anchor="middle">A broader category</text>
+<path d="M256 237 Q305 246 350 246" fill="none" stroke="#7294ae" stroke-width="3" marker-end="url(#tip)"/>
+<rect x="357" y="201" width="410" height="92" rx="12" fill="#def4ef"/>
+<text x="562" y="240" fill="#08776d" font-size="26" font-weight="600" text-anchor="middle">automobile   ×</text>
+<text x="562" y="273" fill="#48617e" font-size="22" font-weight="400" text-anchor="middle">A synonym</text>
+<path d="M256 237 Q305 357 350 357" fill="none" stroke="#7294ae" stroke-width="3" marker-end="url(#tip)"/>
+<rect x="357" y="312" width="410" height="92" rx="12" fill="#def4ef"/>
+<text x="562" y="351" fill="#08776d" font-size="26" font-weight="600" text-anchor="middle">truck   ×</text>
+<text x="562" y="384" fill="#48617e" font-size="22" font-weight="400" text-anchor="middle">Another kind of vehicle</text>
+</svg>

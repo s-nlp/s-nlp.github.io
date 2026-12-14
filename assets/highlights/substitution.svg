@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="880" viewBox="0 0 800 440" font-family="Arial, sans-serif">
+<title>Replacing “bright” in context</title>
+<defs>
+<marker id="tip" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3">
+<path d="M0 0L6 3L0 6Z" fill="#7294ae"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="800" height="440" rx="12" fill="white"/>
+<rect x="32" y="28" width="7" height="33" rx="3" fill="#b31e43"/>
+<text x="54" y="55" fill="#102e55" font-size="32" font-weight="700" text-anchor="start">Replacing “bright” in context</text>
+<rect x="32" y="91" width="736" height="151" rx="12" fill="#eaf3fc"/>
+<text x="57" y="129" fill="#1366a2" font-size="22" font-weight="700" text-anchor="start">She wore a bright scarf.</text>
+<text x="57" y="174" fill="#102e55" font-size="28" font-weight="600" text-anchor="start">vivid  ✓     intelligent  ×</text>
+<text x="57" y="213" fill="#48617e" font-size="25" font-weight="400" text-anchor="start">The sentence points to color.</text>
+<rect x="32" y="258" width="736" height="151" rx="12" fill="#def4ef"/>
+<text x="57" y="296" fill="#08776d" font-size="22" font-weight="700" text-anchor="start">She is a bright student.</text>
+<text x="57" y="341" fill="#102e55" font-size="28" font-weight="600" text-anchor="start">intelligent  ✓     vivid  ×</text>
+<text x="57" y="380" fill="#48617e" font-size="25" font-weight="400" text-anchor="start">The same adjective now describes ability.</text>
+</svg>
