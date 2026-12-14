@@ -1,0 +1,46 @@
+/* Two landscape photos and a portrait on each page of the album. */
+.life {scroll-margin-top:1.5rem}
+.life + section {border-top:1px solid var(--line);margin-top:2.65rem;padding-top:2rem}
+.life-head,.life-controls {display:flex;align-items:center}
+.life-head {justify-content:space-between;gap:.6rem;flex-wrap:wrap;margin-bottom:1.45rem}
+.life-head h2 {margin:0;text-wrap:balance}
+.life-controls {gap:.6rem;flex:none}
+.life-count {font-size:.93rem;font-variant-numeric:tabular-nums}
+.life-controls .life-count {margin-right:.5rem;color:var(--muted)}
+.life-count strong {color:var(--ink);font-weight:650}
+.life button {
+  display:grid;place-items:center;flex:none;width:2.75rem;height:2.75rem;
+  background:white;border:1px solid var(--rule);border-radius:50%;color:var(--accent);cursor:pointer;
+}
+.life button:is(:hover,:focus-visible) {color:white;background:var(--accent);border-color:var(--accent)}
+.life-photos {container-type:inline-size;touch-action:pan-y pinch-zoom}
+.life-set {display:flex;gap:clamp(.65rem,1.55cqi,1.1rem)}
+.life-set figure {flex:var(--slot,var(--ratio));min-width:0}
+.life-frame {display:block;overflow:hidden;border-radius:7px}
+.life-set .life-frame {height:27.1cqi;background:var(--wash)}
+.life-frame img {
+  display:block;width:100%;height:100%;object-fit:cover;object-position:var(--position,center);
+  filter:grayscale(100%);
+  transform:var(--level,none);user-select:none;-webkit-user-drag:none;
+}
+.life-set figcaption {color:var(--muted);font-size:.92rem;line-height:1.4;margin-top:.55rem;text-wrap:pretty}
+@media(max-width:680px) {
+  .life + section {margin-top:2rem}
+  .life-head {margin-bottom:1rem;flex-wrap:nowrap}
+  .life-controls {gap:.45rem}
+  .life-controls .life-count {font-size:.81rem;margin-right:.2rem}
+  .life-set {flex-wrap:wrap;gap:2.3cqi}
+  .life-set figure:first-child {flex:0 0 100%}
+  .life-set .life-frame {height:auto;aspect-ratio:var(--slot,var(--ratio))}
+  .life-set figure:first-child .life-frame {aspect-ratio:max(1.4,var(--ratio))}
+  .life-set figcaption {display:none}
+}
+@media(max-width:420px) {
+  .life h2 {font-size:clamp(1.55rem,7.1vw,1.9rem)}
+  .life-controls {gap:.3rem}
+  .life-controls .life-count {font-size:.76rem}
+  .life button {width:2.5rem;height:2.5rem}
+}
+@media(max-width:355px) {
+  .life-controls .life-count {position:absolute;clip-path:inset(50%)}
+}
