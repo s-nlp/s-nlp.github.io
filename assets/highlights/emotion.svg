@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="880" viewBox="0 0 800 440" font-family="Arial, sans-serif">
+<title>Cross-lingual emotion detection · macro-F1</title>
+<defs>
+<marker id="tip" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3">
+<path d="M0 0L6 3L0 6Z" fill="#7294ae"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="800" height="440" rx="12" fill="white"/>
+<rect x="32" y="28" width="7" height="33" rx="3" fill="#b31e43"/>
+<text x="54" y="55" fill="#102e55" font-size="32" font-weight="700" text-anchor="start">Cross-lingual emotion detection · macro-F1</text>
+<text x="210" y="126.33333333333333" fill="#102e55" font-size="25" font-weight="500" text-anchor="end">Hindi</text>
+<rect x="228" y="102.33333333333333" width="446" height="30" rx="5" fill="#eaf3fc"/>
+<rect x="228" y="102.33333333333333" width="409.874" height="30" rx="5" fill="#1366a2"/>
+<text x="753" y="126.33333333333333" fill="#102e55" font-size="25" font-weight="700" text-anchor="end">0.919</text>
+<text x="210" y="179.0" fill="#102e55" font-size="25" font-weight="500" text-anchor="end">Marathi</text>
+<rect x="228" y="155.0" width="446" height="30" rx="5" fill="#eaf3fc"/>
+<rect x="228" y="155.0" width="402.738" height="30" rx="5" fill="#08776d"/>
+<text x="753" y="179.0" fill="#102e55" font-size="25" font-weight="700" text-anchor="end">0.903</text>
+<text x="210" y="231.66666666666666" fill="#102e55" font-size="25" font-weight="500" text-anchor="end">Hausa</text>
+<rect x="228" y="207.66666666666666" width="446" height="30" rx="5" fill="#eaf3fc"/>
+<rect x="228" y="207.66666666666666" width="316.214" height="30" rx="5" fill="#1366a2"/>
+<text x="753" y="231.66666666666666" fill="#102e55" font-size="25" font-weight="700" text-anchor="end">0.709</text>
+<text x="210" y="284.3333333333333" fill="#102e55" font-size="25" font-weight="500" text-anchor="end">Javanese</text>
+<rect x="228" y="260.3333333333333" width="446" height="30" rx="5" fill="#eaf3fc"/>
+<rect x="228" y="260.3333333333333" width="195.794" height="30" rx="5" fill="#08776d"/>
+<text x="753" y="284.3333333333333" fill="#102e55" font-size="25" font-weight="700" text-anchor="end">0.439</text>
+<text x="210" y="337.0" fill="#102e55" font-size="25" font-weight="500" text-anchor="end">Yorùbá</text>
+<rect x="228" y="313.0" width="446" height="30" rx="5" fill="#eaf3fc"/>
+<rect x="228" y="313.0" width="160.56" height="30" rx="5" fill="#1366a2"/>
+<text x="753" y="337.0" fill="#102e55" font-size="25" font-weight="700" text-anchor="end">0.360</text>
+<text x="210" y="389.66666666666663" fill="#102e55" font-size="25" font-weight="500" text-anchor="end">Emakhuwa</text>
+<rect x="228" y="365.66666666666663" width="446" height="30" rx="5" fill="#eaf3fc"/>
+<rect x="228" y="365.66666666666663" width="93.66" height="30" rx="5" fill="#08776d"/>
+<text x="753" y="389.66666666666663" fill="#102e55" font-size="25" font-weight="700" text-anchor="end">0.210</text>
+</svg>

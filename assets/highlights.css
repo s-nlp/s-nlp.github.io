@@ -1,0 +1,38 @@
+.top-papers .history {
+  display: inline-block;
+  margin-inline-start: .55em;
+  font-size: .9em;
+  color: #626c78;
+}
+.top-papers .figure-pair {
+  max-width: 68rem;
+  gap: 1.25rem;
+}
+.top-papers .figure-pair img {
+  height: clamp(12.5rem, 23vw, 17.5rem);
+}
+.top-papers .figure-button {
+  padding: .55rem;
+  border-radius: 7px;
+}
+.top-papers article p strong,
+.findings article .takeaway {
+  color: var(--ink);
+  font-weight: 650;
+}
+.findings article .takeaway {
+  max-width: 66ch;
+  font-size: 1.15rem;
+  line-height: 1.45;
+  margin: .75rem 0 1rem;
+}
+@media (min-width: 851px) {
+  .top-papers :is(#paper-102, #paper-122, #paper-164, #paper-110, #paper-304, #paper-305) .figure-pair {
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  }
+}
+@media (max-width: 760px) {
+  .top-papers .figure-pair {grid-template-columns: minmax(0, 1fr)}
+  .top-papers .figure-pair img {height: auto; max-height: 17.5rem}
+  .top-papers .history {margin-inline-start: 0}
+}

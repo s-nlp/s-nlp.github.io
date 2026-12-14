@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="880" viewBox="0 0 800 440" font-family="Arial, sans-serif">
+<title>Following links to infer skills</title>
+<defs>
+<marker id="tip" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3">
+<path d="M0 0L6 3L0 6Z" fill="#7294ae"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="800" height="440" rx="12" fill="white"/>
+<rect x="32" y="28" width="7" height="33" rx="3" fill="#b31e43"/>
+<text x="54" y="55" fill="#102e55" font-size="32" font-weight="700" text-anchor="start">Following links to infer skills</text>
+<text x="133" y="124" fill="#102e55" font-size="28" font-weight="600" text-anchor="middle">Document</text>
+<text x="400" y="124" fill="#102e55" font-size="28" font-weight="600" text-anchor="middle">Wikipedia</text>
+<text x="667" y="124" fill="#102e55" font-size="28" font-weight="600" text-anchor="middle">Skill tags</text>
+<path d="M231 248L294 195" fill="none" stroke="#7294ae" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M231 248L294 305" fill="none" stroke="#7294ae" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M506 195H561" fill="none" stroke="#7294ae" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M506 305H561" fill="none" stroke="#7294ae" stroke-width="3" marker-end="url(#tip)"/>
+<path d="M506 305L561 203" fill="none" stroke="#7294ae" stroke-width="3" marker-end="url(#tip)"/>
+<rect x="35" y="207" width="196" height="82" rx="12" fill="#102e55"/>
+<text x="133" y="243" fill="white" font-size="23" font-weight="600" text-anchor="middle">Text</text>
+<text x="133" y="270" fill="white" font-size="23" font-weight="600" text-anchor="middle">classification</text>
+<rect x="302" y="154" width="196" height="82" rx="12" fill="#1366a2"/>
+<text x="400" y="203" fill="white" font-size="23" font-weight="600" text-anchor="middle">Decision tree</text>
+<rect x="302" y="264" width="196" height="82" rx="12" fill="#1366a2"/>
+<text x="400" y="300" fill="white" font-size="23" font-weight="600" text-anchor="middle">Support vector</text>
+<text x="400" y="327" fill="white" font-size="23" font-weight="600" text-anchor="middle">machine</text>
+<rect x="569" y="154" width="196" height="82" rx="12" fill="#08776d"/>
+<text x="667" y="190" fill="white" font-size="23" font-weight="600" text-anchor="middle">Machine</text>
+<text x="667" y="217" fill="white" font-size="23" font-weight="600" text-anchor="middle">learning</text>
+<rect x="569" y="264" width="196" height="82" rx="12" fill="#08776d"/>
+<text x="667" y="313" fill="white" font-size="23" font-weight="600" text-anchor="middle">SVM</text>
+<text x="400" y="403" fill="#48617e" font-size="24" font-weight="400" text-anchor="middle">Reduce the influence of highly connected pages.</text>
+</svg>

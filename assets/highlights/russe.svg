@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="880" viewBox="0 0 800 440" font-family="Arial, sans-serif">
+<title>Human similarity scores · Russian nouns</title>
+<defs>
+<marker id="tip" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3">
+<path d="M0 0L6 3L0 6Z" fill="#7294ae"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="800" height="440" rx="12" fill="white"/>
+<rect x="32" y="28" width="7" height="33" rx="3" fill="#b31e43"/>
+<text x="54" y="55" fill="#102e55" font-size="32" font-weight="700" text-anchor="start">Human similarity scores · Russian nouns</text>
+<text x="280" y="131.6" fill="#102e55" font-size="25" font-weight="500" text-anchor="end">побережье / берег</text>
+<rect x="298" y="107.6" width="376" height="30" rx="5" fill="#eaf3fc"/>
+<rect x="298" y="107.6" width="340.28000000000003" height="30" rx="5" fill="#1366a2"/>
+<text x="753" y="131.6" fill="#102e55" font-size="25" font-weight="700" text-anchor="end">0.905</text>
+<text x="280" y="194.8" fill="#102e55" font-size="25" font-weight="500" text-anchor="end">миля / километр</text>
+<rect x="298" y="170.8" width="376" height="30" rx="5" fill="#eaf3fc"/>
+<rect x="298" y="170.8" width="297.79200000000003" height="30" rx="5" fill="#08776d"/>
+<text x="753" y="194.8" fill="#102e55" font-size="25" font-weight="700" text-anchor="end">0.792</text>
+<text x="280" y="258.0" fill="#102e55" font-size="25" font-weight="500" text-anchor="end">чашка / посуда</text>
+<rect x="298" y="234.0" width="376" height="30" rx="5" fill="#eaf3fc"/>
+<rect x="298" y="234.0" width="286.512" height="30" rx="5" fill="#1366a2"/>
+<text x="753" y="258.0" fill="#102e55" font-size="25" font-weight="700" text-anchor="end">0.762</text>
+<text x="280" y="321.20000000000005" fill="#102e55" font-size="25" font-weight="500" text-anchor="end">война / войска</text>
+<rect x="298" y="297.20000000000005" width="376" height="30" rx="5" fill="#eaf3fc"/>
+<rect x="298" y="297.20000000000005" width="250.792" height="30" rx="5" fill="#08776d"/>
+<text x="753" y="321.20000000000005" fill="#102e55" font-size="25" font-weight="700" text-anchor="end">0.667</text>
+<text x="280" y="384.40000000000003" fill="#102e55" font-size="25" font-weight="500" text-anchor="end">аккорд / улыбка</text>
+<rect x="298" y="360.40000000000003" width="376" height="30" rx="5" fill="#eaf3fc"/>
+<rect x="298" y="360.40000000000003" width="33.088" height="30" rx="5" fill="#1366a2"/>
+<text x="753" y="384.40000000000003" fill="#102e55" font-size="25" font-weight="700" text-anchor="end">0.088</text>
+</svg>

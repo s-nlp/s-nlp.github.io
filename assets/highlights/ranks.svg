@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="880" viewBox="0 0 800 440" font-family="Arial, sans-serif">
+<title>Best run per team by criterion · nDCG@5</title>
+<defs>
+<marker id="tip" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3">
+<path d="M0 0L6 3L0 6Z" fill="#7294ae"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="800" height="440" rx="12" fill="white"/>
+<rect x="32" y="28" width="7" height="33" rx="3" fill="#b31e43"/>
+<text x="54" y="55" fill="#102e55" font-size="32" font-weight="700" text-anchor="start">Best run per team by criterion · nDCG@5</text>
+<rect x="32" y="96" width="355" height="305" rx="12" fill="#eaf3fc"/>
+<text x="210" y="150" fill="#1366a2" font-size="30" font-weight="600" text-anchor="middle">Relevance</text>
+<text x="57" y="216" fill="#48617e" font-size="24" font-weight="600" text-anchor="middle">1</text>
+<text x="86" y="216" fill="#102e55" font-size="27" font-weight="600" text-anchor="start">Katana</text>
+<text x="362" y="216" fill="#102e55" font-size="26" font-weight="600" text-anchor="end">0.489</text>
+<text x="57" y="285" fill="#48617e" font-size="24" font-weight="600" text-anchor="middle">2</text>
+<text x="86" y="285" fill="#102e55" font-size="27" font-weight="600" text-anchor="start">Thor</text>
+<text x="362" y="285" fill="#102e55" font-size="26" font-weight="600" text-anchor="end">0.478</text>
+<text x="57" y="354" fill="#48617e" font-size="24" font-weight="600" text-anchor="middle">3</text>
+<text x="86" y="354" fill="#102e55" font-size="27" font-weight="600" text-anchor="start">Rayla</text>
+<text x="362" y="354" fill="#102e55" font-size="26" font-weight="600" text-anchor="end">0.473</text>
+<rect x="410" y="96" width="355" height="305" rx="12" fill="#def4ef"/>
+<text x="588" y="150" fill="#08776d" font-size="30" font-weight="600" text-anchor="middle">Quality</text>
+<text x="435" y="216" fill="#48617e" font-size="24" font-weight="600" text-anchor="middle">1</text>
+<text x="464" y="216" fill="#102e55" font-size="27" font-weight="600" text-anchor="start">Rayla</text>
+<text x="740" y="216" fill="#102e55" font-size="26" font-weight="600" text-anchor="end">0.688</text>
+<text x="435" y="285" fill="#48617e" font-size="24" font-weight="600" text-anchor="middle">2</text>
+<text x="464" y="285" fill="#102e55" font-size="27" font-weight="600" text-anchor="start">Katana</text>
+<text x="740" y="285" fill="#102e55" font-size="26" font-weight="600" text-anchor="end">0.684</text>
+<text x="435" y="354" fill="#48617e" font-size="24" font-weight="600" text-anchor="middle">3</text>
+<text x="464" y="354" fill="#102e55" font-size="27" font-weight="600" text-anchor="start">Thor</text>
+<text x="740" y="354" fill="#102e55" font-size="26" font-weight="600" text-anchor="end">0.680</text>
+</svg>

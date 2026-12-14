@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="880" viewBox="0 0 800 440" font-family="Arial, sans-serif">
+<title>Building a hierarchy from domain terms</title>
+<defs>
+<marker id="tip" orient="auto" markerWidth="7" markerHeight="7" refX="6" refY="3">
+<path d="M0 0L6 3L0 6Z" fill="#7294ae"/>
+</marker>
+</defs>
+<rect x="0" y="0" width="800" height="440" rx="12" fill="white"/>
+<rect x="32" y="28" width="7" height="33" rx="3" fill="#b31e43"/>
+<text x="54" y="55" fill="#102e55" font-size="32" font-weight="700" text-anchor="start">Building a hierarchy from domain terms</text>
+<path d="M400 160V195H204V226M400 195H596V226M204 286V322H108V349M204 322H300V349M596 286V349" fill="none" stroke="#7294ae" stroke-width="3"/>
+<rect x="268.0" y="94" width="264" height="66" rx="12" fill="#102e55"/>
+<text x="400" y="137" fill="white" font-size="29" font-weight="600" text-anchor="middle">Science</text>
+<rect x="72.0" y="226" width="264" height="66" rx="12" fill="#1366a2"/>
+<text x="204" y="269" fill="white" font-size="29" font-weight="600" text-anchor="middle">Biology</text>
+<rect x="464.0" y="226" width="264" height="66" rx="12" fill="#1366a2"/>
+<text x="596" y="269" fill="white" font-size="29" font-weight="600" text-anchor="middle">Physics</text>
+<rect x="23.0" y="349" width="170" height="66" rx="12" fill="#def4ef"/>
+<text x="108" y="392" fill="#08776d" font-size="29" font-weight="600" text-anchor="middle">Botany</text>
+<rect x="215.0" y="349" width="170" height="66" rx="12" fill="#def4ef"/>
+<text x="300" y="392" fill="#08776d" font-size="29" font-weight="600" text-anchor="middle">Zoology</text>
+<rect x="511.0" y="349" width="170" height="66" rx="12" fill="#def4ef"/>
+<text x="596" y="392" fill="#08776d" font-size="29" font-weight="600" text-anchor="middle">Optics</text>
+</svg>
