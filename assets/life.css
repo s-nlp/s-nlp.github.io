@@ -15,7 +15,7 @@
 .life button:is(:hover,:focus-visible) {color:white;background:var(--accent);border-color:var(--accent)}
 .life-photos {container-type:inline-size;touch-action:pan-y pinch-zoom}
 .life-set {display:flex;gap:clamp(.65rem,1.55cqi,1.1rem)}
-.life-set figure {flex:var(--slot,var(--ratio));min-width:0}
+.life-set figure {flex:var(--slot);min-width:0}
 .life-frame {display:block;overflow:hidden;border-radius:7px}
 .life-set .life-frame {height:27.1cqi;background:var(--wash)}
 .life-frame img {
@@ -29,11 +29,10 @@
   .life-head {margin-bottom:1rem;flex-wrap:nowrap}
   .life-controls {gap:.45rem}
   .life-controls .life-count {font-size:.81rem;margin-right:.2rem}
-  .life-set {flex-wrap:wrap;gap:2.3cqi}
+  .life-set {flex-wrap:wrap;gap:.9rem 2.3cqi}
   .life-set figure:first-child {flex:0 0 100%}
-  .life-set .life-frame {height:auto;aspect-ratio:var(--slot,var(--ratio))}
-  .life-set figure:first-child .life-frame {aspect-ratio:max(1.4,var(--ratio))}
-  .life-set figcaption {display:none}
+  .life-set .life-frame {height:auto;aspect-ratio:var(--slot)}
+  .life-set figcaption {font-size:clamp(.8rem,3.4vw,.89rem);line-height:1.35;margin-top:.36rem;overflow-wrap:anywhere}
 }
 @media(max-width:420px) {
   .life h2 {font-size:clamp(1.55rem,7.1vw,1.9rem)}
