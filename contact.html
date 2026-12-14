@@ -1,5 +1,17 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Contact · S-NLP research group</title><link rel="stylesheet" href="assets/site.css?v=16"><style>
+@media(min-width:761px){
+  .contact {grid-template-columns:41% 1fr}
+  .contact h2 {font-size:clamp(1.65rem,3.15vw,2.65rem)}
+}
+@media(min-width:761px) and (max-width:1000px){
+  .contact .leader {flex-direction:column;align-items:flex-start;gap:.75rem}
+  .contact .leader img {width:12rem;max-width:100%}
+}
+.contact .callout {padding:1.15rem 1.35rem;line-height:1.45}
+.contact .callout h2 {margin-bottom:.75rem}
+.contact .callout p {max-width:none;margin-top:.6rem}
+.contact + #biography {margin-top:1.25rem;padding-top:1rem}
 .leader {display:flex;align-items:center;gap:clamp(.75rem,2vw,1.5rem)}
 .leader img {width:min(46%,15rem);max-width:calc(100% - 12rem);height:auto;border-radius:12px}
 .leader p {margin:0;line-height:1.5;overflow-wrap:anywhere;text-wrap:balance}
