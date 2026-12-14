@@ -19,7 +19,8 @@ function histogram(records, field) {
 
 function drawChart() {
   byId('chart').replaceChildren();
-  const counts = histogram(papers, 'year');
+  const counts = histogram(papers.filter(p => p.year >= 2019), 'year');
+  if (!counts.size) return;
   const last = Math.max(...counts.keys());
   const years = Array.from({length: last - 2019 + 1}, (_, i) => 2019 + i);
   const max = Math.max(...years.map(y => counts.get(y) || 0));
@@ -27,12 +28,15 @@ function drawChart() {
     const total = counts.get(year) || 0;
     const column = element('a', undefined, 'col');
     column.href = 'publications.html?year=' + year;
-    column.setAttribute('aria-label', year + ': ' + total + ' papers');
+    column.setAttribute('aria-label', year + ': ' + total + (total === 1 ? ' paper' : ' papers'));
     const bar = element('i');
     bar.style.height = (100 * total / max) + 'px';
     column.append(element('b', total), bar, element('span', year));
     byId('chart').append(column);
   }
+  // Keep the newest year visible when the chart overflows on narrow screens.
+  const chart = byId('chart');
+  chart.scrollLeft = chart.scrollWidth;
 }
 
 function paperCard(record) {
@@ -40,7 +44,7 @@ function paperCard(record) {
   const details = element('div');
   const metadata = [record.venue, record.rank, record.kind].filter(Boolean).join(' · ');
   const preview = paperPreviews[JSON.stringify([record.year, record.venue, record.title, record.citation])] || {};
-  const paperUrl = preview.url ?? record.url;
+  const paperUrl = preview.url || record.url;
   const heading = element('h3', record.title);
   if (paperUrl && !preview.linkLabel) {
     const link = element('a', record.title);
@@ -165,7 +169,7 @@ function archive() {
     byId('results').append(...next.map(paperCard));
     visible += next.length;
     byId('more').hidden = visible >= matches.length;
-    byId('count').textContent = matches.length ? 'Showing ' + visible + ' of ' + matches.length + ' publications' : 'No matching publications';
+    byId('count').textContent = matches.length ? 'Showing ' + visible + ' of ' + matches.length + (matches.length === 1 ? ' publication' : ' publications') : 'No matching publications';
   }
   function update() {
     const state = Object.fromEntries(Object.keys(defaults).map(key => [key, byId(key).value]));
@@ -174,7 +178,7 @@ function archive() {
       (state.collection === 'all' || r.book === (state.collection === 'books')) &&
       (!state.year || r.year === Number(state.year)) &&
       (!state.rank || r.rank === state.rank) && (!state.topic || r.topics.includes(state.topic)) &&
-      (!query || [r.citation, r.venue, ...r.topics].join(' ').toLowerCase().includes(query)));
+      (!query || [r.title, r.authors, r.citation, r.venue, ...r.topics].join(' ').toLowerCase().includes(query)));
     matches.sort((a,b) => {
       if (state.sort === 'rank' && a.rank !== b.rank) return rankOrder(a.rank,b.rank);
       if (state.sort === 'topic') {

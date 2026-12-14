@@ -1,32 +1,79 @@
 # S-NLP research group website
 
-Open index.html in your browser to preview the site. To publish on the existing GitHub Pages site, copy index.html, findings.html, publications.html, contact.html, courses.html, top-papers.html, alumni.html, events.html and the entire assets directory into its publishing folder. Keep the same relative paths. The site runs directly from these files.
+This is a static GitHub Pages site. Open `index.html` locally or run `python3 -m http.server 8000` from the repository root and visit <http://localhost:8000>. No Node.js, Google API key or Codex session is needed.
 
-## Maintaining the publication catalogue
+## Publish new papers
 
-The bundled snapshot comes from the publications worksheet in the group's workbook, downloaded on 22 November 2026. The site computes all totals and the annual chart from assets/publications.js on each page load. Changes to the Google Sheet become visible after refreshing that file and uploading it.
+1. Edit the first tab of the group workbook. Add one row per venue appearance using the format below. Save the sheet.
+2. From the repository root on an up-to-date checkout of `main`, install the Excel reader once. Use Python 3.9 or newer. On Windows, use `py` in place of `python3`.
 
-Download the updated workbook in Excel (.xlsx) format. With Python 3.9 or later installed, run these commands from this directory:
+   ```sh
+   python3 -m pip install "openpyxl>=3.1,<4"
+   ```
+
+3. Copy the Google Sheets sharing URL. Replace the quoted example with the actual URL, keeping the quotes. The script downloads the Excel export into memory and reads the first tab. It never edits Google Sheets.
+
+   ```sh
+   python3 tools/import_publications.py "https://docs.google.com/spreadsheets/d/SHEET_ID/edit"
+   ```
+
+   For a private sheet or a failed download, use **File → Download → Microsoft Excel (.xlsx)**. Save it outside the public repository. Run this alternative command with the downloaded file.
+
+   ```sh
+   python3 tools/import_publications.py "/path/to/group-workbook.xlsx"
+   ```
+
+4. Review the row warnings, totals and `git diff --stat`. Open the homepage and click the latest year. Check the new titles, authors, links and ranks in the archive. Correct mistakes in the sheet and repeat the import. To verify without writing files, repeat the command with `--check`. Exit codes are 0 for up to date, 1 for pending changes and 2 for an input or validation error.
+5. Stage the generated files, inspect the staged diff, then publish. GitHub Pages deploys from `main`. Changes to the spreadsheet alone do not trigger a deployment.
+
+   ```sh
+   git add assets/publications.js tools/publication-coverage.csv index.html publications.html findings.html top-papers.html
+   git diff --cached --stat
+   git commit -m "Refresh S-NLP publications"
+   git push origin main
+   ```
+
+## Worksheet format
+
+The first row holds the headers. Order, capitalization and extra spaces in headers do not matter. Extra columns are ignored. Use `--sheet "publications"` to select a tab explicitly if the tabs move. A missing or duplicate recognized header that prevents correct mapping stops the build.
+
+| Required header | Example | How the site uses it |
+| --- | --- | --- |
+| Type | Conference | Conference, Workshop and Journal count as papers. Edited volumes, monographs, books and theses are separate. Blank defaults to Conference with a warning. |
+| Year | 2027 | Four-digit publication year. This value wins if a citation mentions another year. Check the warning before publishing. |
+| Rank | A* | Blank and dash become Unranked. Other labels are preserved. |
+| Short | ACL | Venue abbreviation. Keep it consistent across duplicate rows. |
+| Bibliographical information | A. Author and B. Author (2027): An example paper. In Proceedings of ACL. | Full public citation. Put an ordinary hyperlink on this cell or supply a URL column. |
+
+Optional columns
+
+- `Title` and `Authors` override the parsed fields. Use them when a title contains an internal period followed by a space or the citation has unusual punctuation. If the citation lacks a parenthesized year, supply both fields as well as the full citation.
+- `URL` accepts a plain HTTP or HTTPS link and takes precedence over the cell hyperlink. Exported formulas may lack cached values. Use plain values for reliable imports.
+- `Topic` takes labels separated by `|`. The first is the primary topic for sorting. Blank cells use title keywords from the script.
+
+Rows with no year, missing citations or incomplete author/title information are skipped with row numbers. Leave Year blank for drafts. A complete citation with a valid Year is public on import, regardless of other status columns. Matching normalized title, year and venue count once, keeping the first row. When Short is blank the citation distinguishes appearances.
+
+## What gets rebuilt
+
+- `assets/publications.js` drives archive cards, filters, sorting, search, totals and rank counts. Edit the spreadsheet instead of editing this file.
+- The homepage has both HTML bars and a live JavaScript chart. Both start in 2019 and end at the latest paper year. The first complete 2027 paper creates a clickable 2027 bar automatically. Placeholder rows and edited volumes do not create bars. Gaps between years show zero. Earlier papers remain in the archive.
+- The importer refreshes cache versions on all pages loading the catalogue. It regenerates `tools/publication-coverage.csv` with links, text sources and visual sources.
+- Curated Top papers rankings, Findings, alumni references, biographies and event descriptions are editorial content. The workbook does not supply citation rankings, research summaries or student mappings. Maintain these separately. New papers appear in the archive without waiting for a curated preview.
+
+## Corrections and previews
+
+The importer stops before writing if an existing year, venue, title or citation disappears or changes. Check for a partial export, an incorrect tab, or a parsing problem. For an intentional correction, review the listed records and use `--allow-removals --check` first. Then rerun with `--allow-removals` to apply it. Never use this option to bypass an unexplained drop in counts.
+
+`assets/paper-previews.js` holds curated links, excerpts and illustrations. Keys are compact JSON arrays of year, venue, title and full citation, matching `JSON.stringify([year, venue, title, citation])`. Update the matching key when correcting these fields. Unmatched keys are reported and retained. A nonempty curated URL wins over the workbook URL. Store illustrations in `assets/figures`. Rerun the importer after preview edits and include the edited previews and images in the commit.
+
+## Offline debugging
+
+Run the regression tests from the repository root. They create a temporary site, import a historical workbook, simulate a new year, and check duplicates, malformed inputs, removal protection, coverage and repeatability. They do not change your checkout.
 
 ```sh
-python3 -m pip install openpyxl
-python3 tools/import_publications.py /path/to/group-workbook.xlsx
+python3 -B tools/test_import_publications.py
 ```
 
-Review the changes to assets/publications.js and commit that file. To maintain a record manually, edit the corresponding object in that file; a later import will recreate it from the worksheet.
+`tools/fixtures/publications.xlsx` is a sanitized first-tab snapshot from 14 December 2026. It retains the published citations, links and original row positions. Planning text and the misplaced citation are replaced with examples, duplicate citations use the published wording, and unrelated worksheets and metadata are omitted. Keep the original workbook private. The fixture is for debugging only. It will fall behind the live archive as papers are added.
 
-## Catalogue conventions
-
-- Only the main publications worksheet supplies records. A numeric year and a parseable bibliographic citation identify catalogue entries. Draft notes, blank rows and planning placeholders are skipped. The original citation is available under Full citation.
-- A paper is a conference, workshop (including non-archival), or journal entry. The count is per venue appearance. A matching normalized title, year and venue counts once. Where the venue abbreviation is empty, the full citation distinguishes appearances. Edited volumes and monographs have a separate collection.
-- Rank and index labels come directly from the worksheet. A dash or blank appears as Unranked. Rank sorting groups conference labels, then journal quartiles, then other labels. Within each label the newest entries appear first.
-- Topic labels are suggested using title keywords. To curate them, add a Topic column to the publications worksheet. Enter one or more labels separated by a vertical bar. The first label is the primary topic for sorting; filtering matches any assigned label.
-- The published cards use the verified URLs in assets/paper-previews.js. For newly imported entries, they use the worksheet link until a curated preview is available.
-
-## Publication previews
-
-The catalogue includes short, source-linked summaries and abstract excerpts. The paper title opens the publication. If the available source is a workshop version, conference presentation or project page, the card identifies it. Click a thumbnail to load the high-resolution figure on the same page. Choose Actual size to inspect labels and scroll around the figure, or Fit to screen to see the whole illustration. Close the viewer with the Close button or Escape. Its caption links to the figure on the publisher site or to the relevant page of a source PDF.
-
-The preview data is separate from the workbook import. Entries are matched using the year, venue, title and full citation to distinguish different appearances of the same work. Update the matching key if you change any of those fields in the worksheet. Store new thumbnail images in assets/figures. The files work entirely offline except for outbound source links.
-
-The per-entry inventory in tools/publication-coverage.csv lists the link, snippet source and visual source for the November 2026 snapshot. A blank visual field means no verified illustration was bundled for that entry. Where a source table or poster diagram was selected, the card identifies it explicitly.
+The baseline has 268 entries (247 papers and 21 volumes or theses), including 46 papers in 2026. At that snapshot rows 52 and 113 repeat earlier appearances. Rows 85, 95 and 96 use Year 2025 but cite 2024. Row 107 has a citation in Short, so the importer uses SIGIR for BALI. Row 112 has no Type and defaults to Conference. Correct these in the source when appropriate. Row numbers may shift as the sheet changes.
