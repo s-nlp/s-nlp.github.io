@@ -100,7 +100,14 @@ function paperCard(record) {
     details.append(summary);
   }
   const foot = element('div', undefined, 'paper-foot');
-  foot.append(element('span', record.topics.join(' · '), 'tags'), citation);
+  if (record.finding) {
+    const link = element('a', record.findingTitle);
+    link.href = 'findings.html#' + record.finding;
+    const tags = element('span', record.area + ' › ', 'tags');
+    tags.append(link);
+    foot.append(tags);
+  }
+  foot.append(citation);
   details.append(foot);
   card.append(element('strong', record.year), details);
   return card;
@@ -144,8 +151,8 @@ function archive() {
   const rankOrder = (a,b) => weight(a) - weight(b) || a.localeCompare(b);
   const years = [...histogram(publications, 'year').keys()].sort((a,b) => b-a);
   const ranks = [...histogram(publications, 'rank').keys()].sort(rankOrder);
-  const topics = [...new Set(publications.flatMap(r => r.topics))].sort();
-  for (const [id, values] of Object.entries({year: years, rank: ranks, topic: topics})) {
+  const areas = [...new Set(papers.map(r => r.area).filter(Boolean))].sort();
+  for (const [id, values] of Object.entries({year: years, rank: ranks, topic: areas})) {
     values.forEach(value => byId(id).add(new Option(value, value)));
   }
   const metrics = [['All papers', papers.length], ...[...counts].sort(([a],[b]) => rankOrder(a,b))];
@@ -154,9 +161,25 @@ function archive() {
     metric.append(element('b', total), element('span', label));
     byId('stats').append(metric);
   }
-  const defaults = {q:'', collection:'papers', year:'', topic:'', rank:'', sort:'newest'};
   const params = new URLSearchParams(location.search);
+  const stats = document.querySelector('.stats');
+  stats.open = !matchMedia('(max-width: 700px)').matches;
+  // Only expose the old keyword filter when following a saved archive link.
+  const legacy = params.get('topic');
+  if (legacy && !areas.includes(legacy) && publications.some(r => r.legacyTopics.includes(legacy))) {
+    byId('topic').add(new Option('Previous filter · ' + legacy, legacy));
+  }
+  function listFindings(area) {
+    const options = new Map(papers.filter(r => r.finding && (!area || r.area === area))
+      .map(r => [r.finding, r.findingTitle]));
+    const control = byId('finding');
+    control.replaceChildren(new Option('All topics', ''));
+    [...options].sort((a,b) => a[1].localeCompare(b[1])).forEach(([id, title]) =>
+      control.add(new Option(title, id)));
+  }
+  const defaults = {q:'', collection:'papers', year:'', topic:'', finding:'', rank:'', sort:'newest'};
   for (const [key, fallback] of Object.entries(defaults)) {
+    if (key === 'finding') listFindings(byId('topic').value);
     const control = byId(key);
     const value = params.get(key) || fallback;
     control.value = control.options && ![...control.options].some(o => o.value === value) ? fallback : value;
@@ -171,18 +194,25 @@ function archive() {
     byId('more').hidden = visible >= matches.length;
     byId('count').textContent = matches.length ? 'Showing ' + visible + ' of ' + matches.length + (matches.length === 1 ? ' publication' : ' publications') : 'No matching publications';
   }
-  function update() {
+  function update(event) {
+    const books = byId('collection').value === 'books';
+    if (books && areas.includes(byId('topic').value)) byId('topic').value = '';
+    if (event?.target === byId('topic') || books) listFindings(byId('topic').value);
+    byId('topic').disabled = books && !byId('topic').value;
+    byId('finding').disabled = books || byId('finding').options.length === 1;
     const state = Object.fromEntries(Object.keys(defaults).map(key => [key, byId(key).value]));
     const query = state.q.trim().toLowerCase();
     matches = publications.filter(r =>
       (state.collection === 'all' || r.book === (state.collection === 'books')) &&
       (!state.year || r.year === Number(state.year)) &&
-      (!state.rank || r.rank === state.rank) && (!state.topic || r.topics.includes(state.topic)) &&
-      (!query || [r.title, r.authors, r.citation, r.venue, ...r.topics].join(' ').toLowerCase().includes(query)));
+      (!state.rank || r.rank === state.rank) && (!state.topic || (areas.includes(state.topic)
+        ? r.area === state.topic : r.legacyTopics.includes(state.topic))) &&
+      (!state.finding || r.finding === state.finding) &&
+      (!query || [r.title, r.authors, r.citation, r.venue, r.area, r.findingTitle, r.subtopic, r.keywords].join(' ').toLowerCase().includes(query)));
     matches.sort((a,b) => {
       if (state.sort === 'rank' && a.rank !== b.rank) return rankOrder(a.rank,b.rank);
       if (state.sort === 'topic') {
-        const difference = a.topics[0].localeCompare(b.topics[0]);
+        const difference = Number(!a.area) - Number(!b.area) || (a.area || '').localeCompare(b.area || '');
         if (difference) return difference;
       }
       return (state.sort === 'oldest' ? a.year-b.year : b.year-a.year) || a.title.localeCompare(b.title);
@@ -200,6 +230,7 @@ function archive() {
   byId('filters').addEventListener('submit', event => event.preventDefault());
   byId('filters').addEventListener('input', update);
   byId('reset').addEventListener('click', () => {
+    listFindings('');
     for (const [key,value] of Object.entries(defaults)) byId(key).value = value;
     update();
   });

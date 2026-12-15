@@ -71,8 +71,8 @@ h1,h2,h3,p,figure{margin:0}h1,h2,h3{line-height:1.13}h1,h2,.chart figcaption{fon
 .contact{grid-template-columns:1fr 1fr;align-items:start;margin-top:2rem}
 .links h3 a{color:var(--accent)}footer .bar{font-size:.92rem}
 .stats{margin:2rem 0}
-.stats h2{font-family:inherit;font-size:1.05rem;font-weight:650;letter-spacing:0}
-.stats p{font-size:.88rem;max-width:none}#stats{display:flex;flex-wrap:wrap;gap:1rem 2rem}
+.stats summary{cursor:pointer;font-family:inherit;font-size:1.05rem;font-weight:650;letter-spacing:0}
+.stats p{font-size:.88rem;max-width:none}#stats{margin-top:1rem;display:flex;flex-wrap:wrap;gap:1rem 2rem}
 .metric{min-width:3em}
 .metric b{display:block;font:2.1rem/1.2 Georgia,serif}
 .metric span{font-size:.85rem;color:var(--muted)}form{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}label{font-size:.87rem;font-weight:650}
@@ -252,10 +252,32 @@ body:has(#figure-viewer[open]){overflow:hidden}
 .citation-list li{padding:.32rem 3.2rem .32rem 0;border-bottom:1px solid var(--line);position:relative}
 .citation-list span{color:var(--red);position:absolute;right:0;top:.32rem;font-variant-numeric:tabular-nums;font-weight:650}
 
-@media (min-width:761px) and (max-width:1100px){
-  header nav{flex-wrap:wrap;justify-content:flex-end;gap:.12rem 1rem}
+/* Nine primary links. Keep long labels on one line even at tablet widths. */
+header nav{gap:clamp(.65rem,1.8vw,1.65rem);white-space:nowrap}
+@media (min-width:881px) and (max-width:1020px) {
+  header nav{font-size:.875rem;gap:1.35vw}
+  header nav a{font-size:inherit}
 }
-@media (min-width:761px) and (max-width:880px){
-  header nav{display:grid;grid-template-columns:repeat(4,auto);column-gap:2rem;justify-items:start}
+@media (max-width:880px) {
+  header nav{display:grid;grid-template-columns:repeat(3,auto);gap:0 clamp(.5rem,3vw,2rem);justify-items:start}
   header nav a{padding:.45rem 0}
+}
+@media (max-width:760px) {
+  header nav{width:100%;justify-content:space-between}
+  header .bar{gap:.35rem}
+}
+
+#filters{grid-template-columns:repeat(12,minmax(0,1fr))}
+#filters label{grid-column:span 3}
+#filters :is(.search,.subject){grid-column:span 4}
+#matches{scroll-margin-top:1rem}
+@media(max-width:1020px) {
+  #filters .search{grid-column:1/-1}
+  #filters .subject{grid-column:span 6}
+}
+@media(max-width:700px) {
+  .stats{margin:1rem 0;padding:1rem}
+  #filters label{grid-column:span 6}
+  #filters .subject{grid-column:1/-1}
+  #filters :is(select,input){font-size:1rem}
 }

@@ -1,6 +1,8 @@
 """Offline regression tests. Runs the CLI in a temporary site, never in the checkout."""
 import csv
 import io
+from html import unescape
+import re
 import shutil
 import subprocess
 import sys
@@ -66,6 +68,7 @@ class ImportTests(unittest.TestCase):
         records = self.records()
         self.assertEqual(len(records), 278)
         self.assertEqual(next(r for r in records if r['year'] == 2027)['url'], 'https://example.org/paper')
+        self.assertNotIn('area', next(r for r in records if r['year'] == 2027))
         html = (self.site / 'index.html').read_text(encoding='utf-8')
         self.assertEqual(html.count('href="publications.html?year=2027"'), 1)
         self.assertIn('2027: 1 paper"', html)
@@ -85,6 +88,11 @@ class ImportTests(unittest.TestCase):
         with (self.site / 'tools/publication-coverage.csv').open(encoding='utf-8') as report:
             for row in csv.DictReader(report):
                 self.assertEqual(row['Collection'] == 'Paper', bool(row['Findings subtopic']), row['Title'])
+        papers = [r for r in self.records() if not r['book']]
+        self.assertEqual(len({r['area'] for r in papers}), 9)
+        self.assertEqual(len({r['finding'] for r in papers}), 28)
+        self.assertTrue(all(r['findingTitle'] and r['subtopic'] for r in papers))
+        self.assertFalse(any('area' in r for r in self.records() if r['book']))
         page = self.site / 'findings.html'
         original = page.read_text(encoding='utf-8')
         page.write_text(original.replace('Explore 8 papers', 'Explore 80 papers', 1), encoding='utf-8')
@@ -95,6 +103,38 @@ class ImportTests(unittest.TestCase):
         page.write_text(original.replace('</article>', '<details class="reading">' + first +
                                         '</details></article>', 1), encoding='utf-8')
         self.assertIn('Duplicate Findings assignment', self.cli('--check', status=2))
+
+    def test_index_drives_catalogue(self):
+        page = self.site / 'findings.html'
+        original = page.read_text(encoding='utf-8')
+        page.write_text(original.replace('Retrieval and question answering', 'New area', 1)
+                        .replace('Adaptive retrieval', 'New topic', 1), encoding='utf-8')
+        self.cli('--allow-removals')
+        papers = [r for r in self.records() if r.get('finding') == 'retrieval']
+        self.assertTrue(papers)
+        self.assertTrue(all((r['area'], r['findingTitle']) == ('New area', 'New topic') for r in papers))
+        page.write_text(original.replace('href="#retrieval"', 'href="#kgqa"', 1), encoding='utf-8')
+        self.assertIn('repeated Findings topic', self.cli('--check', status=2))
+
+    def test_topic_links_across_pages(self):
+        findings = self.site / 'findings.html'
+        index, _ = importer.assignments(findings)
+        articles = dict(re.findall(r'<article id="([^"]+)">(.*?)</article>',
+                                   findings.read_text(encoding='utf-8'), re.S))
+        for key in index:
+            self.assertIn(f'publications.html?finding={key}#matches', articles[key])
+        resources = (self.site / 'resources.html').read_text(encoding='utf-8')
+        cards = re.findall(r'<article[^>]* id="([^"]+)"[^>]*>(.*?)</article>', resources, re.S)
+        self.assertIn('drift-inspector', dict(cards))
+        for project, card in cards:
+            links = re.findall(r'href="findings.html#([^"]+)">([^<]+)</a>', card)
+            self.assertEqual(len(links), 1, project)
+            key, label = links[0]
+            self.assertEqual(index[key][1], unescape(label), project)
+            self.assertIn(f'resources.html#{project}"', articles[key], project)
+        home = (self.site / 'index.html').read_text(encoding='utf-8')
+        for key, title in re.findall(r'href="findings.html#([^"]+)"><h3>([^<]+)</h3>', home):
+            self.assertEqual(index[key][1], unescape(title))
 
     def test_supplement_yields_to_workbook(self):
         import json

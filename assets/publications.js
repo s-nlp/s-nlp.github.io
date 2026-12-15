@@ -6,12 +6,12 @@ const publications = [
     "citation": "Evgenii Tsymbalov, Dmitry Gubanov, Dmitry I. Ignatov, Andrey Kutuzov, Natalia Loukachevitch, Irina Nikishina, Alexander Panchenko, Maxim Panov, Elisei Rykov, Andrey Savchenko, Rustem Takhanov, Elena Tutubalina (2026): Recent Advances in Images, Social Networks and Texts. Proceedings of the13th International Conference, AIST 2026, Astana, Kazakhstan, October 16–18, 2026. Communications in Computational and Information Sciences (CCIS). Springer",
     "venue": "AIST-CCIS-Volume",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Edited volume",
     "book": true,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ]
   },
   {
     "year": 2026,
@@ -20,12 +20,12 @@ const publications = [
     "citation": "Evgenii Tsymbalov, Dmitry Gubanov, Dmitry I. Ignatov, Andrey Kutuzov, Natalia Loukachevitch, Irina Nikishina, Alexander Panchenko, Maxim Panov, Elisei Rykov, Andrey Savchenko, Rustem Takhanov, Elena Tutubalina (2026): Analysis of Images, Social Networks and Texts. Proceedings of the13th International Conference, AIST 2026, Astana, Kazakhstan, October 16–18, 2026. Lecture Notes in Computer Science (LNCS). Springer",
     "venue": "AIST-LNCS-Volume",
     "rank": "Q2",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Edited volume",
     "book": true,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ]
   },
   {
     "year": 2026,
@@ -34,12 +34,16 @@ const publications = [
     "citation": "Sergey Pletenev (2026): Perturbation, Not Provenance: Why Activation Steering Does Not Make a Robust Text Watermark. In Proceedings of the Seventh Workshop on Insights from Negative Results in NLP, pages 120–126, Budapest, Hungary. Association for Computational Linguistics.",
     "venue": "Negative results",
     "rank": "Unranked",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "LLM safety and robustness",
+    "finding": "alignment",
+    "findingTitle": "Alignment and robustness",
+    "subtopic": "Watermark reliability"
   },
   {
     "year": 2026,
@@ -48,13 +52,17 @@ const publications = [
     "citation": "Aleksei Beglov, Daniil Korbut, Alexander Panchenko, Elena Tutubalina, Mikhail Seleznyov (2026): What Does Uncertainty Lens Tell Us About Emergent Misalignment? In Proceedings of the 5th Asia-Pacific Chapter of the Association for Computational Linguistics & the 15th International Joint Conference on Natural Language Processing. Hengqin, China. Association for Computational Linguistics",
     "venue": "AACL-IJCNLP",
     "rank": "B",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Uncertainty & reliability",
       "Text style & safety"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "LLM safety and robustness",
+    "finding": "alignment",
+    "findingTitle": "Alignment and robustness",
+    "subtopic": "Misalignment and internal monitoring"
   },
   {
     "year": 2026,
@@ -63,12 +71,16 @@ const publications = [
     "citation": "Anna Borisiuk, Andrey Savchenko, Alexander Panchenko, Elena Tutubalina (2026): Thesis Proposal: Localisation, Redundancy, and Safety Cost in LLM Unlearning. In Proceedings of the 5th Asia-Pacific Chapter of the Association for Computational Linguistics & the 15th International Joint Conference on Natural Language Processing. Hengqin, China. Association for Computational Linguistics",
     "venue": "AACL-IJCNLP",
     "rank": "B",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "LLM safety and robustness",
+    "finding": "unlearning",
+    "findingTitle": "Machine unlearning",
+    "subtopic": "Fact removal, retention and salience"
   },
   {
     "year": 2026,
@@ -77,12 +89,16 @@ const publications = [
     "citation": "Gleb Kuzmin, Lyudmila Rvanova, Ilia Kopanichuk, Vladimir Makharev, Ivan Bakulin, Vladimir Shaposhnikov, Artem Oskin, Petr Anokhin, Aleksandr Nesterov, Artem Vazhentsev, Alexander Panchenko, Elena Tutubalina, Iaroslav Radionovich Bespalov, Dmitry V. Dylov, Artem Shelmanov, Ivan Oseledets (2026): Uncertainty Guardrails for LLM-Based Medical Diagnostic Systems. Third Workshop on Uncertainty-Aware NLP co-located with the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP). Budapest, Hungary. Association for Computational Linguistics",
     "venue": "UncertaiNLP",
     "rank": "Unranked",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Workshop (non-archival)",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Medical abstention"
   },
   {
     "year": 2026,
@@ -91,12 +107,16 @@ const publications = [
     "citation": "Daniil Moskovskiy, Alexander Panchenko (2026): K-FORGE: Fisher-Guided Initialization for Preference-Based LLM Unlearning. In Proceedings of the 5th Asia-Pacific Chapter of the Association for Computational Linguistics & the 15th International Joint Conference on Natural Language Processing. Hengqin, China. Association for Computational Linguistics",
     "venue": "AACL-IJCNLP",
     "rank": "B",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "LLM safety and robustness",
+    "finding": "unlearning",
+    "findingTitle": "Machine unlearning",
+    "subtopic": "Fact removal, retention and salience"
   },
   {
     "year": 2026,
@@ -105,12 +125,16 @@ const publications = [
     "citation": "Anna Borisiuk, Andrey Savchenko, Alexander Panchenko, Elena Tutubalina (2026): The Silence of the Facts: Popularity as a Barrier to Machine Unlearning. Women in Machine Learning Workshop @ NeurIPS 2026.",
     "venue": "WiML @ NeurIPS",
     "rank": "Unranked",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Workshop (non-archival)",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "LLM safety and robustness",
+    "finding": "unlearning",
+    "findingTitle": "Machine unlearning",
+    "subtopic": "Fact removal, retention and salience"
   },
   {
     "year": 2026,
@@ -119,12 +143,16 @@ const publications = [
     "citation": "Khabirzyanova A., Damashova Z., and Alimova I. (2026): A Multimodal Corpus for Natural Language Understanding in Russian and Tatar. In Proceedings of International Conference on Natural Language and Speech Processing (ICNLSP). Trento, Italy.",
     "venue": "IJCNLP",
     "rank": "Scopus",
-    "topics": [
-      "Multilingual NLP"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Multilingual NLP"
+    ],
+    "area": "Multilingual and multimodal NLP",
+    "finding": "multimodal",
+    "findingTitle": "Multimodal learning and dialogue",
+    "subtopic": "Speech, multimodal dialogue and evaluation"
   },
   {
     "year": 2026,
@@ -133,12 +161,16 @@ const publications = [
     "citation": "Daryna Dementieva, Nikolay Babakov, Kathy Hämmerl, Ilseyar Alimova, Jindřich Libovický, Shu Okabe, Miras Baisbay, Lukas Edman, Abrorkhon Inomkhujaev, Antonia Karamolegkou, Mateusz Lango, Volkan Özer, Nikola Selić, Subhankar Swain, Tsedeniya Kinfe Temesgen, Galit Bary Weisberg, Alexander Fraser (2026): PluraMath: Extending Multilingual Mathematical Reasoning Evaluation Beyond High-Resource Languages. In Proceedings of the 4th Workshop on Mathematical Natural Language Processing (MathNLP) co-located with the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP). Budapest, Hungary. Association for Computational Linguistics",
     "venue": "MathNLP",
     "rank": "Scopus",
-    "topics": [
-      "Multilingual NLP"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Multilingual NLP"
+    ],
+    "area": "Multilingual and multimodal NLP",
+    "finding": "languages",
+    "findingTitle": "Multilingual evaluation",
+    "subtopic": "Russian, Turkic and multilingual reasoning benchmarks"
   },
   {
     "year": 2026,
@@ -147,12 +179,16 @@ const publications = [
     "citation": "Daniil Moskovskiy, Rafael Grigoryan, Evgenii Shuranov, Wenshuai Yin, Alexander Panchenko (2026): Adaptive Self-Consistency for Long-Form Factuality on Long-Tail Facts. In Proceedings of the 22nd Conference on Natural Language Processing KONVENS (Konferenz zur Verarbeitung natürlicher Sprache). Hamburg, Germany. German Society for Computational Linguistics and Language Technology (GSCL).",
     "venue": "KONVENS",
     "rank": "Unranked",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Long-form claims and popularity effects"
   },
   {
     "year": 2026,
@@ -161,12 +197,16 @@ const publications = [
     "citation": "Julia Belikova, Elisei Rykov (2026): A Meta-Study of Hallucination Detection Across Provenance, Typology, and Granularities. In Proceedings of the 13-th Conference on Analysis of Images, Social Networks, and Texts (AIST). Astana, Kazakhstan. Springer Lecture Notes in Computer Science (LNCS). Springer-Nature.",
     "venue": "AIST",
     "rank": "Q2",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Hallucination evaluation and mitigation"
   },
   {
     "year": 2026,
@@ -175,12 +215,16 @@ const publications = [
     "citation": "Julia Belikova, Danila Rozhevskii, Dennis Svirin, Maksim Makarenko, Alexander Panchenko (2026): Token Overflow: Detecting and Mitigating Failures in Soft Context Compression. In Proceedings of the 13-th Conference on Analysis of Images, Social Networks, and Texts (AIST). Astana, Kazakhstan. Springer Lecture Notes in Computer Science (LNCS). Springer-Nature.",
     "venue": "AIST",
     "rank": "Q2",
-    "topics": [
-      "Efficient language models"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Efficient language models"
+    ],
+    "area": "Efficient NLP and active learning",
+    "finding": "soft-compression",
+    "findingTitle": "Soft context compression",
+    "subtopic": "Soft context compression and token overflow"
   },
   {
     "year": 2026,
@@ -189,13 +233,17 @@ const publications = [
     "citation": "Bogdan Monogov, Ilseyar Alimova, Alexander Panchenko (2026): MixDetox: A Hybrid Data-Driven Approach to Text Detoxification for Low-Resource Languages. In Proceedings of the 13-th Conference on Analysis of Images, Social Networks, and Texts (AIST). Astana, Kazakhstan. Springer Lecture Notes in Computer Science (LNCS). Springer-Nature.",
     "venue": "AIST",
     "rank": "Q2",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Text style & safety",
       "Multilingual NLP"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "Human and synthetic parallel data"
   },
   {
     "year": 2026,
@@ -204,12 +252,16 @@ const publications = [
     "citation": "Gleb Kuzmin, Lyudmila Rvanova, Ilia Kopanichuk, Vladimir Makharev, Ivan Bakulin, Vladimir Shaposhnikov, Artem Oskin, Petr Anokhin, Aleksandr Nesterov, Artem Vazhentsev, Alexander Panchenko, Elena Tutubalina, Iaroslav Radionovich Bespalov, Dmitry V. Dylov, Artem Shelmanov, Ivan Oseledets (2026): Uncertainty Guardrails for LLM-Based Medical Diagnostic Systems. In Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP). Budapest, Hungary. Association for Computational Linguistics.",
     "venue": "EMNLP Industry",
     "rank": "A*",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Medical abstention"
   },
   {
     "year": 2026,
@@ -218,12 +270,16 @@ const publications = [
     "citation": "Nikolay Ivanov, Sergey Pletenev, Elisei Rykov, Anatolii Frolov, Bogdan Monogov, Alexander Potekhin, Maria Marina, Daniil Moskovskiy, Viktor Moskvoretskii, Alexander Panchenko, and Ilseyar Alimova (2026): ToolHACE: A Dataset for Detecting Hallucinations in Tool-Based LLM Responses. In Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP). Budapest, Hungary. Association for Computational Linguistics.",
     "venue": "EMNLP",
     "rank": "A*",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Token and span localization"
   },
   {
     "year": 2026,
@@ -232,12 +288,16 @@ const publications = [
     "citation": "Vsevolod Karimov, Stepan Ostarkov, Anastasia Poroshina, Anatoly Frolov, and Alexander Panchenko (2026): Drift Inspector: Exploring and Measuring Scientific Drift with Atomic Contribution Claims. In Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP). Budapest, Hungary. Association for Computational Linguistics.",
     "venue": "EMNLP Demo",
     "rank": "A*",
-    "topics": [
-      "Scientific text analysis"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Scientific text analysis"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "documents",
+    "findingTitle": "Document comparison and discovery",
+    "subtopic": "Tracking contributions in research papers"
   },
   {
     "year": 2026,
@@ -246,12 +306,16 @@ const publications = [
     "citation": "Viktor Moskvoretskii, Ekaterina Neminova, Alina Lobanova, Alexander Panchenko, Irina Nikishina (2026): Do I look like a \"cat.n.01\" to you? A Taxonomy Image Generation Benchmark. In Proceedings of the 22nd Conference on Natural Language Processing KONVENS (Konferenz zur Verarbeitung natürlicher Sprache). Hamburg, Germany. German Society for Computational Linguistics and Language Technology (GSCL).",
     "venue": "KONVENS",
     "rank": "Unranked",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Multilingual and multimodal NLP",
+    "finding": "generation",
+    "findingTitle": "Image generation and visual reasoning",
+    "subtopic": "Image generation and concept fidelity"
   },
   {
     "year": 2026,
@@ -260,13 +324,17 @@ const publications = [
     "citation": "Andrey Sakhovskiy, Nikita Sushko, Maria Marina, Vasiliy Konovalov, Elena Tutubalina, Alexander Panchenko, Pavel Braslavski (2026): FactOWL: A Cost-Efficient Tool for Long-Form Factuality Evaluation. In Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retreival. Syndney, Australia.",
     "venue": "SIGIR",
     "rank": "A*",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Uncertainty & reliability",
       "Efficient language models"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Long-form claims and popularity effects"
   },
   {
     "year": 2026,
@@ -275,12 +343,16 @@ const publications = [
     "citation": "Mikhail Salnikov, Hai Le, Olga Tsymboi, Ivan Lazichny, Dmitrii Iarosh, Egor Cheremiskin, Andrey Savchenko, Dmitry Simakov, Alexander Panchenko (2026): Reranking Answers of Large Language Models with Knowledge Graphs. Semantic Web Journal. IOS Press",
     "venue": "SWJ",
     "rank": "Q1",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Journal",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "kgqa",
+    "findingTitle": "Knowledge graph question answering",
+    "subtopic": "Subgraphs, embeddings and answer ranking"
   },
   {
     "year": 2026,
@@ -289,13 +361,17 @@ const publications = [
     "citation": "Sergey Pletenev, Mikhail Salnikov, Alexander Panchenko, Vasiliy Konovalov (2026): Efficient Adaptive Retrieval-Augmented Generation via Temporal Question Classification. In Proceedings of the European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Database (PKDD-ECML). Naples, Italy.",
     "venue": "ECML PKDD",
     "rank": "A",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Retrieval & question answering",
       "Efficient language models"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Retrieval and question answering",
+    "finding": "retrieval",
+    "findingTitle": "Adaptive retrieval",
+    "subtopic": "Deciding when to retrieve"
   },
   {
     "year": 2026,
@@ -304,13 +380,17 @@ const publications = [
     "citation": "Artem Vazhentsev, Lyudmila Rvanova, Gleb Kuzmin, Ekaterina Fadeeva, Ivan Lazichny, Alexander Panchenko, Maxim Panov, Mrinmaya Sachan, Preslav Nakov, Timothy Baldwin, Artem Shelmanov (2026): Efficient Hallucination Detection for LLMs Using Uncertainty-Aware Attention Heads. In Proceedings of the 43-rd International Conference on Machine Learning (ICML). Seoul, South Korea. PMLR",
     "venue": "ICML",
     "rank": "A*",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Uncertainty & reliability",
       "Efficient language models"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Internal signals for hallucination detection"
   },
   {
     "year": 2026,
@@ -319,12 +399,16 @@ const publications = [
     "citation": "Elisey Rykov, Nikolay Ivanov, Kseniia Petrushina, Maria Bandulevich, Valentin Malykh, Vasiliy Konovalov, Alexander Panchenko, Ilseyar Alimova (2026): SLeDoC: System for Legal Document Comparison. In Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retreival. Syndney, Australia.",
     "venue": "SIGIR",
     "rank": "A*",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "documents",
+    "findingTitle": "Document comparison and discovery",
+    "subtopic": "Comparing legal texts"
   },
   {
     "year": 2026,
@@ -333,12 +417,16 @@ const publications = [
     "citation": "Liang-Chih Yu, Jonas Becker, Shamsuddeen Hassan Muhammad, Idris Abdulmumin, Lung-Hao Lee, Ying-Lung Lin, Jin Wang, Jan Philip Wahle, Terry Ruas, Natalia Loukachevitch, Alexander Panchenko, Ilseyar Alimova, Lilian Wanzare, Nelson Odhiambo, Bela Gipp, Kai-Wei Chang, Saif M. Mohammad (2026): SemEval-2026 Task 3: Dimensional Aspect-Based Sentiment Analysis (DimABSA). In Proceedings of the 20th International Workshop on Semantic Evaluation (SemEval-2026). San-Diego, USA. Association for Computational Linguistics.",
     "venue": "SemEval",
     "rank": "Scopus",
-    "topics": [
-      "Sentiment & emotion"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Sentiment & emotion"
+    ],
+    "area": "Sentiment and emotion analysis",
+    "finding": "sentiment",
+    "findingTitle": "Aspect-based sentiment and stance",
+    "subtopic": "Valence and arousal by aspect or stance target"
   },
   {
     "year": 2026,
@@ -347,12 +435,16 @@ const publications = [
     "citation": "Anna Borisiuk, Andrey Savchenko, Alexander Panchenko, Elena Tutubalina (2026): The Silence of the Facts: Popularity as a Barrier to Machine Unlearning. In Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics. San Diego, California, United States. Association for Computational Linguistics",
     "venue": "ACL",
     "rank": "A*",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "LLM safety and robustness",
+    "finding": "unlearning",
+    "findingTitle": "Machine unlearning",
+    "subtopic": "Fact removal, retention and salience"
   },
   {
     "year": 2026,
@@ -361,12 +453,16 @@ const publications = [
     "citation": "Qinghua Zhou, Ellina Aleshina, Andrey Lovyagin, Oleg Somov, Mikhail Seleznyov, Alexander Panchenko, Ivan Oseledets, Elena Tutubalina, Ivan Y Tyukin (2026): Harnessing Non-Adversarial Robustness in Large Language Models. In Proceedings of the 43-rd International Conference on Machine Learning (ICML). Seoul, South Korea. PMLR",
     "venue": "ICML",
     "rank": "A*",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "LLM safety and robustness",
+    "finding": "alignment",
+    "findingTitle": "Alignment and robustness",
+    "subtopic": "Sensitivity to wording and punctuation"
   },
   {
     "year": 2026,
@@ -375,12 +471,16 @@ const publications = [
     "citation": "Viktoriia Chekalina, Daniil Moskovskiy, Tatyana Matveeva, Andrey Kuznetsov, Evgeny Frolov (2026): Scalable Kronecker-Factored Fisher Approximation for Neural Network Parameter Sensitivity. In Proceedings of the 43-rd International Conference on Machine Learning (ICML). Seoul, South Korea. PMLR",
     "venue": "ICML",
     "rank": "A*",
-    "topics": [
-      "Efficient language models"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Efficient language models"
+    ],
+    "area": "Efficient NLP and active learning",
+    "finding": "efficiency",
+    "findingTitle": "Model compression and fine-tuning",
+    "subtopic": "Parameter sensitivity, factorization and pretraining"
   },
   {
     "year": 2026,
@@ -389,12 +489,16 @@ const publications = [
     "citation": "Maria Marina, Daniil Moskovskiy, Sergey Pletenev, Mikhail Salnikov, Alexander Panchenko, Viktor Moskvoretskii (2026): Boosting Self-Consistency with Ranking. In Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics. San Diego, California, United States. Association for Computational Linguistics",
     "venue": "ACL",
     "rank": "A*",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Selecting among sampled answers"
   },
   {
     "year": 2026,
@@ -403,13 +507,17 @@ const publications = [
     "citation": "Ilseyar Alimova, Bogdan Monogov, Artyom Mazur, Daniil Antonov, Vsevolod Karimov, Vitaliy Egorov, Bulat Khakimov, Alexander Panchenko (2026): The Tatoxa System for Text Detoxification in Low-Resource Languages: The Case of Tatar. The 15th Joint Conference on Lexical and Computational Semantics. San Diego, California, United States. Association for Computational Linguistics.",
     "venue": "*SEM",
     "rank": "Scopus",
-    "topics": [
+    "kind": "Workshop",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Text style & safety",
       "Multilingual NLP"
     ],
-    "kind": "Workshop",
-    "book": false,
-    "url": ""
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "Language-specific and unsupervised rewriting"
   },
   {
     "year": 2026,
@@ -418,12 +526,16 @@ const publications = [
     "citation": "Ilya Galyukshev and Ilseyar Alimova (2026): Processing Inconsistency Predicts Language Competence: LLM Evaluation Without Answer Labels on Turkic Languages. In Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 4: Student Research Workshop), pages 1074–1086, San Diego, California, United States. Association for Computational Linguistics.",
     "venue": "ACL",
     "rank": "A*",
-    "topics": [
-      "Multilingual NLP"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Multilingual NLP"
+    ],
+    "area": "Multilingual and multimodal NLP",
+    "finding": "languages",
+    "findingTitle": "Multilingual evaluation",
+    "subtopic": "Russian, Turkic and multilingual reasoning benchmarks"
   },
   {
     "year": 2026,
@@ -432,12 +544,16 @@ const publications = [
     "citation": "Mikhail Seleznyov, Daniil Korbut, Viktor Moskvoretskii, Oleg Somov, Alexander Panchenko, Elena Tutubalina (2026): Evolutionary Search for Automated Design of Uncertainty Quantification Methods. In Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics. San Diego, California, United States. Association for Computational Linguistics",
     "venue": "ACL",
     "rank": "A*",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Benchmarks, estimators and toolkits"
   },
   {
     "year": 2026,
@@ -446,12 +562,16 @@ const publications = [
     "citation": "Elisei Rykov, Nikolay Ivanov, Maria Bandulevich, Kseniia Petrushina, Valentin Malykh, Vasily Konovalov, Alexander Panchenko, Ilseyar Alimova (2026): Fine-Grained Semantic Comparison of Legal Documents using LLMs. In Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics. San Diego, California, United States. Association for Computational Linguistics",
     "venue": "ACL",
     "rank": "A*",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "documents",
+    "findingTitle": "Document comparison and discovery",
+    "subtopic": "Comparing legal texts"
   },
   {
     "year": 2026,
@@ -460,13 +580,17 @@ const publications = [
     "citation": "Anna Borisiuk, Andrey Savchenko, Alexander Panchenko, Elena Tutubalina (2026): Anatomy of Unlearning: The Dual Impact of Fact Salience and Model Fine-Tuning. In Findings of the 64th Annual Meeting of the Association for Computational Linguistics, San Diego, California, United States. Association for Computational Linguistics.",
     "venue": "ACL",
     "rank": "A*",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Text style & safety",
       "Efficient language models"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "LLM safety and robustness",
+    "finding": "unlearning",
+    "findingTitle": "Machine unlearning",
+    "subtopic": "Fact removal, retention and salience"
   },
   {
     "year": 2026,
@@ -475,12 +599,16 @@ const publications = [
     "citation": "Pavel Braslavski, Dmitrii Iarosh, Nikita Sushko, Andrey Sakhovskiy, Vasily Konovalov, Elena Tutubalina, Alexander Panchenko (2026): The Chronicles of RIDIC: Generating Datasets with Controlled Popularity Distribution for Long-form Factuality Evaluation. In Proceedings of the 2026 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC 2026). Palma, Mallorca (Spain). ELRA",
     "venue": "LREC",
     "rank": "B",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Long-form claims and popularity effects"
   },
   {
     "year": 2026,
@@ -489,12 +617,16 @@ const publications = [
     "citation": "Artem Vazhentsev, Ivan Sviridov, Alvard Barseghyan, Gleb Kuzmin, Alexander Panchenko, Aleksandr Nesterov, Artem Shelmanov, Maxim Panov (2026): Uncertainty-aware abstention in medical diagnosis based on medical texts. NPJ Digital Medicine. Nature",
     "venue": "NPJ Digital Medicine",
     "rank": "Q1",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Journal",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Medical abstention"
   },
   {
     "year": 2026,
@@ -503,12 +635,16 @@ const publications = [
     "citation": "Nikita Afonin, Nikita Andriianov, Vahagn Hovhannisyan, Nikhil Bageshpura, Kyle Liu, Kevin Zhu, Sunishchal Dev, Ashwinee Panda, Oleg Rogov, Elena Tutubalina, Alexander Panchenko, Mikhail Seleznyov (2026): Emergent Misalignment via In-Context Learning: Narrow in-context examples can produce broadly misaligned LLMs. In Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). San Diego, California, United States. Association for Computational Linguistics",
     "venue": "ACL",
     "rank": "A*",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "LLM safety and robustness",
+    "finding": "alignment",
+    "findingTitle": "Alignment and robustness",
+    "subtopic": "Misalignment and internal monitoring"
   },
   {
     "year": 2026,
@@ -517,13 +653,17 @@ const publications = [
     "citation": "Lung-Hao Lee, Liang-Chih Yu, Natalia V Loukachevitch, Ilseyar Alimova, Alexander Panchenko, Tzu-Mi Lin, Zhe-Yu Xu, Zhe-Yu_Xu, Jian-Yu Zhou, Guangmin Zheng, Jin Wang, Sharanya Awasthi, Jonas Becker, Jan Philip Wahle, Terry Ruas, Shamsuddeen Hassan Muhammad, Saif M. Mohammad (2026): DimABSA: Building Multilingual and Multidomain Datasets for Dimensional Aspect-Based Sentiment Analysis. In Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). San Diego, California, United States. Association for Computational Linguistics",
     "venue": "ACL",
     "rank": "A*",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Multilingual NLP",
       "Sentiment & emotion"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Sentiment and emotion analysis",
+    "finding": "sentiment",
+    "findingTitle": "Aspect-based sentiment and stance",
+    "subtopic": "Valence and arousal by aspect or stance target"
   },
   {
     "year": 2026,
@@ -532,12 +672,16 @@ const publications = [
     "citation": "Luke Bailey, Alex Serrano, Abhay Sheshadri, Mikhail Seleznyov, Jordan Taylor, Erik Jenner, Jacob Hilton, Stephen Casper, Carlos Guestrin, Scott Emmons (2026): Obfuscated Activations Bypass LLM Latent-Space Defenses. International Conference on Representation Learning (ICLR). Sao Paolo, Brazil.",
     "venue": "ICLR",
     "rank": "A*",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "LLM safety and robustness",
+    "finding": "alignment",
+    "findingTitle": "Alignment and robustness",
+    "subtopic": "Misalignment and internal monitoring"
   },
   {
     "year": 2026,
@@ -546,13 +690,17 @@ const publications = [
     "citation": "Anna_Borisiuk, Andrey Savchenko, Alexander Panchenko, Elena Tutubalina (2026): The Dual Nature of Unlearning: Impact of Fact Salience and Model Fine-Tuning. ICLR 2026 Workshop: VerifAI-2: The Second Workshop on AI Verification in the Wild. Sao Paolo, Brazil.",
     "venue": "ICLR Workshop",
     "rank": "Unranked",
-    "topics": [
+    "kind": "Workshop (non-archival)",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Text style & safety",
       "Efficient language models"
     ],
-    "kind": "Workshop (non-archival)",
-    "book": false,
-    "url": ""
+    "area": "LLM safety and robustness",
+    "finding": "unlearning",
+    "findingTitle": "Machine unlearning",
+    "subtopic": "Fact removal, retention and salience"
   },
   {
     "year": 2026,
@@ -561,13 +709,17 @@ const publications = [
     "citation": "Weerathep Rattanajaratkul, Alexander Panchenko, Elisei Rykov (2026): SmurfCat at SHROOM-Visions: Synthetic Augmentation for Multilingual Span-Level Hallucination Detection. In Proceedings of the third Workshop on Uncertainty-Aware NLP co-located with the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP). Budapest, Hungary. Association for Computational Linguistics",
     "venue": "UncertaiNLP",
     "rank": "Scopus",
-    "topics": [
+    "kind": "Workshop",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Uncertainty & reliability",
       "Multilingual NLP"
     ],
-    "kind": "Workshop",
-    "book": false,
-    "url": ""
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Token and span localization"
   },
   {
     "year": 2026,
@@ -576,12 +728,16 @@ const publications = [
     "citation": "Vitaly Protasov, Nikolay Babakov, Daryna Dementieva, Alexander Panchenko (2026): Evaluating Text Style Transfer: A Nine-language Benchmark for Text Detoxification. In Proceedings of the 2026 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC 2026). Palma, Mallorca (Spain). ELRA",
     "venue": "LREC",
     "rank": "B",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "Measuring detoxification quality"
   },
   {
     "year": 2026,
@@ -590,12 +746,16 @@ const publications = [
     "citation": "Maria Tikhonova, Viktoriia A. Chekalina, Artem Chervyakov, Alexey Zaytsev, Alexander Panchenko (2026): From Standard Transformers to Modern LLMs: Bringing Dialogue Models, RAG, and Agents to the Classroom. In Seventh Workshop on Teaching NLP co-located with the 19th Conference of the European Chapter of the Association for Computational Linguistics. Rabat, Morocco",
     "venue": "Teach4NLP @ EACL",
     "rank": "Scopus",
-    "topics": [
-      "Retrieval & question answering"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Retrieval & question answering"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "related",
+    "findingTitle": "Teaching NLP and writing support",
+    "subtopic": "Teaching Transformers and LLMs"
   },
   {
     "year": 2026,
@@ -604,12 +764,16 @@ const publications = [
     "citation": "Dmitrii Topchii, Alexander Panchenko, Viktoriia A. Chekalina (2026): Acceleration of Backpropagation in Linear Layers of Transformer Models Based on Gradient Structure. In Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics. Rabat, Morocco. Association for Computational Linguistics",
     "venue": "EACL",
     "rank": "A",
-    "topics": [
-      "Efficient language models"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Efficient language models"
+    ],
+    "area": "Efficient NLP and active learning",
+    "finding": "efficiency",
+    "findingTitle": "Model compression and fine-tuning",
+    "subtopic": "Sparse gradients and parameter-efficient updates"
   },
   {
     "year": 2026,
@@ -618,12 +782,16 @@ const publications = [
     "citation": "Evgenii Nikolaev, Timur Ionov, Anna Korzanova, Vasily Konovalov, and Maksim Savkin. (2026): DeepPavlov Strikes Back: A Toolkit for Improving LLM Reliability and Trustworthiness. In Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 3: System Demonstrations), pages 21–32, Rabat, Marocco. Association for Computational Linguistics.",
     "venue": "EACL",
     "rank": "A",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Benchmarks, estimators and toolkits"
   },
   {
     "year": 2026,
@@ -632,13 +800,17 @@ const publications = [
     "citation": "Julia Belikova, Danila Rozhevskii, Dennis Svirin, Konstantin Polev, and Alexander Panchenko. (2026): Detecting Overflow in Compressed Token Representations for Retrieval-Augmented Generation. In Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 4: Student Research Workshop), pages 797–810, Rabat, Morocco. Association for Computational Linguistics.",
     "venue": "EACL",
     "rank": "A",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Retrieval & question answering",
       "Efficient language models"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Efficient NLP and active learning",
+    "finding": "soft-compression",
+    "findingTitle": "Soft context compression",
+    "subtopic": "Soft context compression and token overflow"
   },
   {
     "year": 2026,
@@ -647,12 +819,16 @@ const publications = [
     "citation": "Artem Chervyakov, Ulyana Isaeva, Anton Emelyanov, Artem Safin, Maria Tikhonova, Alexander Kharitonov, Yulia Lyakh, Petr Surovtsev, Denis Shevelev, Vildan Saburov, Vasily Konovalov, Elisei Rykov, Ivan Sviridov, Amina Miftakhova, Ilseyar Alimova, Alexander Panchenko, Alexander Kapitanov, Alena Fenogenova (2026): Multimodal Evaluation of Russian-language Architectures. In Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 1: Long Papers), Rabat, Morocco. Association for Computational Linguistics.",
     "venue": "EACL",
     "rank": "A",
-    "topics": [
-      "Multilingual NLP"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Multilingual NLP"
+    ],
+    "area": "Multilingual and multimodal NLP",
+    "finding": "multimodal",
+    "findingTitle": "Multimodal learning and dialogue",
+    "subtopic": "Speech, multimodal dialogue and evaluation"
   },
   {
     "year": 2026,
@@ -661,12 +837,16 @@ const publications = [
     "citation": "Moskvoretskii V, Nikishina I, Neminova E, Lobanova A, Panchenko A, Biemann C. (2026): Large Language Models for Creation, Enrichment and Evaluation of Taxonomic Graphs. Semantic Web: – Interoperability, Usability, Applicability. 2026;17(1).",
     "venue": "SWJ",
     "rank": "Q1",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Journal",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "taxonomy",
+    "findingTitle": "Taxonomy induction and enrichment",
+    "subtopic": "LLMs and taxonomic prediction"
   },
   {
     "year": 2026,
@@ -675,12 +855,16 @@ const publications = [
     "citation": "Maria Marina, Alexander Panchenko (2026): Structural Signatures of Correct Mathematical Reasoning Traces. In Proceedings of the 4th Workshop on Mathematical Natural Language Processing (MathNLP) co-located with the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP). Budapest, Hungary. Association for Computational Linguistics",
     "venue": "MathNLP",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Selecting among sampled answers"
   },
   {
     "year": 2025,
@@ -689,13 +873,17 @@ const publications = [
     "citation": "Timur Ionov, Evgenii Nikolaev, Artem Vazhentsev, Mikhail Chaichuk, Anton Korznikov, Elena Tutubalina, Alexander Panchenko, Vasily Konovalov, and Elisei Rykov. (2025): SmurfCat at SHROOM-CAP: Factual but Awkward? Fluent but Wrong? Tackling Both in LLM Scientific QA. In Proceedings of the 1st Workshop on Confabulation, Hallucinations and Overgeneration in Multilingual and Practical Settings (CHOMPS 2025), pages 81–89, Mumbai, India. Association for Computational Linguistics.",
     "venue": "CAP-CHOMPS",
     "rank": "Unranked",
-    "topics": [
+    "kind": "Workshop",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Uncertainty & reliability",
       "Scientific text analysis"
     ],
-    "kind": "Workshop",
-    "book": false,
-    "url": ""
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Hallucination evaluation and mitigation"
   },
   {
     "year": 2025,
@@ -704,13 +892,17 @@ const publications = [
     "citation": "Artem Vazhentsev, Lyudmila Rvanova, Gleb Kuzmin, Ekaterina Fadeeva, Ivan Lazichny, Alexander Panchenko, Maxim Panov, Timothy Baldwin, Mrinmaya Sachan, Preslav Nakov, Artem Shelmanov (2025): Uncertainty-Aware Attention Heads: Efficient Unsupervised Uncertainty Quantification for LLMs. In Neural Information Processing Systems (NeurIPS 2025). San Diego, CA, USA.",
     "venue": "NeurIPS",
     "rank": "A*",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Uncertainty & reliability",
       "Efficient language models"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Internal signals for hallucination detection"
   },
   {
     "year": 2025,
@@ -719,12 +911,16 @@ const publications = [
     "citation": "Artem Shelmanov, Ekaterina Fadeeva, Akim Tsvigun, Ivan Tsvigun, Zhuohan Xie, Igor Kiselev, Nico Daheim, Caiqi Zhang, Artem Vazhentsev, Mrinmaya Sachan, Preslav Nakov, Timothy Baldwin (2025): A Head to Predict and a Head to Question: Pre-trained Uncertainty Quantification Heads for Hallucination Detection in LLM Outputs. In Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, Suzhou, China. Association for Computational Linguistics.",
     "venue": "EMNLP",
     "rank": "A*",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Internal signals for hallucination detection"
   },
   {
     "year": 2025,
@@ -733,13 +929,17 @@ const publications = [
     "citation": "Elisei Rykov, Kseniia Petrushina, Maksim Savkin, Valerii Olisov, Artem Vazhentsev, Kseniia Titova, Alexander Panchenko, Vasily Konovalov, Julia Belikova (2025): When Models Lie, We Learn: Multilingual Span-Level Hallucination Detection with PsiloQA. In Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, Suzhou, China. Association for Computational Linguistics.",
     "venue": "EMNLP",
     "rank": "A*",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Uncertainty & reliability",
       "Multilingual NLP"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Token and span localization"
   },
   {
     "year": 2025,
@@ -748,12 +948,16 @@ const publications = [
     "citation": "Mikhail Seleznyov, Mikhail Chaichuk, Gleb Ershov, Alexander Panchenko, Elena Tutubalina, Oleg Somov (2025): When Punctuation Matters: A Large-Scale Comparison of Prompt Robustness Methods for LLMs. In Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, Suzhou, China. Association for Computational Linguistics.",
     "venue": "EMNLP",
     "rank": "A*",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "LLM safety and robustness",
+    "finding": "alignment",
+    "findingTitle": "Alignment and robustness",
+    "subtopic": "Sensitivity to wording and punctuation"
   },
   {
     "year": 2025,
@@ -762,12 +966,16 @@ const publications = [
     "citation": "Sergey Pletenev, Maria Marina, Nikolay Ivanov, Daria Galimzianova, Nikita Krayko, Mikhail Salnikov, Vasily Konovalov, Alexander Panchenko, Viktor Moskvoretskii (2025): Will It Still Be True Tomorrow? Multilingual Evergreen Question Classification to Improve Trustworthy QA. In Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, Suzhou, China. Association for Computational Linguistics.",
     "venue": "EMNLP",
     "rank": "A*",
-    "topics": [
-      "Multilingual NLP"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Multilingual NLP"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "retrieval",
+    "findingTitle": "Adaptive retrieval",
+    "subtopic": "Deciding when to retrieve"
   },
   {
     "year": 2025,
@@ -776,12 +984,16 @@ const publications = [
     "citation": "Maria Marina, Nikolay Ivanov, Sergey Pletenev, Mikhail Salnikov, Daria Galimzianova, Nikita Krayko, Vasily Konovalov, Alexander Panchenko, Viktor Moskvoretskii (2025): LLM-Independent Adaptive RAG: Let the Question Speak for Itself. In Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, Suzhou, China. Association for Computational Linguistics.",
     "venue": "EMNLP",
     "rank": "A*",
-    "topics": [
-      "Retrieval & question answering"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Retrieval & question answering"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "retrieval",
+    "findingTitle": "Adaptive retrieval",
+    "subtopic": "Deciding when to retrieve"
   },
   {
     "year": 2025,
@@ -790,12 +1002,16 @@ const publications = [
     "citation": "Artem Vazhentsev, Ekaterina Fadeeva, Rui Xing, Gleb Kuzmin, Ivan Lazichny, Alexander Panchenko, Preslav Nakov, Timothy Baldwin, Maxim Panov, Artem Shelmanov (2025): Unconditional Truthfulness: Learning Unconditional Uncertainty of Large Language Models. In Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, Suzhou, China. Association for Computational Linguistics.",
     "venue": "EMNLP",
     "rank": "A*",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Benchmarks, estimators and toolkits"
   },
   {
     "year": 2025,
@@ -804,12 +1020,16 @@ const publications = [
     "citation": "Rizwan, N., Yimam, S. M., Dementieva, D., Skupin, F., Fischer, T., Moskovskiy, D., Borkar, A. A., Geislinger, R., Saha, P., Roy, S., Semmann, M., Panchenko, A., Biemann, C., Mukherjee, A. (2025): Bridging Policies, Platforms and Research: Advancing NLP for Hate Speech Proactive Mitigation. In Findings of the 63th Annual Meeting of the Association for Computational Linguistics, Austria, Vienna. Association for Computational Linguistics.",
     "venue": "ACL",
     "rank": "A*",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "moderation",
+    "findingTitle": "Moderation, privacy and text forensics",
+    "subtopic": "Toxic spans, sensitive contexts and hate speech policy"
   },
   {
     "year": 2025,
@@ -818,12 +1038,16 @@ const publications = [
     "citation": "Muhammad, S. H., Ousidhoum, N., Abdulmumin, I., Wahle, J. P., Ruas, T., Beloucif, M., de Kock, C., Surange, N., Teodorescu, D., Ahmad, I. S., Adelani, D. I., Aji, A. F., Ali, F. D. M. A., Alimova, I., Araujo, V., Babakov, N., Baes, N., Bucur, A.-M., Bukula, A., Cao, G., Cardenas, R. T., Chevi, R., Chukwuneke, C. I., Ciobotaru, A., Dementieva, D., Gadanya, M. S., Geislinger, R., Gipp, B., Hourrane, O., Ignat, O., Lawan, F. I., Mabuya, R., Mahendra, R., Marivate, V., Piper, A., Panchenko, A., Ferreira, C. H. P., Protasov, V., Rutunda, S., Shrivastava, M., Udrea, A. C., Wanzare, L. D. A., Wu, S., Wunderlich, F. V., Zhafran, H. M., Zhang, T., Zhou, Y., Mohammad, S. M. (2025): BRIGHTER: BRIdging the Gap in Human-Annotated Textual Emotion Recognition Datasets for 28 Languages. In Proceedings of the 63th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), Austria, Vienna. Association for Computational Linguistics.",
     "venue": "ACL",
     "rank": "A*",
-    "topics": [
-      "Sentiment & emotion"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Sentiment & emotion"
+    ],
+    "area": "Sentiment and emotion analysis",
+    "finding": "emotion",
+    "findingTitle": "Multilingual emotion recognition",
+    "subtopic": "Multilingual emotion labels and intensity"
   },
   {
     "year": 2025,
@@ -832,13 +1056,17 @@ const publications = [
     "citation": "Moskvoretskii, V., Marina, M., Salnikov, M., Ivanov, N., Pletenev, S., Galimzianova, D., Krayko, N., Konovalov, V., Nikishina, I., Panchenko, A. (2025): Adaptive Retrieval without Self-Knowledge? Bringing Uncertainty Back Home. In Proceedings of the 63th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), Austria, Vienna. Association for Computational Linguistics.",
     "venue": "ACL",
     "rank": "A*",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Uncertainty & reliability",
       "Retrieval & question answering"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Retrieval and question answering",
+    "finding": "retrieval",
+    "findingTitle": "Adaptive retrieval",
+    "subtopic": "Deciding when to retrieve"
   },
   {
     "year": 2025,
@@ -847,12 +1075,16 @@ const publications = [
     "citation": "Nikita Sushko, Alexander Panchenko, Elena Tutubalina (2025): SkipCLM: Enhancing Crosslingual Alignment of Decoder Transformer Models via Contrastive Learning and Skip Connection. In Proceedings of the NAACL-2025 SRW: Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics. Albuquerque, NM, USA. Association for Computational Linguistics.",
     "venue": "NAACL",
     "rank": "A",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Multilingual and multimodal NLP",
+    "finding": "translation",
+    "findingTitle": "Cross-lingual transfer and translation",
+    "subtopic": "Transfer and translation"
   },
   {
     "year": 2025,
@@ -861,12 +1093,16 @@ const publications = [
     "citation": "Maksim Savkin, Timur Ionov, Vasily Konovalov (2025): SPY: Enhancing Privacy with Synthetic PII Detection Dataset. In Proceedings of the NAACL-2025 SRW: Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics. Albuquerque, NM, USA. Association for Computational Linguistics.",
     "venue": "NAACL",
     "rank": "A",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "moderation",
+    "findingTitle": "Moderation, privacy and text forensics",
+    "subtopic": "Personal information detection"
   },
   {
     "year": 2025,
@@ -875,12 +1111,16 @@ const publications = [
     "citation": "Rykov, E., Petrushina, K., Titova, K., Razzhigaev, A., Panchenko, A., Konovalov, V. (2025): Visual Reality Check: Using LVLM Hallucinations for Estimation of Scene Realism. In Proceedings of the NAACL-2025 SRW: Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics. Albuquerque, NM, USA. Association for Computational Linguistics.",
     "venue": "NAACL",
     "rank": "A",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Multilingual and multimodal NLP",
+    "finding": "generation",
+    "findingTitle": "Image generation and visual reasoning",
+    "subtopic": "Image realism and commonsense consistency"
   },
   {
     "year": 2025,
@@ -889,12 +1129,16 @@ const publications = [
     "citation": "Sergey Pletenev, Maria Marina, Daniil Moskovskiy, Vasily Konovalov, Pavel Braslavski, Alexander Panchenko, Mikhail Salnikov (2025): How Much Knowledge Can You Pack into a LoRA Adapter without Harming LLM? In Proceedings of the NAACL-2025 Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics. Albuquerque, NM, USA. Association for Computational Linguistics.",
     "venue": "NAACL",
     "rank": "A",
-    "topics": [
-      "Efficient language models"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Efficient language models"
+    ],
+    "area": "Efficient NLP and active learning",
+    "finding": "efficiency",
+    "findingTitle": "Model compression and fine-tuning",
+    "subtopic": "Sparse gradients and parameter-efficient updates"
   },
   {
     "year": 2025,
@@ -903,12 +1147,16 @@ const publications = [
     "citation": "Daniil Moskovskiy, Nikita Sushko, Sergey Pletenev, Elena Tutubalina, Alexander Panchenko (2025): SynthDetoxM: Modern LLMs are Few-Shot Parallel Detoxification Data Annotators. In Proceedings of the NAACL-2025 Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics. Albuquerque, NM, USA. Association for Computational Linguistics.",
     "venue": "NAACL",
     "rank": "A",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "Human and synthetic parallel data"
   },
   {
     "year": 2025,
@@ -917,13 +1165,17 @@ const publications = [
     "citation": "Janek Bevendorff, Daryna Dementieva, Maik Fröbe, Bela Gipp, André Greiner-Petter, Jussi Karlgren, Maximilian Mayerl, Preslav Nakov, Alexander Panchenko, Martin Potthast, Artem Shelmanov, Efstathios Stamatatos, Benno~Stein, Yuxia Wang, Matti Wiegmann, and Eva Zangerle (2025): Overview of PAN 2025: Generative AI Detection, Multilingual Text Detoxification, Multi-Author Writing Style Analysis, and Generative Plagiarism Detection. In Proceedings of the 47th European Conference on Information Retrieval (ECIR-2025). Lucca, Italy. Springer Nature Switzerland",
     "venue": "ECIR",
     "rank": "A",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Text style & safety",
       "Multilingual NLP"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Text style transfer and moderation",
+    "finding": "moderation",
+    "findingTitle": "Moderation, privacy and text forensics",
+    "subtopic": "PAN lab overviews covering multiple tasks"
   },
   {
     "year": 2025,
@@ -932,12 +1184,16 @@ const publications = [
     "citation": "Nikita Krayko, Ivan Sidorov, Fedor Laputin, Alexander Panchenko, Daria Galimzianova, and Vasily Konovalov (2025): RURAGE: Robust Universal RAG Evaluator for Fast and Affordable QA Performance Testing. In Proceedings of the 47th European Conference on Information Retrieval (ECIR-2025). Lucca, Italy. Springer Nature Switzerland",
     "venue": "ECIR",
     "rank": "A",
-    "topics": [
-      "Retrieval & question answering"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Retrieval & question answering"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "retrieval",
+    "findingTitle": "Adaptive retrieval",
+    "subtopic": "Evaluating RAG answers"
   },
   {
     "year": 2025,
@@ -946,12 +1202,16 @@ const publications = [
     "citation": "Marina, M., Panchenko, A., Konovalov, V. (2025): Beyond Detection: Rethinking Education in the Age of AI-writing. In Proceedings of the 26th International Conference on Artificial Intelligence in Education. Palermo, Italy. Springer Lecture Notes in Artificial Intelligence (LNAI).",
     "venue": "AIED",
     "rank": "A",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "related",
+    "findingTitle": "Teaching NLP and writing support",
+    "subtopic": "Writing, feedback and learning"
   },
   {
     "year": 2025,
@@ -960,12 +1220,16 @@ const publications = [
     "citation": "Roman Vashurin, Ekaterina Fadeeva, Artem Vazhentsev, Akim Tsvigun, Daniil Vasilev, Rui Xing, Abdelrahman “Boda” Sadallah, Lyudmila Rvanova, Sergey Petrakov, Alexander Panchenko, Timothy Baldwin, Preslav Nakov, Maxim Panov, Artem Shelmanov (2024): Benchmarking Uncertainty Quantification Methods for Large Language Models. Transactions of Association of Computational Linguistics. MIT Press.",
     "venue": "TACL",
     "rank": "Q1",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Journal article",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Benchmarks, estimators and toolkits"
   },
   {
     "year": 2025,
@@ -974,13 +1238,17 @@ const publications = [
     "citation": "Daryna Dementieva, Nikolay Babakov, Amit Ronen, Abinew Ali Ayele, Naquee Rizwan, Florian Schneider, Xintong Wang, Seid Muhie Yimam, Daniil Moskovskiy, Elisei Stakovskii, Eran Kaufman, Ashraf Elnagar, Animesh Mukherjee, and Alexander Panchenko. (2025): Multilingual and Explainable Text Detoxification with Parallel Corpora. In Proceedings of the 31st International Conference on Computational Linguistics, pages 7998–8025, Abu Dhabi, UAE. Association for Computational Linguistics.",
     "venue": "COLING",
     "rank": "B",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Text style & safety",
       "Multilingual NLP"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "Human and synthetic parallel data"
   },
   {
     "year": 2025,
@@ -989,12 +1257,16 @@ const publications = [
     "citation": "Moskovskiy, D., Pletenev, S., Zagoruyko, S., Panchenko, A. (2025): Memory Efficient LM Compression using Fisher Information from Low-Rank Representations. In Proceedings of the 30th International Conference on Natural Language & Information Systems (NLDB). Kanazawa, Japan. Lecture Notes in Computer Science, Springer-Nature.",
     "venue": "NLDB",
     "rank": "C",
-    "topics": [
-      "Efficient language models"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Efficient language models"
+    ],
+    "area": "Efficient NLP and active learning",
+    "finding": "efficiency",
+    "findingTitle": "Model compression and fine-tuning",
+    "subtopic": "Parameter sensitivity, factorization and pretraining"
   },
   {
     "year": 2025,
@@ -1003,13 +1275,17 @@ const publications = [
     "citation": "Evgenii Nikolaev, Ivan Bondarenko, Islam Aushev, Vasilii Krikunov, Andrei Glinskii, Vasily Konovalov, and Julia Belikova (2025): FactDebug at SemEval-2025 Task 7: Hybrid Retrieval Pipeline for Identifying Previously Fact-Checked Claims Across Multiple Languages. In Proceedings of the 19th International Workshop on Semantic Evaluation (SemEval-2025), pages 2190–2196, Vienna, Austria. Association for Computational Linguistics.",
     "venue": "SemEval",
     "rank": "Unranked",
-    "topics": [
+    "kind": "Workshop",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Uncertainty & reliability",
       "Retrieval & question answering"
     ],
-    "kind": "Workshop",
-    "book": false,
-    "url": ""
+    "area": "Factuality and uncertainty estimation",
+    "finding": "news",
+    "findingTitle": "Fact-checking and propaganda",
+    "subtopic": "Finding previous fact-checks"
   },
   {
     "year": 2025,
@@ -1018,12 +1294,16 @@ const publications = [
     "citation": "Antropova, E., Kratkov, E., Derunets, R., Trofimova, M., Bondarenko, I., Panchenko, A., Konovalov, V., and Savkin, M., (2025): TabaQA at SemEval-2025 Task 8: Column Augmented Generation for Question Answering over Tabular Data. in Proceedings of the 19th International Workshop on Semantic Evaluation (SemEval-2025), Vienna, Austria. Association for Computational Linguistics",
     "venue": "SemEval",
     "rank": "Unranked",
-    "topics": [
-      "Retrieval & question answering"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Retrieval & question answering"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "retrieval",
+    "findingTitle": "Adaptive retrieval",
+    "subtopic": "Passages, databases and tables"
   },
   {
     "year": 2025,
@@ -1032,12 +1312,16 @@ const publications = [
     "citation": "Salnikov, M., Sakhovskiy, A., Nikishina, I., Usmanova, A., Kraft, A., Möller, C., Banerjee, D., Huang, J., Jiang, L., Abdullah, R., Yan, X., Usbeck, R., Tutubalina, E., Panchenko, A (2025): ShortPathQA: A Dataset for Controllable Fusion of Large Language Models with Knowledge Graphs. In Proceedings of the 30th International Conference on Natural Language & Information Systems (NLDB). Kanazawa, Japan. Lecture Notes in Computer Science, Springer-Nature.",
     "venue": "NLDB",
     "rank": "C",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "kgqa",
+    "findingTitle": "Knowledge graph question answering",
+    "subtopic": "Subgraphs, embeddings and answer ranking"
   },
   {
     "year": 2025,
@@ -1046,12 +1330,16 @@ const publications = [
     "citation": "Alexeev, A., Chaichuk, M., Butko, M., Panchenko, A., Tutubalina, E., Somov, O. (2025): The benefits of query-based KGQA systems for complex and temporal questions in LLM era. In Proceedings of the 30th International Conference on Natural Language & Information Systems (NLDB). Kanazawa, Japan. Lecture Notes in Computer Science, Springer-Nature.",
     "venue": "NLDB",
     "rank": "C",
-    "topics": [
-      "Retrieval & question answering"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Retrieval & question answering"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "kgqa",
+    "findingTitle": "Knowledge graph question answering",
+    "subtopic": "Querying knowledge graphs across languages"
   },
   {
     "year": 2025,
@@ -1060,12 +1348,16 @@ const publications = [
     "citation": "Viktor Moskvoretskii, Irina Nikishina, Ekaterina Neminova, Alina Lobanova, Alexander Panchenko, Chris Biemann (2025): Large Language Models for Creation, Enrichment and Evaluation of Taxonomic Graphs. In Semantic Web Journal. IOS Press.",
     "venue": "SWJ",
     "rank": "Q2",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Journal",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "taxonomy",
+    "findingTitle": "Taxonomy induction and enrichment",
+    "subtopic": "LLMs and taxonomic prediction"
   },
   {
     "year": 2025,
@@ -1074,12 +1366,16 @@ const publications = [
     "citation": "Alexandr Voronin, Daniil vsky, Nikita Sushko (2025): nikita.sushko at TextDetox CLEF 2025: Exploring A Sage-T5-Like Approach For Text Detoxification. Working Notes of the Conference and Labs of the Evaluation Forum (CLEF 2025). Madrid, Spain, 9-12 September 2025. CEUR-WS",
     "venue": "CLEF CEUR-WS",
     "rank": "Unranked",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "Multilingual systems and transfer"
   },
   {
     "year": 2025,
@@ -1088,13 +1384,17 @@ const publications = [
     "citation": "Janek Bevendorff, Daryna Dementieva, Maik Fröbe, Bela Gipp, André Greiner-Petter, Jussi Karlgren, Maximilian Mayerl, Preslav Nakov, Alexander Panchenko, Martin Potthast, Artem Shelmanov, Efstathios Stamatatos, Benno Stein, Yuxia Wang, Matti Wiegmann & Eva Zangerle (2025). Overview of PAN 2025: Voight-Kampff Generative AI Detection, Multilingual Text Detoxification, Multi-author Writing Style Analysis, and Generative Plagiarism Detection. In: Carrillo-de-Albornoz, J., et al. Experimental IR Meets Multilinguality, Multimodality, and Interaction. CLEF 2025. Lecture Notes in Computer Science, vol 16089. Springer, Cham",
     "venue": "CLEF LNCS",
     "rank": "Q2",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Text style & safety",
       "Multilingual NLP"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Text style transfer and moderation",
+    "finding": "moderation",
+    "findingTitle": "Moderation, privacy and text forensics",
+    "subtopic": "PAN lab overviews covering multiple tasks"
   },
   {
     "year": 2025,
@@ -1103,12 +1403,12 @@ const publications = [
     "citation": "Aida Kasieva, Alexander Panchenko, Andrey Kutuzov, Andrey Kuznetsov, Andrey Savchenko, Anton Alekseev, Dmitry Gubanov, Dmitry Ignatov, Elena Tutubalina, Evgenii Tsymbalov, Irina Nikishina, Mikhail Yu. Khachai, Maxim Panov, Natalia Loukachevitch, Panos Pardalos, Rustem Takhanov, Timur Turatali (2024): Analysis of Images, Social Networks and Texts - 12th International Conference (AIST), Bishkek, Kygryzstan, October 17-19, 2024, Revised Selected Papers",
     "venue": "AIST LNCS",
     "rank": "Q2",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Edited volume",
     "book": true,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ]
   },
   {
     "year": 2025,
@@ -1117,12 +1417,12 @@ const publications = [
     "citation": "Aida Kasieva, Alexander Panchenko, Andrey Kutuzov, Andrey Kuznetsov, Andrey Savchenko, Anton Alekseev, Dmitry Gubanov, Dmitry Ignatov, Elena Tutubalina, Evgenii Tsymbalov, Irina Nikishina, Mikhail Yu. Khachai, Maxim Panov, Natalia Loukachevitch, Panos Pardalos, Rustem Takhanov, Timur Turatali (2024): Recent Advances in Analysis of Images, Social Networks and Texts, Bishkek, Kygryzstan, October 17-19, 2024, Revised Selected Papers",
     "venue": "AIST CCIS",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Edited volume",
     "book": true,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ]
   },
   {
     "year": 2025,
@@ -1131,12 +1431,16 @@ const publications = [
     "citation": "Gregory Polyakov, Ilseyar Alimova, Dmitry Abulkhanov, Ivan Sedykh, Andrey Bout, Sergey Nikolenko, and Irina Piontkovskaya. (2025). ToolReflection: Improving Large Language Models for Real-World API Calls with Self-Generated Data. In Proceedings of the 1st Workshop for Research on Agent Language Models (REALM 2025), pages 184–199, Vienna, Austria. Association for Computational Linguistics.",
     "venue": "REALM",
     "rank": "Unranked",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "tools",
+    "findingTitle": "Self-correction and tool use",
+    "subtopic": "Correcting answers and API calls"
   },
   {
     "year": 2025,
@@ -1145,13 +1449,17 @@ const publications = [
     "citation": "Timur Ionov, Evgenii Nikolaev, Artem Vazhentsev, Mikhail Chaichuk, Anton Korznikov, Elena Tutubalina, Alexander Panchenko, Vasily Konovalov, Elisei Rykov (2025): SmurfCat at SHROOM-CAP: Factual but Awkward? Fluent but Wrong? Tackling Both in LLM Scientific QA. In Proceedings of CHOMPS 2025 Shared Task: SHROOM-CAP. The Shared-task on Hallucinations and Related Observable Overgeneration Mistakes in Crosslingual Analyses of Publications. Co-located with IJCNP-AACL-2025. Mumbai, India. Association of Computational Linguistics.",
     "venue": "CHOMPS",
     "rank": "Unranked",
-    "topics": [
+    "kind": "Workshop",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Uncertainty & reliability",
       "Scientific text analysis"
     ],
-    "kind": "Workshop",
-    "book": false,
-    "url": ""
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Hallucination evaluation and mitigation"
   },
   {
     "year": 2025,
@@ -1160,12 +1468,16 @@ const publications = [
     "citation": "Muhammad, S. H., Ousidhoum, N., Abdulmumin, I., Yimam, S. M., Wahle, J. P., Ruas, T., Beloucif, M., De Kock, C., Belay, T. D., Ahmad, I. S., Surange, N., Teodorescu, D., Adelani, D. I., Aji, A. F., Ali, F., Araujo, V., Ayele, A. A., Ignat, O., Panchenko, A., Zhou, Y., Mohammad, S. M. (2025): SemEval-2025 Task 11: Bridging the Gap in Text-Based Emotion Detection. Proceedings of the 18th International Workshop on Semantic Evaluation (SemEval-2025). Co-located with ACL-2025. Vienna, Austria. Association for Computational Linguistics",
     "venue": "SemEval",
     "rank": "Unranked",
-    "topics": [
-      "Sentiment & emotion"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Sentiment & emotion"
+    ],
+    "area": "Sentiment and emotion analysis",
+    "finding": "emotion",
+    "findingTitle": "Multilingual emotion recognition",
+    "subtopic": "Multilingual emotion labels and intensity"
   },
   {
     "year": 2025,
@@ -1174,12 +1486,16 @@ const publications = [
     "citation": "Sergey Pletenev, Daniil Moskovskiy and Alexander Panchenko (2025): <think> So let's replace this phrase with insult... </think> Lessons from Generating Toxic Texts with LLMs In Processing of The first Interdisciplinary Workshop on Observations of Misunderstood, Misguided and Malicious Use of Language Models (OMMM 2025), Varna, Bulgaria",
     "venue": "RANLP OMMM",
     "rank": "Unranked",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "Human and synthetic parallel data"
   },
   {
     "year": 2025,
@@ -1188,12 +1504,16 @@ const publications = [
     "citation": "Rizwan, N., Yimam, S. M., Dementieva, D., Skupin, F., Fischer, T., Moskovskiy, D., Borkar, A. A., Geislinger, R., Saha, P., Roy, S., Semmann, M., Panchenko, A., Biemann, C., Mukherjee, A. (2025): Bridging Policies, Platforms and Research: Advancing NLP for Hate Speech Proactive Mitigation. In Proceedings of the 4th Workshop on NLP for Positive Impact (NLP4PI). Association for Computational Linguistics",
     "venue": "NLP4PI",
     "rank": "Unranked",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Workshop (non-archival)",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "moderation",
+    "findingTitle": "Moderation, privacy and text forensics",
+    "subtopic": "Toxic spans, sensitive contexts and hate speech policy"
   },
   {
     "year": 2025,
@@ -1202,12 +1522,16 @@ const publications = [
     "citation": "Islam Aushev, Egor Kratkov, Evgenii Nikolaev, Andrei Glinskii, Vasilii Krikunov, Alexander Panchenko, Vasily Konovalov, and Julia Belikova. (2025): RAGulator: Effective RAG for Regulatory Question Answering. In Proceedings of the 1st Regulatory NLP Workshop (RegNLP 2025), pages 114–120, Abu Dhabi, UAE. Association for Computational Linguistics.",
     "venue": "COLING RIRAG",
     "rank": "Unranked",
-    "topics": [
-      "Retrieval & question answering"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Retrieval & question answering"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "retrieval",
+    "findingTitle": "Adaptive retrieval",
+    "subtopic": "Passages, databases and tables"
   },
   {
     "year": 2025,
@@ -1216,12 +1540,16 @@ const publications = [
     "citation": "Dmitrii Iarosh, Alexander Panchenko, and Mikhail Salnikov. (2025): On Reducing Factual Hallucinations in Graph-to-Text Generation Using Large Language Models. In Proceedings of the Workshop on Generative AI and Knowledge Graphs (GenAIK), pages 43–53, Abu Dhabi, UAE. International Committee on Computational Linguistics.",
     "venue": "COLING GenKG",
     "rank": "Unranked",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Hallucination evaluation and mitigation"
   },
   {
     "year": 2025,
@@ -1230,13 +1558,17 @@ const publications = [
     "citation": "Daryna Dementieva, Vitaly Protasov, Nikolay Babakov, Naquee Rizwan, Ilseyar Alimova, Caroline Brun, Vasily Konovalov, Arianna Muti, Chaya Liebeskind, Marina Litvak, Debora Nozza, Shehryaar Shah Khan, Sotaro Takeshita, Natalia Vanetik, Abinew Ali Ayele, Florian Schneider, Xintong Wang, Seid Muhie Yimam, Ashraf Elnagar, Animesh Mukherjee, Alexander Panchenko (2025): Overview of the Multilingual Text Detoxification Task at PAN 2025. Working Notes of the Conference and Labs of the Evaluation Forum (CLEF 2025). Madrid, Spain, 9-12 September 2025. CEUR-WS",
     "venue": "CLEF CEUR-WS",
     "rank": "Unranked",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Text style & safety",
       "Multilingual NLP"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "TextDetox and RUSSE results"
   },
   {
     "year": 2025,
@@ -1245,12 +1577,16 @@ const publications = [
     "citation": "Alekseev Artem, Mikhail Chaichuk, Miron Butko, Alexander Panchenko, Elena Tutubalina, Oleg Somov (2025): The benefits of query-based KGQA systems for complex and temporal questions in LLM era. AIZAMAN. Kazan, Russia",
     "venue": "AIZAMAN",
     "rank": "Unranked",
-    "topics": [
-      "Retrieval & question answering"
-    ],
     "kind": "Conference (non-archival)",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Retrieval & question answering"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "kgqa",
+    "findingTitle": "Knowledge graph question answering",
+    "subtopic": "Querying knowledge graphs across languages"
   },
   {
     "year": 2025,
@@ -1259,12 +1595,16 @@ const publications = [
     "citation": "Elisei Rykov, Kseniia Petrushina, Kseniia Titova, Alexander Panchenko, and Vasily Konovalov (2025): Don't Fight Hallucinations, Use Them: Estimating Image Realism using NLI over Atomic Facts. The 4th Workshop on ​Multimodal Fact Checking and Hate Speech Detection co-located with the 39th Annual AAAI Conference on Artificial Intelligence. Philadelphia, PA, USA.",
     "venue": "AAAI Defacify",
     "rank": "Unranked",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Multilingual and multimodal NLP",
+    "finding": "generation",
+    "findingTitle": "Image generation and visual reasoning",
+    "subtopic": "Image realism and commonsense consistency"
   },
   {
     "year": 2025,
@@ -1273,12 +1613,16 @@ const publications = [
     "citation": "Andrey Sakhovskiy, Elena Tutubalina (2025): BALI: Enhancing Biomedical Language Representations through Knowledge Graph and Language Model Alignment. In Proceedings of SIGIR '25: Proceedings of the 48th International ACM SIGIR Conference on Research and Development in Information Retrieval.",
     "venue": "SIGIR",
     "rank": "A*",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "medical",
+    "findingTitle": "Biomedical and clinical NLP",
+    "subtopic": "Aligning medical graphs with text"
   },
   {
     "year": 2025,
@@ -1287,12 +1631,16 @@ const publications = [
     "citation": "Gregory Polyakov, Ilseyar Alimova, Dmitry Abulkhanov, Ivan Sedykh, Andrey Bout, Sergey Nikolenko, Irina Piontkovskaya (2025): ToolReflection: Improving Large Language Models for Real-World API Calls with Self-Generated Data In Proceedings of the 1st Workshop for Research on Agent Language Models (REALM 2025). Austria, Vienna. Association for Computational Linguistics.",
     "venue": "REALM",
     "rank": "Unranked",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "tools",
+    "findingTitle": "Self-correction and tool use",
+    "subtopic": "Correcting answers and API calls"
   },
   {
     "year": 2025,
@@ -1301,12 +1649,16 @@ const publications = [
     "citation": "Moskvoretskii, V., Biemann, C., & Nikishina, I. (2025). Self-Taught Self-Correction for Small Language Models. ICLR workshop",
     "venue": "ICLR Workshop",
     "rank": "Unranked",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Workshop (non-archival)",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "tools",
+    "findingTitle": "Self-correction and tool use",
+    "subtopic": "Correcting answers and API calls"
   },
   {
     "year": 2025,
@@ -1315,12 +1667,16 @@ const publications = [
     "citation": "Moskvoretskii, V., & Alvandian, N. (2025). Challenges of Multi-Modal Coreset Selection for Depth Prediction. ICLR workshop",
     "venue": "ICLR Workshop",
     "rank": "Unranked",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Workshop (non-archival)",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Multilingual and multimodal NLP",
+    "finding": "multimodal",
+    "findingTitle": "Multimodal learning and dialogue",
+    "subtopic": "Representations and depth prediction"
   },
   {
     "year": 2025,
@@ -1329,12 +1685,16 @@ const publications = [
     "citation": "Alexandr Nesterov, Andrey Sakhovskiy, Ivan Sviridov, Airat Valiev, Vladimir Makharev, Petr Anokhin, Galina Zubkova, Elena Tutubalina (2025): RuCCoD: Towards Automated ICD Coding in Russian. In Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, Suzhou, China. Association for Computational Linguistics.",
     "venue": "EMNLP",
     "rank": "A*",
-    "topics": [
-      "Multilingual NLP"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Multilingual NLP"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "medical",
+    "findingTitle": "Biomedical and clinical NLP",
+    "subtopic": "Clinical coding"
   },
   {
     "year": 2025,
@@ -1343,12 +1703,16 @@ const publications = [
     "citation": "Zhelnin, M., , Moskvoretskii, V.,, Shvetsov, E., Krylova, M., Venediktov, E., Zuev, A., Burnaev, E., (2025): GIFT-SW: Gaussian noise Injected Fine-Tuning of Salient Weights for LLMs. In Proceedings of the 63nd Annual Meeting of the Association for Computational Linguistics. Association for Computational Linguistics",
     "venue": "ACL",
     "rank": "A*",
-    "topics": [
-      "Efficient language models"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Efficient language models"
+    ],
+    "area": "Efficient NLP and active learning",
+    "finding": "efficiency",
+    "findingTitle": "Model compression and fine-tuning",
+    "subtopic": "Sparse gradients and parameter-efficient updates"
   },
   {
     "year": 2025,
@@ -1357,12 +1721,16 @@ const publications = [
     "citation": "Elisei Rykov, Valerii Olisov, Maksim Savkin, Artem Vazhentsev, Kseniia Titova, Alexander Panchenko, Vasily Konovalov, Julia Belikova (2025): SmurfCat at SemEval-2025 Task 3: Bridging External Knowledge and Model Uncertainty for Enhanced Hallucination Detection. Proceedings of the 19th International Workshop on Semantic Evaluation (SemEval-2025). 2025.",
     "venue": "SemEval",
     "rank": "Unranked",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": "https://aclanthology.org/2025.semeval-1.137/"
+    "url": "https://aclanthology.org/2025.semeval-1.137/",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Token and span localization"
   },
   {
     "year": 2025,
@@ -1371,12 +1739,16 @@ const publications = [
     "citation": "Artem Vazhentsev, Lyudmila Rvanova, Ivan Lazichny, Alexander Panchenko, Maxim Panov, Timothy Baldwin, Artem Shelmanov (2025): Token-Level Density-Based Uncertainty Quantification Methods for Eliciting Truthfulness of Large Language Models. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers). 2025.",
     "venue": "NAACL",
     "rank": "Unranked",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://aclanthology.org/2025.naacl-long.113/"
+    "url": "https://aclanthology.org/2025.naacl-long.113/",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Token and span localization"
   },
   {
     "year": 2024,
@@ -1385,12 +1757,16 @@ const publications = [
     "citation": "Dementieva, D., Babakov, N., Panchenko, A. (2024): MultiParaDetox: Extending Text Detoxification with Parallel Data to New Languages. Annual Conference of the North American Chapter of the Association for Computational Linguistics. Mexico City, Mexico. Asscociation for Computational Linguistics",
     "venue": "NAACL",
     "rank": "A",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "Human and synthetic parallel data"
   },
   {
     "year": 2024,
@@ -1399,13 +1775,17 @@ const publications = [
     "citation": "Bevendorff, J., Casals, X.B., Chulvi, B., Dementieva, D., Elnagar, A., Freitag, D., Fröbe, M., Korenčić, D., Mayerl, M., Mukherjee, A. and Panchenko, A., Potthast, M., Rangel, M., Rosso, P., Smirnova, A., Stamatatos, E., Stein, B., Taulé, M., Ustalov, D., Wiegmann, M. Zangerle, E. (2024): Overview of PAN 2024: Multi-Author Writing Style Analysis, Multilingual Text Detoxification, Oppositional Thinking Analysis, and Generative AI Authorship Verification. In Proceedings of the 46th European Conference on Information Retrieval (ECIR-2024). Glasgow, Scotland. Springer Nature Switzerland",
     "venue": "ECIR",
     "rank": "A",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Text style & safety",
       "Multilingual NLP"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Text style transfer and moderation",
+    "finding": "moderation",
+    "findingTitle": "Moderation, privacy and text forensics",
+    "subtopic": "PAN lab overviews covering multiple tasks"
   },
   {
     "year": 2024,
@@ -1414,13 +1794,17 @@ const publications = [
     "citation": "Nikita Krayko, Ivan Sidorov, Fedor Laputin, Daria Galimzianova, Vasily Konovalov (2024): Efficient Answer Retrieval System (EARS): Combining Local DB Search and Web Search for Generative QA. In Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing, Miami, Florida, USA. Association for Computational Linguistics.",
     "venue": "EMNLP",
     "rank": "A*",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Retrieval & question answering",
       "Efficient language models"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Retrieval and question answering",
+    "finding": "retrieval",
+    "findingTitle": "Adaptive retrieval",
+    "subtopic": "Passages, databases and tables"
   },
   {
     "year": 2024,
@@ -1429,12 +1813,16 @@ const publications = [
     "citation": "Viktoriia A. Chekalina, Anna Rudenko, Gleb Mezentsev, Aleksandr Mikhalev, Alexander Panchenko, Ivan Oseledets (2024): SparseGrad: A Selective Method for Efficient Fine-tuning of MLP Layers. In Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing, Miami, Florida, USA. Association for Computational Linguistics.",
     "venue": "EMNLP",
     "rank": "A*",
-    "topics": [
-      "Efficient language models"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Efficient language models"
+    ],
+    "area": "Efficient NLP and active learning",
+    "finding": "efficiency",
+    "findingTitle": "Model compression and fine-tuning",
+    "subtopic": "Sparse gradients and parameter-efficient updates"
   },
   {
     "year": 2024,
@@ -1443,12 +1831,16 @@ const publications = [
     "citation": "Daniil Moskovskiy, Sergey Pletenev, Alexander Panchenko (2024): LLMs to Replace Crowdsourcing For Parallel Data Creation: The Case of Text Detoxification. In Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing, Miami, Florida, USA. Association for Computational Linguistics.",
     "venue": "EMNLP",
     "rank": "A*",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "Human and synthetic parallel data"
   },
   {
     "year": 2024,
@@ -1457,12 +1849,16 @@ const publications = [
     "citation": "Daniil Larionov, Mikhail Seleznyov, Vasiliy Viskov, Alexander Panchenko, Steffen Eger (2024): xCOMET-lite: Bridging the Gap Between Efficiency and Quality in Learned MT Evaluation Metrics. In Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing, Miami, Florida, USA. Association for Computational Linguistics.",
     "venue": "EMNLP",
     "rank": "A*",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Efficient NLP and active learning",
+    "finding": "efficiency",
+    "findingTitle": "Model compression and fine-tuning",
+    "subtopic": "Smaller translation evaluators"
   },
   {
     "year": 2024,
@@ -1471,12 +1867,16 @@ const publications = [
     "citation": "Moskvoretskii, V., Neminova, E., Lobanova, A., Panchenko, A., Nikishina, I. (2024): TaxoLLaMA: WordNet-based Model for Solving Multiple Lexical Semantic Tasks. In Proceedings of the 62th Annual Meeting of the Association for Computational Linguistics. Bangkok, Thailand. Association for Computational Linguistics.",
     "venue": "ACL",
     "rank": "A*",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "taxonomy",
+    "findingTitle": "Taxonomy induction and enrichment",
+    "subtopic": "LLMs and taxonomic prediction"
   },
   {
     "year": 2024,
@@ -1485,12 +1885,16 @@ const publications = [
     "citation": "Fadeeva, E., Rubashevskii, A., Shelmanov, A, Petrakov, S., Li, H., Mubarak, H., Tsymbalov, E., Kuzmin, G., Panchenko, A., Baldwin, T., Nakov, P., Panov, M. (2024): Fact-Checking the Output of Large Language Models via Token-Level Uncertainty Quantification. In Proceedings of the 62th Annual Meeting of the Association for Computational Linguistics. Bangkok, Thailand. Association for Computational Linguistics.",
     "venue": "ACL",
     "rank": "A*",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Token and span localization"
   },
   {
     "year": 2024,
@@ -1499,12 +1903,16 @@ const publications = [
     "citation": "Fenogenova, A., Chervyakov, A., Martynov, N., Kozlova, A., Tikhonova, M., Akhmetgareeva, A., Emelyanov, A., Shevelev, D., Lebedev, P., Sinev, P., Isaeva, U., Kolomeytseva, K., Moskovskiy, D., Goncharova, E., Savushkin, N., Mikhailova, P., Minaeva, A., Dimitrov, D., Panchenko, A., Markov, S. (2024): MERA: A Comprehensive LLM Evaluation in Russian. In Proceedings of the 62th Annual Meeting of the Association for Computational Linguistics. Bangkok, Thailand. Association for Computational Linguistics.",
     "venue": "ACL",
     "rank": "A*",
-    "topics": [
-      "Multilingual NLP"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Multilingual NLP"
+    ],
+    "area": "Multilingual and multimodal NLP",
+    "finding": "languages",
+    "findingTitle": "Multilingual evaluation",
+    "subtopic": "Russian, Turkic and multilingual reasoning benchmarks"
   },
   {
     "year": 2024,
@@ -1513,12 +1921,16 @@ const publications = [
     "citation": "Maxim Bazhukov, Ekaterina Voloshina, Sergey Pletenev, Arseny Anisimov, Oleg Serikov, Svetlana Toldova (2024): Of Models and Men: Probing Neural Networks for Agreement Attraction with Psycholinguistic Data. Proceedings of the 28th Conference on Computational Natural Language Learning. Miami, Florida, USA. Association for Computational Linguistics.",
     "venue": "CoNLL",
     "rank": "B",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "corpora",
+    "findingTitle": "Corpora and linguistic structure",
+    "subtopic": "Discourse structure, agreement and word order"
   },
   {
     "year": 2024,
@@ -1527,12 +1939,16 @@ const publications = [
     "citation": "Moskvoretskii V., Panchenko, A. and Nikishina, I. (2024): Are Large Language Models Good at Lexical Semantics? A Case of Taxonomy Learning. Joint International Conference on Computational Linguistics, Language Resources and Evaluation. Torino, Italia. European Language Resources Association",
     "venue": "LREC-COLING",
     "rank": "B",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "taxonomy",
+    "findingTitle": "Taxonomy induction and enrichment",
+    "subtopic": "LLMs and taxonomic prediction"
   },
   {
     "year": 2024,
@@ -1541,12 +1957,16 @@ const publications = [
     "citation": "Shallouf, A., Herasimchyk, H., Salnikov, M., Veliz, R. G., Mestvirishvili, N., Panchenko, A., Biemann, C., and Nikishina, I. (2024): End-to-End Open Domain Comparative Question Answering System. Joint International Conference on Computational Linguistics, Language Resources and Evaluation. Torino, Italia. European Language Resources Association",
     "venue": "LREC-COLING",
     "rank": "B",
-    "topics": [
-      "Retrieval & question answering"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Retrieval & question answering"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "arguments",
+    "findingTitle": "Argument mining and comparative search",
+    "subtopic": "CAM and comparative answers"
   },
   {
     "year": 2024,
@@ -1555,12 +1975,16 @@ const publications = [
     "citation": "Rykov. E., Malkershin, E., Panchenko, A. (2024): S3: A Simple Strong Sample-effective Multimodal Dialog System. In Proceedings of the 29th International Conference on Natural Language & Information Systems (NLDB). Turin, Italy. Lecture Notes in Computer Science, Springer-Nature.",
     "venue": "NLDB",
     "rank": "C",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Multilingual and multimodal NLP",
+    "finding": "multimodal",
+    "findingTitle": "Multimodal learning and dialogue",
+    "subtopic": "Speech, multimodal dialogue and evaluation"
   },
   {
     "year": 2024,
@@ -1569,13 +1993,17 @@ const publications = [
     "citation": "Lysyuk, M., Salnikov, M, Braslavski, P., and Panchenko, A. (2024): Konstruktor: A Strong Baseline for Simple Knowledge Graph Question Answering. In Proceedings of the 29th International Conference on Natural Language & Information Systems (NLDB). Turin, Italy. Lecture Notes in Computer Science, Springer-Nature.",
     "venue": "NLDB",
     "rank": "C",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Retrieval & question answering",
       "Lexical semantics & knowledge graphs"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Retrieval and question answering",
+    "finding": "kgqa",
+    "findingTitle": "Knowledge graph question answering",
+    "subtopic": "Querying knowledge graphs across languages"
   },
   {
     "year": 2024,
@@ -1584,12 +2012,12 @@ const publications = [
     "citation": "Dmitry I. Ignatov, Michael Yu. Khachay, Andrey Kutuzov, Habet Madoyan, Ilya Makarov, Irina Nikishina, Alexander Panchenko, Maxim Panov, Panos M. Pardalos, Andrey V. Savchenko, Evgenii Tsymbalov, Elena Tutubalina, Sergey Zagoruyko (2024): Analysis of Images, Social Networks and Texts - 11th International Conference (AIST), Yerevan, Armenia, September 28-30, 2023, Revised Selected Papers",
     "venue": "AIST-LNCS-Volume",
     "rank": "Q2",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Edited volume",
     "book": true,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ]
   },
   {
     "year": 2024,
@@ -1598,13 +2026,17 @@ const publications = [
     "citation": "Abinew Ali Ayele, Nikolay Babakov, Janek Bevendorff, Xavier Bonet Casals, Berta Chulvi, Daryna Dementieva, Ashaf Elnagar, Dayne Freitag, Maik Fröbe, Damir Korenčić, Maximilian Mayerl, Daniil Moskovskiy, Animesh Mukherjee, Alexander Panchenko, Martin Potthast, Francisco Rangel, Naquee Rizwan, Paolo Rosso, Florian Schneider, Alisa Smirnova, Efstathios Stamatatos, Elisei Stakovskii, Benno Stein, Mariona Taulé, Dmitry Ustalov, Xintong Wang, Matti Wiegmann, Seid Muhie Yimam & Eva Zangerle (2024): Overview of PAN 2024: Multi-Author Writing Style Analysis, Multilingual Text Detoxification, Oppositional Thinking Analysis, and Generative AI Authorship Verification. In Proceedings of the CLEF 2024 Conference and Labs of the Evaluation Forum Information Access Evaluation meets Multilinguality, Multimodality, and Visualization. Lecture Notes in Computer Science, Springer-Nature. Grenoble, France.",
     "venue": "CLEF",
     "rank": "Q2",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Text style & safety",
       "Multilingual NLP"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Text style transfer and moderation",
+    "finding": "moderation",
+    "findingTitle": "Moderation, privacy and text forensics",
+    "subtopic": "PAN lab overviews covering multiple tasks"
   },
   {
     "year": 2024,
@@ -1613,13 +2045,17 @@ const publications = [
     "citation": "Elisei Rykov, Konstantin Zaytsev, Ivan Anisimov, Alexandr Voronin (2024): SmurfCat at PAN 2024 TextDetox: Alignment of Multilingual Transformers for Text Detoxification. Working Notes of the Conference and Labs of the Evaluation Forum (CLEF 2024). Edited by Guglielmo Faggioli, Nicola Ferro, Petra Galuščáková, Alba García Seco de Herrera. CEUR-WS. Grenoble, France",
     "venue": "CLEF CEUR-WS",
     "rank": "Unranked",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Text style & safety",
       "Multilingual NLP"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "Multilingual systems and transfer"
   },
   {
     "year": 2024,
@@ -1628,12 +2064,16 @@ const publications = [
     "citation": "Sergey Pletenev (2024): SomethingAwful at PAN 2024 TextDetox: Uncensored Llama 3 Helps to Censor Better. Working Notes of the Conference and Labs of the Evaluation Forum (CLEF 2024). Edited by Guglielmo Faggioli, Nicola Ferro, Petra Galuščáková, Alba García Seco de Herrera. CEUR-WS. Grenoble, France",
     "venue": "CLEF CEUR-WS",
     "rank": "Unranked",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "Multilingual systems and transfer"
   },
   {
     "year": 2024,
@@ -1642,13 +2082,17 @@ const publications = [
     "citation": "Vitaly Protasov (2024): PAN 2024 Multilingual TextDetox: Exploring Cross-lingual Transfer Using Large Language Models. Working Notes of the Conference and Labs of the Evaluation Forum (CLEF 2024). Edited by Guglielmo Faggioli, Nicola Ferro, Petra Galuščáková, Alba García Seco de Herrera. pp. 2852-2857. CEUR-WS. Grenoble, France",
     "venue": "CLEF CEUR-WS",
     "rank": "Unranked",
-    "topics": [
+    "kind": "Workshop",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Text style & safety",
       "Multilingual NLP"
     ],
-    "kind": "Workshop",
-    "book": false,
-    "url": ""
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "Multilingual systems and transfer"
   },
   {
     "year": 2024,
@@ -1657,12 +2101,16 @@ const publications = [
     "citation": "Anton Razzhigaev, Maxim Kurkin, Elizaveta Goncharova, Irina Abdullaeva, Anastasia Lysenko, Alexander Panchenko, Denis Dimitrov, Andrey Kuznetsov (2024): OmniDialog: A Multimodal Benchmark for Generalization Across Text, Visual, and Audio Modalities. In Proceedings of the second workshop on generalisation (benchmarking) in NLP GenBench 2024. Miami, Florida, USA.",
     "venue": "GenBench @ EMNLP",
     "rank": "Unranked",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Multilingual and multimodal NLP",
+    "finding": "multimodal",
+    "findingTitle": "Multimodal learning and dialogue",
+    "subtopic": "Speech, multimodal dialogue and evaluation"
   },
   {
     "year": 2024,
@@ -1671,12 +2119,12 @@ const publications = [
     "citation": "Dmitry I. Ignatov, Michael Khachay, Andrey Kutuzov, Habet Madoyan, Ilya Makarov, Irina Nikishina, Alexander Panchenko, Maxim Panov, Panos M. Pardalos, Andrey V. Savchenko, Evgenii Tsymbalov, Elena Tutubalina, Sergey Zagoruyko (2024): Recent Trends in Analysis of Images, Social Networks and Texts 11th International Conference (AIST), Yerevan, Armenia, September 28–30, Revised Selected Papers",
     "venue": "AIST-CCIS-Volume",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Edited volume",
     "book": true,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ]
   },
   {
     "year": 2024,
@@ -1685,12 +2133,12 @@ const publications = [
     "citation": "Dmitry Ustalov, Yanjun Gao, Alexander Panchenko, Elena Tutubalina, Irina Nikishina, Arti Ramesh, Andrey Sakhovskiy, Ricardo Usbeck, Gerald Penn, and Marco Valentino. (2024): Proceedings of TextGraphs-17: Graph-based Methods for Natural Language Processing. Association for Computational Linguistics, Bangkok, Thailand, edition.",
     "venue": "TextGraphs @ ACL",
     "rank": "Unranked",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Edited volume",
     "book": true,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ]
   },
   {
     "year": 2024,
@@ -1699,13 +2147,17 @@ const publications = [
     "citation": "Daryna Dementieva, Daniil Moskovskiy, Nikolay Babakov, Abinew Ali Ayele, Naquee Rizwan, Florian Schneider, Xintong Wang, Seid Muhie Yimam, Dmitry Ustalov, Elisei Stakovskii, Alisa Smirnova, Ashraf Elnagar, Animesh Mukherjee and Alexander Panchenko. (2024): Overview of the Multilingual Text Detoxification Task at PAN 2024. In Proceedings of the CLEF 2024 Conference and Labs of the Evaluation Forum Information Access Evaluation meets Multilinguality, Multimodality, and Visualization. CEUR-WS. Grenoble, France.",
     "venue": "CLEF",
     "rank": "Unranked",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Text style & safety",
       "Multilingual NLP"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "TextDetox and RUSSE results"
   },
   {
     "year": 2024,
@@ -1714,13 +2166,17 @@ const publications = [
     "citation": "Andrey Sakhovskiy, Mikhail Salnikov, Irina Nikishina, Aida Usmanova, Angelie Kraft, Cedric Möller, Debayan Banerjee, Junbo Huang, Longquan Jiang, Rana Abdullah, Xi Yan, Dmitry Ustalov, Elena Tutubalina, Ricardo Usbeck, and Alexander Panchenko (2024): TextGraphs 2024 Shared Task on Text-Graph Representations for Knowledge Graph Question Answering. In Proceedings of TextGraphs-17: Graph-based Methods for Natural Language Processing, pages 116–125, Bangkok, Thailand. Association for Computational Linguistics.",
     "venue": "TextGraphs @ ACL",
     "rank": "Unranked",
-    "topics": [
+    "kind": "Workshop",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Retrieval & question answering",
       "Lexical semantics & knowledge graphs"
     ],
-    "kind": "Workshop",
-    "book": false,
-    "url": ""
+    "area": "Retrieval and question answering",
+    "finding": "kgqa",
+    "findingTitle": "Knowledge graph question answering",
+    "subtopic": "Querying knowledge graphs across languages"
   },
   {
     "year": 2024,
@@ -1729,12 +2185,16 @@ const publications = [
     "citation": "Nikishina, I., Tikhonova, M., Chekalina, V., Zaytsev, A., Vazhentsev, A., and Panchenko, A. (2024): Industry vs Academia: Running a Course on Transformers in Two Setups. In Proceedings of the The Sixth Workshop on Teaching NLP co-located with the 2024 Annual Meeting of the Association for Computational Linguistics. Bangkok, Thailand. Association for Computational Linguistics.",
     "venue": "Teach4NLP @ ACL",
     "rank": "Unranked",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "related",
+    "findingTitle": "Teaching NLP and writing support",
+    "subtopic": "Teaching Transformers and LLMs"
   },
   {
     "year": 2024,
@@ -1743,12 +2203,16 @@ const publications = [
     "citation": "Protasov, V., Stakovskii, E., Voloshina, E., Shavrina, T., and Panchenko, A. (2024): Super donors and super recipients: Studying cross-lingual transfer between high-resource and low-resource languages. In Proceedings of the 7th Workshop on Technologies for Machine Translation of Low-Resource Languages (LoResMT 2024) co-located with the 2024 Annual Meeting of the Association for Computational Linguistics. Bangkok, Thailand. Association for Computational Linguistics.",
     "venue": "LoResMT @ ACL",
     "rank": "Unranked",
-    "topics": [
-      "Multilingual NLP"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Multilingual NLP"
+    ],
+    "area": "Multilingual and multimodal NLP",
+    "finding": "translation",
+    "findingTitle": "Cross-lingual transfer and translation",
+    "subtopic": "Transfer and translation"
   },
   {
     "year": 2024,
@@ -1757,12 +2221,16 @@ const publications = [
     "citation": "Rykov, E., Shishkina, Y., Petrushina, K., Titova, K., Petrakov, S. and Panchenko, A. (2024): SmurfCat at SemEval-2024 Task 6: Leveraging Synthetic Data for Hallucination Detection. Proceedings of the 17th International Workshop on Semantic Evaluation (SemEval-2024). Co-located with NAACL-2024. Mexico City, Mexico. Association for Computational Linguistics",
     "venue": "SemEval",
     "rank": "Unranked",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Hallucination evaluation and mitigation"
   },
   {
     "year": 2023,
@@ -1771,12 +2239,16 @@ const publications = [
     "citation": "Fadeeva, E., Vashurin, R., Tsvigun, R., Vazhentsev, A., Petrakov, S., Fedyanin, K., Vasilev, D., Goncharova, E., Panchenko, A., Panov, M., Baldwin, T., Shelmanov, A. (2023): LM-Polygraph: Uncertainty Estimation for Language Models. The 2023 Conference on Empirical Methods in Natural Language Processing. Singapore, Singapore. Association for Computational Linguistics",
     "venue": "EMNLP",
     "rank": "A*",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Benchmarks, estimators and toolkits"
   },
   {
     "year": 2023,
@@ -1785,12 +2257,16 @@ const publications = [
     "citation": "Razzhigaev, A., Shakhmatov, A., Maltseva, A., Arkhipkin, V., Pavlov, I., Ryabov, I. Kuts, A., Panchenko, A., Kuznetsov, A., Dimitrov, D. (2023): Kandinsky: an Improved Text-to-Image Synthesis with Image Prior and Latent Diffusion. The 2023 Conference on Empirical Methods in Natural Language Processing. Singapore, Singapore. Association for Computational Linguistics",
     "venue": "EMNLP",
     "rank": "A*",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Multilingual and multimodal NLP",
+    "finding": "generation",
+    "findingTitle": "Image generation and visual reasoning",
+    "subtopic": "Image generation and concept fidelity"
   },
   {
     "year": 2023,
@@ -1799,12 +2275,16 @@ const publications = [
     "citation": "Razzhigaev, A., Salnikov, M., Malykh, V., Braslavski, P., and Panchenko, A. (2023): A System for Answering Simple Questions in Multiple Languages. In Proceedings of the 61th Annual Meeting of the Association for Computational Linguistics: Demos, Toronto, Canada. Association for Computational Linguistics.",
     "venue": "ACL",
     "rank": "A*",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "kgqa",
+    "findingTitle": "Knowledge graph question answering",
+    "subtopic": "Querying knowledge graphs across languages"
   },
   {
     "year": 2023,
@@ -1813,12 +2293,16 @@ const publications = [
     "citation": "Vazhentsev, A., Tsvigun, A., Vashurin, R., Petrakov, S., Vasilev, D., Panov, M., Panchenko, A., and Shelmanov, A. (2023): Efficient Out-of-Domain Detection for Sequence to Sequence Models. In Findings of the 61th Annual Meeting of the Association for Computational Linguistics, Toronto, Canada. Association for Computational Linguistics.",
     "venue": "ACL",
     "rank": "A*",
-    "topics": [
-      "Efficient language models"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Efficient language models"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Prediction errors, ambiguity and distribution shift"
   },
   {
     "year": 2023,
@@ -1827,12 +2311,16 @@ const publications = [
     "citation": "Vazhentsev, A., Kuzmin, G. Tsvigun, A., Panchenko, A., Panov, M., Burtsev, M., and Shelmanov, A. (2023): Hybrid Uncertainty Quantification for Selective Text Classification in Ambiguous Tasks. In Proceedings of the 61th Annual Meeting of the Association for Computational Linguistics, Toronto, Canada. Association for Computational Linguistics.",
     "venue": "ACL",
     "rank": "A*",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Prediction errors, ambiguity and distribution shift"
   },
   {
     "year": 2023,
@@ -1841,12 +2329,16 @@ const publications = [
     "citation": "Salnikov, M., Le, H., Rajput, P., Nikishina, I., Braslavski, P., Malykh, V., Panchenko, A. (2023): Large Language Models Meet Knowledge Graphs to Answer Factoid Questions In Proceedings of the 37th Pacific Asia Conference on Language, Information and Computation (PACLIC 37). December 2–5. Hong Kong.",
     "venue": "PACLIC",
     "rank": "B",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "kgqa",
+    "findingTitle": "Knowledge graph question answering",
+    "subtopic": "Querying knowledge graphs across languages"
   },
   {
     "year": 2023,
@@ -1855,12 +2347,16 @@ const publications = [
     "citation": "Chekalina, V, Novikov, G., Gusak, J., Panchenko, A., and Oseledets, I. (2023): Efficient GPT Model Pre-training using Tensor Train Matrix Representation. In Proceedings of the 37th Pacific Asia Conference on Language, Information and Computation (PACLIC 37). December 2–5. Hong Kong.",
     "venue": "PACLIC",
     "rank": "B",
-    "topics": [
-      "Efficient language models"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Efficient language models"
+    ],
+    "area": "Efficient NLP and active learning",
+    "finding": "efficiency",
+    "findingTitle": "Model compression and fine-tuning",
+    "subtopic": "Parameter sensitivity, factorization and pretraining"
   },
   {
     "year": 2023,
@@ -1869,12 +2365,16 @@ const publications = [
     "citation": "Kuzmin, G., Vazhentsev, A., Shelmanov, A., Han, X., Suster, S., Panov, M., Panchenko, A. and Baldwin, T. (2023): Uncertainty Estimation for Debiased Models: Does Fairness Hurt Reliability?. In Proceedings of the 13th International Joint Conference on Natural Language Processing and the 3rd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (AACL-IJCNLP). Nusa Dua, Bali, Indonesia. Association for Computational Linguistics",
     "venue": "AACL",
     "rank": "B",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Prediction errors, ambiguity and distribution shift"
   },
   {
     "year": 2023,
@@ -1883,13 +2383,17 @@ const publications = [
     "citation": "Dementieva, D., Moskovskiy, D., Dale, D, and Panchenko, A. (2023): Exploring Methods for Cross-lingual Text Style Transfer: The Case of Text Detoxification. In Proceedings of the 13th International Joint Conference on Natural Language Processing and the 3rd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (AACL-IJCNLP). Nusa Dua, Bali, Indonesia. Association for Computational Linguistics",
     "venue": "AACL",
     "rank": "B",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Text style & safety",
       "Multilingual NLP"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "Multilingual systems and transfer"
   },
   {
     "year": 2023,
@@ -1898,12 +2402,16 @@ const publications = [
     "citation": "Nikishina, I., Chernomorchenko, P., Demidova, A., Panchenko, A., and Biemann, C. (2023): Predicting Terms in IS-A Relations with Pre-trained Transformers. In Proceedings of the 13th International Joint Conference on Natural Language Processing and the 3rd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (AACL-IJCNLP). Nusa Dua, Bali, Indonesia. Association for Computational Linguistics.",
     "venue": "AACL",
     "rank": "B",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Lexical semantics",
+    "finding": "taxonomy",
+    "findingTitle": "Taxonomy induction and enrichment",
+    "subtopic": "LLMs and taxonomic prediction"
   },
   {
     "year": 2023,
@@ -1912,12 +2420,16 @@ const publications = [
     "citation": "Sakhovskiy, A., Panchenko, A., and Tutubalina, E. (2023): Graph-Enriched Biomedical Language Models: A Research Proposal. In Proceedings of the 13th International Joint Conference on Natural Language Processing and the 3rd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (AACL-IJCNLP). Nusa Dua, Bali, Indonesia. Association for Computational Linguistics.",
     "venue": "AACL",
     "rank": "B",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "medical",
+    "findingTitle": "Biomedical and clinical NLP",
+    "subtopic": "Aligning medical graphs with text"
   },
   {
     "year": 2023,
@@ -1926,12 +2438,16 @@ const publications = [
     "citation": "Babakov, N., Lysyuk, M., Shvets, A., Kazakova, L., and Panchenko, A. (2023): Error syntax aware augmentation of feedback comment generation dataset In Proceedings of the 16th International Natural Language Generation Conference. 11-15 September. Prague, Czech Republiс",
     "venue": "INLG",
     "rank": "B",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "related",
+    "findingTitle": "Teaching NLP and writing support",
+    "subtopic": "Writing, feedback and learning"
   },
   {
     "year": 2023,
@@ -1940,12 +2456,16 @@ const publications = [
     "citation": "Babakov, N., Dale, D., Gusev, I., Krotova, I., Panchenko, A. (2023). Don’t Lose the Message While Paraphrasing: A Study on Content Preserving Style Transfer. In: Métais, E., Meziane, F., Sugumaran, V., Manning, W., Reiff-Marganiec, S. (eds) Natural Language Processing and Information Systems. NLDB 2023. Lecture Notes in Computer Science, vol 13913. Springer, Cham.",
     "venue": "NLDB",
     "rank": "C",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "style",
+    "findingTitle": "Style transfer and paraphrasing",
+    "subtopic": "Preserving meaning and named entities"
   },
   {
     "year": 2023,
@@ -1954,12 +2474,16 @@ const publications = [
     "citation": "Anwar, S., Shelmanov, A., Arefyev, N., Panchenko, A., and Biemann, C. (2023): Text Augmentation for Semantic Frame Induction and Parsing. Language Resources and Evaluation. Springer-Nature.",
     "venue": "LRE",
     "rank": "Q1",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Journal articles",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Lexical substitution and frame representations"
   },
   {
     "year": 2023,
@@ -1968,12 +2492,16 @@ const publications = [
     "citation": "Babakov, N., Logacheva, V., and Panchenko, A. (2023): Beyond plain toxic: Building datasets for detection of flammable topics and inappropriate statements. Language Resources and Evaluation. Springer-Nature.",
     "venue": "LRE",
     "rank": "Q1",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Journal articles",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "moderation",
+    "findingTitle": "Moderation, privacy and text forensics",
+    "subtopic": "Toxic spans, sensitive contexts and hate speech policy"
   },
   {
     "year": 2023,
@@ -1982,12 +2510,16 @@ const publications = [
     "citation": "Pletenev, S, Moskovskiy, D. Chekalina, V., Seleznyov, M., Zagoruyko, S. and Panchenko, A. (2023): Transformers compression: A study of matrix decomposition methods using Fisher information. In Proceedings of the 11-th International Conference on Analysis of Images, Social Networks, and Texts (AIST-2023). Springer Lecture Notes in Computer Science (LNCS). September 28-30. Yerevan, Armenia.",
     "venue": "AIST",
     "rank": "Q2",
-    "topics": [
-      "Efficient language models"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Efficient language models"
+    ],
+    "area": "Efficient NLP and active learning",
+    "finding": "efficiency",
+    "findingTitle": "Model compression and fine-tuning",
+    "subtopic": "Parameter sensitivity, factorization and pretraining"
   },
   {
     "year": 2023,
@@ -1996,12 +2528,16 @@ const publications = [
     "citation": "Chernomorchenko, P., Panchenko, A., and Nikishina, I. (2023): Leveraging Lexical Taxonomy Data in Large Language Models for Hyponymy Prediction. In Proceedings of the 11-th International Conference on Analysis of Images, Social Networks, and Texts (AIST-2023). Springer Lecture Notes in Computer Science (LNCS). September 28-30. Yerevan, Armenia.",
     "venue": "AIST",
     "rank": "Q2",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "taxonomy",
+    "findingTitle": "Taxonomy induction and enrichment",
+    "subtopic": "LLMs and taxonomic prediction"
   },
   {
     "year": 2023,
@@ -2010,12 +2546,16 @@ const publications = [
     "citation": "Sevgili, Ö, Remus, S., Jana, A., Panchenko, A. and Biemann, C. (2023): Unsupervised Ultra-Fine Entity Typing with Distributionally Induced Word Senses. In Proceedings of the 11-th International Conference on Analysis of Images, Social Networks, and Texts (AIST-2023). Springer Lecture Notes in Computer Science (LNCS). September 28-30. Yerevan, Armenia.",
     "venue": "AIST",
     "rank": "Q2",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "entities",
+    "findingTitle": "Entity linking and information extraction",
+    "subtopic": "Entity typing and skill extraction"
   },
   {
     "year": 2023,
@@ -2024,12 +2564,16 @@ const publications = [
     "citation": "Dementieva D, Kuimov M, Panchenko A. (2023): Multiverse: Multilingual Evidence for Fake News Detection. Journal of Imaging; 9(4):77. MDPI",
     "venue": "Imaging",
     "rank": "Q2",
-    "topics": [
-      "Multilingual NLP"
-    ],
     "kind": "Journal articles",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Multilingual NLP"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "news",
+    "findingTitle": "Fact-checking and propaganda",
+    "subtopic": "Cross-lingual evidence for news verification"
   },
   {
     "year": 2023,
@@ -2038,12 +2582,16 @@ const publications = [
     "citation": "Tyshchuk K., Karpikova P., Spiridonov A., Prutianova A., Razzhigaev A. and Panchenko A. (2023): On Isotropy of Multimodal Embeddings. Journal of Information. MDPI",
     "venue": "Information",
     "rank": "Q2",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Journal articles",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Multilingual and multimodal NLP",
+    "finding": "multimodal",
+    "findingTitle": "Multimodal learning and dialogue",
+    "subtopic": "Representations and depth prediction"
   },
   {
     "year": 2023,
@@ -2052,12 +2600,16 @@ const publications = [
     "citation": "Larionov, D., Viskov, V., Kokush, G., Panchenko, A., and Eger, S. (2023): Team NLLG submission for Eval4NLP 2023 Shared Task: Retrieval-Augmented In-Context Learning for NLG Evaluation. The 4th Workshop on \"Evaluation & Comparison of NLP Systems\" 1st November 2023, co-located with AACL-2023. Nusa Dua, Bali, Indonesia. Association for Computational Linguistics.",
     "venue": "Eval4NLP",
     "rank": "Unranked",
-    "topics": [
-      "Retrieval & question answering"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Retrieval & question answering"
+    ],
+    "area": "Multilingual and multimodal NLP",
+    "finding": "translation",
+    "findingTitle": "Cross-lingual transfer and translation",
+    "subtopic": "Scoring translation and summarization"
   },
   {
     "year": 2023,
@@ -2066,12 +2618,16 @@ const publications = [
     "citation": "Viskov, V., Kokush, G., Larionov, D., Eger, S., and Panchenko, A. (2023): Semantically-Informed Regressive Encoder Score. Workshop on Statistical Machine Translation co-located with EMNLP-2023. Singapore, Singapore. Association for Computational Linguistics",
     "venue": "WMT",
     "rank": "Unranked",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Multilingual and multimodal NLP",
+    "finding": "translation",
+    "findingTitle": "Cross-lingual transfer and translation",
+    "subtopic": "Scoring translation and summarization"
   },
   {
     "year": 2023,
@@ -2080,13 +2636,17 @@ const publications = [
     "citation": "Salnikov, M., Braslavski, P., Razzhigaev, A., Malykh, V., Panchenko, A. (2023): Answer Candidate Type Selection: Sequence-to-sequence for Closed Book Question Answering Meets Knowledge Graphs. In Proceedings of KONVENS (Konferenz zur Verarbeitung natürlicher Sprache/Conference on Natural Language Processing). Ingolstadt, Germany. GSCL",
     "venue": "KONVENS",
     "rank": "Unranked",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Retrieval & question answering",
       "Lexical semantics & knowledge graphs"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Retrieval and question answering",
+    "finding": "kgqa",
+    "findingTitle": "Knowledge graph question answering",
+    "subtopic": "Querying knowledge graphs across languages"
   },
   {
     "year": 2023,
@@ -2095,12 +2655,16 @@ const publications = [
     "citation": "Nikishina, I., Tikhonova, M., Chekalina, V., Zaytsev, A., Panchenko, A. (2023): Industry vs Academia: Running a Course on Transformers in Two Setups. In Proceedings of KONVENS (Konferenz zur Verarbeitung natürlicher Sprache/Conference on Natural Language Processing). Ingolstadt, Germany. GSCL",
     "venue": "KONVENS",
     "rank": "Unranked",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "related",
+    "findingTitle": "Teaching NLP and writing support",
+    "subtopic": "Teaching Transformers and LLMs"
   },
   {
     "year": 2023,
@@ -2109,12 +2673,16 @@ const publications = [
     "citation": "Dementieva, D., Babakov, N., Panchenko, A. (2023): Detecting Text Formality: A Study of Text Classification Approaches. In Proceedings of RANLP-2023: Conference on Recent Advances on Natural Language Processing. Varna, Bulgaria.",
     "venue": "RANLP",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "style",
+    "findingTitle": "Style transfer and paraphrasing",
+    "subtopic": "Formality detection"
   },
   {
     "year": 2023,
@@ -2123,12 +2691,16 @@ const publications = [
     "citation": "Sergey Pletenev, Viktoriia Chekalina, Daniil Moskovskiy, Mikhail Seleznev, Sergey Zagoruyko, Alexander Panchenko (2023): A Computational Study of Matrix Decomposition Methods for Compression of Pre-trained Transformers. Proceedings of the 37th Pacific Asia Conference on Language, Information and Computation. 2023.",
     "venue": "PACLIC",
     "rank": "Unranked",
-    "topics": [
-      "Efficient language models"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://aclanthology.org/2023.paclic-1.73/"
+    "url": "https://aclanthology.org/2023.paclic-1.73/",
+    "legacyTopics": [
+      "Efficient language models"
+    ],
+    "area": "Efficient NLP and active learning",
+    "finding": "efficiency",
+    "findingTitle": "Model compression and fine-tuning",
+    "subtopic": "Parameter sensitivity, factorization and pretraining"
   },
   {
     "year": 2022,
@@ -2137,12 +2709,16 @@ const publications = [
     "citation": "Sevgili, O., Shelmanov, A., Arkhipov, M., Panchenko, A., and Biemann, C. (2022): Neural Entity Linking: A Survey of Models Based on Deep Learning. In Semantic Web journal. IOS Press.",
     "venue": "SWJ",
     "rank": "Q1",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Journal articles",
     "book": false,
-    "url": "https://arxiv.org/abs/2006.00575"
+    "url": "https://arxiv.org/abs/2006.00575",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "entities",
+    "findingTitle": "Entity linking and information extraction",
+    "subtopic": "Entity linking and disambiguation"
   },
   {
     "year": 2022,
@@ -2151,12 +2727,16 @@ const publications = [
     "citation": "Nikishina, I., Tikhomirov, M., Logacheva, V., Nazarov, Y., Panchenko, A., and Loukachevitch, N. (2022): Taxonomy Enrichment with Text and Graph Vector Representations. In Semantic Web journal. IOS Press.",
     "venue": "SWJ",
     "rank": "Q1",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Journal articles",
     "book": false,
-    "url": "https://faculty.skoltech.ru/app/data/uploads/sites/19/2022/01/SWJ___Revision___Taxonomies.pdf"
+    "url": "https://faculty.skoltech.ru/app/data/uploads/sites/19/2022/01/SWJ___Revision___Taxonomies.pdf",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "taxonomy",
+    "findingTitle": "Taxonomy induction and enrichment",
+    "subtopic": "Enrichment, visualization and evaluation"
   },
   {
     "year": 2022,
@@ -2165,12 +2745,12 @@ const publications = [
     "citation": "Ustalov, D., Gao, Y., Panchenko, A., Valentino, M., Thayaparan, M., Nguyen, T. H., Penn, G., Ramesh, A., and Jana, A. (2022): Proceedings of TextGraphs-16: Graph-based Methods for Natural Language Processing. Association for Computational Linguistics, Gyeongju, Republic of Korea, edition.",
     "venue": "TextGraphs",
     "rank": "Unranked",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Edited volumes",
     "book": true,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ]
   },
   {
     "year": 2022,
@@ -2179,12 +2759,16 @@ const publications = [
     "citation": "Tsvigun, A., Lysenko, I., Sedashov, D., Lazichny, I., Damirov, E., Karlov, V., Belousov, A., Sanochkin, L., Panov, M., Panchenko, A., Burtsev M., and Shelmanov, A. (2022): Active Learning for Abstractive Text Summarization. In Findings of Conference on Empirical Methods in Natural Language Processing (EMNLP). Abu-Dhabi, United Arab Emirates. Association for Computational Linguistics.",
     "venue": "EMNLP",
     "rank": "A",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Efficient NLP and active learning",
+    "finding": "active",
+    "findingTitle": "Active learning",
+    "subtopic": "Choosing diverse documents for summarization"
   },
   {
     "year": 2022,
@@ -2193,12 +2777,16 @@ const publications = [
     "citation": "Babakov, N., Lysyuk, M., Shvets, A., Kazakova, L., and Panchenko, A. (2022): Error syntax aware augmentation of feedback comment generation dataset. 15th International Natural Language Generation Conference (INLG).",
     "venue": "",
     "rank": "B",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "related",
+    "findingTitle": "Teaching NLP and writing support",
+    "subtopic": "Writing, feedback and learning"
   },
   {
     "year": 2022,
@@ -2207,12 +2795,16 @@ const publications = [
     "citation": "Nikishina, I., Andrianov, I, Vakhitova, A. and Panchenko, A. (2022): TaxFree: a Visualization Tool for Candidate-free Taxonomy Enrichment. In Proceedings the 2nd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and the 12th International Joint Conference on Natural Language Processing (AACL-IJCNLP). Online. Association for Computational Linguistics.",
     "venue": "",
     "rank": "B",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "taxonomy",
+    "findingTitle": "Taxonomy induction and enrichment",
+    "subtopic": "Enrichment, visualization and evaluation"
   },
   {
     "year": 2022,
@@ -2221,13 +2813,17 @@ const publications = [
     "citation": "Logacheva, V., Dementieva, D., Krotova, I., Fenogenova, A., Nikishina, I., Shavrina, T., and Panchenko, A. (2022): RUSSE-2022: Findings of the First Russian Detoxification Shared Task Based on Parallel Corpora. In Proceedings of the Computational Linguistics and Intellectual Technologies: Proceedings of the International Conference “Dialogue 2022”. Moscow, Russia (Online)",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Text style & safety",
       "Multilingual NLP"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "TextDetox and RUSSE results"
   },
   {
     "year": 2022,
@@ -2236,12 +2832,16 @@ const publications = [
     "citation": "Kotelnikov, E., Nikishina, I., Panchenko, A., and Loukachevich, N. (2022): RuArg-2022: Argument Mining Evaluation. In Proceedings of the Computational Linguistics and Intellectual Technologies: Proceedings of the International Conference “Dialogue 2022”. Moscow, Russia (Online)",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "arguments",
+    "findingTitle": "Argument mining and comparative search",
+    "subtopic": "Finding arguments and identifying stance"
   },
   {
     "year": 2022,
@@ -2250,12 +2850,16 @@ const publications = [
     "citation": "Babakov, N., Dale, D., Logacheva, V., and Panchenko, A. (2022): Studying the role of named entities for content preservation in text style transfer. In Proceeding the 27th International Conference on Natural Language & Information Systems (NLDB-22). Valencia, Spain. Springer Lecture Notes on Computer Science (LNCS).",
     "venue": "",
     "rank": "C",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "style",
+    "findingTitle": "Style transfer and paraphrasing",
+    "subtopic": "Preserving meaning and named entities"
   },
   {
     "year": 2022,
@@ -2264,12 +2868,16 @@ const publications = [
     "citation": "Bondarenko, A., Fröbe, M., Kiesel, J., Syed, S., Gurcke, T., Beloucif, M., Panchenko, A., Biemann, C., Stein, B., Wachsmuth, H., Potthast, M., and Hagen, M. (2022). Overview of Touché 2022: Argument Retrieval. In: , et al. Experimental IR Meets Multilinguality, Multimodality, and Interaction. CLEF 2022. Lecture Notes in Computer Science, vol 13390. Springer, Cham.",
     "venue": "",
     "rank": "Q2",
-    "topics": [
-      "Retrieval & question answering"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Retrieval & question answering"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "arguments",
+    "findingTitle": "Argument mining and comparative search",
+    "subtopic": "Touché task designs and evaluations"
   },
   {
     "year": 2022,
@@ -2278,12 +2886,16 @@ const publications = [
     "citation": "Nikishina, I., Vakhitova, A., Tutubalina, E., and Panchenko, A. (2022): Cross-Modal Contextualized Hidden State Projection Method for Expanding of Taxonomic Graphs. In Proceedings of TextGraphs-16: Graph-based Methods for Natural Language Processing, pages 11–24, Gyeongju, Republic of Korea. Association for Computational Linguistics.",
     "venue": "",
     "rank": "Unranked",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "taxonomy",
+    "findingTitle": "Taxonomy induction and enrichment",
+    "subtopic": "Enrichment, visualization and evaluation"
   },
   {
     "year": 2022,
@@ -2292,12 +2904,16 @@ const publications = [
     "citation": "Chekalina, V., Panchenko, A. (2022): Retrieving Comparative Arguments using Deep Language Models. Proceedings of the Working Notes of CLEF 2022 - Conference and Labs of the Evaluation Forum. Bologna, Italy. CEUR-WS",
     "venue": "",
     "rank": "Unranked",
-    "topics": [
-      "Retrieval & question answering"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Retrieval & question answering"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "arguments",
+    "findingTitle": "Argument mining and comparative search",
+    "subtopic": "Ranking comparative passages"
   },
   {
     "year": 2022,
@@ -2306,12 +2922,16 @@ const publications = [
     "citation": "Logacheva, V., Dementieva, D., Krotova, I., Fenogenova, A., Nikishina, I., Shavrina, T., and Panchenko, A. (2022): A Study on Manual and Automatic Evaluation for Text Style Transfer: The Case of Detoxification. In Proceedings of the 2nd Workshop on Human Evaluation of NLP Systems (HumEval), pages 90–101, Dublin, Ireland. Association for Computational Linguistics.",
     "venue": "",
     "rank": "Unranked",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "Measuring detoxification quality"
   },
   {
     "year": 2022,
@@ -2320,13 +2940,17 @@ const publications = [
     "citation": "Kuimov, M., Dementieva, D., and Panchenko, A. (2022): SkoltechNLP at SemEval-2022 Task 8: Multilingual News Article Similarity via Exploration of News Texts to Vector Representations. In Proceedings of SemEval-22. Annual Conference of the North American Chapter of the Association for Computational Linguistics (NAACL). Seattle, Washington, USA.",
     "venue": "",
     "rank": "Unranked",
-    "topics": [
+    "kind": "Workshop",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Multilingual NLP",
       "Efficient language models"
     ],
-    "kind": "Workshop",
-    "book": false,
-    "url": ""
+    "area": "Factuality and uncertainty estimation",
+    "finding": "news",
+    "findingTitle": "Fact-checking and propaganda",
+    "subtopic": "News similarity and propaganda techniques"
   },
   {
     "year": 2022,
@@ -2335,12 +2959,16 @@ const publications = [
     "citation": "Babakov, N., Dale, D., Logacheva, V., and Panchenko, A. (2022): A large-scale computational study of content preservation measures for text style transfer and paraphrase generation. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics: Student Research Workshop, pages 300–321, Dublin, Ireland. Association for Computational Linguistics.",
     "venue": "ACL-22 SRW",
     "rank": "A*",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "style",
+    "findingTitle": "Style transfer and paraphrasing",
+    "subtopic": "Preserving meaning and named entities"
   },
   {
     "year": 2022,
@@ -2349,13 +2977,17 @@ const publications = [
     "citation": "Moskovskiy, D., Dementieva, D., and Panchenko, A. (2022): Exploring Cross-lingual Text Detoxification with Large Multilingual Language Models.. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics: Student Research Workshop, pages 346–354, Dublin, Ireland. Association for Computational Linguistics.",
     "venue": "ACL-22 SRW",
     "rank": "A*",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Text style & safety",
       "Multilingual NLP"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "Multilingual systems and transfer"
   },
   {
     "year": 2022,
@@ -2364,13 +2996,17 @@ const publications = [
     "citation": "Chekalina, V., Razzhigaev, A., Sayapin, A., Frolov, E., and Panchenko, A. (2022): MEKER: Memory Efficient Knowledge Embedding Representation for Link Prediction and Question Answering. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics: Student Research Workshop, pages 355–365, Dublin, Ireland. Association for Computational Linguistics.",
     "venue": "ACL-22 SRW",
     "rank": "A*",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Retrieval & question answering",
       "Efficient language models"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Retrieval and question answering",
+    "finding": "kgqa",
+    "findingTitle": "Knowledge graph question answering",
+    "subtopic": "Subgraphs, embeddings and answer ranking"
   },
   {
     "year": 2022,
@@ -2379,12 +3015,16 @@ const publications = [
     "citation": "Logacheva, V., Dementieva, D., Ustyantsev, S., Moskovskiy, D., Dale, D, Krotova, I., Semenov, N., and Panchenko, A. (2022): ParaDetox: Detoxification with Parallel Data. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 6804–6818, Dublin, Ireland. Association for Computational Linguistics.",
     "venue": "ACL-22",
     "rank": "A*",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "Human and synthetic parallel data"
   },
   {
     "year": 2022,
@@ -2393,12 +3033,16 @@ const publications = [
     "citation": "Vazhentsev, A., Kuzmin, G., Shelmanov, A., Tsvigun, A., Tsymbalov, E., Fedyanin, K., Panov, M., Panchenko, A., Gusev, G., Burtsev, M., Avetisian, M., and Zhukov, L. (2022): Uncertainty Estimation of Transformer Predictions for Misclassification Detection. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), pages 8237–8252, Dublin, Ireland. Association for Computational Linguistics.",
     "venue": "ACL-22",
     "rank": "A*",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Prediction errors, ambiguity and distribution shift"
   },
   {
     "year": 2022,
@@ -2407,12 +3051,16 @@ const publications = [
     "citation": "Bondarenko, A., Fröbe, M., Kiesel, J., Syed, S., Gurcke, T., Beloucif, M., Panchenko, A., Biemann, C., Stein, B., Wachsmuth, H., Potthast, M., and Hagen, M. (2022): Overview of Touché 2022: Argument Retrieval. In Proceedings of European Conference on Information Retrieval (ECIR-22). Lecture Notes in Computer Science book series (LNCS,volume 13186). Stavanger, Norway.",
     "venue": "ECIR",
     "rank": "A",
-    "topics": [
-      "Retrieval & question answering"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Retrieval & question answering"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "arguments",
+    "findingTitle": "Argument mining and comparative search",
+    "subtopic": "Touché task designs and evaluations"
   },
   {
     "year": 2022,
@@ -2421,12 +3069,16 @@ const publications = [
     "citation": "Anton Razzhigaev, Anton Voronov, Andrey Kaznacheev, Andrey Kuznetsov, Denis Dimitrov, Alexander Panchenko (2022): Pixel-Level BPE for Auto-Regressive Image Generation. Proceedings of the First Workshop on Performance and Interpretability Evaluations of Multimodal, Multipurpose, Massive-Scale Models. 2022.",
     "venue": "MMMPie",
     "rank": "Unranked",
-    "topics": [
-      "Multimodal NLP"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": "https://aclanthology.org/2022.mmmpie-1.4/"
+    "url": "https://aclanthology.org/2022.mmmpie-1.4/",
+    "legacyTopics": [
+      "Multimodal NLP"
+    ],
+    "area": "Multilingual and multimodal NLP",
+    "finding": "generation",
+    "findingTitle": "Image generation and visual reasoning",
+    "subtopic": "Image generation and concept fidelity"
   },
   {
     "year": 2022,
@@ -2435,12 +3087,16 @@ const publications = [
     "citation": "Nikita Martynov, Irina Krotova, Varvara Logacheva, Alexander Panchenko, Olga Kozlova, Nikita Semenov (2022): RuPAWS: A Russian Adversarial Dataset for Paraphrase Identification. Proceedings of the Thirteenth Language Resources and Evaluation Conference. 2022.",
     "venue": "LREC",
     "rank": "Unranked",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://aclanthology.org/2022.lrec-1.610/"
+    "url": "https://aclanthology.org/2022.lrec-1.610/",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "style",
+    "findingTitle": "Style transfer and paraphrasing",
+    "subtopic": "Paraphrase identification"
   },
   {
     "year": 2021,
@@ -2449,13 +3105,17 @@ const publications = [
     "citation": "Dementieva, D.; Moskovskiy, D.; Logacheva, V.; Dale, D.; Kozlova, O.; Semenov, N.; Panchenko, A. Methods for Detoxification of Texts for the Russian Language. Multimodal Technol. Interact. 2021, 5, 54.",
     "venue": "",
     "rank": "Q2",
-    "topics": [
+    "kind": "Journal articles",
+    "book": false,
+    "url": "https://doi.org/10.3390/mti5090054",
+    "legacyTopics": [
       "Text style & safety",
       "Multilingual NLP"
     ],
-    "kind": "Journal articles",
-    "book": false,
-    "url": "https://doi.org/10.3390/mti5090054"
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "Language-specific and unsupervised rewriting"
   },
   {
     "year": 2021,
@@ -2464,12 +3124,12 @@ const publications = [
     "citation": "Panchenko, A., Malliaros, F. D., Logacheva, V., Jana, A., Ustalov, D., & Jansen, P. (2021). Proceedings of the Fifteenth Workshop on Graph-Based Methods for Natural Language Processing (TextGraphs-15). In Proceedings of the Fifteenth Workshop on Graph-Based Methods for Natural Language Processing (TextGraphs-15). Association for Computational Linguistics (ACL).",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Edited volumes",
     "book": true,
-    "url": "https://www.aclweb.org/anthology/volumes/2021.textgraphs-1/"
+    "url": "https://www.aclweb.org/anthology/volumes/2021.textgraphs-1/",
+    "legacyTopics": [
+      "Other NLP research"
+    ]
   },
   {
     "year": 2021,
@@ -2478,12 +3138,16 @@ const publications = [
     "citation": "Dale, D., Voronov, A., Dementieva, D., Logacheva, V., Kozlova, O., Semenov, N. and Panchenko, A. (2021): Text Detoxification using Large Pre-trained Neural Models. In Proceedings of 2021 Conference on Empirical Methods in Natural Language Processing (EMNLP-2021). Punta Cana, Dominican Republic.",
     "venue": "EMNLP",
     "rank": "A",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://arxiv.org/abs/2109.08914"
+    "url": "https://arxiv.org/abs/2109.08914",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "Language-specific and unsupervised rewriting"
   },
   {
     "year": 2021,
@@ -2492,12 +3156,16 @@ const publications = [
     "citation": "Vorona, I., Phan, A.-H., Panchenko, A., Cichocki, A. (2021): Documents Representation via Generalized Coupled Tensor Chain with the Rotation Group Constraint. In Findings of the Association for Computational Linguistics: ACL-IJCNLP 2021. Association for Computational Linguistics. Bangkok, Thailand (Online)",
     "venue": "ACL",
     "rank": "A",
-    "topics": [
-      "Efficient language models"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://aclanthology.org/2021.semeval-1.16/"
+    "url": "https://aclanthology.org/2021.semeval-1.16/",
+    "legacyTopics": [
+      "Efficient language models"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "corpora",
+    "findingTitle": "Corpora and linguistic structure",
+    "subtopic": "Discourse structure, agreement and word order"
   },
   {
     "year": 2021,
@@ -2506,12 +3174,16 @@ const publications = [
     "citation": "Dementieva, D. and Panchenko, A. (2021): Cross-lingual Evidence Improves Monolingual Fake News Detection. In Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (ACL-IJCNLP): Student Research Workshop. Association for Computational Linguistics. Bangkok, Thailand (Online)",
     "venue": "ACL",
     "rank": "A*",
-    "topics": [
-      "Multilingual NLP"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://aclanthology.org/2021.acl-srw.32/"
+    "url": "https://aclanthology.org/2021.acl-srw.32/",
+    "legacyTopics": [
+      "Multilingual NLP"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "news",
+    "findingTitle": "Fact-checking and propaganda",
+    "subtopic": "Cross-lingual evidence for news verification"
   },
   {
     "year": 2021,
@@ -2520,13 +3192,17 @@ const publications = [
     "citation": "Dementieva, D., Moskovskiy, D., Logacheva, V., Dale, D., Kozlova, O., Semenov, N., and Panchenko, A. (2021): Methods for Detoxification of Texts for the Russian Language. Computational Linguistics and Intellectual Technologies: Proceedings of the International Conference “Dialogue 2021”. Moscow, Russia (Online)",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "http://www.dialog-21.ru/media/5357/dementievadplusetal046.pdf",
+    "legacyTopics": [
       "Text style & safety",
       "Multilingual NLP"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": "http://www.dialog-21.ru/media/5357/dementievadplusetal046.pdf"
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "Language-specific and unsupervised rewriting"
   },
   {
     "year": 2021,
@@ -2535,12 +3211,16 @@ const publications = [
     "citation": "Chekalina, V., Bondarenko, A., Biemann, C., Beloucif, M., Logacheva, V., Panchenko, A. (2021): Which is better for Deep Learning: Python or MATLAB? Answering Comparative Questions in Natural Language. The 2021 Conference of the European Chapter of the Association for Computational Linguistics – System Demonstrations. Kyiv, Ukraine (Online)",
     "venue": "EACL",
     "rank": "A",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2021-chekalinaetal-eacldemo-coqas.pdf"
+    "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2021-chekalinaetal-eacldemo-coqas.pdf",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "arguments",
+    "findingTitle": "Argument mining and comparative search",
+    "subtopic": "CAM and comparative answers"
   },
   {
     "year": 2021,
@@ -2549,12 +3229,16 @@ const publications = [
     "citation": "Bondarenko, A., Gienapp, L., Fröbe, M., Beloucif, M., Ajjour,Y., Panchenko, A., Biemann,C., Stein, B., Wachsmuth, H., Potthast, M., Hagen, M. (2021): Overview of Touché 2021: Argument Retrieval. Extended Abstract. Proceedings of ECIR 2021, Lucca, Italy (Online)",
     "venue": "ECIR",
     "rank": "A",
-    "topics": [
-      "Retrieval & question answering"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2021-bondarenkoetal-ecir21.pdf"
+    "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2021-bondarenkoetal-ecir21.pdf",
+    "legacyTopics": [
+      "Retrieval & question answering"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "arguments",
+    "findingTitle": "Argument mining and comparative search",
+    "subtopic": "Touché task designs and evaluations"
   },
   {
     "year": 2021,
@@ -2563,12 +3247,16 @@ const publications = [
     "citation": "Shelmanov, A., Puzyrev, D., Kupriyanova, L., Belyakov, D., Larionov, D., Khromov, N., Kozlova, O., Artemova, E. Dylov, D. V., and Panchenko A. (2021): Active Learning for Sequence Tagging with Deep Pre-trained Models and Bayesian Uncertainty Estimates. In Proceeding of the 16th conference of the European Chapter of the Association for Computational Linguistics (EACL). Kiev, Ukraine (online).",
     "venue": "EACL",
     "rank": "A",
-    "topics": [
-      "Uncertainty & reliability"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://arxiv.org/abs/2101.08133"
+    "url": "https://arxiv.org/abs/2101.08133",
+    "legacyTopics": [
+      "Uncertainty & reliability"
+    ],
+    "area": "Efficient NLP and active learning",
+    "finding": "active",
+    "findingTitle": "Active learning",
+    "subtopic": "Sequence tagging and clinical annotation"
   },
   {
     "year": 2021,
@@ -2577,12 +3265,16 @@ const publications = [
     "citation": "Shelmanov, A., Tsymbalov, E., Puzyrev, D., Fedyanin, K., Panchenko, A., Panov, M. (2021): How Certain is Your Transformer? In Proceeding of the 16th conference of the European Chapter of the Association for Computational Linguistics (EACL). Kiev, Ukraine (online).",
     "venue": "EACL",
     "rank": "A",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://faculty.skoltech.ru/app/data/uploads/sites/19/2021/02/eacl-2021-uncertanty-estimation-for-nlp.pdf"
+    "url": "https://faculty.skoltech.ru/app/data/uploads/sites/19/2021/02/eacl-2021-uncertanty-estimation-for-nlp.pdf",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "uncertainty",
+    "findingTitle": "Uncertainty and hallucination detection",
+    "subtopic": "Prediction errors, ambiguity and distribution shift"
   },
   {
     "year": 2021,
@@ -2591,12 +3283,16 @@ const publications = [
     "citation": "Nikishina, I., Logacheva, V., Loukachevitch N., and Panchenko, A. (2021): Exploring Graph-based Representations for Taxonomy Enrichment. In Proceedings of the Global WordNet Conference. Pretoria, South Africa (Online)",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "http://www.skoltech.ru/app/data/uploads/sites/19/2021/02/gwc-2021-graph-representations.pdf"
+    "url": "http://www.skoltech.ru/app/data/uploads/sites/19/2021/02/gwc-2021-graph-representations.pdf",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "taxonomy",
+    "findingTitle": "Taxonomy induction and enrichment",
+    "subtopic": "Enrichment, visualization and evaluation"
   },
   {
     "year": 2021,
@@ -2605,12 +3301,16 @@ const publications = [
     "citation": "Chekalina, V., Panchenko (2021): Retrieving Comparative Arguments using Ensemble Methods and Neural Information Retrieval. Proceedings of the Working Notes of CLEF 2021 – Conference and Labs of the Evaluation Forum. Bucharest, Romania.",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Retrieval & question answering"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Retrieval & question answering"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "arguments",
+    "findingTitle": "Argument mining and comparative search",
+    "subtopic": "Ranking comparative passages"
   },
   {
     "year": 2021,
@@ -2619,12 +3319,16 @@ const publications = [
     "citation": "Dementieva, D., Ustyantsev, S., Dale, D., Kozlova, O., Semenov, N., Panchenko, A., and Logacheva, V. (2021): Crowdsourcing of Parallel Corpora: the Case of Style Transfer for Detoxification. Proceedings of the 2nd Crowd Science Workshop: Trust, Ethics, and Excellence in Crowdsourced Data Management at Scale co-located with 47th International Conference on Very Large Data Bases (VLDB 2021) . Copenhagen, Denmark",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "Human and synthetic parallel data"
   },
   {
     "year": 2021,
@@ -2633,12 +3337,16 @@ const publications = [
     "citation": "Razzhigaev, A., Arefyev, N., Panchenko, A. (2021): SkoltechNLP at SemEval-2021 Task 2: Generating Cross-Lingual Training Data for the Word-in-Context Task. In Proceedings of the 15th International Workshop on Semantic Evaluation (SemEval-2021). Association for Computational Linguistics. Bangkok, Thailand (Online)",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Multilingual NLP"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Multilingual NLP"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Sense induction and disambiguation"
   },
   {
     "year": 2021,
@@ -2647,12 +3355,16 @@ const publications = [
     "citation": "Dale, D., Markov, I., Logacheva, V., Kozlova, O., Semenov, N., Panchenko, A. (2021): SkoltechNLP at SemEval-2021 Task 5: Leveraging Sentence-level Pre-training for Toxic Span Detection. In Proceedings of the 15th International Workshop on Semantic Evaluation (SemEval-2021). Association for Computational Linguistics. Bangkok, Thailand (Online)",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Text style & safety"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Text style & safety"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "moderation",
+    "findingTitle": "Moderation, privacy and text forensics",
+    "subtopic": "Toxic spans, sensitive contexts and hate speech policy"
   },
   {
     "year": 2021,
@@ -2661,13 +3373,17 @@ const publications = [
     "citation": "Dementieva, D., Moskovskiy, D., Logacheva, V., Dale, D., Kozlova, O., Semenov, N., and Panchenko, A. (2021): Methods for Detoxification of Texts for the Russian Language. In Proceedings of the 1st Workshop on NLP for Positive Impact (non-archival). The Association for Computational Linguistics and The Asian Federation of Natural Language Processing. Bangkok, Thailand (online).",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
+    "kind": "Workshop",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Text style & safety",
       "Multilingual NLP"
     ],
-    "kind": "Workshop",
-    "book": false,
-    "url": ""
+    "area": "Text style transfer and moderation",
+    "finding": "detox",
+    "findingTitle": "Text detoxification",
+    "subtopic": "Language-specific and unsupervised rewriting"
   },
   {
     "year": 2021,
@@ -2676,12 +3392,16 @@ const publications = [
     "citation": "Babakov N., Logacheva, V., Kozlova, O., Semenov, N., Panchenko, A. (2021): Detecting Inappropriate Messages on Sensitive Topics that Could Harm a Company’s Reputation. In Proceeding of the 8th Workshop on Balto-Slavic Natural Language Processing (BSNLP 2021). The 2021 Conference of the European Chapter of the Association for Computational Linguistics. Kyiv, Ukraine (Online)",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "moderation",
+    "findingTitle": "Moderation, privacy and text forensics",
+    "subtopic": "Toxic spans, sensitive contexts and hate speech policy"
   },
   {
     "year": 2021,
@@ -2690,12 +3410,16 @@ const publications = [
     "citation": "Nikolay Arefyev, Maksim Fedoseev, Vitaly Protasov, Daniil Homskiy, Adis Davletov, Alexander Panchenko (2021): DeepMistake: Which Senses are Hard to Distinguish for a Word-in-Context Model. Computational Linguistics and Intellectual Technologies. Proceedings of Dialogue 2021.",
     "venue": "Dialogue",
     "rank": "Unranked",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://dialogue-conf.org/media/5491/arefyevnplusetal133.pdf"
+    "url": "https://dialogue-conf.org/media/5491/arefyevnplusetal133.pdf",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Sense induction and disambiguation"
   },
   {
     "year": 2020,
@@ -2704,12 +3428,12 @@ const publications = [
     "citation": "van der Aalst, W.M.P., Batagelj, V., Panchenko, A., Ignatov, D.I., Khachay, M., Kuznetsov, S.O., Koltsova O., Lomazova, I.A., Loukachevitch, N., Napoli, A., Panchenko, A., Pardalos, Pelillo, M., Savchenko, A.V. (Eds.) (2020): The 9th International Conference on Analysis of Images, Social Networks and Texts(AIST’2020), Moscow, Russia, October 15–16, 2018, Revised Selected Papers. Springer Lecture Notes in Computer Science (LNCS). Springer",
     "venue": "",
     "rank": "Q2",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Edited volumes",
     "book": true,
-    "url": "https://www.springer.com/gp/book/9783030726096"
+    "url": "https://www.springer.com/gp/book/9783030726096",
+    "legacyTopics": [
+      "Other NLP research"
+    ]
   },
   {
     "year": 2020,
@@ -2718,12 +3442,16 @@ const publications = [
     "citation": "Arefyev, N., Sheludko, B., Podolskiy, A., and Panchenko A. (2020): Always Keep your Target in Mind: Studying Semantics and Improving Performance of Neural Lexical Substitution. In Proceedings of the 28th International Conference on Computational Linguistics (COLING-2020). Barcelona, Spain.",
     "venue": "COLING",
     "rank": "A",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.aclweb.org/anthology/2020.coling-main.107/"
+    "url": "https://www.aclweb.org/anthology/2020.coling-main.107/",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Lexical substitution and frame representations"
   },
   {
     "year": 2020,
@@ -2732,12 +3460,16 @@ const publications = [
     "citation": "Nikishina, I., Logacheva, V., Panchenko, A., and Loukachevitch N. (2020): Studying Taxonomy Enrichment on Diachronic WordNet Versions. In Proceedings of the 28th International Conference on Computational Linguistics (COLING-2020). Barcelona, Spain.",
     "venue": "COLING",
     "rank": "A",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.aclweb.org/anthology/2020.coling-main.276.pdf"
+    "url": "https://www.aclweb.org/anthology/2020.coling-main.276.pdf",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "taxonomy",
+    "findingTitle": "Taxonomy induction and enrichment",
+    "subtopic": "Enrichment, visualization and evaluation"
   },
   {
     "year": 2020,
@@ -2746,12 +3478,16 @@ const publications = [
     "citation": "Bondarenko, A., Hagen, M., Potthast, M., Wachsmuth, H., Beloucif, M., Biemann, C., Panchenko, A., Stein, B. (2020): Touché: First Shared Task on Argument Retrieval. Proceedings of ECIR 2020 Clef Task papers, Lisbon, Portugal",
     "venue": "ECIR",
     "rank": "A",
-    "topics": [
-      "Retrieval & question answering"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2020-bondarenkoetal-ecir-touche.pdf"
+    "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2020-bondarenkoetal-ecir-touche.pdf",
+    "legacyTopics": [
+      "Retrieval & question answering"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "arguments",
+    "findingTitle": "Argument mining and comparative search",
+    "subtopic": "Touché task designs and evaluations"
   },
   {
     "year": 2020,
@@ -2760,12 +3496,16 @@ const publications = [
     "citation": "Bondarenko, A., Braslavski, P., Völske, M., Aly, R., Fröbe, M., Panchenko, A., Biemann, C., Stein, B., Hagen, M. (2020): Comparative Web Search Questions. The 13th ACM International WSDM Conference, Houston, Texas, USA",
     "venue": "WSDM-20",
     "rank": "A*",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2020-bondarenkoetal-wsdm-comparative.pdf"
+    "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2020-bondarenkoetal-wsdm-comparative.pdf",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "arguments",
+    "findingTitle": "Argument mining and comparative search",
+    "subtopic": "Comparative questions and preferences"
   },
   {
     "year": 2020,
@@ -2774,12 +3514,12 @@ const publications = [
     "citation": "Shalom, O. S., Panchenko, A., dos Santos, C., Logacheva, V., Moschitti, A., & Dagan, I. (2020). Proceedings of Knowledgeable NLP: the First Workshop on Integrating Structured Knowledge and Neural Networks for NLP. In Proceedings of Knowledgeable NLP: the First Workshop on Integrating Structured Knowledge and Neural Networks for NLP. Association for Computational Linguistics (ACL).",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Edited volumes",
     "book": true,
-    "url": "https://www.aclweb.org/anthology/2020.knlp-1.0.pdf"
+    "url": "https://www.aclweb.org/anthology/2020.knlp-1.0.pdf",
+    "legacyTopics": [
+      "Other NLP research"
+    ]
   },
   {
     "year": 2020,
@@ -2788,12 +3528,12 @@ const publications = [
     "citation": "Ustalov, D., Somasundaran, S., Panchenko, A., Malliaros, F. D., Hulpuș, I., Jansen, P., & Jana, A. (2020). Proceedings of the Graph-based Methods for Natural Language Processing (TextGraphs-14). Association for Computational Linguistics (ACL).",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Edited volumes",
     "book": true,
-    "url": "https://www.aclweb.org/anthology/2020.textgraphs-1.0.pdf"
+    "url": "https://www.aclweb.org/anthology/2020.textgraphs-1.0.pdf",
+    "legacyTopics": [
+      "Other NLP research"
+    ]
   },
   {
     "year": 2020,
@@ -2802,12 +3542,12 @@ const publications = [
     "citation": "van der Aalst, W.M.P., Batagelj, V., Buzmakov, A., Ignatov, D.I., Kalenkova, A., Khachay, M., Koltsova, O., Kutuzov, A., Kuznetsov, S.O., Lomazova, I.A., Loukachevitch, N., Makarov, I., Napoli, A., Panchenko, A., Pardalos, P.M., Pelillo, M., Savchenko, A.V., Tutubalina, E. (Eds.)(2020): Recent Trends in Analysis of Images, Social Networks and Texts. 9th International Conference, AIST 2020, Skolkovo, Moscow, Russia, October 15–16, 2020 Revised Supplementary Proceedings. Communications in Computer and Information Science (CCIS). Springer International Publishing",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Edited volumes",
     "book": true,
-    "url": "https://www.springer.com/gp/book/9783030712136"
+    "url": "https://www.springer.com/gp/book/9783030712136",
+    "legacyTopics": [
+      "Other NLP research"
+    ]
   },
   {
     "year": 2020,
@@ -2816,12 +3556,16 @@ const publications = [
     "citation": "Bondarenko, A., Panchenko, A., Beloucif, M., Biemann, C., and Hagen, M. (2020): Answering Comparative Questions with Arguments. Datenbank Spektrum (2020). Springer.",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Journal articles",
     "book": false,
-    "url": "https://link.springer.com/article/10.1007/s13222-020-00346-8"
+    "url": "https://link.springer.com/article/10.1007/s13222-020-00346-8",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "arguments",
+    "findingTitle": "Argument mining and comparative search",
+    "subtopic": "CAM and comparative answers"
   },
   {
     "year": 2020,
@@ -2830,12 +3574,16 @@ const publications = [
     "citation": "Chistova, E., Shelmanov, A., Pisarevskaya, D., Kobozeva, M., Toldova, S., Panchenko, A., and Smirnov I. (2020): RST Discourse Parser for Russian: Experimental Study of Deep Learning Models. In Proceedings of the 9-th International Conference on Analysis of Images, Social Networks, and Texts (AIST-2020). Springer Lecture Notes in Computer Science (LNCS). Moscow, Russia.",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Multilingual NLP"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Multilingual NLP"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "corpora",
+    "findingTitle": "Corpora and linguistic structure",
+    "subtopic": "Discourse structure, agreement and word order"
   },
   {
     "year": 2020,
@@ -2844,12 +3592,16 @@ const publications = [
     "citation": "Dementieva D. and Panchenko A. (2020): Fake News Detection using Multilingual Evidence. The 7th IEEE International Conference on Data Science and Advanced Analytics (DSAA-2020). Sydney, Australia",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Multilingual NLP"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://youtu.be/Cr4G4brRFsg"
+    "url": "https://youtu.be/Cr4G4brRFsg",
+    "legacyTopics": [
+      "Multilingual NLP"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "news",
+    "findingTitle": "Fact-checking and propaganda",
+    "subtopic": "Cross-lingual evidence for news verification"
   },
   {
     "year": 2020,
@@ -2858,12 +3610,16 @@ const publications = [
     "citation": "Logacheva, V., Teslenko, D., Shelmanov, A., Remus, S., Ustalov, D., Kutuzov, A., Artemova, E., Biemann, C., Ponzetto, S.P., Panchenko, A. (2020): Word Sense Disambiguation for 158 Languages using Word Embeddings Only. Proceedings of the International Conference on Language Resources and Evaluation (LREC 2020), Marseille, France",
     "venue": "",
     "rank": "C",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2020-logachevaetal-lrec20-158wsd.pdf"
+    "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2020-logachevaetal-lrec20-158wsd.pdf",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Sense induction and disambiguation"
   },
   {
     "year": 2020,
@@ -2872,12 +3628,16 @@ const publications = [
     "citation": "Anwar, S., Shelmanov, A., Panchenko, A. and Biemann C. (2020): Generating Lexical Representations of Frames using Lexical Substitution. Proceedings of the International Conference on Probability and Meaning (PaM ) 2020, Gothenburg, Sweden",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2020-anwaretal-pam-framenet.pdf"
+    "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2020-anwaretal-pam-framenet.pdf",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Lexical substitution and frame representations"
   },
   {
     "year": 2020,
@@ -2886,12 +3646,16 @@ const publications = [
     "citation": "Bondarenko, A., Fröbe, M., Beloucif, M., Gienapp, L., Ajjour, Y., Panchenko, A., Biemann, C., Stein, B., Wachsmuth, H., Potthast, M. Hagen, M. (2020): Overview of Touché 2020: Argument Retrieval. Working Notes of CLEF 2020 – Conference and Labs of the Evaluation Forum. Thessaloniki, Greece.",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Retrieval & question answering"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Retrieval & question answering"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "arguments",
+    "findingTitle": "Argument mining and comparative search",
+    "subtopic": "Touché task designs and evaluations"
   },
   {
     "year": 2020,
@@ -2900,12 +3664,16 @@ const publications = [
     "citation": "Dementieva, D., Markov, I. and Panchenko, A. (2020): SkoltechNLP at SemEval-2020 Task 11: Exploring Unsupervised Text Augmentation for Propaganda Detection. In Proceedings of the Fourteenth Workshop on Semantic Evaluation, pages 1786–1792, Barcelona (online). International Committee for Computational Linguistics.",
     "venue": "SemEval-20",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Factuality and uncertainty estimation",
+    "finding": "news",
+    "findingTitle": "Fact-checking and propaganda",
+    "subtopic": "News similarity and propaganda techniques"
   },
   {
     "year": 2020,
@@ -2914,12 +3682,16 @@ const publications = [
     "citation": "Chekalina, V. and Panchenko, A. (2020): Retrieving Comparative Arguments using Deep Pre-trained Language Models and NLU. Working Notes of CLEF 2020 – Conference and Labs of the Evaluation Forum. Thessaloniki, Greece.",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Retrieval & question answering"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Retrieval & question answering"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "arguments",
+    "findingTitle": "Argument mining and comparative search",
+    "subtopic": "Ranking comparative passages"
   },
   {
     "year": 2020,
@@ -2928,12 +3700,16 @@ const publications = [
     "citation": "Bondarenko, A., Hagen, M., Beloucif, M., Biemann, C., Panchenko, A. (2020): Answering Comparative Questions withWeb-based Arguments. Proceedings of AAAI 2020 Workshop on Interactive and Conversational Recommendation Systems, New York, USA",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "arguments",
+    "findingTitle": "Argument mining and comparative search",
+    "subtopic": "CAM and comparative answers"
   },
   {
     "year": 2020,
@@ -2942,12 +3718,16 @@ const publications = [
     "citation": "Irina Nikishina, Varvara Logacheva, Alexander Panchenko, Natalia Loukachevitch (2020): RUSSE’2020: Findings of the First Taxonomy Enrichment Task for the Russian Language. Computational Linguistics and Intellectual Technologies. Proceedings of Dialogue 2020.",
     "venue": "Dialogue",
     "rank": "Unranked",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://dialogue-conf.org/media/5111/nikishinaiplusetal-160.pdf"
+    "url": "https://dialogue-conf.org/media/5111/nikishinaiplusetal-160.pdf",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "taxonomy",
+    "findingTitle": "Taxonomy induction and enrichment",
+    "subtopic": "Enrichment, visualization and evaluation"
   },
   {
     "year": 2020,
@@ -2956,12 +3736,16 @@ const publications = [
     "citation": "Dmitrii Puzyrev, Ekaterina Artemova, Artem Shelmanov, Alexander Panchenko (2020): Blending fastText and BERT Predictions for Taxonomy Enrichment. Computational Linguistics and Intellectual Technologies. Proceedings of Dialogue 2020.",
     "venue": "Dialogue",
     "rank": "Unranked",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://dialogue-conf.org/media/5177/puzyrevdplusetal-159.pdf"
+    "url": "https://dialogue-conf.org/media/5177/puzyrevdplusetal-159.pdf",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "taxonomy",
+    "findingTitle": "Taxonomy induction and enrichment",
+    "subtopic": "Enrichment, visualization and evaluation"
   },
   {
     "year": 2019,
@@ -2970,12 +3754,16 @@ const publications = [
     "citation": "Ustalov, D., Panchenko., A., Biemann., C., Ponzetto. S. (2019): Watset: Local-Global Graph Clustering with Applications in Sense and Frame Induction. Computational Linguistics. MIT Press.",
     "venue": "",
     "rank": "Q1",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Journal articles",
     "book": false,
-    "url": "https://www.mitpressjournals.org/doi/full/10.1162/coli_a_00354"
+    "url": "https://www.mitpressjournals.org/doi/full/10.1162/coli_a_00354",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Sense representations and synonym sets"
   },
   {
     "year": 2019,
@@ -2984,12 +3772,16 @@ const publications = [
     "citation": "Jana, A., Puzyrev, D., Panchenko, A., Goyal, P., Biemann, C., Mukherjee, A. (2019): On the Compositionality Prediction of Noun Phrases using Poincaré Embeddings. Proceedings of ACL 2019 (full papers), Florence, Italy",
     "venue": "ACL-19",
     "rank": "A*",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.aclweb.org/anthology/P19-1316/"
+    "url": "https://www.aclweb.org/anthology/P19-1316/",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Multiword compositionality"
   },
   {
     "year": 2019,
@@ -2998,12 +3790,16 @@ const publications = [
     "citation": "Kutuzov, A., Dorgham, M, Oliynyk, O., Biemann, C., Panchenko, A. (2019): Making Fast Graph-based Algorithms with Graph Metric Embeddings. Proceedings of ACL 2019 (short papers), Florence, Italy",
     "venue": "ACL-19",
     "rank": "A*",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.aclweb.org/anthology/P19-1325/"
+    "url": "https://www.aclweb.org/anthology/P19-1325/",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Lexical semantics",
+    "finding": "similarity",
+    "findingTitle": "Semantic similarity and relations",
+    "subtopic": "Graph distances and similarity"
   },
   {
     "year": 2019,
@@ -3012,12 +3808,16 @@ const publications = [
     "citation": "Aly, R., Acharya, S., Ossa, A., Köhn, A., Biemann, C., Panchenko, A. (2019): Every child should have parents: a taxonomy refinement algorithm based on hyperbolic term embeddings. Proceedings of ACL 2019 (short papers), Florence, Italy",
     "venue": "ACL-19",
     "rank": "A*",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2019-alyetal-aclshort-hypertaxi.pdf"
+    "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2019-alyetal-aclshort-hypertaxi.pdf",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "taxonomy",
+    "findingTitle": "Taxonomy induction and enrichment",
+    "subtopic": "Enrichment, visualization and evaluation"
   },
   {
     "year": 2019,
@@ -3026,12 +3826,16 @@ const publications = [
     "citation": "Chernodub, A., Oliynyk, O., Heidenreich, P., Bondarenko, A., Hagen, M., Biemann, C., Panchenko, A. (2019): TARGER: Neural Argument Mining at Your Fingertips. Proceedings of ACL 2019 (demo papers), Florence, Italy",
     "venue": "ACL-19 Demo",
     "rank": "A*",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2019-chernodubetal-acl19demo-targer.pdf"
+    "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2019-chernodubetal-acl19demo-targer.pdf",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "arguments",
+    "findingTitle": "Argument mining and comparative search",
+    "subtopic": "Finding arguments and identifying stance"
   },
   {
     "year": 2019,
@@ -3040,12 +3844,16 @@ const publications = [
     "citation": "Sevgili, Ö., Panchenko, A., Biemann, C. (2019): Improving Neural Entity Disambiguation with Graph Embeddings. Proceedings of the ACL 2019 Student Research Workshop, Florence, Italy",
     "venue": "ACL-19 SRW",
     "rank": "A*",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2019-sevgilietal-aclsrw-graphemb.pdf"
+    "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2019-sevgilietal-aclsrw-graphemb.pdf",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "entities",
+    "findingTitle": "Entity linking and information extraction",
+    "subtopic": "Entity linking and disambiguation"
   },
   {
     "year": 2019,
@@ -3054,12 +3862,16 @@ const publications = [
     "citation": "Puzyrev, D., Shelmanov, A., Panchenko, A., Artemova, E. (2019): Noun Compositionality Detection Using Distributional Semantics for the Russian Language. Proceedings of the 8-th conference on Analysis of Images, Social Networks and Texts (AIST’2019). Springer Lecture Notes in Computer Science. Kazan, Russia.",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Multilingual NLP"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://link.springer.com/chapter/10.1007/978-3-030-37334-4_20"
+    "url": "https://link.springer.com/chapter/10.1007/978-3-030-37334-4_20",
+    "legacyTopics": [
+      "Multilingual NLP"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Multiword compositionality"
   },
   {
     "year": 2019,
@@ -3068,12 +3880,16 @@ const publications = [
     "citation": "Liventsev, V., Shelmanov, A., Kireev, D., Khromov, N., Panchenko, A., & Dylov, D. (2019). Active learning with deep pre-trained models for sequence tagging of clinical and biomedical texts. In 2019 IEEE International Conference on Bioinformatics and Biomedicine (BIBM’2019). San Diego, CA, USA.",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://research.tue.nl/en/publications/active-learning-with-deep-pre-trained-models-for-sequence-tagging"
+    "url": "https://research.tue.nl/en/publications/active-learning-with-deep-pre-trained-models-for-sequence-tagging",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Efficient NLP and active learning",
+    "finding": "active",
+    "findingTitle": "Active learning",
+    "subtopic": "Sequence tagging and clinical annotation"
   },
   {
     "year": 2019,
@@ -3082,12 +3898,16 @@ const publications = [
     "citation": "Arefyev N., Sheludko B., and Panchenko A. (2019): Combining Lexical Substitutes in Neural Word Sense Induction. In Proceedings of the 12th International Conference on Recent Advances in Natural Language Processing. pp.62-70. Varna, Bulgaria",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://acl-bg.org/proceedings/2019/RANLP%202019/pdf/RANLP008.pdf"
+    "url": "https://acl-bg.org/proceedings/2019/RANLP%202019/pdf/RANLP008.pdf",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Sense induction and disambiguation"
   },
   {
     "year": 2019,
@@ -3096,12 +3916,16 @@ const publications = [
     "citation": "Kutuzov, A., Dorgham, M., Oliynyk, O., Panchenko, A. and Biemann, C. (2019): Learning Graph Embeddings from WordNet-based Similarity Measures. Proceedings of *SEM, Minneapolis, MN, USA",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://aclweb.org/anthology/papers/S/S19/S19-1014/"
+    "url": "https://aclweb.org/anthology/papers/S/S19/S19-1014/",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Lexical semantics",
+    "finding": "similarity",
+    "findingTitle": "Semantic similarity and relations",
+    "subtopic": "Graph distances and similarity"
   },
   {
     "year": 2019,
@@ -3110,12 +3934,16 @@ const publications = [
     "citation": "Schildwächter, M., Bondarenko, A., Zenker, J., Hagen, M., Biemann, C., Panchenko, A. (2019): Answering Comparative Qestions: Better than Ten-Blue-Links? Proceedings of ACM SIGIR Conference on Human Information Interaction and Retrieval (CHIIR), Glasgow, Scotland, UK",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2019-schildwaechteretal-chiir-cam.pdf"
+    "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2019-schildwaechteretal-chiir-cam.pdf",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "arguments",
+    "findingTitle": "Argument mining and comparative search",
+    "subtopic": "CAM and comparative answers"
   },
   {
     "year": 2019,
@@ -3124,12 +3952,16 @@ const publications = [
     "citation": "Panchenko, A., Bondarenko, A., Franzek, M., Hagen, M., Biemann, C. (2019): Categorizing Comparative Sentences. Proceedings of the 6th Workshop on Argument Mining, Florence, Italy.",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Retrieval and question answering",
+    "finding": "arguments",
+    "findingTitle": "Argument mining and comparative search",
+    "subtopic": "Comparative questions and preferences"
   },
   {
     "year": 2019,
@@ -3138,12 +3970,16 @@ const publications = [
     "citation": "Puzyrev, D., Shelmanov, A., Panchenko, A. and Artemova, E., (2019): A Dataset for Noun Compositionality Detection for a Slavic Language. In Proceedings of the 7th Workshop on Balto-Slavic Natural Language Processing (pp. 56-62).",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Multiword compositionality"
   },
   {
     "year": 2019,
@@ -3152,12 +3988,16 @@ const publications = [
     "citation": "Arefyev, N., Sheludko, B., Davletov, A., Kharchev, D., Nevidomsky, A., Panchenko, A. (2019): Neural GRANNy at SemEval 2019 Task 2: A combined approach for better modeling of semantic relationships in semantic frame induction. Proceedings of SemEval 2019, Minneapolis, MN, USA [Winner of Task 2 and selected for best of SemEval session]",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Semantic frames and roles"
   },
   {
     "year": 2019,
@@ -3166,12 +4006,16 @@ const publications = [
     "citation": "Anwar, S., Ustalov, D., Arefyev, N., Ponzetto, S.P., Biemann C. and Panchenko, A. (2019): HHMM at SemEval-2019 Task 2: Unsupervised Frame Induction using Contextualized Word Embeddings. Proceedings of SemEval 2019, Minneapolis, MN, USA",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Semantic frames and roles"
   },
   {
     "year": 2018,
@@ -3180,12 +4024,12 @@ const publications = [
     "citation": "van der Aalst, W.M.P., Batagelj, V., Glavaš, G., Ignatov, D.I., Khachay, M., Kuznetsov, S.O., Koltsova O., Lomazova, I.A., Loukachevitch, N., Napoli, A., Panchenko, A., Pardalos, Pelillo, M., Savchenko, A.V. (Eds.) (2018) The 7th International Conference on Analysis of Images, Social Networks and Texts (AIST’2018), Moscow, Russia, July 5–7, 2018, Revised Selected Papers. Springer Lecture Notes in Computer Science (LNCS). Springer",
     "venue": "",
     "rank": "Q2",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Edited volumes",
     "book": true,
-    "url": "https://link.springer.com/book/10.1007/978-3-030-11027-7"
+    "url": "https://link.springer.com/book/10.1007/978-3-030-11027-7",
+    "legacyTopics": [
+      "Other NLP research"
+    ]
   },
   {
     "year": 2018,
@@ -3194,12 +4038,16 @@ const publications = [
     "citation": "Biemann, C., Faralli, S., Panchenko, A., Ponzetto, S.P. (2018): A framework for enriching lexical semantic resources with distributional semantics. Journal of Natural Language Engineering, published online Jan 15, 2018",
     "venue": "",
     "rank": "Q2",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Journal articles",
     "book": false,
-    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/framework-for-enriching-lexical-semantic-resources-with-distributional-semantics/4C959E0FE08C3348A116CC59FF24BDDE/share/e59cf53d05c929e27c3a8177ec6becb5f2cc8839"
+    "url": "https://www.cambridge.org/core/journals/natural-language-engineering/article/framework-for-enriching-lexical-semantic-resources-with-distributional-semantics/4C959E0FE08C3348A116CC59FF24BDDE/share/e59cf53d05c929e27c3a8177ec6becb5f2cc8839",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "taxonomy",
+    "findingTitle": "Taxonomy induction and enrichment",
+    "subtopic": "Enrichment, visualization and evaluation"
   },
   {
     "year": 2018,
@@ -3208,12 +4056,16 @@ const publications = [
     "citation": "Ustalov, D., Panchenko, A., Biemann, C., Ponzetto, S.P. (2018): Unsupervised Sense-Aware Hypernymy Extraction. Proceedings of the 14th Conference on Natural Language Processing (KONVENS 2018) Vienna, Austria",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.oeaw.ac.at/fileadmin/subsites/academiaecorpora/PDF/konvens18_22.pdf"
+    "url": "https://www.oeaw.ac.at/fileadmin/subsites/academiaecorpora/PDF/konvens18_22.pdf",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "taxonomy",
+    "findingTitle": "Taxonomy induction and enrichment",
+    "subtopic": "Hypernyms, synonyms and taxonomy induction"
   },
   {
     "year": 2018,
@@ -3222,12 +4074,16 @@ const publications = [
     "citation": "Ustalov, D., Panchenko, A., Kutuzov, A., Biemann, C., Ponzetto, S.P. (2018): Unsupervised Semantic Frame Induction using Triclustering. Proceedings of ACL 2018, Melbourne, Australia",
     "venue": "ACL-18",
     "rank": "A*",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://aclweb.org/anthology/P18-2010"
+    "url": "https://aclweb.org/anthology/P18-2010",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Semantic frames and roles"
   },
   {
     "year": 2018,
@@ -3236,13 +4092,17 @@ const publications = [
     "citation": "Panchenko A., Lopukhina A., Ustalov D., Lopukhin K., Arefyev N., Leontyev A., Loukachevitch N. (2018): RUSSE’2018: A Shared Task on Word Sense Induction for the Russian Language. In Proceedings of the 24th International Conference on Computational Linguistics and Intellectual Technologies (Dialogue’2018). Moscow, Russia. RGGU",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "http://www.dialog-21.ru/media/4539/panchenkoaplusetal.pdf",
+    "legacyTopics": [
       "Lexical semantics & knowledge graphs",
       "Multilingual NLP"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": "http://www.dialog-21.ru/media/4539/panchenkoaplusetal.pdf"
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Sense induction and disambiguation"
   },
   {
     "year": 2018,
@@ -3251,12 +4111,16 @@ const publications = [
     "citation": "Arefyev, N., Ermolaev, P., Panchenko. A. (2018): How much does a word weigh? Weighting word embeddings for word sense induction. In Proceedings of the 24th International Conference on Computational Linguistics and Intellectual Technologies (Dialogue’2018). Moscow, Russia. RGGU",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "http://www.dialog-21.ru/media/4538/arefyevn_ermolaevp_panchenkoa.pdf"
+    "url": "http://www.dialog-21.ru/media/4538/arefyevn_ermolaevp_panchenkoa.pdf",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Sense induction and disambiguation"
   },
   {
     "year": 2018,
@@ -3265,12 +4129,16 @@ const publications = [
     "citation": "Panchenko, A., Ruppert, E., Faralli, S., Ponzetto, S.P., Biemann, C. (2018): Building a Web-Scale Dependency-Parsed Corpus from Common Crawl. Proceedings of LREC 2018, Myazaki, Japan",
     "venue": "",
     "rank": "C",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.aclweb.org/anthology/L18-1286/"
+    "url": "https://www.aclweb.org/anthology/L18-1286/",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "corpora",
+    "findingTitle": "Corpora and linguistic structure",
+    "subtopic": "Web corpora and lexical change"
   },
   {
     "year": 2018,
@@ -3279,12 +4147,16 @@ const publications = [
     "citation": "Ustalov, D., Teslenko, D., Panchenko, A., Chernoskutov, M., Biemann, C., Ponzetto, S.P. (2018): An Unsupervised Word Sense Disambiguation System for Under-Resourced Languages. Proceedings of LREC 2018, Myazaki, Japan",
     "venue": "",
     "rank": "C",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2018-ustalovetal-lrec18-unsupwsd.pdf"
+    "url": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2018-ustalovetal-lrec18-unsupwsd.pdf",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Sense induction and disambiguation"
   },
   {
     "year": 2018,
@@ -3293,12 +4165,16 @@ const publications = [
     "citation": "Faralli, S., Panchenko, A., Biemann, C., Ponzetto, S.P. (2018): Enriching Frame Representations with Distributionally Induced Senses. Proceedings of LREC 2018, Myazaki, Japan",
     "venue": "",
     "rank": "C",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.aclweb.org/anthology/L18-1093/"
+    "url": "https://www.aclweb.org/anthology/L18-1093/",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Lexical substitution and frame representations"
   },
   {
     "year": 2018,
@@ -3307,12 +4183,16 @@ const publications = [
     "citation": "Panchenko, A., Ustalov, D., Faralli, S., Ponzetto, S.P., Biemann, C. (2018): Improving Hypernymy Extraction with Distributional Semantic Classes. Proceedings of LREC 2018, Myazaki, Japan",
     "venue": "",
     "rank": "C",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.aclweb.org/anthology/L18-1244.pdf"
+    "url": "https://www.aclweb.org/anthology/L18-1244.pdf",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "taxonomy",
+    "findingTitle": "Taxonomy induction and enrichment",
+    "subtopic": "Hypernyms, synonyms and taxonomy induction"
   },
   {
     "year": 2017,
@@ -3321,12 +4201,12 @@ const publications = [
     "citation": "van der Aalst, W.M.P., Ignatov, D.I., Khachay, M., Kuznetsov, S.O., Lempitsky, V., Lomazova, I.A., Loukachevitch, N., Napoli, A., Panchenko, A., Pardalos, P.M., Savchenko, A.V., Wasserman, S. (Eds.) (2017) The 6th International Conference on Analysis of Images, Social Networks and Texts (AIST’2017), Moscow, Russia, July 27–29, 2017, Revised Selected Papers. Springer Lecture Notes in Computer Science (LNCS). Springer",
     "venue": "",
     "rank": "Q2",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Edited volumes",
     "book": true,
-    "url": "http://www.springer.com/us/book/9783319730127"
+    "url": "http://www.springer.com/us/book/9783319730127",
+    "legacyTopics": [
+      "Other NLP research"
+    ]
   },
   {
     "year": 2017,
@@ -3335,12 +4215,16 @@ const publications = [
     "citation": "Panchenko A., Fide M., Ruppert E., Faralli S., Ustalov D., Ponzetto S.P., Biemann C. (2017): Unsupervised, Knowledge-Free, and Interpretable Word Sense Disambiguation. In Proceedings of the the Conference on Empirical Methods on Natural Language Processing (EMNLP). Copenhagen, Denmark. Association for Computational Linguistics",
     "venue": "EMNLP",
     "rank": "A",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.aclweb.org/anthology/D17-2016/"
+    "url": "https://www.aclweb.org/anthology/D17-2016/",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Sense induction and disambiguation"
   },
   {
     "year": 2017,
@@ -3349,12 +4233,16 @@ const publications = [
     "citation": "Ustalov D., Chernoskutov M., Biemann C., Panchenko A.: Fighting with the Sparsity of Synonymy Dictionaries. In Proceedings of the 6th Conference on Analysis of Images, Social Networks, and Texts (AIST’2017): Springer Lecture Notes in Computer Science (LNCS). Moscow, Russia",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://link.springer.com/chapter/10.1007/978-3-319-73013-4_9"
+    "url": "https://link.springer.com/chapter/10.1007/978-3-319-73013-4_9",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "taxonomy",
+    "findingTitle": "Taxonomy induction and enrichment",
+    "subtopic": "Hypernyms, synonyms and taxonomy induction"
   },
   {
     "year": 2017,
@@ -3363,12 +4251,16 @@ const publications = [
     "citation": "Ustalov D., Panchenko A., Biemann C. (2017): Watset: Automatic Induction of Synsets from a Graph of Synonyms. In Proceedings of the 55th Meeting of the Association for Computational Linguistics (ACL’2017). Vancouver, Canada. Association for Computational Linguistics",
     "venue": "ACL-17",
     "rank": "A*",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.aclweb.org/anthology/P17-1145/"
+    "url": "https://www.aclweb.org/anthology/P17-1145/",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Sense representations and synonym sets"
   },
   {
     "year": 2017,
@@ -3377,12 +4269,16 @@ const publications = [
     "citation": "Ustalov D., Arefyev N., Biemann C., Panchenko A. (2017): Negative Sampling Improves Hypernymy Extraction Based on Projection Learning. In Proceedings of the 15th Conference of the European Chapter of the Association for Computational Linguistics (EACL’2017). Valencia, Spain. Association for Computational Linguistics",
     "venue": "EACL",
     "rank": "A",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.aclweb.org/anthology/E17-2087/"
+    "url": "https://www.aclweb.org/anthology/E17-2087/",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "taxonomy",
+    "findingTitle": "Taxonomy induction and enrichment",
+    "subtopic": "Hypernyms, synonyms and taxonomy induction"
   },
   {
     "year": 2017,
@@ -3391,12 +4287,16 @@ const publications = [
     "citation": "Faralli S., Panchenko A., Biemann C., and Ponzetto S. P. (2017): The ContrastMedium Algorithm: Taxonomy Induction From Noisy Knowledge Graphs With Just A Few Links. In Proceedings of the 15th Conference of the European Chapter of the Association for Computational Linguistics (EACL’2017). Valencia, Spain. Association for Computational Linguistics.",
     "venue": "EACL",
     "rank": "A",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.aclweb.org/anthology/E17-1056/"
+    "url": "https://www.aclweb.org/anthology/E17-1056/",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "taxonomy",
+    "findingTitle": "Taxonomy induction and enrichment",
+    "subtopic": "Hypernyms, synonyms and taxonomy induction"
   },
   {
     "year": 2017,
@@ -3405,12 +4305,16 @@ const publications = [
     "citation": "Panchenko A., Ruppert E., Faralli S., Ponzetto S. P., and Biemann C. (2017): Unsupervised Does Not Mean Uninterpretable: The Case for Word Sense Induction and Disambiguation. In Proceedings of the 15th Conference of the European Chapter of the Association for Computational Linguistics (EACL’2017). Valencia, Spain. Association for Computational Linguistics.",
     "venue": "EACL",
     "rank": "A",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.aclweb.org/anthology/E17-1009/"
+    "url": "https://www.aclweb.org/anthology/E17-1009/",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Sense induction and disambiguation"
   },
   {
     "year": 2017,
@@ -3419,12 +4323,16 @@ const publications = [
     "citation": "Panchenko A., Faralli S., Ponzetto S. P., and Biemann C. (2017): Using Linked Disambiguated Distributional Networks for Word Sense Disambiguation. In Proceedings of the Workshop on Sense, Concept and Entity Representations and their Applications (SENSE) co-located with the 15th Conference of the European Chapter of the Association for Computational Linguistics (EACL’2017). Valencia, Spain. Association for Computational Linguistics",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Sense induction and disambiguation"
   },
   {
     "year": 2016,
@@ -3433,12 +4341,12 @@ const publications = [
     "citation": "Ignatov, D.I., Khachay, M.Y., Labunets, V.G., Loukachevitch, N., Nikolenko, S., Panchenko, A., Savchenko, A.V., Vorontsov, K. (Eds.) (2016) The 5th International Conference on Analysis of Images, Social Networks and Texts (AIST’2016), Yekaterinburg, Russia, April 7-9, Revised Selected Papers. Communications in Computer and Information Science. Springer Heidelberg Dordrecht London New York.",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Edited volumes",
     "book": true,
-    "url": "http://www.springer.com/de/book/9783319529196"
+    "url": "http://www.springer.com/de/book/9783319529196",
+    "legacyTopics": [
+      "Other NLP research"
+    ]
   },
   {
     "year": 2016,
@@ -3447,12 +4355,12 @@ const publications = [
     "citation": "Baixeries J., Ignatov D.I., Ilvovsky D., Panchenko A. (Eds.) (2016) The 3rd International Workshop on Concept Discovery in Unstructured Data (CDUD’2016) co-located with the 13th International Conference on Concept Lattices and Their Applications (CLA 2016), July 18, 2016, Moscow, Russia. CEUR-Workshop, Vol. 1625, ISSN 1613-0073.",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Edited volumes",
     "book": true,
-    "url": "https://cla2016.hse.ru/data/2016/07/24/1119022942/CDUD2016.pdf"
+    "url": "https://cla2016.hse.ru/data/2016/07/24/1119022942/CDUD2016.pdf",
+    "legacyTopics": [
+      "Other NLP research"
+    ]
   },
   {
     "year": 2016,
@@ -3461,12 +4369,12 @@ const publications = [
     "citation": "Ignatov D.I., Khachay M.Y., Labunets V.G., Loukachevitch N., Nikolenko S., Panchenko A., Savchencko A.V., Vorontosov K.V. (2016) Supplementary Proceedings of the Fifth International Conference on Analysis of Images, Social Networks and Texts (AIST-SUP 2016). Yekaterinburg, Russia, April 6-8, 2016. CEUR-WS, Vol 1710. ISSN 1613-0073",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Edited volumes",
     "book": true,
-    "url": "http://ceur-ws.org/Vol-1710/"
+    "url": "http://ceur-ws.org/Vol-1710/",
+    "legacyTopics": [
+      "Other NLP research"
+    ]
   },
   {
     "year": 2016,
@@ -3475,12 +4383,16 @@ const publications = [
     "citation": "Faralli S., Panchenko A., Biemann C., Ponzetto S. P. (2016): Linked Disambiguated Distributional Semantic Networks. In Proceedings of the 15th International Semantic Web Conference (ISWC 2016). pp. 56-64, Kobe, Japan. Lecture Notes in Computer Science, Springer International Publishing",
     "venue": "ISWC-16",
     "rank": "A*",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "http://link.springer.com/chapter/10.1007/978-3-319-46547-0_7"
+    "url": "http://link.springer.com/chapter/10.1007/978-3-319-46547-0_7",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Sense representations and synonym sets"
   },
   {
     "year": 2016,
@@ -3489,12 +4401,16 @@ const publications = [
     "citation": "Ustalov D., Panchenko A. (2016): Learning Word Subsumption Projections for the Russian Language. In Proceedings of the International Conference on Big Data and its Applications (ICBDA 2016). ITM Web of Conferences. Vol. 8. P.01006. dx.doi.org/10.1051/itmconf/20160801006",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Multilingual NLP"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "http://www.itm-conferences.org/articles/itmconf/abs/2016/03/itmconf_icbda2016_01006/itmconf_icbda2016_01006.html"
+    "url": "http://www.itm-conferences.org/articles/itmconf/abs/2016/03/itmconf_icbda2016_01006/itmconf_icbda2016_01006.html",
+    "legacyTopics": [
+      "Multilingual NLP"
+    ],
+    "area": "Lexical semantics",
+    "finding": "taxonomy",
+    "findingTitle": "Taxonomy induction and enrichment",
+    "subtopic": "Hypernyms, synonyms and taxonomy induction"
   },
   {
     "year": 2016,
@@ -3503,12 +4419,16 @@ const publications = [
     "citation": "Panchenko A., Simon J., Riedl M., Biemann C. (2016): Noun Sense Induction and Disambiguation using Graph-Based Distributional Semantics. In Proceedings of the 13th Conference on Natural Language Processing (KONVENS’2016). Bochum, Germany. Bochumer Linguistische Arbeitsberichte (BLA)",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": "https://www.linguistics.rub.de/konvens16/pub/24_konvensproc.pdf"
+    "url": "https://www.linguistics.rub.de/konvens16/pub/24_konvensproc.pdf",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Sense induction and disambiguation"
   },
   {
     "year": 2016,
@@ -3517,12 +4437,16 @@ const publications = [
     "citation": "Yimam S.M., Ulrich H., von Landesberger T., Rosenbach M., Regneri M., Panchenko A., Lehmann F., Fahrer U., Biemann C. Ballweg K. (2016): new/s/leak – Information Extraction and Visualization for Investigative Data Journalists. In Proceedings of the 54th Annual Meeting of the Association for Computational Linguistics (ACL). System Demonstrations. Berlin, Germany. Association for Computational Linguistics [Best paper award of Fraunhofer IGD and Visual Computing Groups of TU Darmstadt]",
     "venue": "ACL-16 Demo",
     "rank": "A*",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "documents",
+    "findingTitle": "Document comparison and discovery",
+    "subtopic": "Exploring document collections for journalism"
   },
   {
     "year": 2016,
@@ -3531,12 +4455,16 @@ const publications = [
     "citation": "Panchenko A. (2016): Best of Both Worlds: Making Word Sense Embeddings Interpretable. In Proceedings of the 10th edition of the Language Resources and Evaluation Conference (LREC’2016), Portorož, Slovenia. European Language Resources Association (ELRA)",
     "venue": "",
     "rank": "C",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Sense representations and synonym sets"
   },
   {
     "year": 2016,
@@ -3545,12 +4473,16 @@ const publications = [
     "citation": "Panchenko A., Ustalov D., Arefyev N., Paperno D. Konstantinova N., Loukachevitch N. and Biemann C. (2016): Human and Machine Judgements about Russian Semantic Relatedness. In Proceedings of the 5th Conference on Analysis of Images, Social Networks, and Texts (AIST’2016). Communications in Computer and Information Science (CCIS). Springer-Verlag Berlin Heidelberg",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Multilingual NLP"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Multilingual NLP"
+    ],
+    "area": "Lexical semantics",
+    "finding": "similarity",
+    "findingTitle": "Semantic similarity and relations",
+    "subtopic": "Similarity judgments and word exploration"
   },
   {
     "year": 2016,
@@ -3559,12 +4491,16 @@ const publications = [
     "citation": "Pelevina M., Arefyev N., Biemann C., Panchenko A. (2016): Making Sense of Word Embeddings. In Proceedings of the 1st Workshop on Representation Learning for NLP co-located with the ACL conference. Berlin, Germany. Association for Computational Linguistics [Best paper award at the first workshop on representation learning for NLP]",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "lexical",
+    "findingTitle": "Word senses and semantic frames",
+    "subtopic": "Sense representations and synonym sets"
   },
   {
     "year": 2016,
@@ -3573,12 +4509,16 @@ const publications = [
     "citation": "Ballweg K., Zouhar F., Wilhelmi-Dworski P., von Landesberger T., Fahrer U., Panchenko A., Yimam S.M. Biemann C., Regneri M., Ulrich H. (2016): new/s/leak – A Tool for Visual Exploration of Large Text Document Collections in the Journalistic Domain. Workshop on Visualisation in Practice co-located with the VIS conference, Baltimore, MD, USA",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Efficient language models"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Efficient language models"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "documents",
+    "findingTitle": "Document comparison and discovery",
+    "subtopic": "Exploring document collections for journalism"
   },
   {
     "year": 2016,
@@ -3587,12 +4527,16 @@ const publications = [
     "citation": "Panchenko A., Faralli S., Ruppert E., Remus S., Naets H., Fairon C. Ponzetto S. P., and Biemann, C. (2016): TAXI at SemEval-2016 Task 13: a Taxonomy Induction Method based on Lexico-Syntactic Patterns, Substrings and Focused Crawling. In Proceedings of the 10th International Workshop on Semantic Evaluation. San Diego, CA, USA. Association for Computational Linguistics [Winner of SemEval-2016 Task 13 shared task]",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "taxonomy",
+    "findingTitle": "Taxonomy induction and enrichment",
+    "subtopic": "Hypernyms, synonyms and taxonomy induction"
   },
   {
     "year": 2015,
@@ -3601,12 +4545,12 @@ const publications = [
     "citation": "Khachay, M.Y., Konstantinova, N., Panchenko, A., Ignatov, D.I., Labunets, V.G. (Eds.) (2015) The 4th International Conference on Analysis of Images, Social Networks and Texts (AIST’2014), Yekaterinburg, Russia, April 9-11, Revised Selected Papers. Communications in Computer and Information Science. Springer Heidelberg Dordrecht London New York.",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Edited volumes",
     "book": true,
-    "url": "http://www.springer.com/de/book/9783319529196"
+    "url": "http://www.springer.com/de/book/9783319529196",
+    "legacyTopics": [
+      "Other NLP research"
+    ]
   },
   {
     "year": 2015,
@@ -3615,12 +4559,16 @@ const publications = [
     "citation": "Panchenko A., Babaev D., and Objedkov S. (2015): Large-Scale Parallel Matching of Social Network Profiles. In Proceedings of 4th Conference on Analysis of Images, Social Networks, and Texts. Yekaterinburg, Russia. Communications in Computer and Information Science (CCIS). Springer-Verlag Berlin Heidelberg",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "entities",
+    "findingTitle": "Entity linking and information extraction",
+    "subtopic": "Identity resolution and name analysis"
   },
   {
     "year": 2015,
@@ -3629,12 +4577,16 @@ const publications = [
     "citation": "Panchenko A., Loukachevitch N. V., Ustalov D., Paperno D., Meyer C. M., Konstantinova N. (2015): RUSSE: The First International Workshop on Russian Semantic Similarity. In Proceedings of the 21st International Conference on Computational Linguistics and Intellectual Technologies (Dialogue’2015). Moscow, Russia. RGGU",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Multilingual NLP"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Multilingual NLP"
+    ],
+    "area": "Lexical semantics",
+    "finding": "similarity",
+    "findingTitle": "Semantic similarity and relations",
+    "subtopic": "Similarity judgments and word exploration"
   },
   {
     "year": 2015,
@@ -3643,12 +4595,16 @@ const publications = [
     "citation": "Arefyev N., Panchenko A., Lukanin A., Lesota O., Romanov P. (2015): Evaluating Three Corpus-Based Semantic Similarity Systems for Russian. In Proceedings of the 21st International Conference on Computational Linguistics and Intellectual Technologies (Dialogue’2015). Moscow, Russia. RGGU",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Multilingual NLP"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Multilingual NLP"
+    ],
+    "area": "Lexical semantics",
+    "finding": "similarity",
+    "findingTitle": "Semantic similarity and relations",
+    "subtopic": "Similarity judgments and word exploration"
   },
   {
     "year": 2014,
@@ -3657,12 +4613,12 @@ const publications = [
     "citation": "Ignatov, D.I., Khachay, M.Y., Panchenko, A., Konstantinova, N., Yavorsky, R.E. (Eds.) (2014). The 3rd International Conference on Analysis of Images, Social Networks and Texts (AIST’2014), Yekaterinburg, Russia, April 10-12, Revised Selected Papers. Communications in Computer and Information Science. Springer Heidelberg Dordrecht London New York.",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Edited volumes",
     "book": true,
-    "url": "http://www.springer.com/us/book/9783319125794"
+    "url": "http://www.springer.com/us/book/9783319125794",
+    "legacyTopics": [
+      "Other NLP research"
+    ]
   },
   {
     "year": 2014,
@@ -3671,13 +4627,17 @@ const publications = [
     "citation": "Panchenko A. (2014): Sentiment Index of the Russian Speaking Facebook. In Proceedings of the 20th International Conference on Computational Linguistics and Intellectual Technologies (Dialogue’2014). Moscow, Russia. RGGU",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
+    "kind": "Conference",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Multilingual NLP",
       "Sentiment & emotion"
     ],
-    "kind": "Conference",
-    "book": false,
-    "url": ""
+    "area": "Sentiment and emotion analysis",
+    "finding": "sentiment",
+    "findingTitle": "Aspect-based sentiment and stance",
+    "subtopic": "Sentiment in Russian social media"
   },
   {
     "year": 2014,
@@ -3686,12 +4646,16 @@ const publications = [
     "citation": "Panchenko A., Muraviev N., Objedkov S. (2014): Neologisms on Facebook. In Proceedings of the 20th International Conference on Computational Linguistics and Intellectual Technologies (Dialogue’2014). Moscow, Russia. RGGU",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "corpora",
+    "findingTitle": "Corpora and linguistic structure",
+    "subtopic": "Web corpora and lexical change"
   },
   {
     "year": 2014,
@@ -3700,12 +4664,16 @@ const publications = [
     "citation": "Panchenko A., Teterin A. (2014): Gender Detection by Full Name: Experiments with the Russian Language. In Proceedings of 3rd Conference on Analysis of Images, Social Networks, and Texts. Communications in Computer and Information Science (CCIS) Volume 436, pp.169-182. Springer-Verlag Berlin Heidelberg",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Multilingual NLP"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Multilingual NLP"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "entities",
+    "findingTitle": "Entity linking and information extraction",
+    "subtopic": "Identity resolution and name analysis"
   },
   {
     "year": 2013,
@@ -3714,12 +4682,12 @@ const publications = [
     "citation": "Alexander Panchenko (2013): Similarity Measures for Semantic Relation Extraction, PhD Thesis, Université catholique de Louvain. Louvain-la-Neuve, Belgium",
     "venue": "",
     "rank": "Monograph",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Monograph",
     "book": true,
-    "url": "http://panchenko.me/thesis.pdf"
+    "url": "http://panchenko.me/thesis.pdf",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ]
   },
   {
     "year": 2013,
@@ -3728,12 +4696,16 @@ const publications = [
     "citation": "Panchenko A., Naets H., Brouwers L., Romanov P., Fairon C. (2013): Recherche et visualization de mots sémantiquement liés. In Proceedings of the 20th French Conference on Natural Language Processing (Conférence sur le Traitement Automatique des Langues Naturelles, TALN’2013). Les Sables d’Olonne, France. pp.747–754. Association pour le Traitement Automatique des Langues (ATALA)",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Lexical semantics",
+    "finding": "similarity",
+    "findingTitle": "Semantic similarity and relations",
+    "subtopic": "Similarity judgments and word exploration"
   },
   {
     "year": 2013,
@@ -3742,12 +4714,16 @@ const publications = [
     "citation": "Panchenko A., Naets H., Beaufort R., Fairon C. (2013): Towards Detection of Child Sexual Abuse Media: Classification of the Associated Filenames. In Proceedings of the 35th European Conference on Information Retrieval (ECIR’2013). Lecture Notes in Computer Science (LNCS) vol. 7814, pp. 776-779. Springer-Verlag Berlin Heidelberg",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "moderation",
+    "findingTitle": "Moderation, privacy and text forensics",
+    "subtopic": "Historical filename classification studies"
   },
   {
     "year": 2013,
@@ -3756,12 +4732,16 @@ const publications = [
     "citation": "Panchenko A., Romanov P., Morozova O., Naets H., Romanov A., Philippovich A., Fairon C. (2013): Serelex: Search and Visualization of Semantically Similar Words. In Proceedings of the 35th European Conference on Information Retrieval (ECIR’2013). Lecture Notes in Computer Science (LNCS) vol. 7814, pp. 837-840. Springer-Verlag Berlin Heidelberg",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Lexical semantics",
+    "finding": "similarity",
+    "findingTitle": "Semantic similarity and relations",
+    "subtopic": "Similarity judgments and word exploration"
   },
   {
     "year": 2013,
@@ -3770,12 +4750,16 @@ const publications = [
     "citation": "Kivimaki I., Panchenko A., Dessy A. Verdegem D., Francq P., Fairon C., Bersini H., Saerens M. (2013): A Graph-Based Approach to Skill Extraction from Text. In Proceedings of TextGraphs-8 Workshop co-located with the Conference on Empirical Methods for Natural Language Processing (EMNLP’2013). Seattle, USA. Association for Computational Linguistics",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Information extraction and applied NLP",
+    "finding": "entities",
+    "findingTitle": "Entity linking and information extraction",
+    "subtopic": "Entity typing and skill extraction"
   },
   {
     "year": 2012,
@@ -3784,12 +4768,16 @@ const publications = [
     "citation": "Panchenko A., Morozova O., Naets H. (2012): A Semantic Similarity Measure Based on Lexico-Syntactic Patterns. In Proceedings of the 11th Conference on Natural Language Processing (KONVENS’2012). pp.174–178. Vienna, Austria. Österreichische Gesellschaft für Artificial Intelligence (ÖGAI)",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "similarity",
+    "findingTitle": "Semantic similarity and relations",
+    "subtopic": "Extracting relations from similarity signals"
   },
   {
     "year": 2012,
@@ -3798,12 +4786,16 @@ const publications = [
     "citation": "Panchenko A. (2012): A Study of Heterogeneous Similarity Measures for Semantic Relation Extraction. In Proceedings of 14th French Conference on Natural Language Processing (JEP-TALN-RECITAL). Grenoble, France. Association pour le Traitement Automatique des Langues (ATALA)",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Conference",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "similarity",
+    "findingTitle": "Semantic similarity and relations",
+    "subtopic": "Extracting relations from similarity signals"
   },
   {
     "year": 2012,
@@ -3812,12 +4804,16 @@ const publications = [
     "citation": "Panchenko A. Morozova O. (2012): A Study of Hybrid Similarity Measures for Semantic Relation Extraction. In Proceedings of Workshop of Innovative Hybrid Approaches to the Processing of Textual Data Workshop co-located with the EACL’2012 conference, pp.10-18, Avignon, France. Association for Computational Linguistics",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "similarity",
+    "findingTitle": "Semantic similarity and relations",
+    "subtopic": "Extracting relations from similarity signals"
   },
   {
     "year": 2012,
@@ -3826,12 +4822,16 @@ const publications = [
     "citation": "Panchenko A, Beaufort R., Fairon C. (2012): Detection of Child Sexual Abuse Media on P2P Networks: Normalization and Classification of Associated Filenames. In Proceedings of Workshop on Language Resources for Public Security Applications of the 8th International Conference on Language Resources and Evaluation (LREC). European Language Resources Association (ELRA)",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Other NLP research"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Other NLP research"
+    ],
+    "area": "Text style transfer and moderation",
+    "finding": "moderation",
+    "findingTitle": "Moderation, privacy and text forensics",
+    "subtopic": "Historical filename classification studies"
   },
   {
     "year": 2012,
@@ -3840,12 +4840,16 @@ const publications = [
     "citation": "Panchenko A., Adeykin S., Romanov P., Romanov A. (2012): Extraction of Semantic Relations between Concepts with KNN Algorithms on Wikipedia. In Proceedings of Concept Discovery in Unstructured Data (CDUD) workshop co-located with the International Conference On Formal Concept Analysis (ICFCA’2012), pp.78-88, Leuven, Belgium. CEUR-WS",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "similarity",
+    "findingTitle": "Semantic similarity and relations",
+    "subtopic": "Extracting relations from similarity signals"
   },
   {
     "year": 2012,
@@ -3854,13 +4858,17 @@ const publications = [
     "citation": "Panchenko A. (2012): Towards an Efficient Combination of Similarity Measures for Semantic Relation Extraction. Abstract in Proceedings of the 22nd Meeting of Computational Linguistics in the Netherlands (CLIN 22). Tilburg, The Netherlands. Tilgurg University",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
+    "kind": "Workshop",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Lexical semantics & knowledge graphs",
       "Efficient language models"
     ],
-    "kind": "Workshop",
-    "book": false,
-    "url": ""
+    "area": "Lexical semantics",
+    "finding": "similarity",
+    "findingTitle": "Semantic similarity and relations",
+    "subtopic": "Extracting relations from similarity signals"
   },
   {
     "year": 2011,
@@ -3869,12 +4877,16 @@ const publications = [
     "citation": "Panchenko A. (2011): Comparison of the Knowledge-, Corpus-, and Web-based Similarity Measures for Semantic Relations Extraction. In Proceedings of the Workshop GEometrical Models of Natural Language Semantics (GEMS) co-located with the EMNLP’2011 conference. pp.10-18. Edinburgh, Scotland. Association for Computational Linguistics",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Workshop",
     "book": false,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ],
+    "area": "Lexical semantics",
+    "finding": "similarity",
+    "findingTitle": "Semantic similarity and relations",
+    "subtopic": "Extracting relations from similarity signals"
   },
   {
     "year": 2010,
@@ -3883,13 +4895,17 @@ const publications = [
     "citation": "Panchenko A. (2010): Can We Automatically Reproduce Semantic Relations of an Information Retrieval Thesaurus?. In Proceedings of the Young Scientists Conference of the 4th Russian Summer School in Information Retrieval (RuSSIR’2010). pp.36–51. Voronezh, Russia. VSU",
     "venue": "",
     "rank": "Scopus",
-    "topics": [
+    "kind": "Workshop",
+    "book": false,
+    "url": "",
+    "legacyTopics": [
       "Retrieval & question answering",
       "Lexical semantics & knowledge graphs"
     ],
-    "kind": "Workshop",
-    "book": false,
-    "url": ""
+    "area": "Lexical semantics",
+    "finding": "taxonomy",
+    "findingTitle": "Taxonomy induction and enrichment",
+    "subtopic": "Hypernyms, synonyms and taxonomy induction"
   },
   {
     "year": 2008,
@@ -3898,11 +4914,11 @@ const publications = [
     "citation": "Alexander Panchenko (2008): Automatic Thesaurus Construction System, Graduation Thesis, Moscow State Technical University (BMSTU). Moscow, Russia",
     "venue": "",
     "rank": "Monograph",
-    "topics": [
-      "Lexical semantics & knowledge graphs"
-    ],
     "kind": "Monograph",
     "book": true,
-    "url": ""
+    "url": "",
+    "legacyTopics": [
+      "Lexical semantics & knowledge graphs"
+    ]
   }
 ];

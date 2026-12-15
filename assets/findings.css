@@ -75,3 +75,62 @@
 
 
 .findings .reading[open] summary,.findings .reading li::marker{color:var(--red)}
+
+.topic-tools {
+  display:flex;
+  align-items:center;
+  gap:1rem;
+  padding-top:1.35rem;
+  background:white;
+}
+.topic-tools :is(input,select) {margin:0; font-size:1rem; min-width:0}
+.topic-tools input {max-width:28rem}
+.topic-tools select {display:none}
+#find-count {display:block; font-size:.92rem; color:var(--muted)}
+.topic-links {display:flex; flex-wrap:wrap; gap:.3rem 1.4rem; font-size:.9rem}
+.direction button {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:1rem;
+  width:100%;
+  padding:.8rem 0;
+  background:none;
+  border:none;
+  font:inherit;
+  color:inherit;
+  text-align:left;
+  cursor:pointer;
+}
+.direction button::after {content:"+"; color:var(--accent); font-size:1.25rem}
+.direction button[aria-expanded=true]::after {content:"−"; color:var(--red)}
+@media(min-width:651px) {
+  .topic-tools {display:inline-flex; width:min(62%,28rem); margin-right:1rem}
+  #find-count {display:inline}
+  .findings .find-index {margin-top:1.15rem}
+}
+@media(max-width:650px) {
+  .findings .masthead {padding-block:1.4rem}
+  .findings .intro {font-size:1.05rem}
+  .findings .coverage {font-size:.94rem}
+  .topic-tools {
+    position:sticky;
+    top:0;
+    z-index:2;
+    padding:.55rem 0;
+    gap:.4rem;
+    box-shadow:0 1px 0 var(--line);
+  }
+  .topic-tools select {display:block; width:7.7rem; flex-shrink:0}
+  .topic-tools input {max-width:none}
+  #find-count {display:block; margin-top:.6rem; font-size:.84rem}
+  .findings .find-index {margin:.5rem 0 1.2rem; gap:0}
+  .findings :is(.find-index,article,.reading li) {scroll-margin-top:5rem}
+  .direction {border-width:1px; padding:0}
+  .direction h2 {margin:0; font-size:1rem}
+  .direction ul {padding:0 0 .6rem .65rem}
+  .direction a {display:block; padding:.6rem 0}
+  .findings article {padding:1.35rem 0}
+  .findings .reading {padding:.7rem .8rem}
+  .topic-links a {padding-block:.45rem}
+}

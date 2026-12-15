@@ -27,7 +27,7 @@ This is a static GitHub Pages site. Open `index.html` locally or run `python3 -m
 5. Stage the generated files, inspect the staged diff, then publish. GitHub Pages deploys from `main`. Changes to the spreadsheet alone do not trigger a deployment.
 
    ```sh
-   git add assets/publications.js tools/publication-coverage.csv index.html publications.html findings.html top-papers*.html
+   git add assets/publications.js tools/publication-coverage.csv index.html publications.html findings.html resources.html top-papers*.html
    git diff --cached --stat
    git commit -m "Refresh S-NLP publications"
    git push origin main
@@ -49,7 +49,7 @@ Optional columns
 
 - `Title` and `Authors` override the parsed fields. Use them when a title contains an internal period followed by a space or the citation has unusual punctuation. If the citation lacks a parenthesized year, supply both fields as well as the full citation.
 - `URL` accepts a plain HTTP or HTTPS link and takes precedence over the cell hyperlink. Exported formulas may lack cached values. Use plain values for reliable imports.
-- `Topic` takes labels separated by `|`. The first is the primary topic for sorting. Blank cells use title keywords from the script.
+- `Topic` takes labels separated by `|`. These labels are searchable keywords. The area and topic displayed on each paper come from Findings. The importer retains the older keyword groups solely for saved filter URLs.
 
 Rows with no year, missing citations or incomplete author/title information are skipped with row numbers. Leave Year blank for drafts. A complete citation with a valid Year is public on import, regardless of other status columns. Matching normalized title, year and venue count once, keeping the first row. When Short is blank the citation distinguishes appearances.
 
@@ -62,7 +62,7 @@ Rows with no year, missing citations or incomplete author/title information are 
 
 ## Maintaining Findings
 
-Each topic in `findings.html` has an article ID, a link from the research index and an expandable reading list. The HTML lists are the source of the editorial assignments. The archive’s keyword tags serve a different purpose and never determine which findings a paper supports.
+Each topic in `findings.html` has an article ID, a link from the research index and an expandable reading list. The research index supplies the area headings and topic names. Its links connect each heading to the corresponding article. The reading lists assign papers to these topics by publication URL. The importer uses the same URL as the publication card, including a preview link where one exists. Publications uses these assignments for the two filters, area sorting and links back to Findings. The Resources area filter looks up the same topic IDs.
 
 1. Run the normal import. Look for `Needs Findings assignment` and `Findings reference absent from archive`. The last two columns of `tools/publication-coverage.csv` identify the article ID and subtopic for every mapped record. An empty assignment is expected for a thesis or edited volume.
 2. Read the paper’s research question, method and evaluation. Choose the most specific applicable subtopic. For instance, an image generation benchmark that draws its prompts from WordNet belongs with image generation. Add a link from the taxonomy prose if it helps readers.
@@ -74,6 +74,14 @@ Each topic in `findings.html` has an article ID, a link from the research index 
 
 4. Give each paper one primary placement. Repeated appearances sharing a URL use the same item. Two venue versions can share one item with a second link in its `<small>` element. Keep cross-references, preprints outside the catalogue and background reading outside the expandable list. For work published before April 2019, append `<span class="history">Before S-NLP</span>` inside the list item.
 5. Rerun the importer and check the coverage report before committing. A new archive paper can appear while its editorial placement is pending. The importer warns about unmatched links and stops on duplicate assignments, invalid link formats, broken internal anchors or inconsistent list counts. It checks the stored URLs offline and does not check remote site availability.
+
+Keep existing IDs stable. When adding a topic, include its article and exactly one index link under the appropriate area heading. Link the article back to its archive results with `publications.html?finding=ARTICLE_ID#matches`. The mobile selector and search index follow the research index automatically. The homepage features three selected topics. Update those links and any corresponding resource links if you rename a topic.
+
+## Maintaining Resources
+
+Edit `resources.html` to add or update a project. Copy a resource article, choose a unique, stable ID and list all applicable types in `data-types` using space-separated values from `Dataset`, `Model` and `Software`. Check the paper and each release link. Use a public project page or repository when a hosted demo has retired. The featured demo sits above the filterable library.
+
+Link the project’s `resource-topic` to the corresponding `findings.html#ARTICLE_ID`. Add a return link to `resources.html#PROJECT_ID` in the article’s `topic-links`. Test both directions, the area selector and each resource type. The library remains readable with JavaScript disabled.
 
 ## Corrections and previews
 

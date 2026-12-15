@@ -18,6 +18,10 @@ class ReadingLists(HTMLParser):
     def __init__(self):
         super().__init__()
         self.assignments = {}
+        self.index = {}
+        self.in_index = False
+        self.area = None
+        self.articles = set()
         self.topic = None
         self.reading = False
         self.capture = None
@@ -33,8 +37,20 @@ class ReadingLists(HTMLParser):
         url = attrs.get('href', '')
         if url.startswith('#'):
             self.references.add(url[1:])
+        if tag == 'nav' and attrs.get('id') == 'directions':
+            self.in_index = True
+        if self.in_index and tag == 'div' and 'direction' in attrs.get('class', '').split():
+            self.area = None
+        if self.in_index and tag in ('h2', 'a'):
+            self.capture = tag
+            self.buffer = ''
+            if tag == 'a':
+                if not self.area or not url.startswith('#') or url[1:] in self.index:
+                    raise ValueError(f'Invalid or repeated Findings topic link: {url}')
+                self.target = url[1:]
         if tag == 'article':
             self.topic = attrs.get('id')
+            self.articles.add(self.topic)
         if tag == 'details' and 'reading' in attrs.get('class', '').split():
             if not self.topic:
                 raise ValueError('Reading list without a topic')
@@ -63,6 +79,19 @@ class ReadingLists(HTMLParser):
             self.buffer += data
 
     def handle_endtag(self, tag):
+        if self.in_index:
+            if tag == 'nav':
+                self.in_index = False
+            elif tag == self.capture:
+                label = self.buffer.strip()
+                if not label:
+                    raise ValueError('Missing Findings area or topic label')
+                if tag == 'h2':
+                    self.area = label
+                else:
+                    self.index[self.target] = (self.area, label)
+                self.capture = None
+            return
         if tag == 'article':
             self.topic = None
         if not self.reading:
@@ -89,4 +118,6 @@ def assignments(path):
     broken = parser.references - parser.ids
     if broken or parser.reading or not parser.assignments:
         raise ValueError(f'Check Findings lists and fragment links: {sorted(broken)}')
-    return parser.assignments
+    if parser.index.keys() != parser.articles:
+        raise ValueError('Findings index and article IDs disagree')
+    return parser.index, parser.assignments

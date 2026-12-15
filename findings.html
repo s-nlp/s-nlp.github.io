@@ -1,13 +1,18 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Findings · S-NLP research group</title><link rel="stylesheet" href="assets/site.css?v=16"><script defer src="assets/publications.js?v=cb3d69748e5f"></script><script defer src="assets/site.js?v=738143130f44"></script><link rel="stylesheet" href="assets/findings.css?v=17"><link rel="stylesheet" href="assets/highlights.css"></head>
-<body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="index.html">Overview</a><a aria-current="page" href="findings.html">Findings</a><a href="publications.html">Publications</a><a href="top-papers.html">Top papers</a><a href="events.html">Events</a><a href="alumni.html">Alumni</a><a href="courses.html">Courses</a><a href="contact.html">Contact</a></nav></div></header>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Findings · S-NLP research group</title><link rel="stylesheet" href="assets/site.css?v=17"><script defer src="assets/publications.js?v=34c865222329"></script><script defer src="assets/site.js?v=61b6a4de6c99"></script><link rel="stylesheet" href="assets/findings.css?v=18"><link rel="stylesheet" href="assets/highlights.css"><script defer src="assets/findings.js?v=1"></script></head>
+<body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="index.html">Overview</a><a aria-current="page" href="findings.html">Findings</a><a href="publications.html">Publications</a><a href="top-papers.html">Top papers</a><a href="resources.html">Resources</a><a href="events.html">Events</a><a href="alumni.html">Alumni</a><a href="courses.html">Courses</a><a href="contact.html">Contact</a></nav></div></header>
 <main class="findings" id="main">
 <div class="masthead">
 <div class="wrap"><h1>Findings</h1>
 <p class="intro">Explore nine research areas, from the meanings of words to how language models answer questions and check facts.</p>
-<p class="coverage">Open a topic to find its papers or browse the <a href="publications.html">full archive</a>. “Before S-NLP” marks work published before April 2019.</p></div>
+<p class="coverage">Choose a topic to see its papers or browse the <a href="publications.html">full archive</a>. “Before S-NLP” marks work published before April 2019.</p></div>
 </div>
 <div class="wrap">
+<div class="topic-tools" hidden>
+  <input id="find-search" type="search" aria-label="Search topics, findings and paper titles" placeholder="Search findings">
+  <select id="find-jump" aria-label="Jump to a research topic"><option value="">Jump to…</option><option value="#directions">All areas</option></select>
+</div>
+<div id="find-count" role="status"></div>
 <nav class="find-index" aria-label="Research directions" id="directions">
 <div class="direction"><h2>Retrieval and question answering</h2>
 <ul><li><a href="#retrieval">Adaptive retrieval</a></li><li><a href="#kgqa">Knowledge graph question answering</a></li><li><a href="#arguments">Argument mining and comparative search</a></li></ul></div>
@@ -60,7 +65,7 @@
 <li><a href="https://doi.org/10.1007/978-3-031-88720-8_23">RURAGE: Robust Universal RAG Evaluator for Fast and Affordable QA Performance Testing</a> <small>2025 · ECIR</small></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=retrieval#matches">View in Publications</a> <a href="resources.html#evergreen">EverGreenQA</a> <a href="resources.html#adarague">AdaRAGUE</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="kgqa">
 <p class="kicker">Knowledge graph question answering</p>
@@ -86,7 +91,7 @@
 <li><a href="https://aclanthology.org/2022.acl-srw.27/">MEKER: Memory Efficient Knowledge Embedding Representation for Link Prediction and Question Answering</a> <small>2022 · ACL SRW</small></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=kgqa#matches">View in Publications</a> <a href="resources.html#shortpathqa">ShortPathQA resources</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="arguments">
 <p class="kicker">Argument mining and comparative search</p>
@@ -131,7 +136,7 @@
 <li><a href="https://doi.org/10.1007/978-3-030-58219-7_26">Overview of Touché 2020: Argument Retrieval</a> <small>2020 · CLEF</small></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=arguments#matches">View in Publications</a> <a href="resources.html#cam">CAM 2.0</a> <a href="resources.html#targer">TARGER</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="uncertainty">
 <p class="kicker">Uncertainty and hallucination detection</p>
@@ -216,7 +221,7 @@
 <li><a href="https://aclanthology.org/2026.mathnlp-main.15/">Structural Signatures of Correct Mathematical Reasoning Traces</a> <small>2026 · MathNLP</small></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=uncertainty#matches">View in Publications</a> <a href="resources.html#lm-polygraph">LM-Polygraph</a> <a href="resources.html#psiloqa">PsiloQA</a> <a href="resources.html#toolhace">ToolHACE</a> <a href="resources.html#factowl">FactOWL</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="news">
 <p class="kicker">Fact-checking and propaganda</p>
@@ -245,7 +250,7 @@
 <li><a href="https://aclanthology.org/2020.semeval-1.234/">SkoltechNLP at SemEval-2020 Task 11: Exploring Unsupervised Text Augmentation for Propaganda Detection</a> <small>2020 · SemEval</small></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=news#matches">View in Publications</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="tools">
 <p class="kicker">Self-correction and tool use</p>
@@ -264,7 +269,7 @@
 <li><a href="https://openreview.net/forum?id=vKE0StOgZ6">Self-Taught Self-Correction for Small Language Models</a> <small>2025 · ICLR Workshop</small></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=tools#matches">View in Publications</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="unlearning">
 <p class="kicker">Machine unlearning</p>
@@ -283,7 +288,7 @@
 <li><a href="https://aclanthology.org/2026.findings-acl.1287/">Anatomy of Unlearning: The Dual Impact of Fact Salience and Model Fine-Tuning</a> <small>2026 · Findings of ACL</small></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=unlearning#matches">View in Publications</a> <a href="resources.html#duet">DUET resources</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="alignment">
 <p class="kicker">Alignment and robustness</p>
@@ -310,7 +315,7 @@
 <li><a href="https://aclanthology.org/2026.insights-1.16/">Perturbation, Not Provenance: Why Activation Steering Does Not Make a Robust Text Watermark</a> <small>2026 · Insights</small></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=alignment#matches">View in Publications</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="lexical">
 <p class="kicker">Word senses and semantic frames</p>
@@ -366,7 +371,7 @@
 <li><a href="https://aclanthology.org/P19-1316/">On the Compositionality Prediction of Noun Phrases using Poincaré Embeddings</a> <small>2019 · ACL</small></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=lexical#matches">View in Publications</a> <a href="resources.html#watset">Watset resources</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="taxonomy">
 <p class="kicker">Taxonomy induction and enrichment</p>
@@ -414,7 +419,7 @@
 <li><a href="https://www.researchgate.net/publication/228980519_Could_we_automatically_reproduce_semantic_relations_of_an_Information_Retrieval_thesaurus">Can We Automatically Reproduce Semantic Relations of an Information Retrieval Thesaurus?</a> <small>2010 · RuSSIR Young Scientists Conference</small> <span class="history">Before S-NLP</span></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=taxonomy#matches">View in Publications</a> <a href="resources.html#taxollama">TaxoLLaMA resources</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="similarity">
 <p class="kicker">Semantic similarity and relations</p>
@@ -446,7 +451,7 @@
 <li><a href="https://aclanthology.org/W11-2502/">Comparison of the Knowledge-, Corpus-, and Web-based Similarity Measures for Semantic Relations Extraction</a> <small>2011 · GEMS at EMNLP</small> <span class="history">Before S-NLP</span></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=similarity#matches">View in Publications</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="detox">
 <p class="kicker">Text detoxification</p>
@@ -506,7 +511,7 @@
 <li><a href="https://doi.org/10.28995/2075-7182-2022-21-114-131">RUSSE-2022: Findings of the First Russian Detoxification Shared Task Based on Parallel Corpora</a> <small>2022 · Dialogue</small></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=detox#matches">View in Publications</a> <a href="resources.html#paradetox">ParaDetox</a> <a href="resources.html#synthdetoxm">SynthDetoxM</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="style">
 <p class="kicker">Style transfer and paraphrasing</p>
@@ -533,7 +538,7 @@
 <li><a href="https://aclanthology.org/2022.lrec-1.610/">RuPAWS: A Russian Adversarial Dataset for Paraphrase Identification</a> <small>2022 · LREC</small></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=style#matches">View in Publications</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="moderation">
 <p class="kicker">Moderation, privacy and text forensics</p>
@@ -567,7 +572,7 @@
 <li><a href="https://doi.org/10.1007/978-3-031-56072-9_1">Overview of PAN 2024: Multi-Author Writing Style Analysis, Multilingual Text Detoxification, Oppositional Thinking Analysis, and Generative AI Authorship Verification</a> <small>2024 · ECIR · Also in <a href="https://doi.org/10.1007/978-3-031-71908-0_11">CLEF 2024</a></small></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=moderation#matches">View in Publications</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="emotion">
 <p class="kicker">Multilingual emotion recognition</p>
@@ -583,7 +588,7 @@
 <li><a href="https://aclanthology.org/2025.semeval-1.327/">SemEval-2025 Task 11: Bridging the Gap in Text-Based Emotion Detection</a> <small>2025 · SemEval</small></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=emotion#matches">View in Publications</a> <a href="resources.html#brighter">BRIGHTER resources</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="sentiment">
 <p class="kicker">Aspect-based sentiment and stance</p>
@@ -604,7 +609,7 @@
 <li><a href="https://dialogue-conf.org/media/1125/dialogue2014_full_version.pdf#page=524">Sentiment Index of the Russian Speaking Facebook</a> <small>2014 · Dialogue</small> <span class="history">Before S-NLP</span></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=sentiment#matches">View in Publications</a> <a href="resources.html#dimabsa">DimABSA resources</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="languages">
 <p class="kicker">Multilingual evaluation</p>
@@ -621,7 +626,7 @@
 <li><a href="https://aclanthology.org/2024.acl-long.534/">MERA: A Comprehensive LLM Evaluation in Russian</a> <small>2024 · ACL</small></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=languages#matches">View in Publications</a> <a href="resources.html#mera">MERA resources</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="translation">
 <p class="kicker">Cross-lingual transfer and translation</p>
@@ -641,7 +646,7 @@
 <li><a href="https://aclanthology.org/2023.eval4nlp-1.19/">Team NLLG submission for Eval4NLP 2023 Shared Task: Retrieval-Augmented In-Context Learning for NLG Evaluation</a> <small>2023 · Eval4NLP</small></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=translation#matches">View in Publications</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="generation">
 <p class="kicker">Image generation and visual reasoning</p>
@@ -665,7 +670,7 @@
 <li><a href="https://arxiv.org/abs/2503.15948">Don&#x27;t Fight Hallucinations, Use Them: Estimating Image Realism using NLI over Atomic Facts</a> <small>2025 · AAAI Defacify</small></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=generation#matches">View in Publications</a> <a href="resources.html#kandinsky">Kandinsky 2 resources</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="multimodal">
 <p class="kicker">Multimodal learning and dialogue</p>
@@ -690,7 +695,7 @@
 <li><a href="https://doi.org/10.3390/info14070392">On Isotropy of Multimodal Embeddings</a> <small>2023 · Information</small></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=multimodal#matches">View in Publications</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="efficiency">
 <p class="kicker">Model compression and fine-tuning</p>
@@ -731,7 +736,7 @@
 <li><a href="https://aclanthology.org/2024.emnlp-main.1223/">xCOMET-lite: Bridging the Gap Between Efficiency and Quality in Learned MT Evaluation Metrics</a> <small>2024 · EMNLP</small></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=efficiency#matches">View in Publications</a> <a href="resources.html#sparsegrad">SparseGrad resources</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="soft-compression">
 <p class="kicker">Soft context compression</p>
@@ -752,7 +757,7 @@
 <li><a href="https://doi.org/10.1007/978-3-032-41546-2_1">Token Overflow: Detecting and Mitigating Failures in Soft Context Compression</a> <small>2026 · AIST</small></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=soft-compression#matches">View in Publications</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="active">
 <p class="kicker">Active learning</p>
@@ -773,7 +778,7 @@
 <li><a href="https://aclanthology.org/2022.findings-emnlp.377/">Active Learning for Abstractive Text Summarization</a> <small>2022 · EMNLP</small></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=active#matches">View in Publications</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="entities">
 <p class="kicker">Entity linking and information extraction</p>
@@ -801,7 +806,7 @@
 <li><a href="https://doi.org/10.1007/978-3-319-12580-0_17">Gender Detection by Full Name: Experiments with the Russian Language</a> <small>2014 · AIST</small> <span class="history">Before S-NLP</span></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=entities#matches">View in Publications</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="documents">
 <p class="kicker">Document comparison and discovery</p>
@@ -828,7 +833,7 @@
 <li><a href="https://download.hrz.tu-darmstadt.de/pub/FB20/Dekanat/Publikationen/LangTech/newsleak-VIP-latest.pdf">new/s/leak – A Tool for Visual Exploration of Large Text Document Collections in the Journalistic Domain</a> <small>2016 · Visualization in Practice</small> <span class="history">Before S-NLP</span></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=documents#matches">View in Publications</a> <a href="resources.html#drift-inspector">Drift Inspector resources</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="medical">
 <p class="kicker">Biomedical and clinical NLP</p>
@@ -851,7 +856,7 @@
 <li><a href="https://aclanthology.org/2025.emnlp-main.129/">RuCCoD: Towards Automated ICD Coding in Russian</a> <small>2025 · EMNLP</small></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=medical#matches">View in Publications</a> <a href="resources.html#ruccod">RuCCoD resources</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="corpora">
 <p class="kicker">Corpora and linguistic structure</p>
@@ -872,7 +877,7 @@
 <li><a href="https://doi.org/10.1007/978-3-030-72610-2_8">RST Discourse Parser for Russian: Experimental Study of Deep Learning Models</a> <small>2020 · AIST</small></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=corpora#matches">View in Publications</a> <a href="resources.html#depcc">DepCC resources</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 <article id="related">
 <p class="kicker">Teaching NLP and writing support</p>
@@ -897,7 +902,7 @@
 <li><a href="https://aclanthology.org/2023.inlg-genchal.6/">Error syntax aware augmentation of feedback comment generation dataset</a> <small>2023 · INLG</small></li>
 </ul>
 </details>
-<a class="back" href="#directions">All research directions ↑</a>
+<div class="topic-links"><a href="publications.html?finding=related#matches">View in Publications</a> <a class="back" href="#directions">All research directions ↑</a></div>
 </article>
 </div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

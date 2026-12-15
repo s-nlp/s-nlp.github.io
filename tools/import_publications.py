@@ -18,7 +18,8 @@ import openpyxl
 
 from findings import assignments, paper_key
 
-TOPICS = {
+# Keep historical ?topic= bookmarks working. Only Findings determines public labels.
+LEGACY_TOPICS = {
     "Uncertainty & reliability": r"uncertain|hallucinat|truthful|confidence|factual|self.consisten|veracity|fact.check|calibrat",
     "Retrieval & question answering": r"retriev|question.answer|kgqa|\brag\b|search engine",
     "Text style & safety": r"detox|toxic|style transfer|hate speech|privacy|offensive|abusiv|watermark|unlearning|misalignment",
@@ -126,8 +127,7 @@ def read_records(sheet):
             warn(number, 'blank Type, assuming Conference')
         rank = get('rank')
         topics = [s.strip() for s in get('topic').split('|') if s.strip()]
-        if not topics:
-            topics = [name for name, pattern in TOPICS.items() if re.search(pattern, title, re.I)]
+        legacy = topics or [name for name, pattern in LEGACY_TOPICS.items() if re.search(pattern, title, re.I)]
         hyperlink = row[cols[CITATION]].hyperlink
         url = get('url') or (hyperlink.target if hyperlink else '') or ''
         try:
@@ -141,8 +141,10 @@ def read_records(sheet):
         records.append(dict(
             year=year, title=title, authors=authors, citation=citation, venue=venue,
             rank=rank if rank not in ('', '-') else 'Unranked',
-            topics=topics or ['Other NLP research'], kind=kind,
+            topics=legacy or ['Other NLP research'], kind=kind,
             book=bool(re.search(r'volume|monograph|\bbook\b|thesis', kind, re.I)), url=url))
+        if topics:
+            records[-1]['keywords'] = topics
     if not records:
         raise ValueError('No publishable records found')
     return records
@@ -179,7 +181,8 @@ def apply_catalogue_edits(root, records):
     records.sort(key=lambda r: -r['year'])
 
 
-def coverage(records, previews, topics):
+def classify_and_report(records, previews, index, topics):
+    """Use the same URL as the publication card, including any curated preview override."""
     seen = set()
     out = io.StringIO()
     writer = csv.writer(out, lineterminator="\n")
@@ -190,11 +193,15 @@ def coverage(records, previews, topics):
         preview = previews.get(identity(record), {})
         visual = preview.get('visual', {})
         url = preview.get('url') or record['url']
+        record['legacyTopics'] = record.pop('topics')
         placement = ('', '')
         if not record['book']:
             key = paper_key(url)
             if key in topics:
                 placement = topics[key]
+                finding, subtopic = placement
+                area, label = index[finding]
+                record.update(area=area, finding=finding, findingTitle=label, subtopic=subtopic)
                 seen.add(key)
             else:
                 print(f'Needs Findings assignment: {year} {title}', file=sys.stderr)
@@ -237,9 +244,11 @@ def build(root, records, allow_removals=False):
     print(f'{len(records)} records, {len(current - previous)} new or changed, '
           f'{len(current - previews.keys())} without previews, '
           f'{len(previews.keys() - current)} unmatched preview keys')
+    records = [record.copy() for record in records]
+    index, topics = assignments(root / "findings.html")
+    report = classify_and_report(records, previews, index, topics)
     data = 'const publications = ' + json.dumps(records, ensure_ascii=False, indent=2) + ';\n'
-    topics = assignments(root / "findings.html")
-    outputs = {catalogue: data, root / "tools/publication-coverage.csv": coverage(records, previews, topics)}
+    outputs = {catalogue: data, root / "tools/publication-coverage.csv": report}
     versions = {'publications.js': data.encode(), 'paper-previews.js': preview_path.read_bytes(),
                 'site.js': (root / 'assets/site.js').read_bytes()}
     for path in sorted(root.glob('*.html')):

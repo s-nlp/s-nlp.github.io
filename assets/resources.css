@@ -1,0 +1,56 @@
+.resources .masthead {padding-block:clamp(1.6rem,3vw,2.4rem)}
+.resources .intro {max-width:none}
+.resources article {scroll-margin-top:1rem}
+#drift-inspector {
+  display:grid;
+  grid-template-columns: minmax(0,1fr) minmax(0,1.3fr);
+  gap:clamp(1.5rem,4vw,3rem);
+  align-items:center;
+  padding:clamp(1.2rem,3vw,2.2rem);
+  margin:2rem 0 2.5rem;
+  background:var(--wash);
+  border-radius:10px;
+}
+#drift-inspector .kicker {margin-bottom:.5rem; color:var(--red)}
+#drift-inspector h2 {margin-bottom:0}
+#drift-inspector img {height:auto}
+#drift-inspector .button {margin:0; padding:.62rem 1rem}
+.resource-links {display:flex; align-items:center; flex-wrap:wrap; gap:.3rem 1rem; padding-top:1rem; font-size:.94rem}
+.resource-links a {font-weight:600}
+.resource-topic {margin-top:.65rem; font-size:.86rem}
+.resource-topic a {color:var(--muted)}
+.resource-topic::before {content:"Findings · "; color:var(--muted)}
+.resource-filters {display:flex; flex-wrap:wrap; align-items:center; gap:.75rem 1rem; justify-content:space-between}
+.resource-filters div {display:flex; flex-wrap:wrap; gap:.5rem}
+.resource-filters select {margin:0; width:min(100%,24rem); font-size:.94rem}
+.resource-filters button {background:white; border:1px solid var(--rule); border-radius:5px; padding:.6rem 1rem; color:var(--accent); font:inherit; font-weight:550; cursor:pointer}
+.resource-filters button[aria-pressed=true] {border-color:var(--ink); background:var(--ink); color:white}
+.resource-filters button:hover {text-decoration:underline}
+#resource-count {font-size:.9rem; margin:.8rem 0}
+.resource-grid {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:2.1rem 1.8rem}
+.resource {display:flex; flex-direction:column; padding-top:1rem; border-top:2px solid var(--rule)}
+.resource:target {border-color:var(--red); background:var(--wash); box-shadow:0 .4rem 0 .65rem var(--wash)}
+.resource .kind {color:var(--accent); font-size:.84rem; font-weight:600; margin:0 0 .3rem}
+.resource h3 {font-size:1.35rem}
+.resource p {margin:.55rem 0 0}
+.resource .resource-links {margin-top:auto}
+.resource .study-figure {margin-bottom:.85rem}
+.resource .figure-button img {height:clamp(9rem,14vw,12rem)}
+.filtered .study-figure {display:none}
+@media (max-width:950px) {
+  #drift-inspector {grid-template-columns:repeat(2,minmax(0,1fr)); gap:1.25rem}
+  .resource-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:740px) {
+  .resources .profile-links {gap:.6rem}
+  #drift-inspector .resource-links {gap:.5rem .75rem; font-size:.9rem}
+  #drift-inspector .button {padding:.6rem .7rem}
+  #drift-inspector {grid-template-columns:1fr; margin:1.2rem 0 1.8rem}
+  .resource-filters select {width:100%; font-size:1rem}
+}
+@media (max-width:620px) {
+  .resource-grid {grid-template-columns:1fr; gap:1.4rem}
+  .resource-filters div {width:100%; gap:.3rem}
+  .resource-filters button {flex:auto; font-size:.9rem; padding:.6rem .3rem}
+  .resource .figure-button img {height:clamp(9rem,45vw,12rem)}
+}
