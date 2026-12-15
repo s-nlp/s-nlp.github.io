@@ -1,6 +1,7 @@
 'use strict';
 
-const papers = publications.filter(record => !record.book);
+// Standalone paper pages reuse the figure viewer without downloading the archive.
+const papers = typeof publications === 'undefined' ? [] : publications.filter(record => !record.book);
 const labelOrder = ['A*', 'A', 'B', 'C', 'Q1', 'Q2', 'Q3', 'Q4', 'Scopus', 'Unranked', 'Monograph'];
 const byId = id => document.getElementById(id);
 
@@ -272,9 +273,12 @@ if (byId('chart')) drawChart();
 if (byId('filters')) archive();
 
 if (byId('figure-viewer')) setupFigureViewer();
-for (const button of document.querySelectorAll('.figure-pair button, .study-figure button')) {
-  button.addEventListener('click', () => {
+for (const button of document.querySelectorAll('.figure-pair .figure-button, .study-figure button')) {
+  button.addEventListener('click', event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     const viewer = byId('figure-viewer');
+    if (!viewer || !viewer.showModal) return;
+    event.preventDefault();
     const thumbnail = button.querySelector('img');
     const image = viewer.querySelector('img');
     viewer.classList.remove('actual-size');

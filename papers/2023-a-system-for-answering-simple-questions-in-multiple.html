@@ -23,14 +23,25 @@
 <meta name="citation_firstpage" content="524">
 <meta name="citation_lastpage" content="537">
 <meta name="citation_pdf_url" content="https://aclanthology.org/2023.acl-demo.51.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
-<main id="main" class="publication">
-<div class="masthead"><div class="wrap"><p class="kicker">2023 · ACL · Conference</p>
-<h1>A System for Answering Simple Questions in Multiple Languages</h1><p>Razzhigaev, A., Salnikov, M., Malykh, V., Braslavski, P., and Panchenko, A.</p></div></div>
-<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://aclanthology.org/2023.acl-demo.51/">View publication</a> <a href="../findings.html#kgqa">Knowledge graph question answering</a></div>
-<div class="publication-body"><div><p class="excerpt"><strong><a href="https://aclanthology.org/2023.acl-demo.51/">Abstract excerpt</a></strong> “We are making the source code and trained models from our study publicly accessible to promote further advancements in multilingual KGQA.”</p>
-<section><h2>Citation</h2><p>Razzhigaev, A., Salnikov, M., Malykh, V., Braslavski, P., and Panchenko, A. (2023): A System for Answering Simple Questions in Multiple Languages. In Proceedings of the 61th Annual Meeting of the Association for Computational Linguistics: Demos, Toronto, Canada. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<main id="main" class="publication wrap">
+<article>
+<div class="paper-heading"><p class="meta">2023 – ACL</p><div class="shortcuts"><a href="https://aclanthology.org/2023.acl-demo.51.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<h1><a href="https://aclanthology.org/2023.acl-demo.51/">A System for Answering Simple Questions in Multiple Languages</a></h1>
+<p class="meta authors">Razzhigaev, A., Salnikov, M., Malykh, V., Braslavski, P., and Panchenko, A.</p>
+<div class="overview">
+<p><strong>Contribution.</strong> M3M answers multilingual questions whose answer is one link away in a knowledge graph. It ranks the relations that could connect the named entity to the answer.</p>
+<p><strong>Research impact.</strong> The system lets different languages share the same underlying facts while matching different ways of asking for a relationship.</p>
+<p><strong>Potential application.</strong> A travel guide could answer questions about national capitals in several languages using one database.</p>
+</div>
+<div class="figure-pair single"><figure>
+<a class="figure-button" href="../assets/figures/full/p124-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p124-fig1.webp" alt="The workflow identifies a relation and follows it to the answer."></a>
+<figcaption><a href="https://aclanthology.org/2023.acl-demo.51.pdf#page=2">Figure 1</a>. The workflow identifies a relation and follows it to the answer.</figcaption>
+</figure></div>
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2023.acl-demo.51/">ACL Anthology</a></div>
+<p>Our research focuses on the most prevalent type of queries— simple questions —exemplified by questions like “What is the capital of France?”. These questions reference an entity such as “France”, which is directly connected (one hop) to the answer entity “Paris” in the underlying knowledge graph (KG). We propose a multilingual Knowledge Graph Question Answering (KGQA) technique that orders potential responses based on the distance between the question’s text embeddings and the answer’s graph embeddings. A system incorporating this novel method is also described in our work. Through comprehensive experimentation using various English and multilingual datasets and two KGs — Freebase and Wikidata — we illustrate the comparative advantage of the proposed method across diverse KG embeddings and languages. This edge is apparent even against robust baseline systems, including seq2seq QA models, search-based solutions and intricate rule-based pipelines. Interestingly, our research underscores that even advanced AI systems like ChatGPT encounter difficulties when tasked with answering simple questions. This finding emphasizes the relevance and effectiveness of our approach, which consistently outperforms such systems. We are making the source code and trained models from our study publicly accessible to promote further advancements in multilingual KGQA.</p></section>
+<section id="cite"><h2>Citation</h2><p>Razzhigaev, A., Salnikov, M., Malykh, V., Braslavski, P., and Panchenko, A. (2023): A System for Answering Simple Questions in Multiple Languages. In Proceedings of the 61th Annual Meeting of the Association for Computational Linguistics: Demos, Toronto, Canada. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2023.acl-demo.51.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{razzhigaev-etal-2023-system,
     title = "A System for Answering Simple Questions in Multiple Languages",
@@ -52,7 +63,12 @@
     pages = "524--537"
 }
 
-</pre></details></section></div>
-<figure><a href="../assets/figures/full/p124-fig1.webp"><img src="../assets/figures/full/p124-fig1.webp" alt="Workflow of M3M Knowledge Graph Question Answering system for simple questions."></a>
-<figcaption><a href="https://aclanthology.org/2023.acl-demo.51.pdf#page=2">Figure 1 · View source</a></figcaption></figure></div></div>
-</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>
+</pre></details></section>
+</article>
+<div class="explore"><a href="../findings.html#kgqa">Knowledge graph question answering</a> <a href="../publications.html">All publications</a></div>
+</main><dialog id="figure-viewer" aria-labelledby="viewer-title">
+  <div class="viewer-panel">
+    <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>
+    <div class="viewer-stage" tabindex="0" aria-label="Figure"><img alt=""></div>
+  </div>
+</dialog><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

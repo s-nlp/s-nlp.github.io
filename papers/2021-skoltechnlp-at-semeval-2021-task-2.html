@@ -21,14 +21,25 @@
 <meta name="citation_firstpage" content="157">
 <meta name="citation_lastpage" content="162">
 <meta name="citation_pdf_url" content="https://aclanthology.org/2021.semeval-1.16.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
-<main id="main" class="publication">
-<div class="masthead"><div class="wrap"><p class="kicker">2021 · Workshop</p>
-<h1>SkoltechNLP at SemEval-2021 Task 2: Generating Cross-Lingual Training Data for the Word-in-Context Task</h1><p>Razzhigaev, A., Arefyev, N., Panchenko, A.</p></div></div>
-<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://aclanthology.org/2021.semeval-1.16/">View publication</a> <a href="../findings.html#lexical">Word senses and semantic frames</a></div>
-<div class="publication-body"><div><p class="excerpt"><strong><a href="https://aclanthology.org/2021.semeval-1.16/">Abstract excerpt</a></strong> “In this paper, we present a system for the solution of the cross-lingual and multilingual word-in-context disambiguation task.”</p>
-<section><h2>Citation</h2><p>Razzhigaev, A., Arefyev, N., Panchenko, A. (2021): SkoltechNLP at SemEval-2021 Task 2: Generating Cross-Lingual Training Data for the Word-in-Context Task. In Proceedings of the 15th International Workshop on Semantic Evaluation (SemEval-2021). Association for Computational Linguistics. Bangkok, Thailand (Online)</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<main id="main" class="publication wrap">
+<article>
+<div class="paper-heading"><p class="meta">2021 – SemEval</p><div class="shortcuts"><a href="https://aclanthology.org/2021.semeval-1.16.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<h1><a href="https://aclanthology.org/2021.semeval-1.16/">SkoltechNLP at SemEval-2021 Task 2: Generating Cross-Lingual Training Data for the Word-in-Context Task</a></h1>
+<p class="meta authors">Razzhigaev, A., Arefyev, N., Panchenko, A.</p>
+<div class="overview">
+<p><strong>Contribution.</strong> The team tests whether a word has the same meaning in two sentences, including pairs written in different languages.</p>
+<p><strong>Research impact.</strong> The experiments compare ways of combining the two contextual representations from XLM-R. They isolate how the model uses the words around each occurrence.</p>
+<p><strong>Potential application.</strong> A bilingual dictionary could group examples that illustrate the same meaning across languages.</p>
+</div>
+<div class="figure-pair single"><figure>
+<a class="figure-button" href="../assets/figures/full/p180-fig2.webp" aria-label="Enlarge Figure 2"><img src="../assets/figures/full/p180-fig2.webp" alt="The data construction procedure pairs examples across languages."></a>
+<figcaption><a href="https://aclanthology.org/2021.semeval-1.16.pdf#page=3">Figure 2</a>. The data construction procedure pairs examples across languages.</figcaption>
+</figure></div>
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2021.semeval-1.16/">ACL Anthology</a></div>
+<p>In this paper, we present a system for the solution of the cross-lingual and multilingual word-in-context disambiguation task. Task organizers provided monolingual data in several languages, but no cross-lingual training data were available. To address the lack of the officially provided cross-lingual training data, we decided to generate such data ourselves. We describe a simple yet effective approach based on machine translation and back translation of the lexical units to the original language used in the context of this shared task. In our experiments, we used a neural system based on the XLM-R, a pre-trained transformer-based masked language model, as a baseline. We show the effectiveness of the proposed approach as it allows to substantially improve the performance of this strong neural baseline model. In addition, in this study, we present multiple types of the XLM-R based classifier, experimenting with various ways of mixing information from the first and second occurrences of the target word in two samples.</p></section>
+<section id="cite"><h2>Citation</h2><p>Razzhigaev, A., Arefyev, N., Panchenko, A. (2021): SkoltechNLP at SemEval-2021 Task 2: Generating Cross-Lingual Training Data for the Word-in-Context Task. In Proceedings of the 15th International Workshop on Semantic Evaluation (SemEval-2021). Association for Computational Linguistics. Bangkok, Thailand (Online)</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2021.semeval-1.16.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{razzhigaev-etal-2021-skoltechnlp,
     title = "{S}koltech{NLP} at {S}em{E}val-2021 Task 2: Generating Cross-Lingual Training Data for the Word-in-Context Task",
@@ -51,7 +62,12 @@
     pages = "157--162"
 }
 
-</pre></details></section></div>
-<figure><a href="../assets/figures/full/p180-fig2.webp"><img src="../assets/figures/full/p180-fig2.webp" alt="An illustration of the cross-lingual data generation. Given two sentences, we pick one and"></a>
-<figcaption><a href="https://aclanthology.org/2021.semeval-1.16.pdf#page=3">Figure 2 · View source</a></figcaption></figure></div></div>
-</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>
+</pre></details></section>
+</article>
+<div class="explore"><a href="../findings.html#lexical">Word senses and semantic frames</a> <a href="../publications.html">All publications</a></div>
+</main><dialog id="figure-viewer" aria-labelledby="viewer-title">
+  <div class="viewer-panel">
+    <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>
+    <div class="viewer-stage" tabindex="0" aria-label="Figure"><img alt=""></div>
+  </div>
+</dialog><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

@@ -58,6 +58,9 @@ def fields(citation):
 ROOT = Path(__file__).resolve().parents[1]
 REQUIRED = {'type', 'year', 'rank', 'short', 'bibliographical information'}
 CITATION = 'bibliographical information'
+PAPER_FIELDS = {'contribution': 'contribution', 'research impact': 'impact',
+                'potential application': 'application', 'abstract': 'abstract',
+                'abstract source': 'source', 'figure caption': 'caption'}
 
 
 def clean(value):
@@ -83,7 +86,7 @@ def read_records(sheet):
     cols = {}
     for cell in sheet[1]:
         name = clean(cell.value).casefold()
-        if name in REQUIRED | {'topic', 'title', 'authors', 'url', 'permalink'}:
+        if name in REQUIRED | {'topic', 'title', 'authors', 'url', 'permalink'} or name in PAPER_FIELDS:
             if name in cols:
                 raise ValueError(f'Duplicate header: {name}')
             cols[name] = cell.column - 1
@@ -147,6 +150,9 @@ def read_records(sheet):
             book=bool(re.search(r'volume|monograph|\bbook\b|thesis', kind, re.I)), url=url))
         if get('permalink'):
             records[-1]['permalink'] = get('permalink')
+        notes = {key: get(name) for name, key in PAPER_FIELDS.items() if get(name)}
+        if notes:
+            records[-1]['paperNotes'] = notes
         if topics:
             records[-1]['keywords'] = topics
     if not records:

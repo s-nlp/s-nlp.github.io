@@ -22,14 +22,25 @@
 <meta name="citation_doi" content="10.1007/978-3-031-70242-6_11">
 <meta name="citation_firstpage" content="107">
 <meta name="citation_lastpage" content="118">
-<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
-<main id="main" class="publication">
-<div class="masthead"><div class="wrap"><p class="kicker">2024 · NLDB · Conference</p>
-<h1>Konstruktor: A Strong Baseline for Simple Knowledge Graph Question Answering</h1><p>Lysyuk, M., Salnikov, M, Braslavski, P., and Panchenko, A.</p></div></div>
-<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://doi.org/10.1007/978-3-031-70242-6_11">View publication</a> <a href="../findings.html#kgqa">Knowledge graph question answering</a></div>
-<div class="publication-body"><div><p class="excerpt"><strong><a href="https://arxiv.org/pdf/2409.15902">Abstract excerpt</a></strong> “We show that for relation detection, the most challenging step of the workflow, a combination of relation classification/generation and ranking outperforms other methods.”</p>
-<section><h2>Citation</h2><p>Lysyuk, M., Salnikov, M, Braslavski, P., and Panchenko, A. (2024): Konstruktor: A Strong Baseline for Simple Knowledge Graph Question Answering. In Proceedings of the 29th International Conference on Natural Language &amp; Information Systems (NLDB). Turin, Italy. Lecture Notes in Computer Science, Springer-Nature.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<main id="main" class="publication wrap">
+<article>
+<div class="paper-heading"><p class="meta">2024 – NLDB</p><div class="shortcuts"><a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<h1><a href="https://doi.org/10.1007/978-3-031-70242-6_11">Konstruktor: A Strong Baseline for Simple Knowledge Graph Question Answering</a></h1>
+<p class="meta authors">Lysyuk, M., Salnikov, M, Braslavski, P., and Panchenko, A.</p>
+<div class="overview">
+<p><strong>Contribution.</strong> Konstruktor answers questions that correspond to a single knowledge graph relationship. Its central challenge is identifying which relationship the user means.</p>
+<p><strong>Research impact.</strong> Across four datasets, ranking proposed relations after generating or classifying them worked better than the alternatives tested.</p>
+<p><strong>Potential application.</strong> A question about where a writer was born could be checked for confusion between birthplace and residence.</p>
+</div>
+<div class="figure-pair single"><figure>
+<a class="figure-button" href="../assets/figures/full/p108-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p108-fig1.webp" alt="Konstruktor links the named entity to a candidate relationship and retrieves the answer."></a>
+<figcaption><a href="https://arxiv.org/pdf/2409.15902#page=5">Figure 1</a>. Konstruktor links the named entity to a candidate relationship and retrieves the answer.</figcaption>
+</figure></div>
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://doi.org/10.1007/978-3-031-70242-6_11">Source</a></div>
+<p>While being one of the most popular question types, simple questions such as “Who is the author of Cinderella?”, are still not completely solved. Surprisingly, even most powerful modern Large Language Models (LLMs) are prone to errors when dealing with such questions, especially when dealing with rare entities. At the same time, as an answer may be one hop away from the question entity, one can try to develop a method that uses structured knowledge graphs (KGs) to answer such questions. In this paper, we introduce Konstruktor -- an efficient and robust approach that breaks down the problem into three steps: (i) entity extraction and entity linking, (ii) relation prediction, and (iii) querying the knowledge graph. Our approach integrates language models and knowledge graphs, exploiting the power of the former and the interpretability of the latter. We experiment with two named entity recognition and entity linking methods and several relation detection techniques. We show that for relation detection, the most challenging step of the workflow, a combination of relation classification/generation and ranking outperforms other methods. On four datasets, we report the strong performance of Konstruktor.</p></section>
+<section id="cite"><h2>Citation</h2><p>Lysyuk, M., Salnikov, M, Braslavski, P., and Panchenko, A. (2024): Konstruktor: A Strong Baseline for Simple Knowledge Graph Question Answering. In Proceedings of the 29th International Conference on Natural Language &amp; Information Systems (NLDB). Turin, Italy. Lecture Notes in Computer Science, Springer-Nature.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://api.dblp.org/v1/rec/conf/nldb/LysyukSBP24.bib">BibTeX from DBLP</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{DBLP:conf/nldb/LysyukSBP24,
   author       = {Maria Lysyuk and
@@ -57,7 +68,12 @@
   bibsource    = {dblp computer science bibliography, https://dblp.org}
 }
 
-</pre></details></section></div>
-<figure><a href="../assets/figures/full/p108-fig1.webp"><img src="../assets/figures/full/p108-fig1.webp" alt="An overview of the Konstruktor method workflow for simple question answering."></a>
-<figcaption><a href="https://arxiv.org/pdf/2409.15902#page=5">Figure 1 · View source</a></figcaption></figure></div></div>
-</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>
+</pre></details></section>
+</article>
+<div class="explore"><a href="../findings.html#kgqa">Knowledge graph question answering</a> <a href="../publications.html">All publications</a></div>
+</main><dialog id="figure-viewer" aria-labelledby="viewer-title">
+  <div class="viewer-panel">
+    <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>
+    <div class="viewer-stage" tabindex="0" aria-label="Figure"><img alt=""></div>
+  </div>
+</dialog><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

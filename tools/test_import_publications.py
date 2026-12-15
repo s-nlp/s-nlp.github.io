@@ -29,7 +29,8 @@ class ImportTests(unittest.TestCase):
         for folder in ['assets', 'tools']:
             (self.site / folder).mkdir()
         for path in [*importer.ROOT.glob('*.html'), *importer.ROOT.glob('assets/*.js'),
-                     *importer.ROOT.glob('tools/*.py'), importer.ROOT / 'tools/catalogue-edits.json']:
+                     *importer.ROOT.glob('tools/*.py'), importer.ROOT / 'tools/catalogue-edits.json',
+                     importer.ROOT / 'tools/paper-notes.json', importer.ROOT / 'assets/site.css']:
             shutil.copy(path, self.site / path.relative_to(importer.ROOT))
         self.source = self.site / 'source.xlsx'
         shutil.copy(FIXTURE, self.source)
@@ -60,10 +61,17 @@ class ImportTests(unittest.TestCase):
         wb.create_sheet('publications')  # Must not silently prefer a different tab.
         sheet.append([None, 'Conference', 2027, 'A', 'Test', 'A. Author (2027): New work. In Test.'])
         sheet[f'F{sheet.max_row}'].hyperlink = 'https://example.org/paper'
+        for name, value in [('Contribution', 'Compare A & B.'), ('Research impact', 'Error < 5%.'),
+                            ('Potential application', 'A possible use.'), ('Abstract', 'An abstract.'),
+                            ('Abstract source', 'https://example.org/abstract')]:
+            column = sheet.max_column + 1
+            sheet.cell(1, column, name)
+            sheet.cell(sheet.max_row, column, value)
         sheet.append([None, 'Edited volume', 2028, '-', 'Test', 'B. Editor (2028): A volume.'])
         wb.save(self.source)
         warnings = self.cli('--check', status=1)
         self.assertIn('Needs Findings assignment: 2027 New work', warnings)
+        self.assertIn('Needs paper summary: 2028-a-volume', warnings)
         self.assertEqual(len(self.records()), 276)
         self.cli()
         self.cli('--check', '--sheet', sheet.title)
@@ -72,6 +80,13 @@ class ImportTests(unittest.TestCase):
         new = next(r for r in records if r['year'] == 2027)
         self.assertEqual(new['url'], 'https://example.org/paper')
         self.assertNotIn('area', new)
+        self.assertNotIn('paperNotes', new)
+        page = (self.site / 'papers/2027-new-work.html').read_text(encoding='utf-8')
+        self.assertIn('Compare A &amp; B.', page)
+        self.assertIn('Error &lt; 5%.', page)
+        self.assertIn('A possible use.', page)
+        self.assertIn('href="https://example.org/abstract"', page)
+        self.assertIn('<p>An abstract.</p>', page)
         entry = new['generatedBibtex']['text']
         self.assertIn('@inproceedings{snlp-2027-new-work,', entry)
         self.assertIn('author = {A. Author}', entry)
@@ -90,6 +105,31 @@ class ImportTests(unittest.TestCase):
         shutil.copy(FIXTURE, self.source)
         self.cli(status=2)
         self.assertEqual(self.records(), records)
+
+    def test_research_summaries(self):
+        self.cli('--allow-removals')
+        notes = json.loads((self.site / 'tools/paper-notes.json').read_text(encoding='utf-8'))
+        for record in self.records():
+            slug = record['slug']
+            note = notes[slug]
+            page = (self.site / 'papers' / (slug + '.html')).read_text(encoding='utf-8')
+            for label in ['Contribution', 'Research impact', 'Potential application']:
+                heading = '<strong>' + label + '.</strong>'
+                self.assertEqual(page.count(heading), 1, slug)
+                self.assertLess(page.index(heading), page.index('id="cite"'), slug)
+            self.assertEqual('id="abstract"' in page, bool(note.get('abstract')), slug)
+            self.assertEqual('href="#abstract"' in page, bool(note.get('abstract')), slug)
+            if note.get('abstract'):
+                self.assertIn(note['abstract'], unescape(page))
+                self.assertIn(note['source'], unescape(page.split('id="abstract"')[1]))
+            if 'highlight' in note or 'companion' in note:
+                self.assertEqual(page.count('<figure>'), 2, slug)
+            if 'highlight' in note:
+                self.assertIn('#' + note['highlight'] + '">Top papers</a>', page)
+            if slug.startswith('2026-efficient-hallucination-detection'):
+                self.assertIn('>PMLR</a>', page)
+                self.assertIn('rauq-truthfulqa.webp', page)
+                self.assertIn('vazhentsev26a.pdf#page=4', page)
 
     def test_publication_pages(self):
         self.cli('--allow-removals')

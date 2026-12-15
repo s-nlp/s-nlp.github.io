@@ -6,6 +6,7 @@ import json
 import re
 import sys
 import unicodedata
+from urllib.parse import urlsplit
 
 import bibtex
 
@@ -146,20 +147,86 @@ def publication_metadata(r, fields, url, preview):
         f'<meta name="citation_{name}" content="{escape(value)}">' for name, value in tags)
 
 
-def paper_page(r, preview, item, fields, canonical, header, footer, css, script):
-    title = escape(r['title'])
-    head = publication_metadata(r, fields, canonical, preview)
-    info = ' · '.join(escape(str(s)) for s in (r['year'], r['venue'], r['kind']) if s)
-    target = preview.get('url') or r['url']
-    # Some archive previews link to another edition. Use the reviewed edition on this page.
-    if fields.get('doi') and 'source' in item and bibtex.provider(item['source']) == 'DBLP':
-        target = 'https://doi.org/' + plain(fields['doi'])
-    actions = []
-    if target:
-        label = preview.get('linkLabel') or 'View publication'
-        actions.append(f'<a href="{escape(target)}">{escape(label)}</a>')
-    if r.get('finding'):
-        actions.append(f'<a href="../findings.html#{r["finding"]}">{escape(r["findingTitle"])}</a>')
+def highlights(root):
+    """Reuse the edited text, citation counts and figure pairs from Top papers."""
+    result = {}
+    for page in sorted(root.glob('top-papers*.html')):
+        html = page.read_text(encoding='utf-8')
+        for key, block in re.findall(r'<article id="(paper-[^"]+)">(.*?)</article>', html, re.S):
+            info = re.search(r'<p class="meta">(.*?)</p>', block)
+            overview = re.findall(r'<p><strong>.*?</p>', block, re.S)
+            figures = re.search(r'<div class="figure-pair">.*?</div>', block, re.S)
+            if key in result or not info or len(overview) != 3 or not figures:
+                raise ValueError(f'Check Top papers article {page.name}#{key}')
+            result[key] = (info[1], '\n'.join(overview), figures[0].replace('src="assets/', 'src="../assets/'),
+                           f'../{page.name}#{key}')
+    return result
+
+
+def resource_links(root):
+    """Connect only projects that explicitly cite the paper on the Resources page."""
+    result = {}
+    html = (root / 'resources.html').read_text(encoding='utf-8')
+    for key, block in re.findall(r'<article [^>]*id="([^"]+)"[^>]*>(.*?)</article>', html, re.S):
+        for url in re.findall(r'<a href="([^"]+)">Paper</a>', block):
+            result[unescape(url)] = f'../resources.html#{key}'
+    return result
+
+
+def overview_html(r, preview, notes):
+    parts = []
+    for field, label in [('contribution', 'Contribution'), ('impact', 'Research impact'),
+                         ('application', 'Potential application')]:
+        if notes.get(field):
+            parts.append(f'<p><strong>{label}.</strong> {escape(notes[field])}</p>')
+    if not parts:
+        print(f'Needs paper summary: {r["slug"]}', file=sys.stderr)
+        if preview.get('text') and not notes.get('abstract'):
+            label = escape(preview.get('proseLabel') or 'Abstract excerpt')
+            parts.append(f'<p><strong>{label}.</strong> {escape(preview["text"])}</p>')
+    return '\n'.join(parts)
+
+
+def figure_html(visual, caption):
+    image = escape(visual.get('fullImage') or visual['image'])
+    caption = escape(caption or visual['alt'])
+    return f'''<figure>
+<a class="figure-button" href="../{image}" aria-label="Enlarge {escape(visual['label'])}"><img src="../{image}" alt="{caption}"></a>
+<figcaption><a href="{escape(visual['source'])}">{escape(visual['label'])}</a>. {caption}</figcaption>
+</figure>'''
+
+
+def illustrations(preview, notes):
+    figures = []
+    if preview.get('visual'):
+        figures.append(figure_html(preview['visual'], notes.get('caption')))
+    if notes.get('companion'):
+        other = notes['companion']
+        figures.append(figure_html(other, other['caption']))
+    if not figures:
+        return ''
+    layout = 'figure-pair single' if len(figures) == 1 else 'figure-pair'
+    return f'<div class="{layout}">' + '\n'.join(figures) + '</div>'
+
+
+def abstract_html(notes, target):
+    text = notes.get('abstract')
+    if not text:
+        return ''
+    source = notes.get('source') or target
+    credit = ''
+    if source:
+        url = urlsplit(source)
+        if url.scheme not in ('http', 'https') or not url.hostname:
+            raise ValueError(f'Invalid abstract source {source}')
+        name = {'aclanthology.org': 'ACL Anthology', 'proceedings.mlr.press': 'PMLR',
+                'arxiv.org': 'arXiv preprint', 'openalex.org': 'OpenAlex'}.get(url.hostname, 'Source')
+        credit = f' <a href="{escape(source)}">{name}</a>'
+    return f'''<section id="abstract"><div class="section-title"><h2>Abstract</h2>{credit}</div>
+<p>{escape(text)}</p></section>'''
+
+
+def citation_html(r, item, fields):
     note = ''
     label = ''
     if 'origin' in item:
@@ -171,36 +238,76 @@ def paper_page(r, preview, item, fields, canonical, header, footer, css, script)
         credit = f'<a href="{source}">BibTeX from {authority}</a>'
         if fields['year'] != str(r['year']):
             note = f'<p class="edition-year">{authority} lists {fields["year"]} as the publication year for this edition.</p>'
-    citation = f'''{note}<div class="citation-tools"><button class="bib-copy" type="button"{label} hidden>Copy BibTeX</button>
+    return f'''{note}<div class="citation-tools"><button class="bib-copy" type="button"{label} hidden>Copy BibTeX</button>
 {credit}</div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">{escape(item['text'], quote=False)}</pre></details>'''
-    excerpt = ''
-    if preview.get('text'):
-        label = escape(preview.get('proseLabel') or 'Abstract excerpt')
-        link = preview.get('textSource') or target
-        if link:
-            label = f'<a href="{escape(link)}">{label}</a>'
-        excerpt = f'<p class="excerpt"><strong>{label}</strong> {escape(preview["text"])}</p>'
-    figure = ''
-    visual = preview.get('visual')
-    if visual:
-        image = escape(visual.get('fullImage') or visual['image'])
-        figure = f'''<figure><a href="../{image}"><img src="../{image}" alt="{escape(visual["alt"])}"></a>
-<figcaption><a href="{escape(visual["source"])}">{escape(visual["label"])} · View source</a></figcaption></figure>'''
+
+
+def paper_page(r, preview, item, fields, canonical, notes, featured, resources, template):
+    header, footer, css, scripts, viewer = template
+    head = publication_metadata(r, fields, canonical, preview)
+    title = escape(r['title'])
+    link = preview.get('url') or r['url']
+    target = link
+    if fields.get('doi') and 'source' in item and bibtex.provider(item['source']) == 'DBLP':
+        target = 'https://doi.org/' + plain(fields['doi'])
+    version = notes.get('version') or preview.get('linkLabel')
+    if target and not version:
+        title = f'<a href="{escape(target)}">{title}</a>'
+
+    more = []
+    if 'highlight' in notes:
+        key = notes['highlight']
+        if key not in featured:
+            raise ValueError(f'Missing Top papers article {key} for {r["slug"]}')
+        info, overview, figure, ranking = featured[key]
+        more.append(f'<a href="{ranking}">Top papers</a>')
+    else:
+        venue = notes.get('venue') or r['venue'] or r['kind']
+        info = f'{r["year"]} – {escape(venue)}'
+        if r['year'] < 2019:
+            info += ' <span class="history">Before S-NLP</span>'
+        overview = overview_html(r, preview, notes)
+        figure = illustrations(preview, notes)
+
+    abstract = abstract_html(notes, target)
+    actions = []
+    pdf = notes.get('pdf')
+    if not version and link.startswith('https://aclanthology.org/') and not r['book']:
+        pdf = link.rstrip('/') + '.pdf'
+    if pdf:
+        actions.append(f'<a href="{escape(pdf)}">PDF</a>')
+    if abstract:
+        actions.append('<a href="#abstract">Abstract</a>')
+    actions.append('<a href="#cite">Cite</a>')
+    if link in resources and not version:
+        actions.append(f'<a href="{resources[link]}">Resources</a>')
+    if r.get('finding'):
+        more.append(f'<a href="../findings.html#{r["finding"]}">{escape(r["findingTitle"])}</a>')
+    more.append('<a href="../publications.html">All publications</a>')
+    reference = ''
+    if version and link:
+        reference = f'<p class="version"><a href="{escape(link)}">{escape(version)}</a></p>'
     return f'''<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} · S-NLP</title>
+<title>{escape(r['title'])} · S-NLP</title>
 {head}
-<link rel="stylesheet" href="../{css}"><script defer src="../{script}"></script></head>
+<link rel="stylesheet" href="../{css}">{scripts}</head>
 <body>{header}
-<main id="main" class="publication">
-<div class="masthead"><div class="wrap"><p class="kicker">{info}</p>
-<h1>{title}</h1><p>{escape(r['authors'])}</p></div></div>
-<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> {' '.join(actions)}</div>
-<div class="publication-body"><div>{excerpt}
-<section><h2>Citation</h2><p>{escape(r['citation'])}</p>{citation}</section></div>
-{figure}</div></div>
-</main>{footer}</body></html>
+<main id="main" class="publication wrap">
+<article>
+<div class="paper-heading"><p class="meta">{info}</p><div class="shortcuts">{' '.join(actions)}</div></div>
+<h1>{title}</h1>
+<p class="meta authors">{escape(r['authors'])}</p>{reference}
+<div class="overview">
+{overview}
+</div>
+{figure}
+{abstract}
+<section id="cite"><h2>Citation</h2><p>{escape(r['citation'])}</p>{citation_html(r, item, fields)}</section>
+</article>
+<div class="explore">{' '.join(more)}</div>
+</main>{viewer if figure else ''}{footer}</body></html>
 '''
 
 
@@ -208,13 +315,22 @@ def generate(root, records, previews, identity, template, script):
     cache = bibtex.read_cache(root)
     edits = json.loads((root / 'tools/catalogue-edits.json').read_text(encoding='utf-8'))
     details = edits.get('citationFields', {})
-    css = re.search(r'href="(assets/site\.css[^"]*)"', template)[1]
+    notes = json.loads((root / 'tools/paper-notes.json').read_text(encoding='utf-8'))
+    featured = highlights(root)
+    resources = resource_links(root)
+    def asset(name):
+        version = hashlib.sha256((root / 'assets' / name).read_bytes()).hexdigest()[:12]
+        return f'assets/{name}?v={version}'
+    css = asset('site.css')
+    scripts = ''.join(f'<script defer src="../{path}"></script>' for path in (asset('site.js'), script))
+    viewer = re.search(r'<dialog id="figure-viewer".*?</dialog>', template, re.S)[0]
     header = template.split('<body>', 1)[1].split('</header>', 1)[0] + '</header>'
     footer = re.search(r'<footer>.*?</footer>', template, re.S)[0]
     def relative(html):
         return re.sub(r'href="(?!https?://|#)', 'href="../', html)
     header = relative(header).replace('aria-current="page"', 'aria-current="location"')
     footer = relative(footer)
+    layout = (header, footer, css, scripts, viewer)
     urls = [BASE + ('' if name == 'index.html' else name) for name in DESCRIPTIONS]
     outputs = {}
     canonical = {}
@@ -237,8 +353,9 @@ def generate(root, records, previews, identity, template, script):
             r['generatedBibtex'] = item
         if url == BASE + path:
             urls.append(url)
+        content = {**notes.get(slug, {}), **r.pop('paperNotes', {})}
         outputs[root / path] = paper_page(r, previews.get(identity(r), {}), item, fields, url,
-                                          header, footer, css, script)
+                                          content, featured, resources, layout)
     print(f'{count} records with verified BibTeX, {len(records) - count} generated from citation details')
     outputs[root / 'sitemap.xml'] = ('<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +

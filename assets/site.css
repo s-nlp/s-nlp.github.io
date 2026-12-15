@@ -296,24 +296,42 @@ header nav{gap:clamp(.65rem,1.8vw,1.65rem);white-space:nowrap}
 .manual-copy::backdrop{background:#0a2043b0}
 .manual-copy textarea,.publication pre{display:block;width:100%;margin-top:.7rem;white-space:pre-wrap;overflow-wrap:anywhere;padding:1rem;font: .86rem/1.5 monospace;background:var(--wash);color:var(--ink);border:1px solid var(--line);border-radius:5px}
 .manual-copy textarea{height:45vh}
-.publication{overflow-wrap:anywhere}
-.publication .masthead h1{max-width:41ch;font-size:clamp(2rem,4vw,3.55rem);text-wrap:pretty}
-.publication .masthead p{max-width:95ch}
-.publication-links,.citation-tools{display:flex;flex-wrap:wrap;gap:.45rem 1.4rem;align-items:center}
-.publication-links{padding:1.2rem 0;border-bottom:1px solid var(--line);margin-bottom:1.6rem}
-.publication-body{display:flex;align-items:flex-start;gap:2.5rem}
-.publication-body>div{flex:1;min-width:0}
-.publication-body figure{width:42%;text-align:center}
-.publication-body img{width:100%;max-height:24rem;object-fit:contain;cursor:zoom-in;border:1px solid var(--line);border-radius:6px;padding:.5rem}
-.publication-body figcaption,.publication-body details,.citation-tools a{font-size:.92rem}
-.publication .excerpt{font-size:1.08rem;color:var(--ink);margin:0 0 1.5rem}
+/* Standalone papers follow the reading order and colors of Top papers. */
+.publication{overflow-wrap:anywhere;padding-top:clamp(1.25rem,3vw,2.4rem)}
+.publication h1{max-width:none;font-size:clamp(2rem,4vw,3.15rem);text-wrap:pretty;line-height:1.13}
+.publication h1 a{text-decoration-thickness:.045em;text-underline-offset:.14em}
+.publication .meta{margin:0;max-width:none;font-size:.94rem}
+.publication .history{margin-left:.5em;color:#626c78;font-weight:450}
+.publication .authors{margin:.75rem 0 1.15rem;max-width:100ch;line-height:1.55}
+.paper-heading,.shortcuts,.section-title,.explore,.citation-tools{display:flex;align-items:baseline;gap:.45rem 1.15rem;flex-wrap:wrap}
+.paper-heading{justify-content:space-between;margin-bottom:.6rem}
+.shortcuts,.publication .version,.section-title a,.citation-tools a{font-size:.92rem}
+.publication .version{margin:-.55rem 0 1rem}
+.publication article p{max-width:83ch}
+.publication .overview p{font-size:1.04rem;line-height:1.58;margin:.8rem 0 0}
+.publication .overview strong{color:var(--ink);font-weight:650}
+.publication .figure-pair{max-width:none;margin:1.35rem 0 0}
+.publication .figure-button{padding:.65rem;border-radius:7px}
+.publication .figure-button:hover{border-color:var(--rule)}
+.publication .figure-pair img{height:clamp(13rem,22vw,18rem)}
+.publication .figure-pair figcaption{font-size:.94rem;margin-top:.55rem}
+.publication .single{grid-template-columns:minmax(0,1fr);max-width:54rem}
+.publication .single img{height:auto;max-height:23rem}
+.publication section,.publication .explore{margin-top:1.75rem;padding-top:1.3rem;border-top:1px solid var(--line);scroll-margin-top:.75rem}
 .publication h2{margin-bottom:0;font-size:2rem}
-.citation-tools{margin:1rem 0 .65rem}
+.publication section p{margin-top:.65rem}
+.publication #cite p{font-size:.94rem}
+.publication .citation-tools{margin:1rem 0 .65rem}
 .citation-tools .bib-copy{font-weight:600;background:var(--wash);padding:.5rem .85rem;border:1px solid var(--rule);border-radius:5px}
 .publication summary{color:var(--accent);cursor:pointer}
+.publication .explore{justify-content:space-between}
 @media(max-width:760px){
-  .publication-body{display:block}
-  .publication-body figure{width:100%;margin-top:1.4rem}
+  .publication .figure-pair{grid-template-columns:minmax(0,1fr)}
+  .publication .figure-pair img{height:auto;max-height:20rem}
+  .publication .figure-button{padding:.4rem}
+  .publication .overview p{font-size:1rem}
+  .publication .meta,.shortcuts{font-size:.875rem}
+  .paper-heading{margin-bottom:.75rem}
 }
 @media(max-width:600px){
   .paper .permalink::after{display:none}

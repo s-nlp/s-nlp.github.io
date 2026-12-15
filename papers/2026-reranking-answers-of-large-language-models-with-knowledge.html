@@ -23,14 +23,25 @@
 <meta name="citation_author" content="Dmitry Simakov">
 <meta name="citation_author" content="Alexander Panchenko">
 <meta name="citation_journal_title" content="Semantic Web Journal">
-<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
-<main id="main" class="publication">
-<div class="masthead"><div class="wrap"><p class="kicker">2026 · SWJ · Journal</p>
-<h1>Reranking Answers of Large Language Models with Knowledge Graphs</h1><p>Mikhail Salnikov, Hai Le, Olga Tsymboi, Ivan Lazichny, Dmitrii Iarosh, Egor Cheremiskin, Andrey Savchenko, Dmitry Simakov, Alexander Panchenko</p></div></div>
-<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://semantic-web-journal.net/content/reranking-answers-large-language-models-knowledge-graphs-1">View publication</a> <a href="../findings.html#kgqa">Knowledge graph question answering</a></div>
-<div class="publication-body"><div><p class="excerpt"><strong><a href="https://semantic-web-journal.net/content/reranking-answers-large-language-models-knowledge-graphs-1">Paper summary</a></strong> The authors use shortest paths in Wikidata to construct subgraphs connecting entities, then use graph-derived features to rerank candidate answers.</p>
-<section><h2>Citation</h2><p>Mikhail Salnikov, Hai Le, Olga Tsymboi, Ivan Lazichny, Dmitrii Iarosh, Egor Cheremiskin, Andrey Savchenko, Dmitry Simakov, Alexander Panchenko (2026): Reranking Answers of Large Language Models with Knowledge Graphs. Semantic Web Journal. IOS Press</p><div class="citation-tools"><button class="bib-copy" type="button" data-origin="catalogue citation" hidden>Copy BibTeX</button>
+<main id="main" class="publication wrap">
+<article>
+<div class="paper-heading"><p class="meta">2026 – SWJ</p><div class="shortcuts"><a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<h1><a href="https://semantic-web-journal.net/content/reranking-answers-large-language-models-knowledge-graphs-1">Reranking Answers of Large Language Models with Knowledge Graphs</a></h1>
+<p class="meta authors">Mikhail Salnikov, Hai Le, Olga Tsymboi, Ivan Lazichny, Dmitrii Iarosh, Egor Cheremiskin, Andrey Savchenko, Dmitry Simakov, Alexander Panchenko</p>
+<div class="overview">
+<p><strong>Contribution.</strong> A language model may produce a correct answer among several guesses but rank it too low. The authors connect entities in the question to each candidate through short paths in Wikidata.</p>
+<p><strong>Research impact.</strong> These paths supply evidence for reranking. An accompanying tool shows the connecting graph and describes it in words, making the reasoning behind a candidate easier to examine.</p>
+<p><strong>Potential application.</strong> A search developer could inspect which links led a system to prefer one person with a common name over another.</p>
+</div>
+<div class="figure-pair single"><figure>
+<a class="figure-button" href="../assets/figures/full/p020-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p020-fig1.webp" alt="The comparison shows how often a good answer is available among the alternatives to the model’s first choice."></a>
+<figcaption><a href="https://www.semantic-web-journal.net/system/files/swj3985.pdf#page=2">Figure 1</a>. The comparison shows how often a good answer is available among the alternatives to the model’s first choice.</figcaption>
+</figure></div>
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://semantic-web-journal.net/content/reranking-answers-large-language-models-knowledge-graphs-1">Source</a></div>
+<p>Answering natural language questions over knowledge graph data is challenging due to the vast number of facts, which can be difficult to process and navigate. One potential solution to this issue is to use of graphs related to a query. This research presents a solution for extracting subgraphs related to entity candidates from a question-and-answer set, obtained by inferring a large language model via shortest-path calculations between entities. The proposed approaches provide rich features that can be extracted from the subgraphs and reranking models to select the most probable answers from a list of candidates. Experiments were conducted on Wikidata knowledge graph to evaluate the effectiveness of the proposed methods. We thoroughly tested all main features that can be extracted from subgraphs and conducted a detailed analysis of the proposed feature and reranking method combinations. In addition, a public web application that provides a useful web tool for studying the graph space between question and answer entities has been developed to support subgraphs. This includes visualizing the extracted subgraph and automatically generating natural-language text to describe it.</p></section>
+<section id="cite"><h2>Citation</h2><p>Mikhail Salnikov, Hai Le, Olga Tsymboi, Ivan Lazichny, Dmitrii Iarosh, Egor Cheremiskin, Andrey Savchenko, Dmitry Simakov, Alexander Panchenko (2026): Reranking Answers of Large Language Models with Knowledge Graphs. Semantic Web Journal. IOS Press</p><div class="citation-tools"><button class="bib-copy" type="button" data-origin="catalogue citation" hidden>Copy BibTeX</button>
 <small>Generated from the catalogue citation</small></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@article{snlp-2026-reranking-answers-of-large-language-models-with-knowledge,
   title = {{Reranking Answers of Large Language Models with Knowledge Graphs}},
@@ -40,7 +51,12 @@
   publisher = {IOS Press},
   url = {https://semantic-web-journal.net/content/reranking-answers-large-language-models-knowledge-graphs-1}
 }
-</pre></details></section></div>
-<figure><a href="../assets/figures/full/p020-fig1.webp"><img src="../assets/figures/full/p020-fig1.webp" alt="The motivation of our research: LLM’s top-1 QA prediction accuracy is often incorrect. However,"></a>
-<figcaption><a href="https://www.semantic-web-journal.net/system/files/swj3985.pdf#page=2">Figure 1 · View source</a></figcaption></figure></div></div>
-</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>
+</pre></details></section>
+</article>
+<div class="explore"><a href="../findings.html#kgqa">Knowledge graph question answering</a> <a href="../publications.html">All publications</a></div>
+</main><dialog id="figure-viewer" aria-labelledby="viewer-title">
+  <div class="viewer-panel">
+    <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>
+    <div class="viewer-stage" tabindex="0" aria-label="Figure"><img alt=""></div>
+  </div>
+</dialog><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

@@ -34,14 +34,25 @@
 <meta name="citation_firstpage" content="220">
 <meta name="citation_lastpage" content="248">
 <meta name="citation_pdf_url" content="https://aclanthology.org/2025.tacl-1.11.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
-<main id="main" class="publication">
-<div class="masthead"><div class="wrap"><p class="kicker">2025 · TACL · Journal article</p>
-<h1>Benchmarking Uncertainty Quantification Methods for Large Language Models with LM-Polygraph</h1><p>Roman Vashurin, Ekaterina Fadeeva, Artem Vazhentsev, Akim Tsvigun, Daniil Vasilev, Rui Xing, Abdelrahman “Boda” Sadallah, Lyudmila Rvanova, Sergey Petrakov, Alexander Panchenko, Timothy Baldwin, Preslav Nakov, Maxim Panov, Artem Shelmanov</p></div></div>
-<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://aclanthology.org/2025.tacl-1.11/">View publication</a> <a href="../findings.html#uncertainty">Uncertainty and hallucination detection</a></div>
-<div class="publication-body"><div><p class="excerpt"><strong><a href="https://aclanthology.org/2025.tacl-1.11/">Paper summary</a></strong> The authors build a common evaluation framework for comparing uncertainty estimation methods on language-model outputs.</p>
-<section><h2>Citation</h2><p>Roman Vashurin, Ekaterina Fadeeva, Artem Vazhentsev, Akim Tsvigun, Daniil Vasilev, Rui Xing, Abdelrahman “Boda” Sadallah, Lyudmila Rvanova, Sergey Petrakov, Alexander Panchenko, Timothy Baldwin, Preslav Nakov, Maxim Panov, Artem Shelmanov (2024): Benchmarking Uncertainty Quantification Methods for Large Language Models. Transactions of Association of Computational Linguistics. MIT Press.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<main id="main" class="publication wrap">
+<article>
+<div class="paper-heading"><p class="meta">2025 – Transactions of the ACL – 214 citations</p><div class="shortcuts"><a href="https://aclanthology.org/2025.tacl-1.11.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<h1><a href="https://aclanthology.org/2025.tacl-1.11/">Benchmarking Uncertainty Quantification Methods for Large Language Models with LM-Polygraph</a></h1>
+<p class="meta authors">Roman Vashurin, Ekaterina Fadeeva, Artem Vazhentsev, Akim Tsvigun, Daniil Vasilev, Rui Xing, Abdelrahman “Boda” Sadallah, Lyudmila Rvanova, Sergey Petrakov, Alexander Panchenko, Timothy Baldwin, Preslav Nakov, Maxim Panov, Artem Shelmanov</p>
+<div class="overview">
+<p><strong>Contribution.</strong> The LM-Polygraph benchmark compares uncertainty estimates and confidence normalization across eleven generation tasks. It tests how answer quality changes as a system sets aside its least certain responses.</p>
+<p><strong>Research impact.</strong> For short answers, token probabilities often worked as well as comparing multiple generations at much lower cost. For longer responses, differences in meaning across samples were generally more informative.</p>
+<p><strong>Potential application.</strong> A developer could test a single-pass score for short factual questions and reserve repeated sampling for longer answers where it improves error detection.</p>
+</div>
+<div class="figure-pair">
+<figure><button type="button" class="figure-button" aria-haspopup="dialog" aria-label="Enlarge Method overview from Benchmarking Uncertainty Quantification Methods for Large Language Models with LM-Polygraph"><img src="../assets/highlights/benchmark.svg" width="1600" height="880" loading="lazy" alt="Generate answers, score uncertainty, rank the answers and evaluate the retained set."></button><figcaption><a href="https://aclanthology.org/2025.tacl-1.11.pdf#page=10">Method overview</a>. Compare <a href="https://aclanthology.org/2025.tacl-1.11.pdf#page=10">black-box methods (Fig. 1) and white-box methods (Fig. 2)</a> as uncertain answers are withheld.</figcaption></figure>
+<figure><button type="button" class="figure-button" aria-haspopup="dialog" aria-label="Enlarge Study findings from Benchmarking Uncertainty Quantification Methods for Large Language Models with LM-Polygraph"><img src="../assets/highlights/score.svg" width="1600" height="880" loading="lazy" alt="Token probabilities often suffice for short answers. Longer answers benefit from comparing samples."></button><figcaption><a href="https://aclanthology.org/2025.tacl-1.11.pdf#page=13">Study findings</a>. Answer length influences whether extra samples are worth the cost.</figcaption></figure>
+</div>
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2025.tacl-1.11/">ACL Anthology</a></div>
+<p>The rapid proliferation of large language models (LLMs) has stimulated researchers to seek effective and efficient approaches to deal with LLM hallucinations and low-quality outputs. Uncertainty quantification (UQ) is a key element of machine learning applications in dealing with such challenges. However, research to date on UQ for LLMs has been fragmented in terms of techniques and evaluation methodologies. In this work, we address this issue by introducing a novel benchmark that implements a collection of state-of-the-art UQ baselines and offers an environment for controllable and consistent evaluation of novel UQ techniques over various text generation tasks. Our benchmark also supports the assessment of confidence normalization methods in terms of their ability to provide interpretable scores. Using our benchmark, we conduct a large-scale empirical investigation of UQ and normalization techniques across eleven tasks, identifying the most effective approaches.</p></section>
+<section id="cite"><h2>Citation</h2><p>Roman Vashurin, Ekaterina Fadeeva, Artem Vazhentsev, Akim Tsvigun, Daniil Vasilev, Rui Xing, Abdelrahman “Boda” Sadallah, Lyudmila Rvanova, Sergey Petrakov, Alexander Panchenko, Timothy Baldwin, Preslav Nakov, Maxim Panov, Artem Shelmanov (2024): Benchmarking Uncertainty Quantification Methods for Large Language Models. Transactions of Association of Computational Linguistics. MIT Press.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2025.tacl-1.11.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@article{vashurin-etal-2025-benchmarking,
     title = "Benchmarking Uncertainty Quantification Methods for Large Language Models with {LM}-Polygraph",
@@ -70,7 +81,12 @@
     pages = "220--248"
 }
 
-</pre></details></section></div>
-<figure><a href="../assets/figures/full/p067-fig1.webp"><img src="../assets/figures/full/p067-fig1.webp" alt="Mean PRR ↑aggregated over all selective QA tasks for each white-box LLM separately (the"></a>
-<figcaption><a href="https://arxiv.org/pdf/2406.15627#page=9">Figure 1 · View source</a></figcaption></figure></div></div>
-</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>
+</pre></details></section>
+</article>
+<div class="explore"><a href="../top-papers.html#paper-67">Top papers</a> <a href="../findings.html#uncertainty">Uncertainty and hallucination detection</a> <a href="../publications.html">All publications</a></div>
+</main><dialog id="figure-viewer" aria-labelledby="viewer-title">
+  <div class="viewer-panel">
+    <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>
+    <div class="viewer-stage" tabindex="0" aria-label="Figure"><img alt=""></div>
+  </div>
+</dialog><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

@@ -26,14 +26,25 @@
 <meta name="citation_firstpage" content="744">
 <meta name="citation_lastpage" content="770">
 <meta name="citation_pdf_url" content="https://aclanthology.org/2023.ijcnlp-main.48.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
-<main id="main" class="publication">
-<div class="masthead"><div class="wrap"><p class="kicker">2023 · AACL · Conference</p>
-<h1>Uncertainty Estimation for Debiased Models: Does Fairness Hurt Reliability?</h1><p>Kuzmin, G., Vazhentsev, A., Shelmanov, A., Han, X., Suster, S., Panov, M., Panchenko, A. and Baldwin, T.</p></div></div>
-<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://aclanthology.org/2023.ijcnlp-main.48/">View publication</a> <a href="../findings.html#uncertainty">Uncertainty and hallucination detection</a></div>
-<div class="publication-body"><div><p class="excerpt"><strong><a href="https://aclanthology.org/2023.ijcnlp-main.48/">Paper summary</a></strong> The study tests how debiasing a model interacts with uncertainty estimates used to assess the reliability of its predictions.</p>
-<section><h2>Citation</h2><p>Kuzmin, G., Vazhentsev, A., Shelmanov, A., Han, X., Suster, S., Panov, M., Panchenko, A. and Baldwin, T. (2023): Uncertainty Estimation for Debiased Models: Does Fairness Hurt Reliability?. In Proceedings of the 13th International Joint Conference on Natural Language Processing and the 3rd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (AACL-IJCNLP). Nusa Dua, Bali, Indonesia. Association for Computational Linguistics</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<main id="main" class="publication wrap">
+<article>
+<div class="paper-heading"><p class="meta">2023 – AACL</p><div class="shortcuts"><a href="https://aclanthology.org/2023.ijcnlp-main.48.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<h1><a href="https://aclanthology.org/2023.ijcnlp-main.48/">Uncertainty Estimation for Debiased Models: Does Fairness Hurt Reliability?</a></h1>
+<p class="meta authors">Kuzmin, G., Vazhentsev, A., Shelmanov, A., Han, X., Suster, S., Panov, M., Panchenko, A. and Baldwin, T.</p>
+<div class="overview">
+<p><strong>Contribution.</strong> Can a model still recognize its own mistakes after an intervention to reduce bias? The authors combine debiasing methods with uncertainty estimators.</p>
+<p><strong>Research impact.</strong> The comparisons examine fairness, predictive performance and the reliability of confidence scores together. Improvement on one measure alone leaves the other two open.</p>
+<p><strong>Potential application.</strong> An evaluator could check which groups receive the most deferred decisions after a model update.</p>
+</div>
+<div class="figure-pair single"><figure>
+<a class="figure-button" href="../assets/figures/full/p129-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p129-fig1.webp" alt="The plot compares fairness with the quality of decisions about when to abstain."></a>
+<figcaption><a href="https://aclanthology.org/2023.ijcnlp-main.48.pdf#page=4">Figure 1</a>. The plot compares fairness with the quality of decisions about when to abstain.</figcaption>
+</figure></div>
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2023.ijcnlp-main.48/">ACL Anthology</a></div>
+<p>When deploying a machine learning model, one should aim not only to optimize performance metrics such as accuracy but also care about model fairness and reliability. Fairness means that the model is prevented from learning spurious correlations between a target variable and socio-economic attributes, and is generally achieved by applying debiasing techniques. Model reliability stems from the ability to determine whether we can trust model predictions for the given data. This can be achieved using uncertainty estimation (UE) methods. Debiasing and UE techniques potentially interfere with each other, raising the question of whether we can achieve both reliability and fairness at the same time. This work aims to answer this question empirically based on an extensive series of experiments combining state-of-the-art UE and debiasing methods, and examining the impact on model performance, fairness, and reliability.</p></section>
+<section id="cite"><h2>Citation</h2><p>Kuzmin, G., Vazhentsev, A., Shelmanov, A., Han, X., Suster, S., Panov, M., Panchenko, A. and Baldwin, T. (2023): Uncertainty Estimation for Debiased Models: Does Fairness Hurt Reliability?. In Proceedings of the 13th International Joint Conference on Natural Language Processing and the 3rd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (AACL-IJCNLP). Nusa Dua, Bali, Indonesia. Association for Computational Linguistics</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2023.ijcnlp-main.48.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{kuzmin-etal-2023-uncertainty,
     title = "Uncertainty Estimation for Debiased Models: Does Fairness Hurt Reliability?",
@@ -62,7 +73,12 @@
     pages = "744--770"
 }
 
-</pre></details></section></div>
-<figure><a href="../assets/figures/full/p129-fig1.webp"><img src="../assets/figures/full/p129-fig1.webp" alt="Trade-off between RC-AUC of selective classification with HUQ and fairness (left) and between accuracy"></a>
-<figcaption><a href="https://aclanthology.org/2023.ijcnlp-main.48.pdf#page=4">Figure 1 · View source</a></figcaption></figure></div></div>
-</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>
+</pre></details></section>
+</article>
+<div class="explore"><a href="../findings.html#uncertainty">Uncertainty and hallucination detection</a> <a href="../publications.html">All publications</a></div>
+</main><dialog id="figure-viewer" aria-labelledby="viewer-title">
+  <div class="viewer-panel">
+    <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>
+    <div class="viewer-stage" tabindex="0" aria-label="Figure"><img alt=""></div>
+  </div>
+</dialog><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

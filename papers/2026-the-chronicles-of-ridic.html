@@ -25,14 +25,25 @@
 <meta name="citation_firstpage" content="9893">
 <meta name="citation_lastpage" content="9904">
 <meta name="citation_pdf_url" content="https://aclanthology.org/2026.lrec-1.776.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
-<main id="main" class="publication">
-<div class="masthead"><div class="wrap"><p class="kicker">2026 · LREC · Conference</p>
-<h1>The Chronicles of RIDIC: Generating Datasets with Controlled Popularity Distribution for Long-form Factuality Evaluation</h1><p>Pavel Braslavski, Dmitrii Iarosh, Nikita Sushko, Andrey Sakhovskiy, Vasily Konovalov, Elena Tutubalina, Alexander Panchenko</p></div></div>
-<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://aclanthology.org/2026.lrec-1.776/">View publication</a> <a href="../findings.html#uncertainty">Uncertainty and hallucination detection</a></div>
-<div class="publication-body"><div><p class="excerpt"><strong><a href="https://aclanthology.org/2026.lrec-1.776/">Paper summary</a></strong> RiDiC contains 3,000 entities drawn from rivers, natural disasters and car models. Researchers can vary popularity and geography when testing factuality in long-form answers.</p>
-<section><h2>Citation</h2><p>Pavel Braslavski, Dmitrii Iarosh, Nikita Sushko, Andrey Sakhovskiy, Vasily Konovalov, Elena Tutubalina, Alexander Panchenko (2026): The Chronicles of RIDIC: Generating Datasets with Controlled Popularity Distribution for Long-form Factuality Evaluation. In Proceedings of the 2026 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC 2026). Palma, Mallorca (Spain). ELRA</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<main id="main" class="publication wrap">
+<article>
+<div class="paper-heading"><p class="meta">2026 – LREC</p><div class="shortcuts"><a href="https://aclanthology.org/2026.lrec-1.776.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<h1><a href="https://aclanthology.org/2026.lrec-1.776/">The Chronicles of RIDIC: Generating Datasets with Controlled Popularity Distribution for Long-form Factuality Evaluation</a></h1>
+<p class="meta authors">Pavel Braslavski, Dmitrii Iarosh, Nikita Sushko, Andrey Sakhovskiy, Vasily Konovalov, Elena Tutubalina, Alexander Panchenko</p>
+<div class="overview">
+<p><strong>Contribution.</strong> RiDiC collects facts about 3,000 rivers, natural disasters and car models. The authors use structured records to check individual claims in long answers.</p>
+<p><strong>Research impact.</strong> The collection exposes factual errors even in leading models and makes it possible to compare well-known subjects with obscure ones.</p>
+<p><strong>Potential application.</strong> A geography tutor could be tested on whether it invents tributaries for less familiar rivers.</p>
+</div>
+<div class="figure-pair single"><figure>
+<a class="figure-button" href="../assets/figures/full/p034-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p034-fig1.webp" alt="The dataset starts with a Wikidata query that retrieves entities and facts."></a>
+<figcaption><a href="https://aclanthology.org/2026.lrec-1.776.pdf#page=3">Figure 1</a>. The dataset starts with a Wikidata query that retrieves entities and facts.</figcaption>
+</figure></div>
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2026.lrec-1.776/">ACL Anthology</a></div>
+<p>We present a configurable pipeline and the associated code that can be used to generate multilingual sets of entities with specified characteristics, such as domain, geographical location and popularity, using data from Wikipedia and Wikidata. These datasets are intended for evaluating the factuality of LLMs’ long-form generation, thereby complementing evaluation based on short-form QA datasets. We present the RiDiC dataset as an example of this approach. RiDiC contains 3,000 entities from three domains – rivers, natural disasters, and car models – spanning different popularity tiers. Each entity is accompanied by its geographical location, English and Chinese names (if available) and relevant English and Chinese Wikipedia content, which is used to evaluate LLMs’ responses. Generations about RiDiC entities were obtained from three LLMs in English and Chinese. These were then evaluated using a third-party factuality checker, which showed that entities from our dataset caused even frontier models to hallucinate. The code, data and generation/evaluation scripts have been released to enable the approach to be extended to new LLMs, languages and domains.</p></section>
+<section id="cite"><h2>Citation</h2><p>Pavel Braslavski, Dmitrii Iarosh, Nikita Sushko, Andrey Sakhovskiy, Vasily Konovalov, Elena Tutubalina, Alexander Panchenko (2026): The Chronicles of RIDIC: Generating Datasets with Controlled Popularity Distribution for Long-form Factuality Evaluation. In Proceedings of the 2026 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC 2026). Palma, Mallorca (Spain). ELRA</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2026.lrec-1.776.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{braslavski-etal-2026-chronicles,
     title = "The Chronicles of {R}i{D}i{C}: Generating Datasets with Controlled Popularity Distribution for Long-form Factuality Evaluation",
@@ -59,7 +70,12 @@
     pages = "9893--9904"
 }
 
-</pre></details></section></div>
-<figure><a href="../assets/figures/full/p034-fig1.webp"><img src="../assets/figures/full/p034-fig1.webp" alt="The process of generating a dataset begins with a Wikidata SPARQL query that defines"></a>
-<figcaption><a href="https://aclanthology.org/2026.lrec-1.776.pdf#page=3">Figure 1 · View source</a></figcaption></figure></div></div>
-</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>
+</pre></details></section>
+</article>
+<div class="explore"><a href="../findings.html#uncertainty">Uncertainty and hallucination detection</a> <a href="../publications.html">All publications</a></div>
+</main><dialog id="figure-viewer" aria-labelledby="viewer-title">
+  <div class="viewer-panel">
+    <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>
+    <div class="viewer-stage" tabindex="0" aria-label="Figure"><img alt=""></div>
+  </div>
+</dialog><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

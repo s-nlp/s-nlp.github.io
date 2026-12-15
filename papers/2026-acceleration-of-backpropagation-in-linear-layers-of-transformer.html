@@ -22,14 +22,25 @@
 <meta name="citation_firstpage" content="426">
 <meta name="citation_lastpage" content="436">
 <meta name="citation_pdf_url" content="https://aclanthology.org/2026.eacl-srw.31.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
-<main id="main" class="publication">
-<div class="masthead"><div class="wrap"><p class="kicker">2026 · EACL · Conference</p>
-<h1>Acceleration of Backpropagation in Linear Layers of Transformer Models Based on Gradient Structure</h1><p>Dmitrii Topchii, Alexander Panchenko, Viktoriia A. Chekalina</p></div></div>
-<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://aclanthology.org/2026.eacl-srw.31/">View publication</a> <a href="../findings.html#efficiency">Model compression and fine-tuning</a></div>
-<div class="publication-body"><div><p class="excerpt"><strong><a href="https://aclanthology.org/2026.eacl-srw.31/">Abstract excerpt</a></strong> “We propose Sparsity-Exploiting Backward Pass (SEBP), a heuristic method that reduces backward computation by exploiting this sparsity with negligible memory overhead.”</p>
-<section><h2>Citation</h2><p>Dmitrii Topchii, Alexander Panchenko, Viktoriia A. Chekalina (2026): Acceleration of Backpropagation in Linear Layers of Transformer Models Based on Gradient Structure. In Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics. Rabat, Morocco. Association for Computational Linguistics</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<main id="main" class="publication wrap">
+<article>
+<div class="paper-heading"><p class="meta">2026 – EACL</p><div class="shortcuts"><a href="https://aclanthology.org/2026.eacl-srw.31.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<h1><a href="https://aclanthology.org/2026.eacl-srw.31/">Acceleration of Backpropagation in Linear Layers of Transformer Models Based on Gradient Structure</a></h1>
+<p class="meta authors">Dmitrii Topchii, Alexander Panchenko, Viktoriia A. Chekalina</p>
+<div class="overview">
+<p><strong>Contribution.</strong> SEBP speeds up fine-tuning by exploiting rows of the gradient that contribute little to the update of a linear layer.</p>
+<p><strong>Research impact.</strong> The authors report faster training for short inputs without a loss in task performance, with convergence comparable to standard training.</p>
+<p><strong>Potential application.</strong> A team fine-tuning on short messages could measure the savings on its own distribution of sequence lengths.</p>
+</div>
+<div class="figure-pair single"><figure>
+<a class="figure-button" href="../assets/figures/full/p043-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p043-fig1.webp" alt="The backward pass concentrates computation on selected gradient rows."></a>
+<figcaption><a href="https://aclanthology.org/2026.eacl-srw.31.pdf#page=2">Figure 1</a>. The backward pass concentrates computation on selected gradient rows.</figcaption>
+</figure></div>
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2026.eacl-srw.31/">ACL Anthology</a></div>
+<p>Fine-tuning Transformer models is often dominated by the backward computation in linear layers. In many NLP tasks, input sequences are short and padded to a fixed context length, inducing structured sparsity in the output gradients. We propose Sparsity-Exploiting Backward Pass (SEBP), a heuristic method that reduces backward computation by exploiting this sparsity with negligible memory overhead. We show that, for short input sequences, the output gradients of BERT-based and LLaMA models exhibit pronounced sparsity, allowing for optimisation in the backward computation. We optimized the autograd function in the linear layers, significantly reducing the number of FLOPs during the backward. Our method achieves a backward pass speedup of approximately 2.15x for BERT-base on GLUE tasks and 1.99x for a 3B LLaMA model on reasoning benchmarks, while maintaining memory usage nearly identical to the regular PyTorch fine-tuning. Crucially, this speedup comes at no cost to performance. We show that our method matches standard convergence rates, offering a memory-efficient way to accelerate LLM fine-tuning.</p></section>
+<section id="cite"><h2>Citation</h2><p>Dmitrii Topchii, Alexander Panchenko, Viktoriia A. Chekalina (2026): Acceleration of Backpropagation in Linear Layers of Transformer Models Based on Gradient Structure. In Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics. Rabat, Morocco. Association for Computational Linguistics</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2026.eacl-srw.31.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{topchii-etal-2026-acceleration,
     title = "Acceleration of Backpropagation in Linear Layers of Transformer Models Based on Gradient Structure",
@@ -50,7 +61,12 @@
     ISBN = "979-8-89176-383-8"
 }
 
-</pre></details></section></div>
-<figure><a href="../assets/figures/full/p043-fig1.webp"><img src="../assets/figures/full/p043-fig1.webp" alt="SEBP overview. Row sparsity in ∂L"></a>
-<figcaption><a href="https://aclanthology.org/2026.eacl-srw.31.pdf#page=2">Figure 1 · View source</a></figcaption></figure></div></div>
-</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>
+</pre></details></section>
+</article>
+<div class="explore"><a href="../findings.html#efficiency">Model compression and fine-tuning</a> <a href="../publications.html">All publications</a></div>
+</main><dialog id="figure-viewer" aria-labelledby="viewer-title">
+  <div class="viewer-panel">
+    <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>
+    <div class="viewer-stage" tabindex="0" aria-label="Figure"><img alt=""></div>
+  </div>
+</dialog><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

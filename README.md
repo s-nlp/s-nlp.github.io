@@ -27,7 +27,7 @@ This is a static GitHub Pages site. Open `index.html` locally or run `python3 -m
 5. Stage the generated files, inspect the staged diff, then publish. GitHub Pages deploys from `main`. Changes to the spreadsheet alone do not trigger a deployment.
 
    ```sh
-   git add assets/publications.js assets/bibtex.js tools/catalogue-edits.json tools/publication-coverage.csv papers/ sitemap.xml *.html
+   git add assets/publications.js assets/bibtex.js tools/catalogue-edits.json tools/paper-notes.json tools/publication-coverage.csv papers/ sitemap.xml *.html
    git diff --cached --stat
    git commit -m "Refresh S-NLP publications"
    git push origin main
@@ -50,6 +50,7 @@ Optional columns
 - `Title` and `Authors` override the parsed fields. Use them when a title contains an internal period followed by a space or the citation has unusual punctuation. If the citation lacks a parenthesized year, supply both fields as well as the full citation.
 - `URL` accepts a plain HTTP or HTTPS link and takes precedence over the cell hyperlink. Exported formulas may lack cached values. Use plain values for reliable imports.
 - `Topic` takes labels separated by `|`. These labels are searchable keywords. The area and topic displayed on each paper come from Findings. The importer retains the older keyword groups solely for saved filter URLs.
+- Add the optional columns described under [Writing publication summaries](#writing-publication-summaries) to supply text for a paper’s permanent page.
 
 Rows with no year, missing citations or incomplete author/title information are skipped with row numbers. Leave Year blank for drafts. A complete citation with a valid Year is public on import, regardless of other status columns. Matching normalized title, year and venue count once, keeping the first row. When Short is blank the citation distinguishes appearances.
 
@@ -58,7 +59,24 @@ Rows with no year, missing citations or incomplete author/title information are 
 - `assets/publications.js` drives archive cards, filters, sorting, search, totals and rank counts. Edit the spreadsheet instead of editing this file.
 - The homepage has both HTML bars and a live JavaScript chart. Both start in 2019 and end at the latest paper year. The first complete 2027 paper creates a clickable 2027 bar automatically. Placeholder rows and edited volumes do not create bars. Gaps between years show zero. Earlier papers remain in the archive.
 - The importer refreshes cache versions on all pages loading the catalogue. It regenerates `tools/publication-coverage.csv` with links, text sources and visual sources.
-- Curated Top papers rankings, Findings, alumni references, biographies and event descriptions are editorial content. The workbook does not supply citation rankings, research summaries or student mappings. Maintain these separately. New papers appear in the archive without waiting for a curated preview.
+- Maintain Top papers rankings, Findings, alumni references, biographies and event descriptions separately. New papers appear in the archive without waiting for an editor to write a summary.
+
+## Writing publication summaries
+
+Use the following optional worksheet columns for a new paper. Enter plain text. Check the results against the paper itself.
+
+| Column | What to include |
+| --- | --- |
+| Contribution | Explain the problem and what the authors did in one or two sentences. |
+| Research impact | State a specific result, comparison or limitation. Include the evaluation setting when reporting numbers. |
+| Potential application | Give one concrete example. Use “could” for a proposed use. |
+| Abstract | Paste the complete abstract of the corresponding edition. Leave it blank if the text is unavailable. |
+| Abstract source | Paste the HTTP or HTTPS URL of the abstract. The paper link is the default. Use the arXiv URL for a preprint so readers can identify the version. |
+| Figure caption | Tell readers what to look for in the existing preview figure. |
+
+For corrections kept in the repository, edit `tools/paper-notes.json`. Each key is the permanent filename without the directory or extension. The fields above map to `contribution`, `impact`, `application`, `abstract`, `source` and `caption`. Nonempty worksheet cells override the corresponding fields during that import. Keep these columns in future exports or save the text in the JSON file. The build works offline and warns with `Needs paper summary` and the filename stem if the summary is missing.
+
+For a featured paper, the `highlight` field points to the article ID in `top-papers*.html`. Edit the three paragraphs, citation count and paired figures there to update both pages together. Add the abstract separately. For other papers, the first figure comes from the archive preview. To add a second, follow the `companion` example in `2026-drift-inspector` and commit the image too. Rebuild after any changes and check the generated page under `papers/`.
 
 ## Publication URLs and search metadata
 

@@ -20,14 +20,25 @@
 <meta name="citation_firstpage" content="1498">
 <meta name="citation_lastpage" content="1510">
 <meta name="citation_pdf_url" content="https://aclanthology.org/2024.lrec-main.133.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
-<main id="main" class="publication">
-<div class="masthead"><div class="wrap"><p class="kicker">2024 · LREC-COLING · Conference</p>
-<h1>Are Large Language Models Good at Lexical Semantics? A Case of Taxonomy Learning</h1><p>Moskvoretskii V., Panchenko, A. and Nikishina, I.</p></div></div>
-<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://aclanthology.org/2024.lrec-main.133/">View publication</a> <a href="../findings.html#taxonomy">Taxonomy induction and enrichment</a></div>
-<div class="publication-body"><div><p class="excerpt"><strong><a href="https://aclanthology.org/2024.lrec-main.133/">Abstract excerpt</a></strong> “In this paper, we explore the capacities of Large Language Models featuring LLaMA-2 and Mistral for several Taxonomy-related tasks.”</p>
-<section><h2>Citation</h2><p>Moskvoretskii V., Panchenko, A. and Nikishina, I. (2024): Are Large Language Models Good at Lexical Semantics? A Case of Taxonomy Learning. Joint International Conference on Computational Linguistics, Language Resources and Evaluation. Torino, Italia. European Language Resources Association</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<main id="main" class="publication wrap">
+<article>
+<div class="paper-heading"><p class="meta">2024 – LREC-COLING</p><div class="shortcuts"><a href="https://aclanthology.org/2024.lrec-main.133.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<h1><a href="https://aclanthology.org/2024.lrec-main.133/">Are Large Language Models Good at Lexical Semantics? A Case of Taxonomy Learning</a></h1>
+<p class="meta authors">Moskvoretskii V., Panchenko, A. and Nikishina, I.</p>
+<div class="overview">
+<p><strong>Contribution.</strong> The authors test whether large language models can recover relationships such as “a robin is a bird” and use them to build taxonomies.</p>
+<p><strong>Research impact.</strong> The choice of training examples and question format matters. Fine-tuned models achieved leading results on the TexEval-2 evaluation.</p>
+<p><strong>Potential application.</strong> A dictionary editor could ask for missing subcategories under an existing term and check the suggested links.</p>
+</div>
+<div class="figure-pair single"><figure>
+<a class="figure-button" href="../assets/figures/full/p105-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p105-fig1.webp" alt="The same relationship can be tested by asking for the broader or the narrower term."></a>
+<figcaption><a href="https://aclanthology.org/2024.lrec-main.133.pdf#page=1">Figure 1</a>. The same relationship can be tested by asking for the broader or the narrower term.</figcaption>
+</figure></div>
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2024.lrec-main.133/">ACL Anthology</a></div>
+<p>Recent studies on LLMs do not pay enough attention to linguistic and lexical semantic tasks, such as taxonomy learning. In this paper, we explore the capacities of Large Language Models featuring LLaMA-2 and Mistral for several Taxonomy-related tasks. We introduce a new methodology and algorithm for data collection via stochastic graph traversal leading to controllable data collection. Collected cases provide the ability to form nearly any type of graph operation. We test the collected dataset for learning taxonomy structure based on English WordNet and compare different input templates for fine-tuning LLMs. Moreover, we apply the fine-tuned models on such datasets on the downstream tasks achieving state-of-the-art results on the TexEval-2 dataset.</p></section>
+<section id="cite"><h2>Citation</h2><p>Moskvoretskii V., Panchenko, A. and Nikishina, I. (2024): Are Large Language Models Good at Lexical Semantics? A Case of Taxonomy Learning. Joint International Conference on Computational Linguistics, Language Resources and Evaluation. Torino, Italia. European Language Resources Association</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2024.lrec-main.133.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{moskvoretskii-etal-2024-large,
     title = "Are Large Language Models Good at Lexical Semantics? A Case of Taxonomy Learning",
@@ -49,7 +60,12 @@
     pages = "1498--1510"
 }
 
-</pre></details></section></div>
-<figure><a href="../assets/figures/full/p105-fig1.webp"><img src="../assets/figures/full/p105-fig1.webp" alt="Examples of IS-A relation structures: (A) hyponym prediction, (B) hypernym prediction, (C) synset"></a>
-<figcaption><a href="https://aclanthology.org/2024.lrec-main.133.pdf#page=1">Figure 1 · View source</a></figcaption></figure></div></div>
-</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>
+</pre></details></section>
+</article>
+<div class="explore"><a href="../findings.html#taxonomy">Taxonomy induction and enrichment</a> <a href="../publications.html">All publications</a></div>
+</main><dialog id="figure-viewer" aria-labelledby="viewer-title">
+  <div class="viewer-panel">
+    <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>
+    <div class="viewer-stage" tabindex="0" aria-label="Figure"><img alt=""></div>
+  </div>
+</dialog><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

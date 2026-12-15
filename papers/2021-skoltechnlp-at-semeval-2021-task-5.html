@@ -24,14 +24,25 @@
 <meta name="citation_firstpage" content="927">
 <meta name="citation_lastpage" content="934">
 <meta name="citation_pdf_url" content="https://aclanthology.org/2021.semeval-1.126.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
-<main id="main" class="publication">
-<div class="masthead"><div class="wrap"><p class="kicker">2021 · Workshop</p>
-<h1>SkoltechNLP at SemEval-2021 Task 5: Leveraging Sentence-level Pre-training for Toxic Span Detection</h1><p>Dale, D., Markov, I., Logacheva, V., Kozlova, O., Semenov, N., Panchenko, A.</p></div></div>
-<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://aclanthology.org/2021.semeval-1.126/">View publication</a> <a href="../findings.html#moderation">Moderation, privacy and text forensics</a></div>
-<div class="publication-body"><div><p class="excerpt"><strong><a href="https://aclanthology.org/2021.semeval-1.126/">Paper summary</a></strong> The team treats toxic-span detection as a sequence-tagging problem and evaluates a RoBERTa baseline for locating toxic fragments in sentences.</p>
-<section><h2>Citation</h2><p>Dale, D., Markov, I., Logacheva, V., Kozlova, O., Semenov, N., Panchenko, A. (2021): SkoltechNLP at SemEval-2021 Task 5: Leveraging Sentence-level Pre-training for Toxic Span Detection. In Proceedings of the 15th International Workshop on Semantic Evaluation (SemEval-2021). Association for Computational Linguistics. Bangkok, Thailand (Online)</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<main id="main" class="publication wrap">
+<article>
+<div class="paper-heading"><p class="meta">2021 – SemEval</p><div class="shortcuts"><a href="https://aclanthology.org/2021.semeval-1.126.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<h1><a href="https://aclanthology.org/2021.semeval-1.126/">SkoltechNLP at SemEval-2021 Task 5: Leveraging Sentence-level Pre-training for Toxic Span Detection</a></h1>
+<p class="meta authors">Dale, D., Markov, I., Logacheva, V., Kozlova, O., Semenov, N., Panchenko, A.</p>
+<div class="overview">
+<p><strong>Contribution.</strong> The authors mark the precise parts of a sentence that make it offensive. They train a sequence tagger and investigate the value of examples labeled only at sentence level.</p>
+<p><strong>Research impact.</strong> The submission finished in the top fifth of systems and within two points of the strongest result.</p>
+<p><strong>Potential application.</strong> A writing assistant could highlight the expression a writer might want to revise.</p>
+</div>
+<div class="figure-pair single"><figure>
+<a class="figure-button" href="../assets/figures/full/p181-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p181-fig1.webp" alt="The graph shows how the vocabulary of marked expressions grows as more examples are collected."></a>
+<figcaption><a href="https://aclanthology.org/2021.semeval-1.126.pdf#page=2">Figure 1</a>. The graph shows how the vocabulary of marked expressions grows as more examples are collected.</figcaption>
+</figure></div>
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2021.semeval-1.126/">ACL Anthology</a></div>
+<p>This work describes the participation of the Skoltech NLP group team (Sk) in the Toxic Spans Detection task at SemEval-2021. The goal of the task is to identify the most toxic fragments of a given sentence, which is a binary sequence tagging problem. We show that fine-tuning a RoBERTa model for this problem is a strong baseline. This baseline can be further improved by pre-training the RoBERTa model on a large dataset labeled for toxicity at the sentence level. While our solution scored among the top 20% participating models, it is only 2 points below the best result. This suggests the viability of our approach.</p></section>
+<section id="cite"><h2>Citation</h2><p>Dale, D., Markov, I., Logacheva, V., Kozlova, O., Semenov, N., Panchenko, A. (2021): SkoltechNLP at SemEval-2021 Task 5: Leveraging Sentence-level Pre-training for Toxic Span Detection. In Proceedings of the 15th International Workshop on Semantic Evaluation (SemEval-2021). Association for Computational Linguistics. Bangkok, Thailand (Online)</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2021.semeval-1.126.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{dale-etal-2021-skoltechnlp,
     title = "{S}koltech{NLP} at {S}em{E}val-2021 Task 5: Leveraging Sentence-level Pre-training for Toxic Span Detection",
@@ -57,7 +68,12 @@
     pages = "927--934"
 }
 
-</pre></details></section></div>
-<figure><a href="../assets/figures/full/p181-fig1.webp"><img src="../assets/figures/full/p181-fig1.webp" alt="Size of the toxic vocabulary as a function of the corpus size."></a>
-<figcaption><a href="https://aclanthology.org/2021.semeval-1.126.pdf#page=2">Figure 1 · View source</a></figcaption></figure></div></div>
-</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>
+</pre></details></section>
+</article>
+<div class="explore"><a href="../findings.html#moderation">Moderation, privacy and text forensics</a> <a href="../publications.html">All publications</a></div>
+</main><dialog id="figure-viewer" aria-labelledby="viewer-title">
+  <div class="viewer-panel">
+    <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>
+    <div class="viewer-stage" tabindex="0" aria-label="Figure"><img alt=""></div>
+  </div>
+</dialog><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

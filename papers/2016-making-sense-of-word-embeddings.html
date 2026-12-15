@@ -22,14 +22,25 @@
 <meta name="citation_firstpage" content="174">
 <meta name="citation_lastpage" content="183">
 <meta name="citation_pdf_url" content="https://aclanthology.org/W16-1620.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
-<main id="main" class="publication">
-<div class="masthead"><div class="wrap"><p class="kicker">2016 · Workshop</p>
-<h1>Making Sense of Word Embeddings</h1><p>Pelevina M., Arefyev N., Biemann C., Panchenko A.</p></div></div>
-<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://aclanthology.org/W16-1620/">View publication</a> <a href="../findings.html#lexical">Word senses and semantic frames</a></div>
-<div class="publication-body"><div><p class="excerpt"><strong><a href="https://aclanthology.org/W16-1620.pdf">Abstract excerpt</a></strong> “We present a simple yet effective approach for learning word sense embeddings.”</p>
-<section><h2>Citation</h2><p>Pelevina M., Arefyev N., Biemann C., Panchenko A. (2016): Making Sense of Word Embeddings. In Proceedings of the 1st Workshop on Representation Learning for NLP co-located with the ACL conference. Berlin, Germany. Association for Computational Linguistics [Best paper award at the first workshop on representation learning for NLP]</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<main id="main" class="publication wrap">
+<article>
+<div class="paper-heading"><p class="meta">2016 – RepL4NLP – 200 citations <span class="history">Before S-NLP</span></p><div class="shortcuts"><a href="https://aclanthology.org/W16-1620.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<h1><a href="https://aclanthology.org/W16-1620/">Making Sense of Word Embeddings</a></h1>
+<p class="meta authors">Pelevina M., Arefyev N., Biemann C., Panchenko A.</p>
+<div class="overview">
+<p><strong>Contribution.</strong> The method separates a word’s meanings by clustering its neighbors in an existing embedding space. For “table”, furniture and data appear in different clusters, each with its own sense vector.</p>
+<p><strong>Research impact.</strong> The approach performed competitively on two sense benchmarks. It can reuse pretrained vectors without retraining on the original corpus or requiring a manually labeled sense inventory.</p>
+<p><strong>Potential application.</strong> A search engine could expand “table” with furniture terms in a shopping query and database terms in a programming query.</p>
+</div>
+<div class="figure-pair">
+<figure><button type="button" class="figure-button" aria-haspopup="dialog" aria-label="Enlarge Figure 2 from Making Sense of Word Embeddings"><img src="../assets/figures/top-301-2.webp" width="1146" height="744" loading="lazy" alt="The neighborhood of “table” separates into furniture-related and data-related clusters."></button><figcaption><a href="https://aclanthology.org/W16-1620.pdf#page=3">Figure 2</a>. The neighborhood of “table” separates into furniture-related and data-related clusters.</figcaption></figure>
+<figure><button type="button" class="figure-button" aria-haspopup="dialog" aria-label="Enlarge Figure 1 from Making Sense of Word Embeddings"><img src="../assets/figures/top-301-1.webp" width="1713" height="452" loading="lazy" alt="The method builds a sense inventory from an existing word-vector space."></button><figcaption><a href="https://aclanthology.org/W16-1620.pdf#page=2">Figure 1</a>. The method builds a sense inventory from an existing word-vector space.</figcaption></figure>
+</div>
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/W16-1620/">ACL Anthology</a></div>
+<p>We present a simple yet effective approach for learning word sense embeddings. In contrast to existing techniques, which either directly learn sense representations from corpora or rely on sense inventories from lexical resources, our approach can induce a sense inventory from existing word embeddings via clustering of ego-networks of related words. An integrated WSD mechanism enables labeling of words in context with learned sense vectors, which gives rise to downstream applications. Experiments show that the performance of our method is comparable to state-of-the-art unsupervised WSD systems.</p></section>
+<section id="cite"><h2>Citation</h2><p>Pelevina M., Arefyev N., Biemann C., Panchenko A. (2016): Making Sense of Word Embeddings. In Proceedings of the 1st Workshop on Representation Learning for NLP co-located with the ACL conference. Berlin, Germany. Association for Computational Linguistics [Best paper award at the first workshop on representation learning for NLP]</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/W16-1620.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{pelevina-etal-2016-making,
     title = "Making Sense of Word Embeddings",
@@ -55,7 +66,12 @@
     pages = "174--183"
 }
 
-</pre></details></section></div>
-<figure><a href="../assets/figures/full/p243-fig2.webp"><img src="../assets/figures/full/p243-fig2.webp" alt="Visualization of the ego-network of “table” with furniture and data sense clusters. Note"></a>
-<figcaption><a href="https://aclanthology.org/W16-1620.pdf#page=3">Figure 2 · View source</a></figcaption></figure></div></div>
-</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>
+</pre></details></section>
+</article>
+<div class="explore"><a href="../top-papers.html#paper-301">Top papers</a> <a href="../findings.html#lexical">Word senses and semantic frames</a> <a href="../publications.html">All publications</a></div>
+</main><dialog id="figure-viewer" aria-labelledby="viewer-title">
+  <div class="viewer-panel">
+    <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>
+    <div class="viewer-stage" tabindex="0" aria-label="Figure"><img alt=""></div>
+  </div>
+</dialog><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

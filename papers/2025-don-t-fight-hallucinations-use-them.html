@@ -19,14 +19,25 @@
 <meta name="citation_author" content="Alexander Panchenko">
 <meta name="citation_author" content="Vasily Konovalov">
 <meta name="citation_conference_title" content="4th Workshop on Multimodal Fact Checking and Hate Speech Detection at AAAI 2025">
-<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
-<main id="main" class="publication">
-<div class="masthead"><div class="wrap"><p class="kicker">2025 · AAAI Defacify · Workshop</p>
-<h1>Don&#x27;t Fight Hallucinations, Use Them: Estimating Image Realism using NLI over Atomic Facts</h1><p>Elisei Rykov, Kseniia Petrushina, Kseniia Titova, Alexander Panchenko, and Vasily Konovalov</p></div></div>
-<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://arxiv.org/abs/2503.15948">View publication</a> <a href="../findings.html#generation">Image generation and visual reasoning</a></div>
-<div class="publication-body"><div><p class="excerpt"><strong><a href="https://arxiv.org/abs/2503.15948">Abstract excerpt</a></strong> “We introduce a novel method for assessing image realism using Large Vision-Language Models (LVLMs) and Natural Language Inference (NLI).”</p>
-<section><h2>Citation</h2><p>Elisei Rykov, Kseniia Petrushina, Kseniia Titova, Alexander Panchenko, and Vasily Konovalov (2025): Don&#x27;t Fight Hallucinations, Use Them: Estimating Image Realism using NLI over Atomic Facts. The 4th Workshop on ​Multimodal Fact Checking and Hate Speech Detection co-located with the 39th Annual AAAI Conference on Artificial Intelligence. Philadelphia, PA, USA.</p><div class="citation-tools"><button class="bib-copy" type="button" data-origin="catalogue citation" hidden>Copy BibTeX</button>
+<main id="main" class="publication wrap">
+<article>
+<div class="paper-heading"><p class="meta">2025 – AAAI Defacify</p><div class="shortcuts"><a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<h1><a href="https://arxiv.org/abs/2503.15948">Don&#x27;t Fight Hallucinations, Use Them: Estimating Image Realism using NLI over Atomic Facts</a></h1>
+<p class="meta authors">Elisei Rykov, Kseniia Petrushina, Kseniia Titova, Alexander Panchenko, and Vasily Konovalov</p>
+<div class="overview">
+<p><strong>Contribution.</strong> An image description model sometimes invents a more plausible scene than the one pictured. The authors use that discrepancy as a clue that the image violates common sense.</p>
+<p><strong>Research impact.</strong> The method improved zero-shot results on WHOOPS!, showing that a captioning mistake can provide useful evidence about an unusual scene.</p>
+<p><strong>Potential application.</strong> A reviewer could flag generated images whose descriptions repeatedly contradict visible details.</p>
+</div>
+<div class="figure-pair single"><figure>
+<a class="figure-button" href="../assets/figures/full/p088-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p088-fig1.webp" alt="A pair of scenes and their descriptions illustrate where imagined details enter a caption."></a>
+<figcaption><a href="https://arxiv.org/pdf/2503.15948#page=2">Figure 1</a>. A pair of scenes and their descriptions illustrate where imagined details enter a caption.</figcaption>
+</figure></div>
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://arxiv.org/abs/2503.15948">arXiv preprint</a></div>
+<p>Quantifying the realism of images remains a challenging problem in the field of artificial intelligence. For example, an image of Albert Einstein holding a smartphone violates common-sense because modern smartphone were invented after Einstein&#x27;s death. We introduce a novel method for assessing image realism using Large Vision-Language Models (LVLMs) and Natural Language Inference (NLI). Our approach is based on the premise that LVLMs may generate hallucinations when confronted with images that defy common sense. Using LVLM to extract atomic facts from these images, we obtain a mix of accurate facts and erroneous hallucinations. We proceed by calculating pairwise entailment scores among these facts, subsequently aggregating these values to yield a singular reality score. This process serves to identify contradictions between genuine facts and hallucinatory elements, signaling the presence of images that violate common sense. Our approach has achieved a new state-of-the-art performance in zero-shot mode on the WHOOPS! dataset.</p></section>
+<section id="cite"><h2>Citation</h2><p>Elisei Rykov, Kseniia Petrushina, Kseniia Titova, Alexander Panchenko, and Vasily Konovalov (2025): Don&#x27;t Fight Hallucinations, Use Them: Estimating Image Realism using NLI over Atomic Facts. The 4th Workshop on ​Multimodal Fact Checking and Hate Speech Detection co-located with the 39th Annual AAAI Conference on Artificial Intelligence. Philadelphia, PA, USA.</p><div class="citation-tools"><button class="bib-copy" type="button" data-origin="catalogue citation" hidden>Copy BibTeX</button>
 <small>Generated from the catalogue citation</small></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{snlp-2025-don-t-fight-hallucinations-use-them,
   title = {{Don't Fight Hallucinations, Use Them: Estimating Image Realism using NLI over Atomic Facts}},
@@ -36,7 +47,12 @@
   address = {Philadelphia, PA, USA},
   url = {https://arxiv.org/abs/2503.15948}
 }
-</pre></details></section></div>
-<figure><a href="../assets/figures/full/p088-fig1.webp"><img src="../assets/figures/full/p088-fig1.webp" alt="A pair of images from the WHOOPS! dataset with corresponding generated atomic facts. The"></a>
-<figcaption><a href="https://arxiv.org/pdf/2503.15948#page=2">Figure 1 · View source</a></figcaption></figure></div></div>
-</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>
+</pre></details></section>
+</article>
+<div class="explore"><a href="../findings.html#generation">Image generation and visual reasoning</a> <a href="../publications.html">All publications</a></div>
+</main><dialog id="figure-viewer" aria-labelledby="viewer-title">
+  <div class="viewer-panel">
+    <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>
+    <div class="viewer-stage" tabindex="0" aria-label="Figure"><img alt=""></div>
+  </div>
+</dialog><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

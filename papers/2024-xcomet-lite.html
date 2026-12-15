@@ -23,14 +23,25 @@
 <meta name="citation_firstpage" content="21934">
 <meta name="citation_lastpage" content="21949">
 <meta name="citation_pdf_url" content="https://aclanthology.org/2024.emnlp-main.1223.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
-<main id="main" class="publication">
-<div class="masthead"><div class="wrap"><p class="kicker">2024 · EMNLP · Conference</p>
-<h1>xCOMET-lite: Bridging the Gap Between Efficiency and Quality in Learned MT Evaluation Metrics</h1><p>Daniil Larionov, Mikhail Seleznyov, Vasiliy Viskov, Alexander Panchenko, Steffen Eger</p></div></div>
-<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://aclanthology.org/2024.emnlp-main.1223/">View publication</a> <a href="../findings.html#efficiency">Model compression and fine-tuning</a></div>
-<div class="publication-body"><div><p class="excerpt"><strong><a href="https://aclanthology.org/2024.emnlp-main.1223/">Abstract excerpt</a></strong> “To address this issue, we investigate whether the knowledge stored in these large encoders can be compressed while maintaining quality.”</p>
-<section><h2>Citation</h2><p>Daniil Larionov, Mikhail Seleznyov, Vasiliy Viskov, Alexander Panchenko, Steffen Eger (2024): xCOMET-lite: Bridging the Gap Between Efficiency and Quality in Learned MT Evaluation Metrics. In Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing, Miami, Florida, USA. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<main id="main" class="publication wrap">
+<article>
+<div class="paper-heading"><p class="meta">2024 – EMNLP</p><div class="shortcuts"><a href="https://aclanthology.org/2024.emnlp-main.1223.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<h1><a href="https://aclanthology.org/2024.emnlp-main.1223/">xCOMET-lite: Bridging the Gap Between Efficiency and Quality in Learned MT Evaluation Metrics</a></h1>
+<p class="meta authors">Daniil Larionov, Mikhail Seleznyov, Vasiliy Viskov, Alexander Panchenko, Steffen Eger</p>
+<div class="overview">
+<p><strong>Contribution.</strong> xCOMET-lite transfers knowledge from a large translation evaluator into a smaller model.</p>
+<p><strong>Research impact.</strong> On the WMT22 evaluation data it surpassed the compact metrics compared while using half as many parameters.</p>
+<p><strong>Potential application.</strong> A translation platform could score more candidate translations before asking a human reviewer to resolve close calls.</p>
+</div>
+<div class="figure-pair single"><figure>
+<a class="figure-button" href="../assets/figures/full/p100-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p100-fig1.webp" alt="Distillation transfers evaluation behavior from a larger model to a compact one."></a>
+<figcaption><a href="https://aclanthology.org/2024.emnlp-main.1223.pdf#page=1">Figure 1</a>. Distillation transfers evaluation behavior from a larger model to a compact one.</figcaption>
+</figure></div>
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2024.emnlp-main.1223/">ACL Anthology</a></div>
+<p>State-of-the-art trainable machine translation evaluation metrics like xCOMET achieve high correlation with human judgment but rely on large encoders (up to 10.7B parameters), making them computationally expensive and inaccessible to researchers with limited resources. To address this issue, we investigate whether the knowledge stored in these large encoders can be compressed while maintaining quality. We employ distillation, quantization, and pruning techniques to create efficient xCOMET alternatives and introduce a novel data collection pipeline for efficient black-box distillation. Our experiments show that, using quantization, xCOMET can be compressed up to three times with no quality degradation. Additionally, through distillation, we create an 278M-sized xCOMET-lite metric, which has only 2.6% of xCOMET-XXL parameters, but retains 92.1% of its quality. Besides, it surpasses strong small-scale metrics like COMET-22 and BLEURT-20 on the WMT22 metrics challenge dataset by 6.4%, despite using 50% fewer parameters. All code, dataset, and models are available online.</p></section>
+<section id="cite"><h2>Citation</h2><p>Daniil Larionov, Mikhail Seleznyov, Vasiliy Viskov, Alexander Panchenko, Steffen Eger (2024): xCOMET-lite: Bridging the Gap Between Efficiency and Quality in Learned MT Evaluation Metrics. In Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing, Miami, Florida, USA. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2024.emnlp-main.1223.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{larionov-etal-2024-xcomet,
     title = "x{COMET}-lite: Bridging the Gap Between Efficiency and Quality in Learned {MT} Evaluation Metrics",
@@ -52,7 +63,12 @@
     pages = "21934--21949"
 }
 
-</pre></details></section></div>
-<figure><a href="../assets/figures/full/p100-fig1.webp"><img src="../assets/figures/full/p100-fig1.webp" alt="xCOMET can be distilled into a small model, which will be 6-7 percentage points"></a>
-<figcaption><a href="https://aclanthology.org/2024.emnlp-main.1223.pdf#page=1">Figure 1 · View source</a></figcaption></figure></div></div>
-</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>
+</pre></details></section>
+</article>
+<div class="explore"><a href="../findings.html#efficiency">Model compression and fine-tuning</a> <a href="../publications.html">All publications</a></div>
+</main><dialog id="figure-viewer" aria-labelledby="viewer-title">
+  <div class="viewer-panel">
+    <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>
+    <div class="viewer-stage" tabindex="0" aria-label="Figure"><img alt=""></div>
+  </div>
+</dialog><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

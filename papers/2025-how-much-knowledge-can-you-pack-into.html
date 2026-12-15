@@ -26,14 +26,25 @@
 <meta name="citation_firstpage" content="4309">
 <meta name="citation_lastpage" content="4322">
 <meta name="citation_pdf_url" content="https://aclanthology.org/2025.findings-naacl.243.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
-<main id="main" class="publication">
-<div class="masthead"><div class="wrap"><p class="kicker">2025 · NAACL · Conference</p>
-<h1>How Much Knowledge Can You Pack into a LoRA Adapter without Harming LLM?</h1><p>Sergey Pletenev, Maria Marina, Daniil Moskovskiy, Vasily Konovalov, Pavel Braslavski, Alexander Panchenko, Mikhail Salnikov</p></div></div>
-<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://aclanthology.org/2025.findings-naacl.243/">View publication</a> <a href="../findings.html#efficiency">Model compression and fine-tuning</a></div>
-<div class="publication-body"><div><p class="excerpt"><strong><a href="https://aclanthology.org/2025.findings-naacl.243/">Abstract excerpt</a></strong> “In this study, we investigate how new facts can be incorporated into the LLM using LoRA without compromising the previously learned knowledge.”</p>
-<section><h2>Citation</h2><p>Sergey Pletenev, Maria Marina, Daniil Moskovskiy, Vasily Konovalov, Pavel Braslavski, Alexander Panchenko, Mikhail Salnikov (2025): How Much Knowledge Can You Pack into a LoRA Adapter without Harming LLM? In Proceedings of the NAACL-2025 Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics. Albuquerque, NM, USA. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<main id="main" class="publication wrap">
+<article>
+<div class="paper-heading"><p class="meta">2025 – NAACL</p><div class="shortcuts"><a href="https://aclanthology.org/2025.findings-naacl.243.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<h1><a href="https://aclanthology.org/2025.findings-naacl.243/">How Much Knowledge Can You Pack into a LoRA Adapter without Harming LLM?</a></h1>
+<p class="meta authors">Sergey Pletenev, Maria Marina, Daniil Moskovskiy, Vasily Konovalov, Pavel Braslavski, Alexander Panchenko, Mikhail Salnikov</p>
+<div class="overview">
+<p><strong>Contribution.</strong> How many new facts can a model learn through a small LoRA update? The study varies the facts and training settings while tracking existing capabilities.</p>
+<p><strong>Research impact.</strong> Learning more facts can reduce performance elsewhere. The mix of training examples and update settings affects that trade-off.</p>
+<p><strong>Potential application.</strong> A team updating a product assistant could test general questions alongside new product facts.</p>
+</div>
+<div class="figure-pair single"><figure>
+<a class="figure-button" href="../assets/figures/full/p062-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p062-fig1.webp" alt="The plot tracks existing capabilities as the number of newly learned facts increases."></a>
+<figcaption><a href="https://aclanthology.org/2025.findings-naacl.243.pdf#page=1">Figure 1</a>. The plot tracks existing capabilities as the number of newly learned facts increases.</figcaption>
+</figure></div>
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2025.findings-naacl.243/">ACL Anthology</a></div>
+<p>The performance of Large Language Models (LLMs) on many tasks is greatly limited by the knowledge learned during pre-training and stored in the model’s parameters. Low-rank adaptation (LoRA) is a popular and efficient training technique for updating or domain-specific adaptation of LLMs. In this study, we investigate how new facts can be incorporated into the LLM using LoRA without compromising the previously learned knowledge. We fine-tuned Llama-3.1-8B-instruct using LoRA with varying amounts of new knowledge. Our experiments have shown that the best results are obtained when the training data contains a mixture of known and new facts. However, this approach is still potentially harmful because the model’s performance on external question-answering benchmarks declines after such fine-tuning. When the training data is biased towards certain entities, the model tends to regress to few overrepresented answers. In addition, we found that the model becomes more confident and refuses to provide an answer in only few cases. These findings highlight the potential pitfalls of LoRA-based LLM updates and underscore the importance of training data composition and tuning parameters to balance new knowledge integration and general model capabilities.</p></section>
+<section id="cite"><h2>Citation</h2><p>Sergey Pletenev, Maria Marina, Daniil Moskovskiy, Vasily Konovalov, Pavel Braslavski, Alexander Panchenko, Mikhail Salnikov (2025): How Much Knowledge Can You Pack into a LoRA Adapter without Harming LLM? In Proceedings of the NAACL-2025 Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics. Albuquerque, NM, USA. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2025.findings-naacl.243.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{pletenev-etal-2025-much,
     title = "How Much Knowledge Can You Pack into a {L}o{RA} Adapter without Harming {LLM}?",
@@ -58,7 +69,12 @@
     ISBN = "979-8-89176-195-7"
 }
 
-</pre></details></section></div>
-<figure><a href="../assets/figures/full/p062-fig1.webp"><img src="../assets/figures/full/p062-fig1.webp" alt="Decrease in quality with increase of new facts learned by the model: results of"></a>
-<figcaption><a href="https://aclanthology.org/2025.findings-naacl.243.pdf#page=1">Figure 1 · View source</a></figcaption></figure></div></div>
-</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>
+</pre></details></section>
+</article>
+<div class="explore"><a href="../findings.html#efficiency">Model compression and fine-tuning</a> <a href="../publications.html">All publications</a></div>
+</main><dialog id="figure-viewer" aria-labelledby="viewer-title">
+  <div class="viewer-panel">
+    <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>
+    <div class="viewer-stage" tabindex="0" aria-label="Figure"><img alt=""></div>
+  </div>
+</dialog><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

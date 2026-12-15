@@ -24,14 +24,25 @@
 <meta name="citation_firstpage" content="635">
 <meta name="citation_lastpage" content="644">
 <meta name="citation_pdf_url" content="https://aclanthology.org/2023.paclic-1.63.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
-<main id="main" class="publication">
-<div class="masthead"><div class="wrap"><p class="kicker">2023 · PACLIC · Conference</p>
-<h1>Large Language Models Meet Knowledge Graphs to Answer Factoid Questions</h1><p>Salnikov, M., Le, H., Rajput, P., Nikishina, I., Braslavski, P., Malykh, V., Panchenko, A.</p></div></div>
-<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://aclanthology.org/2023.paclic-1.63/">View publication</a> <a href="../findings.html#kgqa">Knowledge graph question answering</a></div>
-<div class="publication-body"><div><p class="excerpt"><strong><a href="https://aclanthology.org/2023.paclic-1.63.pdf">Abstract excerpt</a></strong> “In this paper, we propose a method for exploring pre-trained Textto-Text Language Models enriched with additional information from Knowledge Graphs for answering factoid questions.”</p>
-<section><h2>Citation</h2><p>Salnikov, M., Le, H., Rajput, P., Nikishina, I., Braslavski, P., Malykh, V., Panchenko, A. (2023): Large Language Models Meet Knowledge Graphs to Answer Factoid Questions In Proceedings of the 37th Pacific Asia Conference on Language, Information and Computation (PACLIC 37). December 2–5. Hong Kong.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<main id="main" class="publication wrap">
+<article>
+<div class="paper-heading"><p class="meta">2023 – PACLIC</p><div class="shortcuts"><a href="https://aclanthology.org/2023.paclic-1.63.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<h1><a href="https://aclanthology.org/2023.paclic-1.63/">Large Language Models Meet Knowledge Graphs to Answer Factoid Questions</a></h1>
+<p class="meta authors">Salnikov, M., Le, H., Rajput, P., Nikishina, I., Braslavski, P., Malykh, V., Panchenko, A.</p>
+<div class="overview">
+<p><strong>Contribution.</strong> The authors use knowledge graphs to check the answers proposed by a text generation model. They turn nearby graph connections into text and rerank the candidates.</p>
+<p><strong>Research impact.</strong> Adding this evidence improved the chance that the correct answer appeared first, with reported Hits@1 gains of 4–6%.</p>
+<p><strong>Potential application.</strong> A quiz system could check its most likely answers against known relationships before choosing one.</p>
+</div>
+<div class="figure-pair single"><figure>
+<a class="figure-button" href="../assets/figures/full/p127-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p127-fig1.webp" alt="The graph connects entities mentioned in a factual question with possible answers."></a>
+<figcaption><a href="https://aclanthology.org/2023.paclic-1.63.pdf#page=1">Figure 1</a>. The graph connects entities mentioned in a factual question with possible answers.</figcaption>
+</figure></div>
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2023.paclic-1.63/">ACL Anthology</a></div>
+<p>Recently, it has been shown that the incorporation of structured knowledge into Large Language Models significantly improves the results for a variety of NLP tasks. In this paper, we propose a method for exploring pre-trained Text-to-Text Language Models enriched with additional information from Knowledge Graphs for answering factoid questions. More specifically, we propose an algorithm for subgraphs extraction from a Knowledge Graph based on question entities and answer candidates. Then, we procure easily interpreted information with Transformer-based models through the linearization of the extracted subgraphs. Final re-ranking of the answer candidates with the extracted information boosts Hits@1 scores of the pre-trained text-to-text language models by 4 −6%.</p></section>
+<section id="cite"><h2>Citation</h2><p>Salnikov, M., Le, H., Rajput, P., Nikishina, I., Braslavski, P., Malykh, V., Panchenko, A. (2023): Large Language Models Meet Knowledge Graphs to Answer Factoid Questions In Proceedings of the 37th Pacific Asia Conference on Language, Information and Computation (PACLIC 37). December 2–5. Hong Kong.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2023.paclic-1.63.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{salnikov-etal-2023-large,
     title = "Large Language Models Meet Knowledge Graphs to Answer Factoid Questions",
@@ -62,7 +73,12 @@
     pages = "635--644"
 }
 
-</pre></details></section></div>
-<figure><a href="../assets/figures/full/p127-fig1.webp"><img src="../assets/figures/full/p127-fig1.webp" alt="Example of using Knowledge Graphs for answering factoid questions."></a>
-<figcaption><a href="https://aclanthology.org/2023.paclic-1.63.pdf#page=1">Figure 1 · View source</a></figcaption></figure></div></div>
-</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>
+</pre></details></section>
+</article>
+<div class="explore"><a href="../findings.html#kgqa">Knowledge graph question answering</a> <a href="../publications.html">All publications</a></div>
+</main><dialog id="figure-viewer" aria-labelledby="viewer-title">
+  <div class="viewer-panel">
+    <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>
+    <div class="viewer-stage" tabindex="0" aria-label="Figure"><img alt=""></div>
+  </div>
+</dialog><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

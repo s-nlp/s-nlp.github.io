@@ -28,14 +28,25 @@
 <meta name="citation_firstpage" content="81">
 <meta name="citation_lastpage" content="89">
 <meta name="citation_pdf_url" content="https://aclanthology.org/2025.chomps-main.8.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
-<main id="main" class="publication">
-<div class="masthead"><div class="wrap"><p class="kicker">2025 · CAP-CHOMPS · Workshop</p>
-<h1>SmurfCat at SHROOM-CAP: Factual but Awkward? Fluent but Wrong? Tackling Both in LLM Scientific QA</h1><p>Timur Ionov, Evgenii Nikolaev, Artem Vazhentsev, Mikhail Chaichuk, Anton Korznikov, Elena Tutubalina, Alexander Panchenko, Vasily Konovalov, and Elisei Rykov.</p></div></div>
-<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://aclanthology.org/2025.chomps-main.8/">View publication</a> <a href="../findings.html#uncertainty">Uncertainty and hallucination detection</a></div>
-<div class="publication-body"><div><p class="excerpt"><strong><a href="https://aclanthology.org/2025.chomps-main.8/">Paper summary</a></strong> Smurfcat combines uncertainty estimates, encoder-based classifiers and other signals to detect hallucinations in the SHROOM-CAP shared task.</p>
-<section><h2>Citation</h2><p>Timur Ionov, Evgenii Nikolaev, Artem Vazhentsev, Mikhail Chaichuk, Anton Korznikov, Elena Tutubalina, Alexander Panchenko, Vasily Konovalov, and Elisei Rykov. (2025): SmurfCat at SHROOM-CAP: Factual but Awkward? Fluent but Wrong? Tackling Both in LLM Scientific QA. In Proceedings of the 1st Workshop on Confabulation, Hallucinations and Overgeneration in Multilingual and Practical Settings (CHOMPS 2025), pages 81–89, Mumbai, India. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<main id="main" class="publication wrap">
+<article>
+<div class="paper-heading"><p class="meta">2025 – CAP-CHOMPS</p><div class="shortcuts"><a href="https://aclanthology.org/2025.chomps-main.8.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<h1><a href="https://aclanthology.org/2025.chomps-main.8/">SmurfCat at SHROOM-CAP: Factual but Awkward? Fluent but Wrong? Tackling Both in LLM Scientific QA</a></h1>
+<p class="meta authors">Timur Ionov, Evgenii Nikolaev, Artem Vazhentsev, Mikhail Chaichuk, Anton Korznikov, Elena Tutubalina, Alexander Panchenko, Vasily Konovalov, and Elisei Rykov.</p>
+<div class="overview">
+<p><strong>Contribution.</strong> SmurfCat checks multilingual scientific writing for two kinds of problems. A sentence may state a false fact or express a valid claim awkwardly.</p>
+<p><strong>Research impact.</strong> Combining uncertainty estimates with several types of language model helps distinguish factual errors from fluency problems.</p>
+<p><strong>Potential application.</strong> An editorial assistant could route questionable claims to a subject expert and phrasing issues to a copy editor.</p>
+</div>
+<div class="figure-pair single"><figure>
+<a class="figure-button" href="../assets/figures/full/p011-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p011-fig1.webp" alt="The chart shows how translation changes the distribution of training examples."></a>
+<figcaption><a href="https://aclanthology.org/2025.chomps-main.8.pdf#page=3">Figure 1</a>. The chart shows how translation changes the distribution of training examples.</figcaption>
+</figure></div>
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2025.chomps-main.8/">ACL Anthology</a></div>
+<p>Large Language Models (LLMs) often generate hallucinations, a critical issue in domains like scientific communication where factual accuracy and fluency are essential. The SHROOM-CAP shared task addresses this challenge by evaluating Factual Mistakes and Fluency Mistakes across diverse languages, extending earlier SHROOM editions to the scientific domain. We present Smurfcat, our system for SHROOM-CAP, which integrates three complementary approaches: uncertainty estimation (white-box and black-box signals), encoder-based classifiers (Multilingual Modern BERT), and decoder-based judges (instruction-tuned LLMs with classification heads). Results show that decoder-based judges achieve the strongest overall performance, while uncertainty methods and encoders provide complementary strengths. Our findings highlight the value of combining uncertainty signals with encoder and decoder architectures for robust, multilingual detection of hallucinations and related errors in scientific publications.</p></section>
+<section id="cite"><h2>Citation</h2><p>Timur Ionov, Evgenii Nikolaev, Artem Vazhentsev, Mikhail Chaichuk, Anton Korznikov, Elena Tutubalina, Alexander Panchenko, Vasily Konovalov, and Elisei Rykov. (2025): SmurfCat at SHROOM-CAP: Factual but Awkward? Fluent but Wrong? Tackling Both in LLM Scientific QA. In Proceedings of the 1st Workshop on Confabulation, Hallucinations and Overgeneration in Multilingual and Practical Settings (CHOMPS 2025), pages 81–89, Mumbai, India. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2025.chomps-main.8.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{ionov-etal-2025-smurfcat,
     title = "{S}murf{C}at at {SHROOM}-{CAP}: Factual but Awkward? Fluent but Wrong? Tackling Both in {LLM} Scientific {QA}",
@@ -68,7 +79,12 @@
     ISBN = "979-8-89176-308-1"
 }
 
-</pre></details></section></div>
-<figure><a href="../assets/figures/full/p011-fig1.webp"><img src="../assets/figures/full/p011-fig1.webp" alt="Training data with translation augmentation distribution."></a>
-<figcaption><a href="https://aclanthology.org/2025.chomps-main.8.pdf#page=3">Figure 1 · View source</a></figcaption></figure></div></div>
-</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>
+</pre></details></section>
+</article>
+<div class="explore"><a href="../findings.html#uncertainty">Uncertainty and hallucination detection</a> <a href="../publications.html">All publications</a></div>
+</main><dialog id="figure-viewer" aria-labelledby="viewer-title">
+  <div class="viewer-panel">
+    <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>
+    <div class="viewer-stage" tabindex="0" aria-label="Figure"><img alt=""></div>
+  </div>
+</dialog><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

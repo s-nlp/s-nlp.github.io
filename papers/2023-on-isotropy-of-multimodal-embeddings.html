@@ -23,14 +23,25 @@
 <meta name="citation_volume" content="14">
 <meta name="citation_issue" content="7">
 <meta name="citation_doi" content="10.3390/INFO14070392">
-<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
-<main id="main" class="publication">
-<div class="masthead"><div class="wrap"><p class="kicker">2023 · Information · Journal articles</p>
-<h1>On Isotropy of Multimodal Embeddings</h1><p>Tyshchuk K., Karpikova P., Spiridonov A., Prutianova A., Razzhigaev A. and Panchenko A.</p></div></div>
-<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://doi.org/10.3390/INFO14070392">View publication</a> <a href="../findings.html#multimodal">Multimodal learning and dialogue</a></div>
-<div class="publication-body"><div><p class="excerpt"><strong><a href="https://doi.org/10.3390/info14070392">Abstract excerpt</a></strong> “We aimed to deepen the understanding of the embedding space of multimodal embeddings, which has previously been unexplored in this respect, and study the…”</p>
-<section><h2>Citation</h2><p>Tyshchuk K., Karpikova P., Spiridonov A., Prutianova A., Razzhigaev A. and Panchenko A. (2023): On Isotropy of Multimodal Embeddings. Journal of Information. MDPI</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<main id="main" class="publication wrap">
+<article>
+<div class="paper-heading"><p class="meta">2023 – Information</p><div class="shortcuts"><a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<h1><a href="https://doi.org/10.3390/INFO14070392">On Isotropy of Multimodal Embeddings</a></h1>
+<p class="meta authors">Tyshchuk K., Karpikova P., Spiridonov A., Prutianova A., Razzhigaev A. and Panchenko A.</p>
+<div class="overview">
+<p><strong>Contribution.</strong> The authors study whether image and text representations spread evenly across their mathematical space or concentrate in a few directions.</p>
+<p><strong>Research impact.</strong> They show that the space can be made easier to visualize with little loss on the tasks tested, and sometimes with improved performance.</p>
+<p><strong>Potential application.</strong> An analyst could explore clusters of related images and check whether an unexpected grouping reflects a limitation of the model.</p>
+</div>
+<div class="figure-pair single"><figure>
+<a class="figure-button" href="../assets/figures/full/p141-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p141-fig1.webp" alt="A projection of image representations reveals how related examples cluster."></a>
+<figcaption><a href="https://www.mdpi.com/2078-2489/14/7/392/pdf?version=1688969520#page=2">Figure 1</a>. A projection of image representations reveals how related examples cluster.</figcaption>
+</figure></div>
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://doi.org/10.3390/info14070392">Source</a></div>
+<p>Embeddings, i.e., vector representations of objects, such as texts, images, or graphs, play a key role in deep learning methodologies nowadays. Prior research has shown the importance of analyzing the isotropy of textual embeddings for transformer-based text encoders, such as the BERT model. Anisotropic word embeddings do not use the entire space, instead concentrating on a narrow cone in such a pretrained vector space, negatively affecting the performance of applications, such as textual semantic similarity. Transforming a vector space to optimize isotropy has been shown to be beneficial for improving performance in text processing tasks. This paper is the first comprehensive investigation of the distribution of multimodal embeddings using the example of OpenAI’s CLIP pretrained model. We aimed to deepen the understanding of the embedding space of multimodal embeddings, which has previously been unexplored in this respect, and study the impact on various end tasks. Our initial efforts were focused on measuring the alignment of image and text embedding distributions, with an emphasis on their isotropic properties. In addition, we evaluated several gradient-free approaches to enhance these properties, establishing their efficiency in improving the isotropy/alignment of the embeddings and, in certain cases, the zero-shot classification accuracy. Significantly, our analysis revealed that both CLIP and BERT models yielded embeddings situated within a cone immediately after initialization and preceding training. However, they were mostly isotropic in the local sense. We further extended our investigation to the structure of multilingual CLIP text embeddings, confirming that the observed characteristics were language-independent. By computing the few-shot classification accuracy and point-cloud metrics, we provide evidence of a strong correlation among multilingual embeddings. Embeddings transformation using the methods described in this article makes it easier to visualize embeddings. At the same time, multiple experiments that we conducted showed that, in regard to the transformed embeddings, the downstream tasks performance does not drop substantially (and sometimes is even improved). This means that one could obtain an easily visualizable embedding space, without substantially losing the quality of downstream tasks.</p></section>
+<section id="cite"><h2>Citation</h2><p>Tyshchuk K., Karpikova P., Spiridonov A., Prutianova A., Razzhigaev A. and Panchenko A. (2023): On Isotropy of Multimodal Embeddings. Journal of Information. MDPI</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://api.dblp.org/v1/rec/journals/information/TyshchukKSPRP23.bib">BibTeX from DBLP</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@article{DBLP:journals/information/TyshchukKSPRP23,
   author       = {Kirill Tyshchuk and
@@ -52,7 +63,12 @@
   bibsource    = {dblp computer science bibliography, https://dblp.org}
 }
 
-</pre></details></section></div>
-<figure><a href="../assets/figures/full/p141-fig1.webp"><img src="../assets/figures/full/p141-fig1.webp" alt="Semantic visualization of image embeddings."></a>
-<figcaption><a href="https://www.mdpi.com/2078-2489/14/7/392/pdf?version=1688969520#page=2">Figure 1 · View source</a></figcaption></figure></div></div>
-</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>
+</pre></details></section>
+</article>
+<div class="explore"><a href="../findings.html#multimodal">Multimodal learning and dialogue</a> <a href="../publications.html">All publications</a></div>
+</main><dialog id="figure-viewer" aria-labelledby="viewer-title">
+  <div class="viewer-panel">
+    <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>
+    <div class="viewer-stage" tabindex="0" aria-label="Figure"><img alt=""></div>
+  </div>
+</dialog><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

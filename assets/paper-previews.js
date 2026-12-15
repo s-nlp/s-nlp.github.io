@@ -228,7 +228,7 @@ const paperPreviews = {
   "visual": {
    "image": "assets/figures/p017-fig1.webp",
    "label": "Figure 1",
-   "alt": "Drift Inspector frontend in Map view representing an interactive WebGL map of 16,576 atomic",
+   "alt": "Drift Inspector displays a map of 16,576 research claims grouped by topic.",
    "source": "https://aclanthology.org/2026.emnlp-demos.13.pdf#page=2",
    "width": 576,
    "height": 281,
@@ -258,7 +258,7 @@ const paperPreviews = {
   "visual": {
    "image": "assets/figures/p019-fig1.webp",
    "label": "Figure 1",
-   "alt": "Entity-level comparison of FactOWL to FActScore’s manual precision.",
+   "alt": "FactOWL gives both models higher factuality scores as it retrieves more passages to check their claims.",
    "source": "https://raw.githubusercontent.com/s-nlp/factowl/refs/heads/landing-page/static/pdfs/FactOWL.pdf#page=4",
    "width": 576,
    "height": 406,
@@ -292,10 +292,10 @@ const paperPreviews = {
   "visual": {
    "image": "assets/figures/p022-fig1.webp",
    "label": "Figure 1",
-   "alt": "Attention weights in the 29th layer of Llama-3.1 8B from each generated token to",
-   "source": "https://arxiv.org/pdf/2505.20045#page=2",
-   "width": 576,
-   "height": 256,
+   "alt": "Attention to the preceding token drops when Llama generates the word “falcon.”",
+   "source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/vazhentsev26a/vazhentsev26a.pdf#page=2",
+   "width": 577,
+   "height": 252,
    "fullImage": "assets/figures/full/p022-fig1.webp"
   }
  },
@@ -678,10 +678,10 @@ const paperPreviews = {
   "visual": {
    "image": "assets/figures/p049-fig1.webp",
    "label": "Figure 1",
-   "alt": "Attention weights in the 29th layer of Llama-3.1 8B from each generated token to",
+   "alt": "Attention to the preceding token drops when Llama generates the word “falcon.”",
    "source": "https://arxiv.org/pdf/2505.20045#page=2",
-   "width": 576,
-   "height": 256,
+   "width": 577,
+   "height": 252,
    "fullImage": "assets/figures/full/p049-fig1.webp"
   }
  },
@@ -779,10 +779,10 @@ const paperPreviews = {
   "visual": {
    "image": "assets/figures/p056-fig1.webp",
    "label": "Figure 1",
-   "alt": "HATEPRISM: Proactive content moderation with the integration of spectrum involving government and social media",
+   "alt": "HatePRISM draws on policy, platform rules and research to guide content moderation.",
    "source": "https://aclanthology.org/2025.findings-acl.824.pdf#page=1",
-   "width": 576,
-   "height": 185,
+   "width": 577,
+   "height": 161,
    "fullImage": "assets/figures/full/p056-fig1.webp"
   }
  },
@@ -1113,10 +1113,10 @@ const paperPreviews = {
   "visual": {
    "image": "assets/figures/p083-fig1.webp",
    "label": "Figure 1",
-   "alt": "HATEPRISM: Proactive content moderation with the integration of spectrum involving government and social media",
+   "alt": "HatePRISM draws on policy, platform rules and research to guide content moderation.",
    "source": "https://aclanthology.org/2025.findings-acl.824.pdf#page=1",
-   "width": 576,
-   "height": 185,
+   "width": 577,
+   "height": 161,
    "fullImage": "assets/figures/full/p083-fig1.webp"
   }
  },
@@ -2041,7 +2041,7 @@ const paperPreviews = {
   "visual": {
    "image": "assets/figures/p152-fig4.webp",
    "label": "Figure 4",
-   "alt": "Cross-modal Contextualized Hidden State Projection Method (CHSP): graph-based BERT architecture that makes use of",
+   "alt": "The prediction model combines information from a graph with contextual word representations.",
    "source": "https://aclanthology.org/2022.aacl-demo.5.pdf#page=4",
    "width": 576,
    "height": 468,

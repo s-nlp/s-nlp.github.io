@@ -22,14 +22,22 @@
 <meta name="citation_firstpage" content="5683">
 <meta name="citation_lastpage" content="5691">
 <meta name="citation_pdf_url" content="https://aclanthology.org/2022.lrec-1.610.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
-<main id="main" class="publication">
-<div class="masthead"><div class="wrap"><p class="kicker">2022 · LREC · Conference</p>
-<h1>RuPAWS: A Russian Adversarial Dataset for Paraphrase Identification</h1><p>Nikita Martynov, Irina Krotova, Varvara Logacheva, Alexander Panchenko, Olga Kozlova, Nikita Semenov</p></div></div>
-<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://aclanthology.org/2022.lrec-1.610/">View publication</a> <a href="../findings.html#style">Style transfer and paraphrasing</a></div>
-<div class="publication-body"><div><p class="excerpt"><strong><a href="https://aclanthology.org/2022.lrec-1.610/">Paper summary</a></strong> RuPAWS tests paraphrase identification in Russian using pairs with overlapping words that can differ in meaning.</p>
-<section><h2>Citation</h2><p>Nikita Martynov, Irina Krotova, Varvara Logacheva, Alexander Panchenko, Olga Kozlova, Nikita Semenov (2022): RuPAWS: A Russian Adversarial Dataset for Paraphrase Identification. Proceedings of the Thirteenth Language Resources and Evaluation Conference. 2022.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<main id="main" class="publication wrap">
+<article>
+<div class="paper-heading"><p class="meta">2022 – LREC</p><div class="shortcuts"><a href="https://aclanthology.org/2022.lrec-1.610.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<h1><a href="https://aclanthology.org/2022.lrec-1.610/">RuPAWS: A Russian Adversarial Dataset for Paraphrase Identification</a></h1>
+<p class="meta authors">Nikita Martynov, Irina Krotova, Varvara Logacheva, Alexander Panchenko, Olga Kozlova, Nikita Semenov</p>
+<div class="overview">
+<p><strong>Contribution.</strong> RuPAWS pairs Russian sentences that share many words but may describe different events.</p>
+<p><strong>Research impact.</strong> Simple baselines struggle even with training examples. The dataset exposes how much a model relies on word order and grammar when recognizing paraphrases.</p>
+<p><strong>Potential application.</strong> A search engine could be tested on whether it distinguishes “Anna called Ivan” from “Ivan called Anna.”</p>
+</div>
+
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2022.lrec-1.610/">ACL Anthology</a></div>
+<p>Paraphrase identification task can be easily challenged by changing word order, e.g. as in “Can a good person become bad?”. While for English this problem was tackled by the PAWS dataset (Zhang et al., 2019), datasets for Russian paraphrase detection lack non-paraphrase examples with high lexical overlap. We present RuPAWS, the first adversarial dataset for Russian paraphrase identification. Our dataset consists of examples from PAWS translated to the Russian language and manually annotated by native speakers. We compare it to the largest available dataset for Russian ParaPhraser and show that the best available paraphrase identifiers for the Russian language fail on the RuPAWS dataset. At the same time, the state-of-the-art paraphrasing model RuBERT trained on both RuPAWS and ParaPhraser obtains high performance on the RuPAWS dataset while maintaining its accuracy on the ParaPhraser benchmark. We also show that RuPAWS can measure the sensitivity of models to word order and syntax structure since simple baselines fail even when given RuPAWS training samples.</p></section>
+<section id="cite"><h2>Citation</h2><p>Nikita Martynov, Irina Krotova, Varvara Logacheva, Alexander Panchenko, Olga Kozlova, Nikita Semenov (2022): RuPAWS: A Russian Adversarial Dataset for Paraphrase Identification. Proceedings of the Thirteenth Language Resources and Evaluation Conference. 2022.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2022.lrec-1.610.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{martynov-etal-2022-rupaws,
     title = "{R}u{PAWS}: A {R}ussian Adversarial Dataset for Paraphrase Identification",
@@ -61,6 +69,7 @@
     pages = "5683--5691"
 }
 
-</pre></details></section></div>
-</div></div>
+</pre></details></section>
+</article>
+<div class="explore"><a href="../findings.html#style">Style transfer and paraphrasing</a> <a href="../publications.html">All publications</a></div>
 </main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

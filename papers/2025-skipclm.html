@@ -22,14 +22,25 @@
 <meta name="citation_firstpage" content="517">
 <meta name="citation_lastpage" content="528">
 <meta name="citation_pdf_url" content="https://aclanthology.org/2025.naacl-srw.50.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
-<main id="main" class="publication">
-<div class="masthead"><div class="wrap"><p class="kicker">2025 · NAACL · Conference</p>
-<h1>SkipCLM: Enhancing Crosslingual Alignment of Decoder Transformer Models via Contrastive Learning and Skip Connection</h1><p>Nikita Sushko, Alexander Panchenko, Elena Tutubalina</p></div></div>
-<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://aclanthology.org/2025.naacl-srw.50/">View publication</a> <a href="../findings.html#translation">Cross-lingual transfer and translation</a></div>
-<div class="publication-body"><div><p class="excerpt"><strong><a href="https://aclanthology.org/2025.naacl-srw.50/">Abstract excerpt</a></strong> “This paper proposes SkipCLM, a novel method for improving multilingual machine translation in Decoder Transformers.”</p>
-<section><h2>Citation</h2><p>Nikita Sushko, Alexander Panchenko, Elena Tutubalina (2025): SkipCLM: Enhancing Crosslingual Alignment of Decoder Transformer Models via Contrastive Learning and Skip Connection. In Proceedings of the NAACL-2025 SRW: Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics. Albuquerque, NM, USA. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<main id="main" class="publication wrap">
+<article>
+<div class="paper-heading"><p class="meta">2025 – NAACL</p><div class="shortcuts"><a href="https://aclanthology.org/2025.naacl-srw.50.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<h1><a href="https://aclanthology.org/2025.naacl-srw.50/">SkipCLM: Enhancing Crosslingual Alignment of Decoder Transformer Models via Contrastive Learning and Skip Connection</a></h1>
+<p class="meta authors">Nikita Sushko, Alexander Panchenko, Elena Tutubalina</p>
+<div class="overview">
+<p><strong>Contribution.</strong> SkipCLM trains a translation model to bring representations of matching sentences in different languages closer together.</p>
+<p><strong>Research impact.</strong> Tests on FLORES-101 showed particular improvements for translation from English into German and Chinese over the training methods compared.</p>
+<p><strong>Potential application.</strong> A translation researcher could check which language pairs benefit from adding an alignment objective.</p>
+</div>
+<div class="figure-pair single"><figure>
+<a class="figure-button" href="../assets/figures/full/p059-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p059-fig1.webp" alt="The extra training objective rewards agreement between corresponding sentences."></a>
+<figcaption><a href="https://aclanthology.org/2025.naacl-srw.50.pdf#page=1">Figure 1</a>. The extra training objective rewards agreement between corresponding sentences.</figcaption>
+</figure></div>
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2025.naacl-srw.50/">ACL Anthology</a></div>
+<p>This paper proposes SkipCLM, a novel method for improving multilingual machine translation in Decoder Transformers. We augment contrastive learning for cross-lingual alignment with a trainable skip connection to preserve information crucial for accurate target language generation. Experiments with XGLM-564M on the Flores-101 benchmark demonstrate improved performance, particularly for en-de and en-zh direction translations, compared to direct sequence-to-sequence training and existing contrastive learning methods. Code is available at: https://github.com/s-nlp/skipclm.</p></section>
+<section id="cite"><h2>Citation</h2><p>Nikita Sushko, Alexander Panchenko, Elena Tutubalina (2025): SkipCLM: Enhancing Crosslingual Alignment of Decoder Transformer Models via Contrastive Learning and Skip Connection. In Proceedings of the NAACL-2025 SRW: Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics. Albuquerque, NM, USA. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2025.naacl-srw.50.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{sushko-etal-2025-skipclm,
     title = "{S}kip{CLM}: Enhancing Crosslingual Alignment of Decoder Transformer Models via Contrastive Learning and Skip Connection",
@@ -53,7 +64,12 @@
     ISBN = "979-8-89176-192-6"
 }
 
-</pre></details></section></div>
-<figure><a href="../assets/figures/full/p059-fig1.webp"><img src="../assets/figures/full/p059-fig1.webp" alt="In SkipCLM we’ve added an InfoNCE to the final loss function to facilitate better"></a>
-<figcaption><a href="https://aclanthology.org/2025.naacl-srw.50.pdf#page=1">Figure 1 · View source</a></figcaption></figure></div></div>
-</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>
+</pre></details></section>
+</article>
+<div class="explore"><a href="../findings.html#translation">Cross-lingual transfer and translation</a> <a href="../publications.html">All publications</a></div>
+</main><dialog id="figure-viewer" aria-labelledby="viewer-title">
+  <div class="viewer-panel">
+    <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>
+    <div class="viewer-stage" tabindex="0" aria-label="Figure"><img alt=""></div>
+  </div>
+</dialog><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

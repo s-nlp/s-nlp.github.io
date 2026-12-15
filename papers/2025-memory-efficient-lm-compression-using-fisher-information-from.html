@@ -21,14 +21,22 @@
 <meta name="citation_doi" content="10.1007/978-3-031-97141-9_2">
 <meta name="citation_firstpage" content="19">
 <meta name="citation_lastpage" content="33">
-<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
-<main id="main" class="publication">
-<div class="masthead"><div class="wrap"><p class="kicker">2025 · NLDB · Conference</p>
-<h1>Memory Efficient LM Compression using Fisher Information from Low-Rank Representations</h1><p>Moskovskiy, D., Pletenev, S., Zagoruyko, S., Panchenko, A.</p></div></div>
-<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://doi.org/10.1007/978-3-031-97141-9_2">View publication</a> <a href="../findings.html#efficiency">Model compression and fine-tuning</a></div>
-<div class="publication-body"><div><p class="excerpt"><strong><a href="https://doi.org/10.1007/978-3-031-97141-9_2">Abstract excerpt</a></strong> “We introduce a simple, yet powerful, modification of FWSVD that enables compression of models previously unavailable with the original approach.”</p>
-<section><h2>Citation</h2><p>Moskovskiy, D., Pletenev, S., Zagoruyko, S., Panchenko, A. (2025): Memory Efficient LM Compression using Fisher Information from Low-Rank Representations. In Proceedings of the 30th International Conference on Natural Language &amp; Information Systems (NLDB). Kanazawa, Japan. Lecture Notes in Computer Science, Springer-Nature.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<main id="main" class="publication wrap">
+<article>
+<div class="paper-heading"><p class="meta">2025 – NLDB</p><div class="shortcuts"><a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<h1><a href="https://doi.org/10.1007/978-3-031-97141-9_2">Memory Efficient LM Compression using Fisher Information from Low-Rank Representations</a></h1>
+<p class="meta authors">Moskovskiy, D., Pletenev, S., Zagoruyko, S., Panchenko, A.</p>
+<div class="overview">
+<p><strong>Contribution.</strong> The study reduces the memory needed to compress a language model by estimating which parts of its weight matrices matter most.</p>
+<p><strong>Research impact.</strong> Tests across entity recognition, summarization, question answering and language understanding examine how well the smaller representations retain useful behavior.</p>
+<p><strong>Potential application.</strong> An engineer could use the method to fit a text model into a smaller memory budget.</p>
+</div>
+
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://doi.org/10.1007/978-3-031-97141-9_2">Source</a></div>
+<p>Although modern language models (LMs) demonstrate excellent performance in diverse text processing tasks, the substantial GPU memory required to load and infer these models can be prohibitive to users. To compress and accelerate LMs, various techniques, such as quantization, distillation, pruning, and low-rank factorization, are used. In this work, we focus on improving a method from the latter category, namely, a recent technique Fisher-Weighted Singular Value Decomposition (FWSVD). Despite its efficiency, FWSVD requires fine-tuning of the whole model on a downstream task. We introduce a simple, yet powerful, modification of FWSVD that enables compression of models previously unavailable with the original approach. By combining LoRA with FWSVD we demonstrate that low-rank-based compression can be achieved without storing the full gradients, sometimes even outperforming the original full fine-tuning. We evaluate our proposed approach on various NLP tasks, including NLU, NER, text summarization, and QA, showing its effectiveness compared to strong baselines.</p></section>
+<section id="cite"><h2>Citation</h2><p>Moskovskiy, D., Pletenev, S., Zagoruyko, S., Panchenko, A. (2025): Memory Efficient LM Compression using Fisher Information from Low-Rank Representations. In Proceedings of the 30th International Conference on Natural Language &amp; Information Systems (NLDB). Kanazawa, Japan. Lecture Notes in Computer Science, Springer-Nature.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://api.dblp.org/v1/rec/conf/nldb/MoskovskiyPZP25.bib">BibTeX from DBLP</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{DBLP:conf/nldb/MoskovskiyPZP25,
   author       = {Daniil Moskovskiy and
@@ -53,6 +61,7 @@
   bibsource    = {dblp computer science bibliography, https://dblp.org}
 }
 
-</pre></details></section></div>
-</div></div>
+</pre></details></section>
+</article>
+<div class="explore"><a href="../findings.html#efficiency">Model compression and fine-tuning</a> <a href="../publications.html">All publications</a></div>
 </main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

@@ -23,14 +23,25 @@
 <meta name="citation_firstpage" content="2331">
 <meta name="citation_lastpage" content="2350">
 <meta name="citation_pdf_url" content="https://aclanthology.org/2024.acl-long.127.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
-<main id="main" class="publication">
-<div class="masthead"><div class="wrap"><p class="kicker">2024 · ACL · Conference</p>
-<h1>TaxoLLaMA: WordNet-based Model for Solving Multiple Lexical Semantic Tasks</h1><p>Moskvoretskii, V., Neminova, E., Lobanova, A., Panchenko, A., Nikishina, I.</p></div></div>
-<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://aclanthology.org/2024.acl-long.127/">View publication</a> <a href="../findings.html#taxonomy">Taxonomy induction and enrichment</a></div>
-<div class="publication-body"><div><p class="excerpt"><strong><a href="https://aclanthology.org/2024.acl-long.127/">Abstract excerpt</a></strong> “We also explore its hidden multilingual and domain adaptation capabilities with a little tuning or few-shot learning.”</p>
-<section><h2>Citation</h2><p>Moskvoretskii, V., Neminova, E., Lobanova, A., Panchenko, A., Nikishina, I. (2024): TaxoLLaMA: WordNet-based Model for Solving Multiple Lexical Semantic Tasks. In Proceedings of the 62th Annual Meeting of the Association for Computational Linguistics. Bangkok, Thailand. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<main id="main" class="publication wrap">
+<article>
+<div class="paper-heading"><p class="meta">2024 – ACL – 42 citations</p><div class="shortcuts"><a href="https://aclanthology.org/2024.acl-long.127.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="../resources.html#taxollama">Resources</a></div></div>
+<h1><a href="https://aclanthology.org/2024.acl-long.127/">TaxoLLaMA: WordNet-based Model for Solving Multiple Lexical Semantic Tasks</a></h1>
+<p class="meta authors">Moskvoretskii, V., Neminova, E., Lobanova, A., Panchenko, A., Nikishina, I.</p>
+<div class="overview">
+<p><strong>Contribution.</strong> TaxoLLaMA trains a compact adapter on parent–child relations from WordNet. A common prediction task teaches a language model to propose a broader term for a given concept.</p>
+<p><strong>Research impact.</strong> The model achieved the best reported result on 11 of 16 tasks in the paper, spanning taxonomy enrichment, construction, hypernym discovery and lexical entailment.</p>
+<p><strong>Potential application.</strong> A curator could use the model to shortlist parent categories for a term that has just entered a specialist vocabulary.</p>
+</div>
+<div class="figure-pair">
+<figure><button type="button" class="figure-button" aria-haspopup="dialog" aria-label="Enlarge Figure 1 from TaxoLLaMA: WordNet-based Model for Solving Multiple Lexical Semantic Tasks"><img src="../assets/figures/full/p101-fig1.webp" width="2063" height="2801" loading="lazy" alt="WordNet relations supply training examples for TaxoLLaMA"></button><figcaption><a href="https://aclanthology.org/2024.acl-long.127.pdf#page=1">Figure 1</a>. WordNet relations supply training examples for TaxoLLaMA.</figcaption></figure>
+<figure><button type="button" class="figure-button" aria-haspopup="dialog" aria-label="Enlarge Illustrative example from TaxoLLaMA: WordNet-based Model for Solving Multiple Lexical Semantic Tasks"><img src="../assets/highlights/taxollama.svg" width="1600" height="880" loading="lazy" alt="Learning to name a broader category"></button><figcaption><a href="https://aclanthology.org/2024.acl-long.127/">Illustrative example</a>. Learning to name a broader category.</figcaption></figure>
+</div>
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2024.acl-long.127/">ACL Anthology</a></div>
+<p>In this paper, we explore the capabilities of LLMs in capturing lexical-semantic knowledge from WordNet on the example of the LLaMA-2-7b model and test it on multiple lexical semantic tasks. As the outcome of our experiments, we present TaxoLLaMA, the “all-in-one” model for taxonomy-related tasks, lightweight due to 4-bit quantization and LoRA. TaxoLLaMA achieves 11 SOTA results, and 4 top-2 results out of 16 tasks on the Taxonomy Enrichment, Hypernym Discovery, Taxonomy Construction, and Lexical Entailment tasks. Moreover, it demonstrates a very strong zero-shot performance on Lexical Entailment and Taxonomy Construction with no fine-tuning. We also explore its hidden multilingual and domain adaptation capabilities with a little tuning or few-shot learning. All datasets, code, and pre-trained models are available online (code: https://github.com/VityaVitalich/TaxoLLaMA)</p></section>
+<section id="cite"><h2>Citation</h2><p>Moskvoretskii, V., Neminova, E., Lobanova, A., Panchenko, A., Nikishina, I. (2024): TaxoLLaMA: WordNet-based Model for Solving Multiple Lexical Semantic Tasks. In Proceedings of the 62th Annual Meeting of the Association for Computational Linguistics. Bangkok, Thailand. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2024.acl-long.127.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{moskvoretskii-etal-2024-taxollama,
     title = "{T}axo{LL}a{MA}: {W}ord{N}et-based Model for Solving Multiple Lexical Semantic Tasks",
@@ -52,7 +63,12 @@
     pages = "2331--2350"
 }
 
-</pre></details></section></div>
-<figure><a href="../assets/figures/full/p101-fig1.webp"><img src="../assets/figures/full/p101-fig1.webp" alt="Training procedure of TaxoLLaMA: hypernym relations from the WordNet are linearized and fed"></a>
-<figcaption><a href="https://aclanthology.org/2024.acl-long.127.pdf#page=1">Figure 1 · View source</a></figcaption></figure></div></div>
-</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>
+</pre></details></section>
+</article>
+<div class="explore"><a href="../top-papers-5.html#paper-taxollama">Top papers</a> <a href="../findings.html#taxonomy">Taxonomy induction and enrichment</a> <a href="../publications.html">All publications</a></div>
+</main><dialog id="figure-viewer" aria-labelledby="viewer-title">
+  <div class="viewer-panel">
+    <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>
+    <div class="viewer-stage" tabindex="0" aria-label="Figure"><img alt=""></div>
+  </div>
+</dialog><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>
