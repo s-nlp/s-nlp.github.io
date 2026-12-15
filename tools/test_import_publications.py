@@ -25,7 +25,7 @@ class ImportTests(unittest.TestCase):
         for folder in ['assets', 'tools']:
             (self.site / folder).mkdir()
         for path in [*importer.ROOT.glob('*.html'), *importer.ROOT.glob('assets/*.js'),
-                     importer.ROOT / 'tools/import_publications.py']:
+                     *importer.ROOT.glob('tools/*.py'), importer.ROOT / 'tools/catalogue-edits.json']:
             shutil.copy(path, self.site / path.relative_to(importer.ROOT))
         self.source = self.site / 'source.xlsx'
         shutil.copy(FIXTURE, self.source)
@@ -45,8 +45,8 @@ class ImportTests(unittest.TestCase):
         self.assertIn('Row 52: duplicate', log)
         self.assertIn('Row 85: citation says 2024', log)
         self.assertIn('Row 11: skipping', log)
-        self.assertEqual(len(self.records()), 268)
-        self.assertEqual(sum(not r['book'] for r in self.records()), 247)
+        self.assertEqual(len(self.records()), 276)
+        self.assertEqual(sum(not r['book'] for r in self.records()), 254)
         self.assertNotIn('year=2027"', (self.site / 'index.html').read_text(encoding='utf-8'))
         self.cli('--check')
 
@@ -58,24 +58,52 @@ class ImportTests(unittest.TestCase):
         sheet[f'F{sheet.max_row}'].hyperlink = 'https://example.org/paper'
         sheet.append([None, 'Edited volume', 2028, '-', 'Test', 'B. Editor (2028): A volume.'])
         wb.save(self.source)
-        self.cli('--check', status=1)
-        self.assertEqual(len(self.records()), 268)
+        warnings = self.cli('--check', status=1)
+        self.assertIn('Needs Findings assignment: 2027 New work', warnings)
+        self.assertEqual(len(self.records()), 276)
         self.cli()
         self.cli('--check', '--sheet', sheet.title)
         records = self.records()
-        self.assertEqual(len(records), 270)
-        self.assertEqual(records[-2]['url'], 'https://example.org/paper')
+        self.assertEqual(len(records), 278)
+        self.assertEqual(next(r for r in records if r['year'] == 2027)['url'], 'https://example.org/paper')
         html = (self.site / 'index.html').read_text(encoding='utf-8')
         self.assertEqual(html.count('href="publications.html?year=2027"'), 1)
         self.assertIn('2027: 1 paper"', html)
         self.assertNotIn('year=2028"', html)
         with (self.site / 'tools/publication-coverage.csv').open(encoding='utf-8') as report:
-            self.assertEqual(len(list(csv.DictReader(report))), 270)
+            self.assertEqual(len(list(csv.DictReader(report))), 278)
         self.cli('--sheet', 'publications', status=2)
         self.cli('--sheet', 'unknown', status=2)
         shutil.copy(FIXTURE, self.source)
         self.cli(status=2)
         self.assertEqual(self.records(), records)
+
+    def test_editorial_coverage(self):
+        warnings = self.cli('--allow-removals')
+        self.assertNotIn('Needs Findings assignment', warnings)
+        self.assertNotIn('Findings reference absent', warnings)
+        with (self.site / 'tools/publication-coverage.csv').open(encoding='utf-8') as report:
+            for row in csv.DictReader(report):
+                self.assertEqual(row['Collection'] == 'Paper', bool(row['Findings subtopic']), row['Title'])
+        page = self.site / 'findings.html'
+        original = page.read_text(encoding='utf-8')
+        page.write_text(original.replace('Explore 8 papers', 'Explore 80 papers', 1), encoding='utf-8')
+        self.assertIn('Wrong paper count', self.cli('--check', status=2))
+        page.write_text(original.replace('href="#retrieval"', 'href="#unknown"', 1), encoding='utf-8')
+        self.assertIn('fragment links', self.cli('--check', status=2))
+        first = original.split('<details class="reading">', 1)[1].split('</details>', 1)[0]
+        page.write_text(original.replace('</article>', '<details class="reading">' + first +
+                                        '</details></article>', 1), encoding='utf-8')
+        self.assertIn('Duplicate Findings assignment', self.cli('--check', status=2))
+
+    def test_supplement_yields_to_workbook(self):
+        import json
+        supplement = json.loads((self.site / 'tools/catalogue-edits.json').read_text())['supplement']
+        record = dict(supplement[0], rank='A')
+        records = [record]
+        importer.apply_catalogue_edits(self.site, records)
+        self.assertEqual(len(records), len(supplement))
+        self.assertIn(record, records)
 
     def test_column_mapping_and_validation(self):
         sheet = openpyxl.Workbook().active
@@ -91,7 +119,7 @@ class ImportTests(unittest.TestCase):
         self.assertEqual(records[0]['topics'], ['One', 'Two'])
         self.assertEqual(records[0]['title'], 'A. B.')
         self.assertEqual(records[0]['rank'], 'Unranked')
-        self.assertEqual(records[0]['url'], '')
+        self.assertEqual(next(r for r in records if r['year'] == 2027)['url'], '')
         self.assertIn('2028: 0 papers', importer.chart(records))
         sheet['J1'] = 'year'
         with self.assertRaisesRegex(ValueError, 'Duplicate header'):

@@ -16,6 +16,8 @@ from zipfile import BadZipFile
 
 import openpyxl
 
+from findings import assignments, paper_key
+
 TOPICS = {
     "Uncertainty & reliability": r"uncertain|hallucinat|truthful|confidence|factual|self.consisten|veracity|fact.check|calibrat",
     "Retrieval & question answering": r"retriev|question.answer|kgqa|\brag\b|search engine",
@@ -159,20 +161,50 @@ def identity(record):
     return tuple(record[k] for k in ('year', 'venue', 'title', 'citation'))
 
 
-def coverage(records, previews):
+def apply_catalogue_edits(root, records):
+    """Keep verified omissions until the corresponding records reach the workbook."""
+    edits = json.loads((root / 'tools/catalogue-edits.json').read_text(encoding='utf-8'))
+    def title_key(title):
+        return ''.join(c for c in unicodedata.normalize('NFKC', title).casefold() if c.isalnum())
+
+    for record in records:
+        record['title'] = edits['titles'].get(record['title'], record['title'])
+        if record['title'].startswith('Proceedings of TextGraphs-17:'):
+            record.update(book=True, kind='Edited volume')
+    titles = {title_key(r['title']) for r in records}
+    urls = {r['url'] for r in records}
+    for extra in edits['supplement']:
+        if title_key(extra['title']) not in titles and extra['url'] not in urls:
+            records.append(extra)
+    records.sort(key=lambda r: -r['year'])
+
+
+def coverage(records, previews, topics):
+    seen = set()
     out = io.StringIO()
-    writer = csv.writer(out)
+    writer = csv.writer(out, lineterminator="\n")
     writer.writerow(['Year', 'Collection', 'Venue', 'Title', 'Publication URL', 'Link type',
-                     'Text type', 'Text source', 'Visual', 'Visual source'])
+                     'Text type', 'Text source', 'Visual', 'Visual source', 'Findings topic', 'Findings subtopic'])
     for record in records:
         year, venue, title, _ = identity(record)
         preview = previews.get(identity(record), {})
         visual = preview.get('visual', {})
         url = preview.get('url') or record['url']
+        placement = ('', '')
+        if not record['book']:
+            key = paper_key(url)
+            if key in topics:
+                placement = topics[key]
+                seen.add(key)
+            else:
+                print(f'Needs Findings assignment: {year} {title}', file=sys.stderr)
         writer.writerow([year, 'Volume or thesis' if record['book'] else 'Paper', venue,
                          title, url, preview.get('linkLabel') or ('Publication' if url else 'Unlocated'),
                          preview.get('proseLabel') or ('Abstract excerpt' if preview.get('text') else ''),
-                         preview.get('textSource', ''), visual.get('label', ''), visual.get('source', '')])
+                         preview.get('textSource', ''), visual.get('label', ''), visual.get('source', ''), *placement])
+    for key in sorted(topics.keys() - seen):
+        print(f'Findings reference absent from archive: {key}', file=sys.stderr)
+    print(f'{len(seen)} distinct paper links matched in Findings')
     return out.getvalue()
 
 
@@ -206,7 +238,8 @@ def build(root, records, allow_removals=False):
           f'{len(current - previews.keys())} without previews, '
           f'{len(previews.keys() - current)} unmatched preview keys')
     data = 'const publications = ' + json.dumps(records, ensure_ascii=False, indent=2) + ';\n'
-    outputs = {catalogue: data, root / 'tools/publication-coverage.csv': coverage(records, previews)}
+    topics = assignments(root / "findings.html")
+    outputs = {catalogue: data, root / "tools/publication-coverage.csv": coverage(records, previews, topics)}
     versions = {'publications.js': data.encode(), 'paper-previews.js': preview_path.read_bytes(),
                 'site.js': (root / 'assets/site.js').read_bytes()}
     for path in sorted(root.glob('*.html')):
@@ -241,6 +274,7 @@ def main():
         print('Worksheet:', sheet.title)
         records = read_records(sheet)
         book.close()
+        apply_catalogue_edits(ROOT, records)
         outputs = build(ROOT, records, args.allow_removals)
         changed = False
         for path, text in outputs.items():

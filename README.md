@@ -27,7 +27,7 @@ This is a static GitHub Pages site. Open `index.html` locally or run `python3 -m
 5. Stage the generated files, inspect the staged diff, then publish. GitHub Pages deploys from `main`. Changes to the spreadsheet alone do not trigger a deployment.
 
    ```sh
-   git add assets/publications.js tools/publication-coverage.csv index.html publications.html findings.html top-papers.html
+   git add assets/publications.js tools/publication-coverage.csv index.html publications.html findings.html top-papers*.html
    git diff --cached --stat
    git commit -m "Refresh S-NLP publications"
    git push origin main
@@ -60,6 +60,21 @@ Rows with no year, missing citations or incomplete author/title information are 
 - The importer refreshes cache versions on all pages loading the catalogue. It regenerates `tools/publication-coverage.csv` with links, text sources and visual sources.
 - Curated Top papers rankings, Findings, alumni references, biographies and event descriptions are editorial content. The workbook does not supply citation rankings, research summaries or student mappings. Maintain these separately. New papers appear in the archive without waiting for a curated preview.
 
+## Maintaining Findings
+
+Each topic in `findings.html` has an article ID, a link from the research index and an expandable reading list. The HTML lists are the source of the editorial assignments. The archive’s keyword tags serve a different purpose and never determine which findings a paper supports.
+
+1. Run the normal import. Look for `Needs Findings assignment` and `Findings reference absent from archive`. The last two columns of `tools/publication-coverage.csv` identify the article ID and subtopic for every mapped record. An empty assignment is expected for a thesis or edited volume.
+2. Read the paper’s research question, method and evaluation. Choose the most specific applicable subtopic. For instance, an image generation benchmark that draws its prompts from WordNet belongs with image generation. Add a link from the taxonomy prose if it helps readers.
+3. Inside the article’s `<details class="reading">`, add a list item beneath the appropriate `<h4>`. Use the publication URL from the coverage report. Escape special HTML characters. Update the number in the summary to match the number of list items. Add a short, sourced finding to the prose when the result changes or extends the story.
+
+   ```html
+   <li><a href="https://example.org/paper">Published title</a> <small>2027 · ACL</small></li>
+   ```
+
+4. Give each paper one primary placement. Repeated appearances sharing a URL use the same item. Two venue versions can share one item with a second link in its `<small>` element. Keep cross-references, preprints outside the catalogue and background reading outside the expandable list. For work published before April 2019, append `<span class="history">Before S-NLP</span>` inside the list item.
+5. Rerun the importer and check the coverage report before committing. A new archive paper can appear while its editorial placement is pending. The importer warns about unmatched links and stops on duplicate assignments, invalid link formats, broken internal anchors or inconsistent list counts. It checks the stored URLs offline and does not check remote site availability.
+
 ## Corrections and previews
 
 The importer stops before writing if an existing year, venue, title or citation disappears or changes. Check for a partial export, an incorrect tab, or a parsing problem. For an intentional correction, review the listed records and use `--allow-removals --check` first. Then rerun with `--allow-removals` to apply it. Never use this option to bypass an unexplained drop in counts.
@@ -67,6 +82,8 @@ The importer stops before writing if an existing year, venue, title or citation 
 `assets/paper-previews.js` holds curated links, excerpts and illustrations. Keys are compact JSON arrays of year, venue, title and full citation, matching `JSON.stringify([year, venue, title, citation])`. Update the matching key when correcting these fields. Unmatched keys are reported and retained. A nonempty curated URL wins over the workbook URL. Store illustrations in `assets/figures`. Rerun the importer after preview edits and include the edited previews and images in the commit.
 
 ## Offline debugging
+
+The file `tools/catalogue-edits.json` holds publication-title corrections and eight archival papers verified against the ACL Anthology and Dialogue proceedings. The supplement keeps them available when rebuilding from an older workbook. A matching title or URL in the workbook takes precedence. Give those rows the correct venue ranks in the workbook when available. If a replacement citation changes a preview key, follow the correction procedure above. The importer classifies the TextGraphs-17 proceedings as a volume.
 
 Run the regression tests from the repository root. They create a temporary site, import a historical workbook, simulate a new year, and check duplicates, malformed inputs, removal protection, coverage and repeatability. They do not change your checkout.
 
@@ -76,4 +93,4 @@ python3 -B tools/test_import_publications.py
 
 `tools/fixtures/publications.xlsx` is a sanitized first-tab snapshot from 14 December 2026. It retains the published citations, links and original row positions. Planning text and the misplaced citation are replaced with examples, duplicate citations use the published wording, and unrelated worksheets and metadata are omitted. Keep the original workbook private. The fixture is for debugging only. It will fall behind the live archive as papers are added.
 
-The baseline has 268 entries (247 papers and 21 volumes or theses), including 46 papers in 2026. At that snapshot rows 52 and 113 repeat earlier appearances. Rows 85, 95 and 96 use Year 2025 but cite 2024. Row 107 has a citation in Short, so the importer uses SIGIR for BALI. Row 112 has no Type and defaults to Conference. Correct these in the source when appropriate. Row numbers may shift as the sheet changes.
+The original sheet yielded 268 entries. With the verified supplement and the TextGraphs correction, the fixture yields 276 entries (254 paper appearances and 22 volumes or theses), including 46 papers in 2026. Findings groups multiple appearances by publication link. The homepage counts venue appearances. At that snapshot rows 52 and 113 repeat earlier appearances. Rows 85, 95 and 96 use Year 2025 but cite 2024. Row 107 has a citation in Short, so the importer uses SIGIR for BALI. Row 112 has no Type and defaults to Conference. Correct these in the source when appropriate. Row numbers may shift as the sheet changes.

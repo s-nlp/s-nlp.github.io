@@ -772,7 +772,7 @@ const paperPreviews = {
    "fullImage": "assets/figures/full/p055-fig1.webp"
   }
  },
- "[2025,\"ACL\",\"Bridging Policies, Platforms and Research: Advancing NLP for Hate Speech Proactive Mitigation\",\"Rizwan, N., Yimam, S. M., Dementieva, D., Skupin, F., Fischer, T., Moskovskiy, D., Borkar, A. A., Geislinger, R., Saha, P., Roy, S., Semmann, M., Panchenko, A., Biemann, C., Mukherjee, A. (2025): Bridging Policies, Platforms and Research: Advancing NLP for Hate Speech Proactive Mitigation. In Findings of the 63th Annual Meeting of the Association for Computational Linguistics, Austria, Vienna. Association for Computational Linguistics.\"]": {
+ "[2025,\"ACL\",\"HatePRISM: Policies, Platforms, and Research Integration. Advancing NLP for Hate Speech Proactive Mitigation\",\"Rizwan, N., Yimam, S. M., Dementieva, D., Skupin, F., Fischer, T., Moskovskiy, D., Borkar, A. A., Geislinger, R., Saha, P., Roy, S., Semmann, M., Panchenko, A., Biemann, C., Mukherjee, A. (2025): Bridging Policies, Platforms and Research: Advancing NLP for Hate Speech Proactive Mitigation. In Findings of the 63th Annual Meeting of the Association for Computational Linguistics, Austria, Vienna. Association for Computational Linguistics.\"]": {
   "url": "https://aclanthology.org/2025.findings-acl.824/",
   "text": "“Our findings reveal significant inconsistencies in hate speech definitions and moderation practices across jurisdictions and platforms, alongside a lack of alignment with research efforts.”",
   "textSource": "https://aclanthology.org/2025.findings-acl.824.pdf",
@@ -845,7 +845,7 @@ const paperPreviews = {
    "fullImage": "assets/figures/full/p060-fig2.webp"
   }
  },
- "[2025,\"NAACL\",\"Visual Reality Check: Using LVLM Hallucinations for Estimation of Scene Realism\",\"Rykov, E., Petrushina, K., Titova, K., Razzhigaev, A., Panchenko, A., Konovalov, V. (2025): Visual Reality Check: Using LVLM Hallucinations for Estimation of Scene Realism. In Proceedings of the NAACL-2025 SRW: Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics. Albuquerque, NM, USA. Association for Computational Linguistics.\"]": {
+ "[2025,\"NAACL\",\"Through the Looking Glass: Common Sense Consistency Evaluation of Weird Images\",\"Rykov, E., Petrushina, K., Titova, K., Razzhigaev, A., Panchenko, A., Konovalov, V. (2025): Visual Reality Check: Using LVLM Hallucinations for Estimation of Scene Realism. In Proceedings of the NAACL-2025 SRW: Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics. Albuquerque, NM, USA. Association for Computational Linguistics.\"]": {
   "url": "https://aclanthology.org/2025.naacl-srw.28/",
   "linkLabel": "Published as “Through the Looking Glass: Common Sense Consistency Evaluation of Weird Images”",
   "text": "“We introduce a novel method, which we called Through the Looking Glass (TLG), to assess image common sense consistency using Large Vision-Language Models (LVLMs)…”",
@@ -913,7 +913,7 @@ const paperPreviews = {
   "text": "“This paper explores what is lost when we let machines write for us, drawing on cognitive psychology, educational theory and real classroom practices.”",
   "textSource": "https://doi.org/10.1007/978-3-031-99267-4_1"
  },
- "[2025,\"TACL\",\"Benchmarking Uncertainty Quantification Methods for Large Language Models\",\"Roman Vashurin, Ekaterina Fadeeva, Artem Vazhentsev, Akim Tsvigun, Daniil Vasilev, Rui Xing, Abdelrahman “Boda” Sadallah, Lyudmila Rvanova, Sergey Petrakov, Alexander Panchenko, Timothy Baldwin, Preslav Nakov, Maxim Panov, Artem Shelmanov (2024): Benchmarking Uncertainty Quantification Methods for Large Language Models. Transactions of Association of Computational Linguistics. MIT Press.\"]": {
+ "[2025,\"TACL\",\"Benchmarking Uncertainty Quantification Methods for Large Language Models with LM-Polygraph\",\"Roman Vashurin, Ekaterina Fadeeva, Artem Vazhentsev, Akim Tsvigun, Daniil Vasilev, Rui Xing, Abdelrahman “Boda” Sadallah, Lyudmila Rvanova, Sergey Petrakov, Alexander Panchenko, Timothy Baldwin, Preslav Nakov, Maxim Panov, Artem Shelmanov (2024): Benchmarking Uncertainty Quantification Methods for Large Language Models. Transactions of Association of Computational Linguistics. MIT Press.\"]": {
   "url": "https://aclanthology.org/2025.tacl-1.11/",
   "text": "The authors build a common evaluation framework for comparing uncertainty estimation methods on language-model outputs.",
   "textSource": "https://aclanthology.org/2025.tacl-1.11/",
@@ -1092,7 +1092,7 @@ const paperPreviews = {
    "fullImage": "assets/figures/full/p081-fig1.webp"
   }
  },
- "[2025,\"RANLP OMMM\",\"<think> So let's replace this phrase with insult\",\"Sergey Pletenev, Daniil Moskovskiy and Alexander Panchenko (2025): <think> So let's replace this phrase with insult... </think> Lessons from Generating Toxic Texts with LLMs In Processing of The first Interdisciplinary Workshop on Observations of Misunderstood, Misguided and Malicious Use of Language Models (OMMM 2025), Varna, Bulgaria\"]": {
+ "[2025,\"RANLP OMMM\",\"<think> So let’s replace this phrase with insult... </think> Lessons learned from generation of toxic texts with LLMs\",\"Sergey Pletenev, Daniil Moskovskiy and Alexander Panchenko (2025): <think> So let's replace this phrase with insult... </think> Lessons from Generating Toxic Texts with LLMs In Processing of The first Interdisciplinary Workshop on Observations of Misunderstood, Misguided and Malicious Use of Language Models (OMMM 2025), Varna, Bulgaria\"]": {
   "url": "https://aclanthology.org/2025.ommm-1.7/",
   "text": "“This paper explores the possibility of using LLM-generated synthetic toxic data as an alternative to human-generated data for training models for detoxification.”",
   "textSource": "https://aclanthology.org/2025.ommm-1.7/",
@@ -1106,7 +1106,7 @@ const paperPreviews = {
    "fullImage": "assets/figures/full/p082-fig1.webp"
   }
  },
- "[2025,\"NLP4PI\",\"Bridging Policies, Platforms and Research: Advancing NLP for Hate Speech Proactive Mitigation\",\"Rizwan, N., Yimam, S. M., Dementieva, D., Skupin, F., Fischer, T., Moskovskiy, D., Borkar, A. A., Geislinger, R., Saha, P., Roy, S., Semmann, M., Panchenko, A., Biemann, C., Mukherjee, A. (2025): Bridging Policies, Platforms and Research: Advancing NLP for Hate Speech Proactive Mitigation. In Proceedings of the 4th Workshop on NLP for Positive Impact (NLP4PI). Association for Computational Linguistics\"]": {
+ "[2025,\"NLP4PI\",\"HatePRISM: Policies, Platforms, and Research Integration. Advancing NLP for Hate Speech Proactive Mitigation\",\"Rizwan, N., Yimam, S. M., Dementieva, D., Skupin, F., Fischer, T., Moskovskiy, D., Borkar, A. A., Geislinger, R., Saha, P., Roy, S., Semmann, M., Panchenko, A., Biemann, C., Mukherjee, A. (2025): Bridging Policies, Platforms and Research: Advancing NLP for Hate Speech Proactive Mitigation. In Proceedings of the 4th Workshop on NLP for Positive Impact (NLP4PI). Association for Computational Linguistics\"]": {
   "url": "https://aclanthology.org/2025.findings-acl.824/",
   "text": "“Our findings reveal significant inconsistencies in hate speech definitions and moderation practices across jurisdictions and platforms, alongside a lack of alignment with research efforts.”",
   "textSource": "https://aclanthology.org/2025.findings-acl.824.pdf",
@@ -1206,7 +1206,7 @@ const paperPreviews = {
    "fullImage": "assets/figures/full/p089-fig1.webp"
   }
  },
- "[2025,\"REALM\",\"ToolReflection: Improving Large Language Models for Real-World API Calls with Self-Generated Data In Proceedings of the 1st Workshop for Research on Agent Language Models (REALM 2025)\",\"Gregory Polyakov, Ilseyar Alimova, Dmitry Abulkhanov, Ivan Sedykh, Andrey Bout, Sergey Nikolenko, Irina Piontkovskaya (2025): ToolReflection: Improving Large Language Models for Real-World API Calls with Self-Generated Data In Proceedings of the 1st Workshop for Research on Agent Language Models (REALM 2025). Austria, Vienna. Association for Computational Linguistics.\"]": {
+ "[2025,\"REALM\",\"ToolReflection: Improving Large Language Models for Real-World API Calls with Self-Generated Data\",\"Gregory Polyakov, Ilseyar Alimova, Dmitry Abulkhanov, Ivan Sedykh, Andrey Bout, Sergey Nikolenko, Irina Piontkovskaya (2025): ToolReflection: Improving Large Language Models for Real-World API Calls with Self-Generated Data In Proceedings of the 1st Workshop for Research on Agent Language Models (REALM 2025). Austria, Vienna. Association for Computational Linguistics.\"]": {
   "url": "https://aclanthology.org/2025.realm-1.14/",
   "text": "“We propose ToolReflection, a novel method that improves LLMs’ ability to self-correct API calls by utilizing real-time API feedback.”",
   "textSource": "https://aclanthology.org/2025.realm-1.14/",
@@ -1697,7 +1697,7 @@ const paperPreviews = {
    "fullImage": "assets/figures/full/p126-fig1.webp"
   }
  },
- "[2023,\"PACLIC\",\"Large Language Models Meet Knowledge Graphs to Answer Factoid Questions In Proceedings of the 37th Pacific Asia Conference on Language, Information and Computation (PACLIC 37)\",\"Salnikov, M., Le, H., Rajput, P., Nikishina, I., Braslavski, P., Malykh, V., Panchenko, A. (2023): Large Language Models Meet Knowledge Graphs to Answer Factoid Questions In Proceedings of the 37th Pacific Asia Conference on Language, Information and Computation (PACLIC 37). December 2–5. Hong Kong.\"]": {
+ "[2023,\"PACLIC\",\"Large Language Models Meet Knowledge Graphs to Answer Factoid Questions\",\"Salnikov, M., Le, H., Rajput, P., Nikishina, I., Braslavski, P., Malykh, V., Panchenko, A. (2023): Large Language Models Meet Knowledge Graphs to Answer Factoid Questions In Proceedings of the 37th Pacific Asia Conference on Language, Information and Computation (PACLIC 37). December 2–5. Hong Kong.\"]": {
   "url": "https://aclanthology.org/2023.paclic-1.63/",
   "text": "“In this paper, we propose a method for exploring pre-trained Textto-Text Language Models enriched with additional information from Knowledge Graphs for answering factoid questions.”",
   "textSource": "https://aclanthology.org/2023.paclic-1.63.pdf",
@@ -1783,7 +1783,7 @@ const paperPreviews = {
    "fullImage": "assets/figures/full/p132-fig1.webp"
   }
  },
- "[2023,\"INLG\",\"Error syntax aware augmentation of feedback comment generation dataset In Proceedings of the 16th International Natural Language Generation Conference\",\"Babakov, N., Lysyuk, M., Shvets, A., Kazakova, L., and Panchenko, A. (2023): Error syntax aware augmentation of feedback comment generation dataset In Proceedings of the 16th International Natural Language Generation Conference. 11-15 September. Prague, Czech Republiс\"]": {
+ "[2023,\"INLG\",\"Error syntax aware augmentation of feedback comment generation dataset\",\"Babakov, N., Lysyuk, M., Shvets, A., Kazakova, L., and Panchenko, A. (2023): Error syntax aware augmentation of feedback comment generation dataset In Proceedings of the 16th International Natural Language Generation Conference. 11-15 September. Prague, Czech Republiс\"]": {
   "url": "https://aclanthology.org/2023.inlg-genchal.6/",
   "text": "“This paper presents a solution to the GenChal 2022 shared task dedicated to feedback comment generation for writing learning.”",
   "textSource": "https://aclanthology.org/2023.inlg-genchal.6/",
@@ -1929,7 +1929,7 @@ const paperPreviews = {
    "fullImage": "assets/figures/full/p143-fig1.webp"
   }
  },
- "[2023,\"KONVENS\",\"Answer Candidate Type Selection: Sequence-to-sequence for Closed Book Question Answering Meets Knowledge Graphs\",\"Salnikov, M., Braslavski, P., Razzhigaev, A., Malykh, V., Panchenko, A. (2023): Answer Candidate Type Selection: Sequence-to-sequence for Closed Book Question Answering Meets Knowledge Graphs. In Proceedings of KONVENS (Konferenz zur Verarbeitung natürlicher Sprache/Conference on Natural Language Processing). Ingolstadt, Germany. GSCL\"]": {
+ "[2023,\"KONVENS\",\"Answer Candidate Type Selection: Text-To-Text Language Model for Closed Book Question Answering Meets Knowledge Graphs\",\"Salnikov, M., Braslavski, P., Razzhigaev, A., Malykh, V., Panchenko, A. (2023): Answer Candidate Type Selection: Sequence-to-sequence for Closed Book Question Answering Meets Knowledge Graphs. In Proceedings of KONVENS (Konferenz zur Verarbeitung natürlicher Sprache/Conference on Natural Language Processing). Ingolstadt, Germany. GSCL\"]": {
   "url": "https://aclanthology.org/2023.konvens-main.16/",
   "text": "“In this paper, we present a novel approach which works on top of the pre-trained Text-to-Text QA system to address this issue.”",
   "textSource": "https://aclanthology.org/2023.konvens-main.16/",
@@ -2615,7 +2615,7 @@ const paperPreviews = {
    "fullImage": "assets/figures/full/p199-fig2.webp"
   }
  },
- "[2020,\"\",\"Answering Comparative Questions withWeb-based Arguments\",\"Bondarenko, A., Hagen, M., Beloucif, M., Biemann, C., Panchenko, A. (2020): Answering Comparative Questions withWeb-based Arguments. Proceedings of AAAI 2020 Workshop on Interactive and Conversational Recommendation Systems, New York, USA\"]": {
+ "[2020,\"\",\"Answering Comparative Questions with Web-based Arguments\",\"Bondarenko, A., Hagen, M., Beloucif, M., Biemann, C., Panchenko, A. (2020): Answering Comparative Questions withWeb-based Arguments. Proceedings of AAAI 2020 Workshop on Interactive and Conversational Recommendation Systems, New York, USA\"]": {
   "url": "https://link.springer.com/article/10.1007/s13222-020-00346-8",
   "text": "“Interestingly, major search engines answer some comparative questions pretty well while for others, they just show the “standard” ten blue links.”",
   "textSource": "https://link.springer.com/article/10.1007/s13222-020-00346-8",
@@ -2627,7 +2627,8 @@ const paperPreviews = {
    "width": 409,
    "height": 480,
    "fullImage": "assets/figures/full/p200-fig1.webp"
-  }
+  },
+  "linkLabel": "Related journal article"
  },
  "[2019,\"\",\"Watset: Local-Global Graph Clustering with Applications in Sense and Frame Induction\",\"Ustalov, D., Panchenko., A., Biemann., C., Ponzetto. S. (2019): Watset: Local-Global Graph Clustering with Applications in Sense and Frame Induction. Computational Linguistics. MIT Press.\"]": {
   "url": "https://aclanthology.org/J19-3002/",
@@ -2753,7 +2754,7 @@ const paperPreviews = {
    "fullImage": "assets/figures/full/p210-fig1.webp"
   }
  },
- "[2019,\"\",\"Answering Comparative Qestions: Better than Ten-Blue-Links?\",\"Schildwächter, M., Bondarenko, A., Zenker, J., Hagen, M., Biemann, C., Panchenko, A. (2019): Answering Comparative Qestions: Better than Ten-Blue-Links? Proceedings of ACM SIGIR Conference on Human Information Interaction and Retrieval (CHIIR), Glasgow, Scotland, UK\"]": {
+ "[2019,\"\",\"Answering Comparative Questions: Better than Ten-Blue-Links?\",\"Schildwächter, M., Bondarenko, A., Zenker, J., Hagen, M., Biemann, C., Panchenko, A. (2019): Answering Comparative Qestions: Better than Ten-Blue-Links? Proceedings of ACM SIGIR Conference on Human Information Interaction and Retrieval (CHIIR), Glasgow, Scotland, UK\"]": {
   "url": "https://dl.acm.org/doi/10.1145/3295750.3298916",
   "text": "“We present CAM (comparative argumentative machine), a novel open-domain IR system to argumentatively compare objects with respect to information extracted from the Common Crawl.”",
   "textSource": "https://dl.acm.org/doi/10.1145/3295750.3298916",
@@ -3436,5 +3437,53 @@ const paperPreviews = {
  },
  "[2008,\"\",\"Automatic Thesaurus Construction System, Graduation Thesis, Moscow State Technical University (BMSTU)\",\"Alexander Panchenko (2008): Automatic Thesaurus Construction System, Graduation Thesis, Moscow State Technical University (BMSTU). Moscow, Russia\"]": {
   "url": ""
+ },
+ "[2020,\"Dialogue\",\"RUSSE’2020: Findings of the First Taxonomy Enrichment Task for the Russian Language\",\"Irina Nikishina, Varvara Logacheva, Alexander Panchenko, Natalia Loukachevitch (2020): RUSSE’2020: Findings of the First Taxonomy Enrichment Task for the Russian Language. Computational Linguistics and Intellectual Technologies. Proceedings of Dialogue 2020.\"]": {
+  "url": "https://dialogue-conf.org/media/5111/nikishinaiplusetal-160.pdf",
+  "text": "The first Russian taxonomy enrichment evaluation asked systems to place previously unseen nouns and verbs in RuWordNet using corpus examples.",
+  "textSource": "https://dialogue-conf.org/media/5111/nikishinaiplusetal-160.pdf",
+  "proseLabel": "Paper summary"
+ },
+ "[2023,\"PACLIC\",\"A Computational Study of Matrix Decomposition Methods for Compression of Pre-trained Transformers\",\"Sergey Pletenev, Viktoriia Chekalina, Daniil Moskovskiy, Mikhail Seleznev, Sergey Zagoruyko, Alexander Panchenko (2023): A Computational Study of Matrix Decomposition Methods for Compression of Pre-trained Transformers. Proceedings of the 37th Pacific Asia Conference on Language, Information and Computation. 2023.\"]": {
+  "url": "https://aclanthology.org/2023.paclic-1.73/",
+  "text": "The authors compare matrix decompositions for compressing Transformers and test whether Fisher information helps preserve task performance.",
+  "textSource": "https://aclanthology.org/2023.paclic-1.73/",
+  "proseLabel": "Paper summary"
+ },
+ "[2022,\"MMMPie\",\"Pixel-Level BPE for Auto-Regressive Image Generation\",\"Anton Razzhigaev, Anton Voronov, Andrey Kaznacheev, Andrey Kuznetsov, Denis Dimitrov, Alexander Panchenko (2022): Pixel-Level BPE for Auto-Regressive Image Generation. Proceedings of the First Workshop on Performance and Interpretability Evaluations of Multimodal, Multipurpose, Massive-Scale Models. 2022.\"]": {
+  "url": "https://aclanthology.org/2022.mmmpie-1.4/",
+  "text": "The authors use byte pair encoding to shorten pixel sequences for autoregressive image generation.",
+  "textSource": "https://aclanthology.org/2022.mmmpie-1.4/",
+  "proseLabel": "Paper summary"
+ },
+ "[2025,\"SemEval\",\"SmurfCat at SemEval-2025 Task 3: Bridging External Knowledge and Model Uncertainty for Enhanced Hallucination Detection\",\"Elisei Rykov, Valerii Olisov, Maksim Savkin, Artem Vazhentsev, Kseniia Titova, Alexander Panchenko, Vasily Konovalov, Julia Belikova (2025): SmurfCat at SemEval-2025 Task 3: Bridging External Knowledge and Model Uncertainty for Enhanced Hallucination Detection. Proceedings of the 19th International Workshop on Semantic Evaluation (SemEval-2025). 2025.\"]": {
+  "url": "https://aclanthology.org/2025.semeval-1.137/",
+  "text": "The team combines retrieved evidence with model uncertainty to detect hallucinated spans in multilingual model outputs.",
+  "textSource": "https://aclanthology.org/2025.semeval-1.137/",
+  "proseLabel": "Paper summary"
+ },
+ "[2025,\"NAACL\",\"Token-Level Density-Based Uncertainty Quantification Methods for Eliciting Truthfulness of Large Language Models\",\"Artem Vazhentsev, Lyudmila Rvanova, Ivan Lazichny, Alexander Panchenko, Maxim Panov, Timothy Baldwin, Artem Shelmanov (2025): Token-Level Density-Based Uncertainty Quantification Methods for Eliciting Truthfulness of Large Language Models. Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers). 2025.\"]": {
+  "url": "https://aclanthology.org/2025.naacl-long.113/",
+  "text": "The authors combine distances in a language model’s hidden layers to estimate uncertainty at the level of individual tokens, claims and complete answers.",
+  "textSource": "https://aclanthology.org/2025.naacl-long.113/",
+  "proseLabel": "Paper summary"
+ },
+ "[2020,\"Dialogue\",\"Blending fastText and BERT Predictions for Taxonomy Enrichment\",\"Dmitrii Puzyrev, Ekaterina Artemova, Artem Shelmanov, Alexander Panchenko (2020): Blending fastText and BERT Predictions for Taxonomy Enrichment. Computational Linguistics and Intellectual Technologies. Proceedings of Dialogue 2020.\"]": {
+  "url": "https://dialogue-conf.org/media/5177/puzyrevdplusetal-159.pdf",
+  "text": "The authors combine fastText and BERT predictions to rank candidate hypernyms for new Russian words.",
+  "textSource": "https://dialogue-conf.org/media/5177/puzyrevdplusetal-159.pdf",
+  "proseLabel": "Paper summary"
+ },
+ "[2022,\"LREC\",\"RuPAWS: A Russian Adversarial Dataset for Paraphrase Identification\",\"Nikita Martynov, Irina Krotova, Varvara Logacheva, Alexander Panchenko, Olga Kozlova, Nikita Semenov (2022): RuPAWS: A Russian Adversarial Dataset for Paraphrase Identification. Proceedings of the Thirteenth Language Resources and Evaluation Conference. 2022.\"]": {
+  "url": "https://aclanthology.org/2022.lrec-1.610/",
+  "text": "RuPAWS tests paraphrase identification in Russian using pairs with overlapping words that can differ in meaning.",
+  "textSource": "https://aclanthology.org/2022.lrec-1.610/",
+  "proseLabel": "Paper summary"
+ },
+ "[2021,\"Dialogue\",\"DeepMistake: Which Senses are Hard to Distinguish for a Word-in-Context Model\",\"Nikolay Arefyev, Maksim Fedoseev, Vitaly Protasov, Daniil Homskiy, Adis Davletov, Alexander Panchenko (2021): DeepMistake: Which Senses are Hard to Distinguish for a Word-in-Context Model. Computational Linguistics and Intellectual Technologies. Proceedings of Dialogue 2021.\"]": {
+  "url": "https://dialogue-conf.org/media/5491/arefyevnplusetal133.pdf",
+  "text": "DeepMistake compares word meanings in context and uses the predictions to study lexical semantic change.",
+  "textSource": "https://dialogue-conf.org/media/5491/arefyevnplusetal133.pdf",
+  "proseLabel": "Paper summary"
  }
 };
