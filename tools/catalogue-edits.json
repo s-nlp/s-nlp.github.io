@@ -124,5 +124,272 @@
       "book": false,
       "url": "https://dialogue-conf.org/media/5491/arefyevnplusetal133.pdf"
     }
-  ]
+  ],
+  "venues": {
+    "Uncertainty-aware abstention in medical diagnosis based on medical texts": {
+      "old": "NPJ Digital Medicine",
+      "new": "npj Artificial Intelligence",
+      "permalink": "2026-uncertainty-aware-abstention-in-medical-diagnosis-based"
+    }
+  },
+  "citationFields": {
+    "2026-recent-advances-in-images-social-networks-and-texts": {
+      "series": "Communications in Computer and Information Science",
+      "publisher": "Springer",
+      "address": "Astana, Kazakhstan",
+      "note": "13th International Conference, AIST 2026, October 16--18"
+    },
+    "2026-what-does-uncertainty-lens-tell-us-about-emergent": {
+      "booktitle": "Proceedings of the 5th Asia-Pacific Chapter of the Association for Computational Linguistics and the 15th International Joint Conference on Natural Language Processing",
+      "publisher": "Association for Computational Linguistics",
+      "address": "Hengqin, China"
+    },
+    "2026-thesis-proposal": {
+      "booktitle": "Proceedings of the 5th Asia-Pacific Chapter of the Association for Computational Linguistics and the 15th International Joint Conference on Natural Language Processing",
+      "publisher": "Association for Computational Linguistics",
+      "address": "Hengqin, China"
+    },
+    "2026-uncertainty-guardrails-for-llm-based-medical-diagnostic-systems-uncertainlp": {
+      "howpublished": "Third Workshop on Uncertainty-Aware NLP at EMNLP 2026",
+      "address": "Budapest, Hungary"
+    },
+    "2026-the-silence-of-the-facts-wiml-neurips": {
+      "howpublished": "Women in Machine Learning Workshop at NeurIPS 2026"
+    },
+    "2026-pluramath": {
+      "booktitle": "Proceedings of the 4th Workshop on Mathematical Natural Language Processing (MathNLP)",
+      "publisher": "Association for Computational Linguistics",
+      "address": "Budapest, Hungary",
+      "url": "https://arxiv.org/abs/2607.05992"
+    },
+    "2026-adaptive-self-consistency-for-long-form-factuality": {
+      "booktitle": "Proceedings of the 22nd Conference on Natural Language Processing KONVENS (Konferenz zur Verarbeitung natürlicher Sprache)",
+      "address": "Hamburg, Germany",
+      "publisher": "German Society for Computational Linguistics and Language Technology (GSCL)",
+      "url": "https://www.korpuslab.uni-hamburg.de/en/konvens2026/9.pdf"
+    },
+    "2026-mixdetox": {
+      "booktitle": "Proceedings of the 13th Conference on Analysis of Images, Social Networks, and Texts (AIST)",
+      "series": "Lecture Notes in Computer Science",
+      "address": "Astana, Kazakhstan",
+      "publisher": "Springer Nature"
+    },
+    "2026-do-i-look-like-a-cat-n-01": {
+      "booktitle": "Proceedings of the 22nd Conference on Natural Language Processing KONVENS (Konferenz zur Verarbeitung natürlicher Sprache)",
+      "address": "Hamburg, Germany",
+      "publisher": "German Society for Computational Linguistics and Language Technology (GSCL)",
+      "url": "https://www.korpuslab.uni-hamburg.de/en/konvens2026/2.pdf"
+    },
+    "2026-reranking-answers-of-large-language-models-with-knowledge": {
+      "journal": "Semantic Web Journal",
+      "publisher": "IOS Press",
+      "url": "https://semantic-web-journal.net/content/reranking-answers-large-language-models-knowledge-graphs-1"
+    },
+    "2026-efficient-hallucination-detection-for-llms-using-uncertainty-aware": {
+      "author": "Vazhentsev, Artem and Rvanova, Lyudmila and Kuzmin, Gleb and Fadeeva, Ekaterina and Lazichny, Ivan and Panchenko, Alexander and Panov, Maxim and Sachan, Mrinmaya and Nakov, Preslav and Baldwin, Timothy and Shelmanov, Artem",
+      "booktitle": "Proceedings of the 43rd International Conference on Machine Learning",
+      "editor": "Zhang, Tong and Dudik, Miroslav and Jaggi, Martin and Agarwal, Alekh and Li, Sharon and Schuurmans, Dale and Zhu, Jerry and Berkenkamp, Felix and Dong, Hanze and Bietti, Alberto",
+      "series": "Proceedings of Machine Learning Research",
+      "volume": "306",
+      "pages": "123596--123627",
+      "publisher": "PMLR",
+      "url": "https://proceedings.mlr.press/v306/vazhentsev26a.html",
+      "address": "Seoul, South Korea"
+    },
+    "2026-harnessing-non-adversarial-robustness-in-large-language-models": {
+      "author": "Zhou, Qinghua and Aleshina, Ellina and Lovyagin, Andrey and Somov, Oleg and Seleznyov, Mikhail and Panchenko, Alexander and Oseledets, Ivan and Tutubalina, Elena and Tyukin, Ivan Y",
+      "booktitle": "Proceedings of the 43rd International Conference on Machine Learning",
+      "editor": "Zhang, Tong and Dudik, Miroslav and Jaggi, Martin and Agarwal, Alekh and Li, Sharon and Schuurmans, Dale and Zhu, Jerry and Berkenkamp, Felix and Dong, Hanze and Bietti, Alberto",
+      "series": "Proceedings of Machine Learning Research",
+      "volume": "306",
+      "pages": "164693--164715",
+      "publisher": "PMLR",
+      "url": "https://proceedings.mlr.press/v306/zhou26a.html",
+      "address": "Seoul, South Korea"
+    },
+    "2026-scalable-kronecker-factored-fisher-approximation-for-neural-network": {
+      "author": "Chekalina, Viktoriia A. and Moskovskiy, Daniil and Matveeva, Tatyana and Kuznetsov, Andrey and Frolov, Evgeny",
+      "booktitle": "Proceedings of the 43rd International Conference on Machine Learning",
+      "editor": "Zhang, Tong and Dudik, Miroslav and Jaggi, Martin and Agarwal, Alekh and Li, Sharon and Schuurmans, Dale and Zhu, Jerry and Berkenkamp, Felix and Dong, Hanze and Bietti, Alberto",
+      "series": "Proceedings of Machine Learning Research",
+      "volume": "306",
+      "pages": "13381--13399",
+      "publisher": "PMLR",
+      "url": "https://proceedings.mlr.press/v306/chekalina26a.html",
+      "address": "Seoul, South Korea"
+    },
+    "2026-uncertainty-aware-abstention-in-medical-diagnosis-based": {
+      "journal": "npj Artificial Intelligence",
+      "volume": "2",
+      "number": "1",
+      "pages": "86",
+      "url": "https://doi.org/10.1038/s44387-026-00097-z",
+      "doi": "10.1038/s44387-026-00097-z"
+    },
+    "2026-the-dual-nature-of-unlearning": {
+      "howpublished": "ICLR 2026 Workshop on AI Verification in the Wild (VerifAI-2)",
+      "address": "São Paulo, Brazil"
+    },
+    "2025-uncertainty-aware-attention-heads": {
+      "booktitle": "Advances in Neural Information Processing Systems (NeurIPS 2025)",
+      "address": "San Diego, CA, USA"
+    },
+    "2025-hateprism-nlp4pi": {
+      "title": "Bridging Policies, Platforms and Research: Advancing NLP for Hate Speech Proactive Mitigation",
+      "howpublished": "4th Workshop on NLP for Positive Impact (NLP4PI)"
+    },
+    "2025-the-benefits-of-query-based-kgqa-systems": {
+      "author": "Artem Alekseev and Mikhail Chaichuk and Miron Butko and Alexander Panchenko and Elena Tutubalina and Oleg Somov",
+      "howpublished": "AIZAMAN",
+      "address": "Kazan, Russia"
+    },
+    "2025-don-t-fight-hallucinations-use-them": {
+      "booktitle": "4th Workshop on Multimodal Fact Checking and Hate Speech Detection at AAAI 2025",
+      "address": "Philadelphia, PA, USA",
+      "url": "https://arxiv.org/abs/2503.15948"
+    },
+    "2025-self-taught-self-correction-for-small-language-models": {
+      "howpublished": "ICLR workshop",
+      "url": "https://openreview.net/forum?id=vKE0StOgZ6"
+    },
+    "2025-challenges-of-multi-modal-coreset-selection-for-depth": {
+      "howpublished": "ICLR workshop",
+      "url": "https://openreview.net/forum?id=HHr30FMGxO"
+    },
+    "2023-industry-vs-academia": {
+      "booktitle": "Proceedings of KONVENS (Konferenz zur Verarbeitung natürlicher Sprache)",
+      "address": "Ingolstadt, Germany",
+      "publisher": "GSCL"
+    },
+    "2022-error-syntax-aware-augmentation-of-feedback-comment-generation": {
+      "booktitle": "15th International Natural Language Generation Conference (INLG)"
+    },
+    "2022-russe-2022": {
+      "booktitle": "Computational Linguistics and Intellectual Technologies: Proceedings of the International Conference Dialogue 2022",
+      "address": "Moscow, Russia (online)",
+      "pages": "114--131",
+      "url": "https://doi.org/10.28995/2075-7182-2022-21-114-131",
+      "doi": "10.28995/2075-7182-2022-21-114-131"
+    },
+    "2022-ruarg-2022": {
+      "booktitle": "Computational Linguistics and Intellectual Technologies: Proceedings of the International Conference Dialogue 2022",
+      "address": "Moscow, Russia (online)",
+      "pages": "333--348",
+      "url": "https://doi.org/10.28995/2075-7182-2022-21-333-348",
+      "doi": "10.28995/2075-7182-2022-21-333-348"
+    },
+    "2021-methods-for-detoxification-of-texts-for-the-russian": {
+      "booktitle": "Computational Linguistics and Intellectual Technologies: Proceedings of the International Conference Dialogue 2021",
+      "address": "Moscow, Russia (online)",
+      "url": "https://dialogue-conf.org/media/5503/dementievadplusetal046.pdf"
+    },
+    "2021-exploring-graph-based-representations-for-taxonomy-enrichment": {
+      "booktitle": "Proceedings of the Global WordNet Conference",
+      "address": "Pretoria, South Africa (online)",
+      "url": "http://www.skoltech.ru/app/data/uploads/sites/19/2021/02/gwc-2021-graph-representations.pdf"
+    },
+    "2021-methods-for-detoxification-of-texts-for-the-russian-workshop": {
+      "howpublished": "1st Workshop on NLP for Positive Impact",
+      "note": "Non-archival",
+      "address": "Bangkok, Thailand (online)"
+    },
+    "2021-deepmistake": {
+      "booktitle": "Computational Linguistics and Intellectual Technologies: Proceedings of the International Conference Dialogue 2021",
+      "url": "https://dialogue-conf.org/media/5491/arefyevnplusetal133.pdf"
+    },
+    "2020-answering-comparative-questions-with-web-based-arguments": {
+      "booktitle": "Proceedings of the AAAI 2020 Workshop on Interactive and Conversational Recommendation Systems",
+      "address": "New York, USA"
+    },
+    "2020-russe2020": {
+      "booktitle": "Computational Linguistics and Intellectual Technologies: Proceedings of the International Conference Dialogue 2020",
+      "url": "https://dialogue-conf.org/media/5111/nikishinaiplusetal-160.pdf"
+    },
+    "2020-blending-fasttext-and-bert-predictions-for-taxonomy-enrichment": {
+      "booktitle": "Computational Linguistics and Intellectual Technologies: Proceedings of the International Conference Dialogue 2020",
+      "url": "https://dialogue-conf.org/media/5177/puzyrevdplusetal-159.pdf"
+    },
+    "2018-russe2018": {
+      "booktitle": "Proceedings of the 24th International Conference on Computational Linguistics and Intellectual Technologies (Dialogue 2018)",
+      "address": "Moscow, Russia",
+      "publisher": "RGGU",
+      "url": "https://russe.nlpub.org/2018/06/02/dialogue.html"
+    },
+    "2018-how-much-does-a-word-weigh-weighting-word": {
+      "booktitle": "Proceedings of the 24th International Conference on Computational Linguistics and Intellectual Technologies (Dialogue 2018)",
+      "address": "Moscow, Russia",
+      "publisher": "RGGU",
+      "author": "Arefyev, N. and Ermolaev, P. and Panchenko, A.",
+      "url": "http://www.dialog-21.ru/media/4538/arefyevn_ermolaevp_panchenkoa.pdf"
+    },
+    "2016-learning-word-subsumption-projections-for-the-russian-language": {
+      "booktitle": "ITM Web of Conferences",
+      "volume": "8",
+      "pages": "01006",
+      "note": "International Conference on Big Data and its Applications (ICBDA 2016)",
+      "url": "https://doi.org/10.1051/itmconf/20160801006",
+      "doi": "10.1051/itmconf/20160801006"
+    },
+    "2016-new-s-leak-a-tool-for-visual-exploration": {
+      "author": "Ballweg, K. and Zouhar, F. and Wilhelmi-Dworski, P. and von Landesberger, T. and Fahrer, U. and Panchenko, A. and Yimam, S. M. and Biemann, C. and Regneri, M. and Ulrich, H.",
+      "booktitle": "Workshop on Visualisation in Practice at VIS",
+      "address": "Baltimore, MD, USA",
+      "url": "https://download.hrz.tu-darmstadt.de/pub/FB20/Dekanat/Publikationen/LangTech/newsleak-VIP-latest.pdf"
+    },
+    "2015-russe": {
+      "booktitle": "Proceedings of the 21st International Conference on Computational Linguistics and Intellectual Technologies (Dialogue 2015)",
+      "address": "Moscow, Russia",
+      "publisher": "RGGU",
+      "url": "https://dialogue-conf.org/digests/dialog2015/materials/pdf/PanchenkoAetal.pdf"
+    },
+    "2015-evaluating-three-corpus-based-semantic-similarity-systems": {
+      "booktitle": "Proceedings of the 21st International Conference on Computational Linguistics and Intellectual Technologies (Dialogue 2015)",
+      "address": "Moscow, Russia",
+      "publisher": "RGGU",
+      "url": "https://dialogue-conf.org/digests/dialog2015/materials/pdf/ArefyevNVetal.pdf"
+    },
+    "2014-sentiment-index-of-the-russian-speaking-facebook": {
+      "booktitle": "Proceedings of the 20th International Conference on Computational Linguistics and Intellectual Technologies (Dialogue 2014)",
+      "address": "Moscow, Russia",
+      "publisher": "RGGU",
+      "url": "https://dialogue-conf.org/media/1125/dialogue2014_full_version.pdf#page=524"
+    },
+    "2014-neologisms-on-facebook": {
+      "booktitle": "Proceedings of the 20th International Conference on Computational Linguistics and Intellectual Technologies (Dialogue 2014)",
+      "address": "Moscow, Russia",
+      "publisher": "RGGU",
+      "url": "https://dialogue-conf.org/media/1125/dialogue2014_full_version.pdf#page=458"
+    },
+    "2012-detection-of-child-sexual-abuse-media-on-p2p": {
+      "booktitle": "Proceedings of the Workshop on Language Resources for Public Security Applications at LREC 2012",
+      "publisher": "European Language Resources Association (ELRA)",
+      "author": "Panchenko, A. and Beaufort, R. and Fairon, C.",
+      "url": "https://www.lrec-conf.org/proceedings/lrec2012/workshops/23.LREC%202012%20Public%20Security%20Proceedings.pdf#page=32"
+    },
+    "2012-extraction-of-semantic-relations-between-concepts-with-knn": {
+      "booktitle": "Proceedings of the Concept Discovery in Unstructured Data (CDUD) Workshop at ICFCA 2012",
+      "address": "Leuven, Belgium",
+      "publisher": "CEUR-WS",
+      "pages": "78--88",
+      "url": "https://research.dial.uclouvain.be/entities/publication/07ec0ea1-372b-4a47-81d9-f6099598d686"
+    },
+    "2012-towards-an-efficient-combination-of-similarity-measures": {
+      "booktitle": "Proceedings of the 22nd Meeting of Computational Linguistics in the Netherlands (CLIN 22)",
+      "note": "Conference abstract",
+      "address": "Tilburg, The Netherlands",
+      "publisher": "Tilburg University",
+      "url": "https://clin22.tshdresearch.org/abstracts.html#30"
+    },
+    "2010-can-we-automatically-reproduce-semantic-relations": {
+      "booktitle": "Proceedings of the Young Scientists Conference of the 4th Russian Summer School in Information Retrieval (RuSSIR 2010)",
+      "address": "Voronezh, Russia",
+      "publisher": "VSU",
+      "pages": "36--51"
+    },
+    "2008-automatic-thesaurus-construction-system-graduation-thesis-moscow-state": {
+      "title": "Automatic Thesaurus Construction System",
+      "howpublished": "Graduation thesis, Moscow State Technical University (BMSTU)",
+      "address": "Moscow, Russia"
+    }
+  }
 }

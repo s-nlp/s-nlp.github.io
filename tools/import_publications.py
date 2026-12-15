@@ -175,6 +175,11 @@ def apply_catalogue_edits(root, records):
 
     for record in records:
         record['title'] = edits['titles'].get(record['title'], record['title'])
+        venue = edits.get('venues', {}).get(record['title'])
+        if venue and record['venue'] == venue['old']:
+            record['venue'] = venue['new']
+            record['citation'] = record['citation'].replace(venue['old'], venue['new'])
+            record.setdefault('permalink', venue['permalink'])
         if record['title'].startswith('Proceedings of TextGraphs-17:'):
             record.update(book=True, kind='Edited volume')
     titles = {title_key(r['title']) for r in records}

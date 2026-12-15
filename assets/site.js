@@ -53,7 +53,8 @@ function paperCard(record) {
     heading.replaceChildren(link);
   }
   const citation = element('details');
-  const bib = record.hasBibtex && typeof bibliography !== 'undefined' && bibliography[record.slug];
+  const bib = record.generatedBibtex ||
+    (record.hasBibtex && typeof bibliography !== 'undefined' && bibliography[record.slug]);
   const summary = element('summary', bib ? 'Cite' : 'Full citation');
   summary.setAttribute('aria-label', 'Full citation for ' + record.title);
   const permanentLink = element('a', 'Permanent page');
@@ -119,8 +120,14 @@ function paperCard(record) {
     const copy = element('button', 'BibTeX', 'bib-copy');
     copy.type = 'button';
     copy.dataset.slug = record.slug;
-    const source = new URL(bib.source).hostname === 'aclanthology.org' ? 'ACL Anthology' : 'DBLP';
-    copy.title = 'Copy BibTeX from ' + source;
+    if (record.generatedBibtex) {
+      copy.dataset.origin = bib.origin;
+      copy.dataset.entry = bib.text;
+      copy.title = 'Copy BibTeX generated from the ' + bib.origin;
+    } else {
+      const source = new URL(bib.source).hostname === 'aclanthology.org' ? 'ACL Anthology' : 'DBLP';
+      copy.title = 'Copy BibTeX from ' + source;
+    }
     copy.setAttribute('aria-label', copy.title + ' for ' + record.title);
     foot.append(copy);
   }

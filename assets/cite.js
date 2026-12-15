@@ -35,15 +35,21 @@
   document.addEventListener('click', async event => {
     const button = event.target.closest('.bib-copy');
     if (!button) return;
-    const record = entry ? null : bibliography[button.dataset.slug];
-    const text = entry ? entry.textContent : record.text;
-    const url = entry ? document.querySelector('.citation-tools a').href : record.source;
-    const source = new URL(url).hostname === 'aclanthology.org' ? 'ACL Anthology' : 'DBLP';
+    const generated = button.dataset.origin;
+    const record = entry || generated ? null : bibliography[button.dataset.slug];
+    const text = entry ? entry.textContent : button.dataset.entry || record.text;
+    let source;
+    if (generated) {
+      source = 'the ' + generated;
+    } else {
+      const url = entry ? document.querySelector('.citation-tools a').href : record.source;
+      source = new URL(url).hostname === 'aclanthology.org' ? 'ACL Anthology' : 'DBLP';
+    }
     clearTimeout(timer);
     status.textContent = '';
     try {
       await navigator.clipboard.writeText(text);
-      status.textContent = 'BibTeX copied from ' + source;
+      status.textContent = generated ? 'Copied BibTeX generated from ' + source : 'BibTeX copied from ' + source;
       timer = setTimeout(() => { status.textContent = ''; }, 2500);
     } catch {
       manualCopy(text, source);

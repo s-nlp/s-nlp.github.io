@@ -12,7 +12,12 @@ const publications = [
     "legacyTopics": [
       "Other NLP research"
     ],
-    "slug": "2026-recent-advances-in-images-social-networks-and-texts"
+    "slug": "2026-recent-advances-in-images-social-networks-and-texts",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@proceedings{snlp-2026-recent-advances-in-images-social-networks-and-texts,\n  title = {{Recent Advances in Images, Social Networks and Texts}},\n  editor = {Evgenii Tsymbalov and Dmitry Gubanov and Dmitry I. Ignatov and Andrey Kutuzov and Natalia Loukachevitch and Irina Nikishina and Alexander Panchenko and Maxim Panov and Elisei Rykov and Andrey Savchenko and Rustem Takhanov and Elena Tutubalina},\n  year = {2026},\n  series = {Communications in Computer and Information Science},\n  publisher = {Springer},\n  address = {Astana, Kazakhstan},\n  note = {13th International Conference, AIST 2026, October 16--18}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2026,
@@ -68,7 +73,12 @@ const publications = [
     "finding": "alignment",
     "findingTitle": "Alignment and robustness",
     "subtopic": "Misalignment and internal monitoring",
-    "slug": "2026-what-does-uncertainty-lens-tell-us-about-emergent"
+    "slug": "2026-what-does-uncertainty-lens-tell-us-about-emergent",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2026-what-does-uncertainty-lens-tell-us-about-emergent,\n  title = {{What Does Uncertainty Lens Tell Us About Emergent Misalignment?}},\n  author = {Aleksei Beglov and Daniil Korbut and Alexander Panchenko and Elena Tutubalina and Mikhail Seleznyov},\n  year = {2026},\n  booktitle = {Proceedings of the 5th Asia-Pacific Chapter of the Association for Computational Linguistics and the 15th International Joint Conference on Natural Language Processing},\n  publisher = {Association for Computational Linguistics},\n  address = {Hengqin, China}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2026,
@@ -87,7 +97,12 @@ const publications = [
     "finding": "unlearning",
     "findingTitle": "Machine unlearning",
     "subtopic": "Fact removal, retention and salience",
-    "slug": "2026-thesis-proposal"
+    "slug": "2026-thesis-proposal",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2026-thesis-proposal,\n  title = {{Thesis Proposal: Localisation, Redundancy, and Safety Cost in LLM Unlearning}},\n  author = {Anna Borisiuk and Andrey Savchenko and Alexander Panchenko and Elena Tutubalina},\n  year = {2026},\n  booktitle = {Proceedings of the 5th Asia-Pacific Chapter of the Association for Computational Linguistics and the 15th International Joint Conference on Natural Language Processing},\n  publisher = {Association for Computational Linguistics},\n  address = {Hengqin, China}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2026,
@@ -106,7 +121,12 @@ const publications = [
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
     "subtopic": "Medical abstention",
-    "slug": "2026-uncertainty-guardrails-for-llm-based-medical-diagnostic-systems-uncertainlp"
+    "slug": "2026-uncertainty-guardrails-for-llm-based-medical-diagnostic-systems-uncertainlp",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@misc{snlp-2026-uncertainty-guardrails-for-llm-based-medical-diagnostic-systems-uncertainlp,\n  title = {{Uncertainty Guardrails for LLM-Based Medical Diagnostic Systems}},\n  author = {Gleb Kuzmin and Lyudmila Rvanova and Ilia Kopanichuk and Vladimir Makharev and Ivan Bakulin and Vladimir Shaposhnikov and Artem Oskin and Petr Anokhin and Aleksandr Nesterov and Artem Vazhentsev and Alexander Panchenko and Elena Tutubalina and Iaroslav Radionovich Bespalov and Dmitry V. Dylov and Artem Shelmanov and Ivan Oseledets},\n  year = {2026},\n  howpublished = {Third Workshop on Uncertainty-Aware NLP at EMNLP 2026},\n  address = {Budapest, Hungary},\n  note = {Non-archival}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2026,
@@ -145,7 +165,12 @@ const publications = [
     "finding": "unlearning",
     "findingTitle": "Machine unlearning",
     "subtopic": "Fact removal, retention and salience",
-    "slug": "2026-the-silence-of-the-facts-wiml-neurips"
+    "slug": "2026-the-silence-of-the-facts-wiml-neurips",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@misc{snlp-2026-the-silence-of-the-facts-wiml-neurips,\n  title = {{The Silence of the Facts: Popularity as a Barrier to Machine Unlearning}},\n  author = {Anna Borisiuk and Andrey Savchenko and Alexander Panchenko and Elena Tutubalina},\n  year = {2026},\n  howpublished = {Women in Machine Learning Workshop at NeurIPS 2026},\n  note = {Non-archival}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2026,
@@ -184,7 +209,12 @@ const publications = [
     "finding": "languages",
     "findingTitle": "Multilingual evaluation",
     "subtopic": "Russian, Turkic and multilingual reasoning benchmarks",
-    "slug": "2026-pluramath"
+    "slug": "2026-pluramath",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2026-pluramath,\n  title = {{PluraMath: Extending Multilingual Mathematical Reasoning Evaluation Beyond High-Resource Languages}},\n  author = {Daryna Dementieva and Nikolay Babakov and Kathy Hämmerl and Ilseyar Alimova and Jindřich Libovický and Shu Okabe and Miras Baisbay and Lukas Edman and Abrorkhon Inomkhujaev and Antonia Karamolegkou and Mateusz Lango and Volkan Özer and Nikola Selić and Subhankar Swain and Tsedeniya Kinfe Temesgen and Galit Bary Weisberg and Alexander Fraser},\n  year = {2026},\n  booktitle = {Proceedings of the 4th Workshop on Mathematical Natural Language Processing (MathNLP)},\n  publisher = {Association for Computational Linguistics},\n  address = {Budapest, Hungary},\n  url = {https://arxiv.org/abs/2607.05992}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2026,
@@ -203,7 +233,12 @@ const publications = [
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
     "subtopic": "Long-form claims and popularity effects",
-    "slug": "2026-adaptive-self-consistency-for-long-form-factuality"
+    "slug": "2026-adaptive-self-consistency-for-long-form-factuality",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2026-adaptive-self-consistency-for-long-form-factuality,\n  title = {{Adaptive Self-Consistency for Long-Form Factuality on Long-Tail Facts}},\n  author = {Daniil Moskovskiy and Rafael Grigoryan and Evgenii Shuranov and Wenshuai Yin and Alexander Panchenko},\n  year = {2026},\n  booktitle = {Proceedings of the 22nd Conference on Natural Language Processing KONVENS (Konferenz zur Verarbeitung natürlicher Sprache)},\n  address = {Hamburg, Germany},\n  publisher = {German Society for Computational Linguistics and Language Technology (GSCL)},\n  url = {https://www.korpuslab.uni-hamburg.de/en/konvens2026/9.pdf}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2026,
@@ -263,7 +298,12 @@ const publications = [
     "finding": "detox",
     "findingTitle": "Text detoxification",
     "subtopic": "Human and synthetic parallel data",
-    "slug": "2026-mixdetox"
+    "slug": "2026-mixdetox",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2026-mixdetox,\n  title = {{MixDetox: A Hybrid Data-Driven Approach to Text Detoxification for Low-Resource Languages}},\n  author = {Bogdan Monogov and Ilseyar Alimova and Alexander Panchenko},\n  year = {2026},\n  booktitle = {Proceedings of the 13th Conference on Analysis of Images, Social Networks, and Texts (AIST)},\n  series = {Lecture Notes in Computer Science},\n  address = {Astana, Kazakhstan},\n  publisher = {Springer Nature}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2026,
@@ -342,7 +382,12 @@ const publications = [
     "finding": "generation",
     "findingTitle": "Image generation and visual reasoning",
     "subtopic": "Image generation and concept fidelity",
-    "slug": "2026-do-i-look-like-a-cat-n-01"
+    "slug": "2026-do-i-look-like-a-cat-n-01",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2026-do-i-look-like-a-cat-n-01,\n  title = {{Do I look like a \"cat.n.01\" to you? A Taxonomy Image Generation Benchmark}},\n  author = {Viktor Moskvoretskii and Ekaterina Neminova and Alina Lobanova and Alexander Panchenko and Irina Nikishina},\n  year = {2026},\n  booktitle = {Proceedings of the 22nd Conference on Natural Language Processing KONVENS (Konferenz zur Verarbeitung natürlicher Sprache)},\n  address = {Hamburg, Germany},\n  publisher = {German Society for Computational Linguistics and Language Technology (GSCL)},\n  url = {https://www.korpuslab.uni-hamburg.de/en/konvens2026/2.pdf}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2026,
@@ -382,7 +427,12 @@ const publications = [
     "finding": "kgqa",
     "findingTitle": "Knowledge graph question answering",
     "subtopic": "Subgraphs, embeddings and answer ranking",
-    "slug": "2026-reranking-answers-of-large-language-models-with-knowledge"
+    "slug": "2026-reranking-answers-of-large-language-models-with-knowledge",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@article{snlp-2026-reranking-answers-of-large-language-models-with-knowledge,\n  title = {{Reranking Answers of Large Language Models with Knowledge Graphs}},\n  author = {Mikhail Salnikov and Hai Le and Olga Tsymboi and Ivan Lazichny and Dmitrii Iarosh and Egor Cheremiskin and Andrey Savchenko and Dmitry Simakov and Alexander Panchenko},\n  year = {2026},\n  journal = {Semantic Web Journal},\n  publisher = {IOS Press},\n  url = {https://semantic-web-journal.net/content/reranking-answers-large-language-models-knowledge-graphs-1}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2026,
@@ -423,7 +473,12 @@ const publications = [
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
     "subtopic": "Internal signals for hallucination detection",
-    "slug": "2026-efficient-hallucination-detection-for-llms-using-uncertainty-aware"
+    "slug": "2026-efficient-hallucination-detection-for-llms-using-uncertainty-aware",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2026-efficient-hallucination-detection-for-llms-using-uncertainty-aware,\n  title = {{Efficient Hallucination Detection for LLMs Using Uncertainty-Aware Attention Heads}},\n  author = {Vazhentsev, Artem and Rvanova, Lyudmila and Kuzmin, Gleb and Fadeeva, Ekaterina and Lazichny, Ivan and Panchenko, Alexander and Panov, Maxim and Sachan, Mrinmaya and Nakov, Preslav and Baldwin, Timothy and Shelmanov, Artem},\n  year = {2026},\n  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},\n  editor = {Zhang, Tong and Dudik, Miroslav and Jaggi, Martin and Agarwal, Alekh and Li, Sharon and Schuurmans, Dale and Zhu, Jerry and Berkenkamp, Felix and Dong, Hanze and Bietti, Alberto},\n  series = {Proceedings of Machine Learning Research},\n  volume = {306},\n  pages = {123596--123627},\n  publisher = {PMLR},\n  url = {https://proceedings.mlr.press/v306/vazhentsev26a.html},\n  address = {Seoul, South Korea}\n}\n",
+      "origin": "ICML proceedings (PMLR)"
+    }
   },
   {
     "year": 2026,
@@ -502,7 +557,12 @@ const publications = [
     "finding": "alignment",
     "findingTitle": "Alignment and robustness",
     "subtopic": "Sensitivity to wording and punctuation",
-    "slug": "2026-harnessing-non-adversarial-robustness-in-large-language-models"
+    "slug": "2026-harnessing-non-adversarial-robustness-in-large-language-models",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2026-harnessing-non-adversarial-robustness-in-large-language-models,\n  title = {{Harnessing Non-Adversarial Robustness in Large Language Models}},\n  author = {Zhou, Qinghua and Aleshina, Ellina and Lovyagin, Andrey and Somov, Oleg and Seleznyov, Mikhail and Panchenko, Alexander and Oseledets, Ivan and Tutubalina, Elena and Tyukin, Ivan Y},\n  year = {2026},\n  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},\n  editor = {Zhang, Tong and Dudik, Miroslav and Jaggi, Martin and Agarwal, Alekh and Li, Sharon and Schuurmans, Dale and Zhu, Jerry and Berkenkamp, Felix and Dong, Hanze and Bietti, Alberto},\n  series = {Proceedings of Machine Learning Research},\n  volume = {306},\n  pages = {164693--164715},\n  publisher = {PMLR},\n  url = {https://proceedings.mlr.press/v306/zhou26a.html},\n  address = {Seoul, South Korea}\n}\n",
+      "origin": "ICML proceedings (PMLR)"
+    }
   },
   {
     "year": 2026,
@@ -521,7 +581,12 @@ const publications = [
     "finding": "efficiency",
     "findingTitle": "Model compression and fine-tuning",
     "subtopic": "Parameter sensitivity, factorization and pretraining",
-    "slug": "2026-scalable-kronecker-factored-fisher-approximation-for-neural-network"
+    "slug": "2026-scalable-kronecker-factored-fisher-approximation-for-neural-network",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2026-scalable-kronecker-factored-fisher-approximation-for-neural-network,\n  title = {{Scalable Kronecker-Factored Fisher Approximation for Neural Network Parameter Sensitivity}},\n  author = {Chekalina, Viktoriia A. and Moskovskiy, Daniil and Matveeva, Tatyana and Kuznetsov, Andrey and Frolov, Evgeny},\n  year = {2026},\n  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},\n  editor = {Zhang, Tong and Dudik, Miroslav and Jaggi, Martin and Agarwal, Alekh and Li, Sharon and Schuurmans, Dale and Zhu, Jerry and Berkenkamp, Felix and Dong, Hanze and Bietti, Alberto},\n  series = {Proceedings of Machine Learning Research},\n  volume = {306},\n  pages = {13381--13399},\n  publisher = {PMLR},\n  url = {https://proceedings.mlr.press/v306/chekalina26a.html},\n  address = {Seoul, South Korea}\n}\n",
+      "origin": "ICML proceedings (PMLR)"
+    }
   },
   {
     "year": 2026,
@@ -669,8 +734,8 @@ const publications = [
     "year": 2026,
     "title": "Uncertainty-aware abstention in medical diagnosis based on medical texts",
     "authors": "Artem Vazhentsev, Ivan Sviridov, Alvard Barseghyan, Gleb Kuzmin, Alexander Panchenko, Aleksandr Nesterov, Artem Shelmanov, Maxim Panov",
-    "citation": "Artem Vazhentsev, Ivan Sviridov, Alvard Barseghyan, Gleb Kuzmin, Alexander Panchenko, Aleksandr Nesterov, Artem Shelmanov, Maxim Panov (2026): Uncertainty-aware abstention in medical diagnosis based on medical texts. NPJ Digital Medicine. Nature",
-    "venue": "NPJ Digital Medicine",
+    "citation": "Artem Vazhentsev, Ivan Sviridov, Alvard Barseghyan, Gleb Kuzmin, Alexander Panchenko, Aleksandr Nesterov, Artem Shelmanov, Maxim Panov (2026): Uncertainty-aware abstention in medical diagnosis based on medical texts. npj Artificial Intelligence. Nature",
+    "venue": "npj Artificial Intelligence",
     "rank": "Q1",
     "kind": "Journal",
     "book": false,
@@ -682,7 +747,12 @@ const publications = [
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
     "subtopic": "Medical abstention",
-    "slug": "2026-uncertainty-aware-abstention-in-medical-diagnosis-based"
+    "slug": "2026-uncertainty-aware-abstention-in-medical-diagnosis-based",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@article{snlp-2026-uncertainty-aware-abstention-in-medical-diagnosis-based,\n  title = {{Uncertainty-aware abstention in medical diagnosis based on medical texts}},\n  author = {Artem Vazhentsev and Ivan Sviridov and Alvard Barseghyan and Gleb Kuzmin and Alexander Panchenko and Aleksandr Nesterov and Artem Shelmanov and Maxim Panov},\n  year = {2026},\n  journal = {npj Artificial Intelligence},\n  volume = {2},\n  number = {1},\n  pages = {86},\n  url = {https://doi.org/10.1038/s44387-026-00097-z},\n  doi = {10.1038/s44387-026-00097-z}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2026,
@@ -763,7 +833,12 @@ const publications = [
     "finding": "unlearning",
     "findingTitle": "Machine unlearning",
     "subtopic": "Fact removal, retention and salience",
-    "slug": "2026-the-dual-nature-of-unlearning"
+    "slug": "2026-the-dual-nature-of-unlearning",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@misc{snlp-2026-the-dual-nature-of-unlearning,\n  title = {{The Dual Nature of Unlearning: Impact of Fact Salience and Model Fine-Tuning}},\n  author = {Anna Borisiuk and Andrey Savchenko and Alexander Panchenko and Elena Tutubalina},\n  year = {2026},\n  howpublished = {ICLR 2026 Workshop on AI Verification in the Wild (VerifAI-2)},\n  address = {São Paulo, Brazil},\n  note = {Non-archival}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2026,
@@ -986,7 +1061,12 @@ const publications = [
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
     "subtopic": "Internal signals for hallucination detection",
-    "slug": "2025-uncertainty-aware-attention-heads"
+    "slug": "2025-uncertainty-aware-attention-heads",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2025-uncertainty-aware-attention-heads,\n  title = {{Uncertainty-Aware Attention Heads: Efficient Unsupervised Uncertainty Quantification for LLMs}},\n  author = {Artem Vazhentsev and Lyudmila Rvanova and Gleb Kuzmin and Ekaterina Fadeeva and Ivan Lazichny and Alexander Panchenko and Maxim Panov and Timothy Baldwin and Mrinmaya Sachan and Preslav Nakov and Artem Shelmanov},\n  year = {2025},\n  booktitle = {Advances in Neural Information Processing Systems (NeurIPS 2025)},\n  address = {San Diego, CA, USA}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2025,
@@ -1664,7 +1744,12 @@ const publications = [
     "finding": "moderation",
     "findingTitle": "Moderation, privacy and text forensics",
     "subtopic": "Toxic spans, sensitive contexts and hate speech policy",
-    "slug": "2025-hateprism-nlp4pi"
+    "slug": "2025-hateprism-nlp4pi",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@misc{snlp-2025-hateprism-nlp4pi,\n  title = {{Bridging Policies, Platforms and Research: Advancing NLP for Hate Speech Proactive Mitigation}},\n  author = {Rizwan, N. and Yimam, S. M. and Dementieva, D. and Skupin, F. and Fischer, T. and Moskovskiy, D. and Borkar, A. A. and Geislinger, R. and Saha, P. and Roy, S. and Semmann, M. and Panchenko, A. and Biemann, C. and Mukherjee, A.},\n  year = {2025},\n  howpublished = {4th Workshop on NLP for Positive Impact (NLP4PI)},\n  note = {Non-archival}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2025,
@@ -1744,7 +1829,12 @@ const publications = [
     "finding": "kgqa",
     "findingTitle": "Knowledge graph question answering",
     "subtopic": "Querying knowledge graphs across languages",
-    "slug": "2025-the-benefits-of-query-based-kgqa-systems"
+    "slug": "2025-the-benefits-of-query-based-kgqa-systems",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@misc{snlp-2025-the-benefits-of-query-based-kgqa-systems,\n  title = {{The benefits of query-based KGQA systems for complex and temporal questions in LLM era}},\n  author = {Artem Alekseev and Mikhail Chaichuk and Miron Butko and Alexander Panchenko and Elena Tutubalina and Oleg Somov},\n  year = {2025},\n  howpublished = {AIZAMAN},\n  address = {Kazan, Russia},\n  note = {Non-archival}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2025,
@@ -1763,7 +1853,12 @@ const publications = [
     "finding": "generation",
     "findingTitle": "Image generation and visual reasoning",
     "subtopic": "Image realism and commonsense consistency",
-    "slug": "2025-don-t-fight-hallucinations-use-them"
+    "slug": "2025-don-t-fight-hallucinations-use-them",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2025-don-t-fight-hallucinations-use-them,\n  title = {{Don't Fight Hallucinations, Use Them: Estimating Image Realism using NLI over Atomic Facts}},\n  author = {Elisei Rykov and Kseniia Petrushina and Kseniia Titova and Alexander Panchenko and Vasily Konovalov},\n  year = {2025},\n  booktitle = {4th Workshop on Multimodal Fact Checking and Hate Speech Detection at AAAI 2025},\n  address = {Philadelphia, PA, USA},\n  url = {https://arxiv.org/abs/2503.15948}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2025,
@@ -1822,7 +1917,12 @@ const publications = [
     "finding": "tools",
     "findingTitle": "Self-correction and tool use",
     "subtopic": "Correcting answers and API calls",
-    "slug": "2025-self-taught-self-correction-for-small-language-models"
+    "slug": "2025-self-taught-self-correction-for-small-language-models",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@misc{snlp-2025-self-taught-self-correction-for-small-language-models,\n  title = {{Self-Taught Self-Correction for Small Language Models}},\n  author = {Moskvoretskii, V. and Biemann, C. and Nikishina, I.},\n  year = {2025},\n  howpublished = {ICLR workshop},\n  url = {https://openreview.net/forum?id=vKE0StOgZ6},\n  note = {Non-archival}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2025,
@@ -1841,7 +1941,12 @@ const publications = [
     "finding": "multimodal",
     "findingTitle": "Multimodal learning and dialogue",
     "subtopic": "Representations and depth prediction",
-    "slug": "2025-challenges-of-multi-modal-coreset-selection-for-depth"
+    "slug": "2025-challenges-of-multi-modal-coreset-selection-for-depth",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@misc{snlp-2025-challenges-of-multi-modal-coreset-selection-for-depth,\n  title = {{Challenges of Multi-Modal Coreset Selection for Depth Prediction}},\n  author = {Moskvoretskii, V. and Alvandian, N.},\n  year = {2025},\n  howpublished = {ICLR workshop},\n  url = {https://openreview.net/forum?id=HHr30FMGxO},\n  note = {Non-archival}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2025,
@@ -2938,7 +3043,12 @@ const publications = [
     "finding": "related",
     "findingTitle": "Teaching NLP and writing support",
     "subtopic": "Teaching Transformers and LLMs",
-    "slug": "2023-industry-vs-academia"
+    "slug": "2023-industry-vs-academia",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2023-industry-vs-academia,\n  title = {{Industry vs Academia: Running a Course on Transformers in Two Setups}},\n  author = {Nikishina, I. and Tikhonova, M. and Chekalina, V. and Zaytsev, A. and Panchenko, A.},\n  year = {2023},\n  booktitle = {Proceedings of KONVENS (Konferenz zur Verarbeitung natürlicher Sprache)},\n  address = {Ingolstadt, Germany},\n  publisher = {GSCL}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2023,
@@ -3073,7 +3183,12 @@ const publications = [
     "finding": "related",
     "findingTitle": "Teaching NLP and writing support",
     "subtopic": "Writing, feedback and learning",
-    "slug": "2022-error-syntax-aware-augmentation-of-feedback-comment-generation"
+    "slug": "2022-error-syntax-aware-augmentation-of-feedback-comment-generation",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2022-error-syntax-aware-augmentation-of-feedback-comment-generation,\n  title = {{Error syntax aware augmentation of feedback comment generation dataset}},\n  author = {Babakov, N. and Lysyuk, M. and Shvets, A. and Kazakova, L. and Panchenko, A.},\n  year = {2022},\n  booktitle = {15th International Natural Language Generation Conference (INLG)}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2022,
@@ -3113,7 +3228,12 @@ const publications = [
     "finding": "detox",
     "findingTitle": "Text detoxification",
     "subtopic": "TextDetox and RUSSE results",
-    "slug": "2022-russe-2022"
+    "slug": "2022-russe-2022",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2022-russe-2022,\n  title = {{RUSSE-2022: Findings of the First Russian Detoxification Shared Task Based on Parallel Corpora}},\n  author = {Logacheva, V. and Dementieva, D. and Krotova, I. and Fenogenova, A. and Nikishina, I. and Shavrina, T. and Panchenko, A.},\n  year = {2022},\n  booktitle = {Computational Linguistics and Intellectual Technologies: Proceedings of the International Conference Dialogue 2022},\n  address = {Moscow, Russia (online)},\n  pages = {114--131},\n  url = {https://doi.org/10.28995/2075-7182-2022-21-114-131},\n  doi = {10.28995/2075-7182-2022-21-114-131}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2022,
@@ -3132,7 +3252,12 @@ const publications = [
     "finding": "arguments",
     "findingTitle": "Argument mining and comparative search",
     "subtopic": "Finding arguments and identifying stance",
-    "slug": "2022-ruarg-2022"
+    "slug": "2022-ruarg-2022",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2022-ruarg-2022,\n  title = {{RuArg-2022: Argument Mining Evaluation}},\n  author = {Kotelnikov, E. and Nikishina, I. and Panchenko, A. and Loukachevich, N.},\n  year = {2022},\n  booktitle = {Computational Linguistics and Intellectual Technologies: Proceedings of the International Conference Dialogue 2022},\n  address = {Moscow, Russia (online)},\n  pages = {333--348},\n  url = {https://doi.org/10.28995/2075-7182-2022-21-333-348},\n  doi = {10.28995/2075-7182-2022-21-333-348}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2022,
@@ -3532,7 +3657,12 @@ const publications = [
     "finding": "detox",
     "findingTitle": "Text detoxification",
     "subtopic": "Language-specific and unsupervised rewriting",
-    "slug": "2021-methods-for-detoxification-of-texts-for-the-russian"
+    "slug": "2021-methods-for-detoxification-of-texts-for-the-russian",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2021-methods-for-detoxification-of-texts-for-the-russian,\n  title = {{Methods for Detoxification of Texts for the Russian Language}},\n  author = {Dementieva, D. and Moskovskiy, D. and Logacheva, V. and Dale, D. and Kozlova, O. and Semenov, N. and Panchenko, A.},\n  year = {2021},\n  booktitle = {Computational Linguistics and Intellectual Technologies: Proceedings of the International Conference Dialogue 2021},\n  address = {Moscow, Russia (online)},\n  url = {https://dialogue-conf.org/media/5503/dementievadplusetal046.pdf}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2021,
@@ -3631,7 +3761,12 @@ const publications = [
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
     "subtopic": "Enrichment, visualization and evaluation",
-    "slug": "2021-exploring-graph-based-representations-for-taxonomy-enrichment"
+    "slug": "2021-exploring-graph-based-representations-for-taxonomy-enrichment",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2021-exploring-graph-based-representations-for-taxonomy-enrichment,\n  title = {{Exploring Graph-based Representations for Taxonomy Enrichment}},\n  author = {Nikishina, I. and Logacheva, V. and Loukachevitch, N. and Panchenko, A.},\n  year = {2021},\n  booktitle = {Proceedings of the Global WordNet Conference},\n  address = {Pretoria, South Africa (online)},\n  url = {http://www.skoltech.ru/app/data/uploads/sites/19/2021/02/gwc-2021-graph-representations.pdf}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2021,
@@ -3731,7 +3866,12 @@ const publications = [
     "finding": "detox",
     "findingTitle": "Text detoxification",
     "subtopic": "Language-specific and unsupervised rewriting",
-    "slug": "2021-methods-for-detoxification-of-texts-for-the-russian-workshop"
+    "slug": "2021-methods-for-detoxification-of-texts-for-the-russian-workshop",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@misc{snlp-2021-methods-for-detoxification-of-texts-for-the-russian-workshop,\n  title = {{Methods for Detoxification of Texts for the Russian Language}},\n  author = {Dementieva, D. and Moskovskiy, D. and Logacheva, V. and Dale, D. and Kozlova, O. and Semenov, N. and Panchenko, A.},\n  year = {2021},\n  howpublished = {1st Workshop on NLP for Positive Impact},\n  note = {Non-archival},\n  address = {Bangkok, Thailand (online)}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2021,
@@ -3770,7 +3910,12 @@ const publications = [
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
     "subtopic": "Sense induction and disambiguation",
-    "slug": "2021-deepmistake"
+    "slug": "2021-deepmistake",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2021-deepmistake,\n  title = {{DeepMistake: Which Senses are Hard to Distinguish for a Word-in-Context Model}},\n  author = {Nikolay Arefyev and Maksim Fedoseev and Vitaly Protasov and Daniil Homskiy and Adis Davletov and Alexander Panchenko},\n  year = {2021},\n  booktitle = {Computational Linguistics and Intellectual Technologies: Proceedings of the International Conference Dialogue 2021},\n  url = {https://dialogue-conf.org/media/5491/arefyevnplusetal133.pdf}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2020,
@@ -4093,7 +4238,12 @@ const publications = [
     "finding": "arguments",
     "findingTitle": "Argument mining and comparative search",
     "subtopic": "CAM and comparative answers",
-    "slug": "2020-answering-comparative-questions-with-web-based-arguments"
+    "slug": "2020-answering-comparative-questions-with-web-based-arguments",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2020-answering-comparative-questions-with-web-based-arguments,\n  title = {{Answering Comparative Questions with Web-based Arguments}},\n  author = {Bondarenko, A. and Hagen, M. and Beloucif, M. and Biemann, C. and Panchenko, A.},\n  year = {2020},\n  booktitle = {Proceedings of the AAAI 2020 Workshop on Interactive and Conversational Recommendation Systems},\n  address = {New York, USA}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2020,
@@ -4112,7 +4262,12 @@ const publications = [
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
     "subtopic": "Enrichment, visualization and evaluation",
-    "slug": "2020-russe2020"
+    "slug": "2020-russe2020",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2020-russe2020,\n  title = {{RUSSE’2020: Findings of the First Taxonomy Enrichment Task for the Russian Language}},\n  author = {Irina Nikishina and Varvara Logacheva and Alexander Panchenko and Natalia Loukachevitch},\n  year = {2020},\n  booktitle = {Computational Linguistics and Intellectual Technologies: Proceedings of the International Conference Dialogue 2020},\n  url = {https://dialogue-conf.org/media/5111/nikishinaiplusetal-160.pdf}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2020,
@@ -4131,7 +4286,12 @@ const publications = [
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
     "subtopic": "Enrichment, visualization and evaluation",
-    "slug": "2020-blending-fasttext-and-bert-predictions-for-taxonomy-enrichment"
+    "slug": "2020-blending-fasttext-and-bert-predictions-for-taxonomy-enrichment",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2020-blending-fasttext-and-bert-predictions-for-taxonomy-enrichment,\n  title = {{Blending fastText and BERT Predictions for Taxonomy Enrichment}},\n  author = {Dmitrii Puzyrev and Ekaterina Artemova and Artem Shelmanov and Alexander Panchenko},\n  year = {2020},\n  booktitle = {Computational Linguistics and Intellectual Technologies: Proceedings of the International Conference Dialogue 2020},\n  url = {https://dialogue-conf.org/media/5177/puzyrevdplusetal-159.pdf}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2019,
@@ -4527,7 +4687,12 @@ const publications = [
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
     "subtopic": "Sense induction and disambiguation",
-    "slug": "2018-russe2018"
+    "slug": "2018-russe2018",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2018-russe2018,\n  title = {{RUSSE’2018: A Shared Task on Word Sense Induction for the Russian Language}},\n  author = {Panchenko, A. and Lopukhina, A. and Ustalov, D. and Lopukhin, K. and Arefyev, N. and Leontyev, A. and Loukachevitch, N.},\n  year = {2018},\n  booktitle = {Proceedings of the 24th International Conference on Computational Linguistics and Intellectual Technologies (Dialogue 2018)},\n  address = {Moscow, Russia},\n  publisher = {RGGU},\n  url = {https://russe.nlpub.org/2018/06/02/dialogue.html}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2018,
@@ -4546,7 +4711,12 @@ const publications = [
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
     "subtopic": "Sense induction and disambiguation",
-    "slug": "2018-how-much-does-a-word-weigh-weighting-word"
+    "slug": "2018-how-much-does-a-word-weigh-weighting-word",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2018-how-much-does-a-word-weigh-weighting-word,\n  title = {{How much does a word weigh? Weighting word embeddings for word sense induction}},\n  author = {Arefyev, N. and Ermolaev, P. and Panchenko, A.},\n  year = {2018},\n  booktitle = {Proceedings of the 24th International Conference on Computational Linguistics and Intellectual Technologies (Dialogue 2018)},\n  address = {Moscow, Russia},\n  publisher = {RGGU},\n  url = {http://www.dialog-21.ru/media/4538/arefyevn_ermolaevp_panchenkoa.pdf}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2018,
@@ -4869,7 +5039,12 @@ const publications = [
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
     "subtopic": "Hypernyms, synonyms and taxonomy induction",
-    "slug": "2016-learning-word-subsumption-projections-for-the-russian-language"
+    "slug": "2016-learning-word-subsumption-projections-for-the-russian-language",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2016-learning-word-subsumption-projections-for-the-russian-language,\n  title = {{Learning Word Subsumption Projections for the Russian Language}},\n  author = {Ustalov, D. and Panchenko, A.},\n  year = {2016},\n  booktitle = {ITM Web of Conferences},\n  volume = {8},\n  pages = {01006},\n  note = {International Conference on Big Data and its Applications (ICBDA 2016)},\n  url = {https://doi.org/10.1051/itmconf/20160801006},\n  doi = {10.1051/itmconf/20160801006}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2016,
@@ -4988,7 +5163,12 @@ const publications = [
     "finding": "documents",
     "findingTitle": "Document comparison and discovery",
     "subtopic": "Exploring document collections for journalism",
-    "slug": "2016-new-s-leak-a-tool-for-visual-exploration"
+    "slug": "2016-new-s-leak-a-tool-for-visual-exploration",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2016-new-s-leak-a-tool-for-visual-exploration,\n  title = {{new/s/leak – A Tool for Visual Exploration of Large Text Document Collections in the Journalistic Domain}},\n  author = {Ballweg, K. and Zouhar, F. and Wilhelmi-Dworski, P. and von Landesberger, T. and Fahrer, U. and Panchenko, A. and Yimam, S. M. and Biemann, C. and Regneri, M. and Ulrich, H.},\n  year = {2016},\n  booktitle = {Workshop on Visualisation in Practice at VIS},\n  address = {Baltimore, MD, USA},\n  url = {https://download.hrz.tu-darmstadt.de/pub/FB20/Dekanat/Publikationen/LangTech/newsleak-VIP-latest.pdf}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2016,
@@ -5063,7 +5243,12 @@ const publications = [
     "finding": "similarity",
     "findingTitle": "Semantic similarity and relations",
     "subtopic": "Similarity judgments and word exploration",
-    "slug": "2015-russe"
+    "slug": "2015-russe",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2015-russe,\n  title = {{RUSSE: The First International Workshop on Russian Semantic Similarity}},\n  author = {Panchenko, A. and Loukachevitch, N. V. and Ustalov, D. and Paperno, D. and Meyer, C. M. and Konstantinova, N.},\n  year = {2015},\n  booktitle = {Proceedings of the 21st International Conference on Computational Linguistics and Intellectual Technologies (Dialogue 2015)},\n  address = {Moscow, Russia},\n  publisher = {RGGU},\n  url = {https://dialogue-conf.org/digests/dialog2015/materials/pdf/PanchenkoAetal.pdf}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2015,
@@ -5082,7 +5267,12 @@ const publications = [
     "finding": "similarity",
     "findingTitle": "Semantic similarity and relations",
     "subtopic": "Similarity judgments and word exploration",
-    "slug": "2015-evaluating-three-corpus-based-semantic-similarity-systems"
+    "slug": "2015-evaluating-three-corpus-based-semantic-similarity-systems",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2015-evaluating-three-corpus-based-semantic-similarity-systems,\n  title = {{Evaluating Three Corpus-Based Semantic Similarity Systems for Russian}},\n  author = {Arefyev, N. and Panchenko, A. and Lukanin, A. and Lesota, O. and Romanov, P.},\n  year = {2015},\n  booktitle = {Proceedings of the 21st International Conference on Computational Linguistics and Intellectual Technologies (Dialogue 2015)},\n  address = {Moscow, Russia},\n  publisher = {RGGU},\n  url = {https://dialogue-conf.org/digests/dialog2015/materials/pdf/ArefyevNVetal.pdf}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2014,
@@ -5118,7 +5308,12 @@ const publications = [
     "finding": "sentiment",
     "findingTitle": "Aspect-based sentiment and stance",
     "subtopic": "Sentiment in Russian social media",
-    "slug": "2014-sentiment-index-of-the-russian-speaking-facebook"
+    "slug": "2014-sentiment-index-of-the-russian-speaking-facebook",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2014-sentiment-index-of-the-russian-speaking-facebook,\n  title = {{Sentiment Index of the Russian Speaking Facebook}},\n  author = {Panchenko, A.},\n  year = {2014},\n  booktitle = {Proceedings of the 20th International Conference on Computational Linguistics and Intellectual Technologies (Dialogue 2014)},\n  address = {Moscow, Russia},\n  publisher = {RGGU},\n  url = {https://dialogue-conf.org/media/1125/dialogue2014_full_version.pdf#page=524}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2014,
@@ -5137,7 +5332,12 @@ const publications = [
     "finding": "corpora",
     "findingTitle": "Corpora and linguistic structure",
     "subtopic": "Web corpora and lexical change",
-    "slug": "2014-neologisms-on-facebook"
+    "slug": "2014-neologisms-on-facebook",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2014-neologisms-on-facebook,\n  title = {{Neologisms on Facebook}},\n  author = {Panchenko, A. and Muraviev, N. and Objedkov, S.},\n  year = {2014},\n  booktitle = {Proceedings of the 20th International Conference on Computational Linguistics and Intellectual Technologies (Dialogue 2014)},\n  address = {Moscow, Russia},\n  publisher = {RGGU},\n  url = {https://dialogue-conf.org/media/1125/dialogue2014_full_version.pdf#page=458}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2014,
@@ -5332,7 +5532,12 @@ const publications = [
     "finding": "moderation",
     "findingTitle": "Moderation, privacy and text forensics",
     "subtopic": "Historical filename classification studies",
-    "slug": "2012-detection-of-child-sexual-abuse-media-on-p2p"
+    "slug": "2012-detection-of-child-sexual-abuse-media-on-p2p",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2012-detection-of-child-sexual-abuse-media-on-p2p,\n  title = {{Detection of Child Sexual Abuse Media on P2P Networks: Normalization and Classification of Associated Filenames}},\n  author = {Panchenko, A. and Beaufort, R. and Fairon, C.},\n  year = {2012},\n  booktitle = {Proceedings of the Workshop on Language Resources for Public Security Applications at LREC 2012},\n  publisher = {European Language Resources Association (ELRA)},\n  url = {https://www.lrec-conf.org/proceedings/lrec2012/workshops/23.LREC%202012%20Public%20Security%20Proceedings.pdf#page=32}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2012,
@@ -5351,7 +5556,12 @@ const publications = [
     "finding": "similarity",
     "findingTitle": "Semantic similarity and relations",
     "subtopic": "Extracting relations from similarity signals",
-    "slug": "2012-extraction-of-semantic-relations-between-concepts-with-knn"
+    "slug": "2012-extraction-of-semantic-relations-between-concepts-with-knn",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2012-extraction-of-semantic-relations-between-concepts-with-knn,\n  title = {{Extraction of Semantic Relations between Concepts with KNN Algorithms on Wikipedia}},\n  author = {Panchenko, A. and Adeykin, S. and Romanov, P. and Romanov, A.},\n  year = {2012},\n  booktitle = {Proceedings of the Concept Discovery in Unstructured Data (CDUD) Workshop at ICFCA 2012},\n  address = {Leuven, Belgium},\n  publisher = {CEUR-WS},\n  pages = {78--88},\n  url = {https://research.dial.uclouvain.be/entities/publication/07ec0ea1-372b-4a47-81d9-f6099598d686}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2012,
@@ -5371,7 +5581,12 @@ const publications = [
     "finding": "similarity",
     "findingTitle": "Semantic similarity and relations",
     "subtopic": "Extracting relations from similarity signals",
-    "slug": "2012-towards-an-efficient-combination-of-similarity-measures"
+    "slug": "2012-towards-an-efficient-combination-of-similarity-measures",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2012-towards-an-efficient-combination-of-similarity-measures,\n  title = {{Towards an Efficient Combination of Similarity Measures for Semantic Relation Extraction}},\n  author = {Panchenko, A.},\n  year = {2012},\n  booktitle = {Proceedings of the 22nd Meeting of Computational Linguistics in the Netherlands (CLIN 22)},\n  note = {Conference abstract},\n  address = {Tilburg, The Netherlands},\n  publisher = {Tilburg University},\n  url = {https://clin22.tshdresearch.org/abstracts.html#30}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2011,
@@ -5411,7 +5626,12 @@ const publications = [
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
     "subtopic": "Hypernyms, synonyms and taxonomy induction",
-    "slug": "2010-can-we-automatically-reproduce-semantic-relations"
+    "slug": "2010-can-we-automatically-reproduce-semantic-relations",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@inproceedings{snlp-2010-can-we-automatically-reproduce-semantic-relations,\n  title = {{Can We Automatically Reproduce Semantic Relations of an Information Retrieval Thesaurus?}},\n  author = {Panchenko, A.},\n  year = {2010},\n  booktitle = {Proceedings of the Young Scientists Conference of the 4th Russian Summer School in Information Retrieval (RuSSIR 2010)},\n  address = {Voronezh, Russia},\n  publisher = {VSU},\n  pages = {36--51}\n}\n",
+      "origin": "catalogue citation"
+    }
   },
   {
     "year": 2008,
@@ -5426,6 +5646,11 @@ const publications = [
     "legacyTopics": [
       "Lexical semantics & knowledge graphs"
     ],
-    "slug": "2008-automatic-thesaurus-construction-system-graduation-thesis-moscow-state"
+    "slug": "2008-automatic-thesaurus-construction-system-graduation-thesis-moscow-state",
+    "hasBibtex": true,
+    "generatedBibtex": {
+      "text": "@misc{snlp-2008-automatic-thesaurus-construction-system-graduation-thesis-moscow-state,\n  title = {{Automatic Thesaurus Construction System}},\n  author = {Alexander Panchenko},\n  year = {2008},\n  howpublished = {Graduation thesis, Moscow State Technical University (BMSTU)},\n  address = {Moscow, Russia}\n}\n",
+      "origin": "catalogue citation"
+    }
   }
 ];

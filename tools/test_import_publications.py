@@ -69,8 +69,16 @@ class ImportTests(unittest.TestCase):
         self.cli('--check', '--sheet', sheet.title)
         records = self.records()
         self.assertEqual(len(records), 278)
-        self.assertEqual(next(r for r in records if r['year'] == 2027)['url'], 'https://example.org/paper')
-        self.assertNotIn('area', next(r for r in records if r['year'] == 2027))
+        new = next(r for r in records if r['year'] == 2027)
+        self.assertEqual(new['url'], 'https://example.org/paper')
+        self.assertNotIn('area', new)
+        entry = new['generatedBibtex']['text']
+        self.assertIn('@inproceedings{snlp-2027-new-work,', entry)
+        self.assertIn('author = {A. Author}', entry)
+        self.assertIn('booktitle = {Test}', entry)
+        self.assertIn('url = {https://example.org/paper}', entry)
+        volume = next(r for r in records if r['year'] == 2028)['generatedBibtex']['text']
+        self.assertIn('editor = {B. Editor}', volume)
         html = (self.site / 'index.html').read_text(encoding='utf-8')
         self.assertEqual(html.count('href="publications.html?year=2027"'), 1)
         self.assertIn('2027: 1 paper"', html)
@@ -86,6 +94,13 @@ class ImportTests(unittest.TestCase):
     def test_publication_pages(self):
         self.cli('--allow-removals')
         cache = bibtex.read_cache(self.site)
+        # Exercise the fallback even after DBLP or ACL indexes these editions.
+        examples = {'ICML', 'KONVENS', 'WiML @ NeurIPS', 'npj Artificial Intelligence'}
+        for r in self.records():
+            if r['year'] == 2026 and r['venue'] in examples:
+                cache.pop(r['slug'], None)
+        bibtex.write_cache(self.site, cache)
+        self.cli()
         sitemap = (self.site / 'sitemap.xml').read_text(encoding='utf-8')
         records = self.records()
         self.assertEqual(len(records), len({r['slug'] for r in records}))
@@ -97,22 +112,67 @@ class ImportTests(unittest.TestCase):
             self.assertEqual(metadata['name'], record['title'])
             self.assertIn('<loc>' + metadata['url'] + '</loc>', sitemap)
             self.assertIn('name="citation_title"', page)
-            self.assertEqual('id="bib-entry"' in page, bool(record.get('hasBibtex')))
-            if record.get('hasBibtex'):
+            self.assertTrue(record['hasBibtex'])
+            if 'generatedBibtex' in record:
+                item = record['generatedBibtex']
+                if slug in cache:
+                    old = cache[slug]
+                    self.assertNotEqual(old['signature'], bibtex.fingerprint(record, old['source'], old['text']))
+                self.assertIn('Generated from the ' + item['origin'], page)
+                self.assertIn('{snlp-' + slug + ',', item['text'])
+            else:
                 item = cache[slug]
                 self.assertIn(bibtex.provider(item['source']), ('ACL Anthology', 'DBLP'))
-                self.assertEqual(unescape(re.search(r'<pre id="bib-entry">(.*?)</pre>', page, re.S)[1]),
-                                 item['text'])
+            self.assertEqual(unescape(re.search(r'<pre id="bib-entry">(.*?)</pre>', page, re.S)[1]),
+                             item['text'])
         self.assertEqual(bibtex.provider(cache['2026-drift-inspector']['source']), 'ACL Anthology')
         self.assertEqual(bibtex.provider(cache['2026-factowl']['source']), 'DBLP')
         # A workshop with a link to a later conference edition needs its own source.
         workshop = next(r for r in records if r['venue'] == 'WiML @ NeurIPS')
-        self.assertNotIn('hasBibtex', workshop)
+        entry = workshop['generatedBibtex']['text']
+        self.assertIn('@misc{', entry)
+        self.assertIn('Women in Machine Learning Workshop at NeurIPS 2026', entry)
+        self.assertIn('Non-archival', entry)
+        self.assertNotIn('aclanthology.org', entry)
+        icml = [r['generatedBibtex'] for r in records if r['venue'] == 'ICML' and r['year'] == 2026]
+        self.assertEqual(len(icml), 3)
+        for key, pages in [('vazhentsev26a', '123596--123627'), ('zhou26a', '164693--164715'),
+                           ('chekalina26a', '13381--13399')]:
+            item = next(i for i in icml if 'https://proceedings.mlr.press/v306/' + key + '.html' in i['text'])
+            self.assertEqual(item['origin'], 'ICML proceedings (PMLR)')
+            self.assertIn('pages = {' + pages + '}', item['text'])
+            self.assertIn('volume = {306}', item['text'])
+        konvens = [r['generatedBibtex'] for r in records if r['venue'] == 'KONVENS' and r['year'] == 2026]
+        self.assertEqual(len(konvens), 2)
+        for item in konvens:
+            self.assertEqual(item['origin'], 'catalogue citation')
+            self.assertIn('KONVENS', item['text'])
+            self.assertIn('Hamburg, Germany', item['text'])
+        medical = next(r for r in records if r['slug'] == '2026-uncertainty-aware-abstention-in-medical-diagnosis-based')
+        self.assertIn('npj Artificial Intelligence', medical['citation'])
+        self.assertIn('journal = {npj Artificial Intelligence}', medical['generatedBibtex']['text'])
         cache['2026-drift-inspector']['text'] += 'changed'
         bibtex.write_cache(self.site, cache)
         self.assertIn('Review outdated BibTeX: 2026-drift-inspector', self.cli())
         changed = (self.site / 'papers/2026-drift-inspector.html').read_text(encoding='utf-8')
-        self.assertNotIn('id="bib-entry"', changed)
+        self.assertIn('Generated from the catalogue citation', changed)
+        self.assertIn('@inproceedings{snlp-2026-drift-inspector,', changed)
+        self.assertNotIn('BibTeX from ACL Anthology', changed)
+
+    def test_citation_fallback(self):
+        record = dict(slug='2027-example', year=2027, title='R&D_1: 50% {NLP} #1', kind='Journal',
+                      book=False, venue='Example Journal', url='https://doi.org/10.0000/foo_bar')
+        item, _ = bibtex.from_citation(record, ['Meyer C. M.', 'A. Author'], {})
+        self.assertIn('@article{snlp-2027-example,', item['text'])
+        self.assertIn(r'title = {{R\&D\_1: 50\% \{NLP\} \#1}}', item['text'])
+        self.assertIn('author = {Meyer, C. M. and A. Author}', item['text'])
+        self.assertIn('doi = {10.0000/foo_bar}', item['text'])
+        self.assertIn('journal = {Example Journal}', item['text'])
+        self.assertNotIn('pages =', item['text'])
+        record.update(kind='Workshop', venue='', url='')
+        item, _ = bibtex.from_citation(record, ['A. Author'], {})
+        self.assertIn('@misc{', item['text'])
+        self.assertNotIn('booktitle', item['text'])
 
     def test_bibtex_origin_and_record_id(self):
         cache = bibtex.read_cache(self.site)

@@ -1,4 +1,4 @@
-"""Store verbatim, reviewed ACL Anthology and DBLP exports for offline builds."""
+"""Store reviewed ACL Anthology and DBLP exports and format other catalogue citations."""
 import argparse
 import hashlib
 from html.parser import HTMLParser
@@ -49,9 +49,68 @@ def fields(source, text):
 
 
 def fingerprint(record, source, text):
-    # A changed citation must be reviewed again before its copy control reappears.
+    # A changed citation must be reviewed again before reusing its saved export.
     data = [record[k] for k in ('year', 'venue', 'title', 'citation')]
     return hashlib.sha256(json.dumps(data + [source, text]).encode()).hexdigest()
+
+
+def _tex(value):
+    """Treat workbook prose as literal text, including punctuation special to TeX."""
+    escapes = {c: '\\' + c for c in '#$%&_{}'}
+    escapes.update({'\\': r'\textbackslash{}', '~': r'\textasciitilde{}', '^': r'\textasciicircum{}'})
+    return ''.join(escapes.get(c, c) for c in ' '.join(value.split()))
+
+
+def _person(name):
+    # Older catalogue rows contain names like "Panchenko A." and "Meyer C. M.".
+    initials = re.fullmatch(r'([^,]+?)\s+((?:[A-Z]\.\s*)+)', name)
+    return f'{initials[1]}, {initials[2]}' if initials else name
+
+
+def from_citation(record, names, details):
+    """Generate an independent entry for the specific appearance, never a related preview."""
+    kind = record['kind'].lower()
+    role = 'editor' if kind.startswith('edited') else 'author'
+    values = {'title': record['title'], role: ' and '.join(_person(n) for n in names),
+              'year': str(record['year'])}
+    values.update(details)
+    if 'howpublished' in values or 'non-archival' in kind:
+        entry = 'misc'
+        if 'non-archival' in kind:
+            values.setdefault('note', 'Non-archival')
+    elif role == 'editor':
+        entry = 'proceedings'
+    elif record['book']:
+        entry = 'book' if 'publisher' in values else 'misc'
+    elif kind.startswith('journal'):
+        entry = 'article'
+    else:
+        entry = 'inproceedings'
+
+    venue_field = {'article': 'journal', 'inproceedings': 'booktitle', 'misc': 'howpublished'}.get(entry)
+    if venue_field and not values.get(venue_field):
+        if record['venue']:
+            values[venue_field] = record['venue']
+        else:
+            entry = 'misc'
+    if not details and record['url']:
+        values['url'] = record['url']
+        if record['url'].startswith('https://doi.org/'):
+            values['doi'] = record['url'].split('doi.org/', 1)[1]
+
+    lines = []
+    for field, raw in values.items():
+        value = _tex(raw)
+        if field == 'title':
+            value = '{' + value + '}'  # Preserve acronym and model-name capitalization.
+        if field in ('doi', 'url') and not re.search(r'[{}\\\s]', raw):
+            value = raw
+        lines.append('  ' + field + ' = {' + value + '}')
+    text = '@' + entry + '{snlp-' + record['slug'] + ',\n' + ',\n'.join(lines) + '\n}\n'
+    origin = 'catalogue citation'
+    if record['venue'] == 'ICML' and details.get('url', '').startswith('https://proceedings.mlr.press/'):
+        origin = 'ICML proceedings (PMLR)'
+    return {'text': text, 'origin': origin}, values
 
 
 def read_cache(root):

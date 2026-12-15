@@ -465,7 +465,7 @@ const paperPreviews = {
    "fullImage": "assets/figures/full/p034-fig1.webp"
   }
  },
- "[2026,\"NPJ Digital Medicine\",\"Uncertainty-aware abstention in medical diagnosis based on medical texts\",\"Artem Vazhentsev, Ivan Sviridov, Alvard Barseghyan, Gleb Kuzmin, Alexander Panchenko, Aleksandr Nesterov, Artem Shelmanov, Maxim Panov (2026): Uncertainty-aware abstention in medical diagnosis based on medical texts. NPJ Digital Medicine. Nature\"]": {
+ "[2026,\"npj Artificial Intelligence\",\"Uncertainty-aware abstention in medical diagnosis based on medical texts\",\"Artem Vazhentsev, Ivan Sviridov, Alvard Barseghyan, Gleb Kuzmin, Alexander Panchenko, Aleksandr Nesterov, Artem Shelmanov, Maxim Panov (2026): Uncertainty-aware abstention in medical diagnosis based on medical texts. npj Artificial Intelligence. Nature\"]": {
   "url": "https://doi.org/10.1038/s44387-026-00097-z",
   "text": "The study evaluates uncertainty estimates for selective prediction in medical text analysis, where a model can abstain when it lacks confidence.",
   "textSource": "https://doi.org/10.1038/s44387-026-00097-z",

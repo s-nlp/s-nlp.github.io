@@ -4,19 +4,25 @@
   .contact {grid-template-columns:41% 1fr}
   .contact h2 {font-size:clamp(1.65rem,3.15vw,2.65rem)}
 }
-@media(min-width:761px) and (max-width:1000px){
-  .contact .leader {flex-direction:column;align-items:flex-start;gap:.75rem}
-  .contact .leader img {width:12rem;max-width:100%}
-}
 .contact .callout {padding:1.15rem 1.35rem;line-height:1.45}
 .contact .callout h2 {margin-bottom:.75rem}
 .contact .callout p {max-width:none;margin-top:.6rem}
 .contact + #biography {margin-top:1.25rem;padding-top:1rem}
-.leader {display:flex;align-items:center;gap:clamp(.75rem,2vw,1.5rem)}
-.leader img {width:min(46%,15rem);max-width:calc(100% - 12rem);height:auto;border-radius:12px}
-.leader p {margin:0;line-height:1.5;overflow-wrap:anywhere;text-wrap:balance}
-.leader code {display:block;white-space:normal}
-@media(max-width:360px){.leader {flex-wrap:wrap}.leader img {max-width:100%}}
+.leader {display:grid;justify-items:start;gap:.65rem}
+.leader img {width:min(100%,17rem);height:auto;border-radius:16px}
+.leader p {margin:0;line-height:1.4;overflow-wrap:anywhere;text-wrap:balance}
+.leader span {display:inline-block}
+.leader code {display:block;font-size:.8125rem;white-space:normal;margin-top:.15rem}
+@media(min-width:540px) and (max-width:760px), (min-width:1160px){
+  .leader {grid-template-columns:minmax(0,17rem) minmax(11.5rem,1fr);align-items:center;gap:1.1rem}
+}
+@media(min-width:1160px){
+  .contact {grid-template-columns:43% 1fr}
+}
+@media(max-width:539px){
+  .contact > section:first-child {text-align:center}
+  .leader {justify-items:center}
+}
 .awards {list-style:disc;padding-inline-start:1.25rem}
 .awards > li::marker {color:var(--red)}
 </style><!-- metadata -->
@@ -39,7 +45,7 @@
 <div class="wrap">
 <div class="contact"><section><h2>Alexander Panchenko</h2><div class="leader">
 <img src="assets/alexander-panchenko.jpg" alt="Alexander Panchenko" width="852" height="928">
-<p>Full Professor, PhD, Doctor of Science, Group leader<code>surname.name@gmail.com</code></p>
+<p>Full Professor, PhD, <span>Doctor of Science,</span> Group leader<code>surname.name@gmail.com</code></p>
 </div></section><section class="callout"><h2>Prospective students</h2><p><strong>Prospective master’s students</strong> must enroll in the <a href="courses.html">Natural Language Processing</a> course in Term 2.</p>
 <p>For <strong>PhD applicants</strong>, we give strong preference to candidates who have successfully completed a master’s thesis with our group.</p>
 <p><strong>Before applying,</strong> please review this website and explore our <a href="alumni.html">alumni’s theses and publications</a> to see whether you’d enjoy similar research. In your email, tell us which of our <a href="findings.html">research directions</a> interest you most and why. Our expertise covers specific areas of natural language processing and large language models, so we may be unable to offer effective supervision for topics outside those areas.</p><a href="publications.html">Browse group publications</a></section></div><section id="biography"><h2>About</h2><p>Alexander Panchenko is a leading Russian researcher in Computational Linguistics. He has led the research group since its founding in April 2019.</p><div class="profile-links" aria-label="Alexander Panchenko’s publication profiles"><a href="https://aclanthology.org/people/alexander-panchenko">ACL Anthology</a><a href="https://scholar.google.com/citations?user=BYba9hcAAAAJ">Google Scholar</a><a href="https://alexanderpanchenko.github.io/">Doctoral dissertation at HSE</a><a href="https://ru.linkedin.com/in/alexander-panchenko-63375645">LinkedIn</a></div>

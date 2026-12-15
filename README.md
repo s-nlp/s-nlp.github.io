@@ -27,7 +27,7 @@ This is a static GitHub Pages site. Open `index.html` locally or run `python3 -m
 5. Stage the generated files, inspect the staged diff, then publish. GitHub Pages deploys from `main`. Changes to the spreadsheet alone do not trigger a deployment.
 
    ```sh
-   git add assets/publications.js assets/bibtex.js tools/publication-coverage.csv papers/ sitemap.xml *.html
+   git add assets/publications.js assets/bibtex.js tools/catalogue-edits.json tools/publication-coverage.csv papers/ sitemap.xml *.html
    git diff --cached --stat
    git commit -m "Refresh S-NLP publications"
    git push origin main
@@ -68,9 +68,21 @@ For title, venue or year corrections, set the optional `Permalink` column to the
 
 `tools/publication_pages.py` generates page descriptions, canonical URLs, Open Graph tags, JSON-LD and scholarly citation tags. The sitemap lists the main pages and one canonical page per publication when multiple archive appearances share an official BibTeX source. `robots.txt` points crawlers to the sitemap. If the domain changes, update `BASE` and `robots.txt`, then rerun the importer.
 
-## Adding verified BibTeX
+## Maintaining BibTeX
 
-The site copies original ACL Anthology and DBLP entries from `assets/bibtex.js`. An unmatched publication still has a page and its catalogue citation. Only a reviewed match enables copying. A newer journal article, a related workshop version or an arXiv preprint can have the same title as the paper in the archive.
+Every import builds a copyable BibTeX entry for each record, including new rows. The archive button, copy confirmation and permanent page identify the source. Reviewed ACL Anthology and DBLP exports in `assets/bibtex.js` take priority and are copied verbatim. The import runs offline.
+
+### When a paper has no reviewed export
+
+The importer generates an entry using the title, authors or editors, year, publication type, short venue and available workbook link. The key is `snlp-` followed by the permanent filename without `.html`. Non-archival presentations use `@misc`. Check the result under **View BibTeX** on the paper page.
+
+To supply a full proceedings title, pages or other confirmed details, find the paper's filename under `papers/`. Add an object under `citationFields` in `tools/catalogue-edits.json` keyed by that filename without `.html`. Use lowercase BibTeX field names and plain text strings, with `--` between page numbers and ` and ` between authors. The ICML 2026 entries show how to include page ranges and links from [PMLR](https://proceedings.mlr.press/v306/). Leave out unconfirmed fields. Include the exact edition's URL and DOI in the object if available. When an object is present, the importer skips the workbook link, which may point to a different edition.
+
+Rerun the import and inspect the result. Review any field overrides when correcting a citation. For a venue correction that must survive future imports, the `venues` section records the old and new venue names and the existing permalink. Keep the corresponding preview key in `assets/paper-previews.js` in sync.
+
+### Adding an ACL Anthology or DBLP export
+
+Check the exact edition. A newer journal article, a workshop version and an arXiv preprint can share a title.
 
 1. Import the workbook first. Find the publication filename under `papers/` or follow the year link in Publications. Take the filename without `.html`.
 2. Find the exact edition on ACL Anthology or DBLP. Use the direct Anthology `.bib` link. For a DBLP record at `https://dblp.org/rec/KEY`, use `https://api.dblp.org/v1/rec/KEY.bib`. For older Anthology records with only an embedded citation, use `https://aclanthology.org/ID/#citeBibtex`.
@@ -84,7 +96,7 @@ The site copies original ACL Anthology and DBLP entries from `assets/bibtex.js`.
 4. Check the authors, title, venue, year and DOI where available. Leave uncertain matches out. To save a verified export, repeat the corresponding command with `--save`. The script checks the provider, record ID and required fields. The editor decides whether it is the right edition.
 5. Rerun the workbook import. Check the page and click BibTeX in Publications. If clipboard access is unavailable the site opens a selected text box. The detail page also provides the source link and full text.
 
-A change to the catalogue citation or saved export disables copying on rebuild and emits `Review outdated BibTeX`. Review the source again before saving. Keep the original export intact even if the group uses an event year and DBLP uses the volume’s publication year. The detail page explains year differences.
+A change to the catalogue citation or saved export triggers `Review outdated BibTeX` on rebuild. The site then uses a generated citation until you review and save the export again. Keep the original export intact even if the group uses an event year and DBLP uses the volume’s publication year. The detail page explains year differences.
 
 ## Maintaining Findings
 

@@ -13,7 +13,7 @@ import bibtex
 BASE = 'https://s-nlp.github.io/'
 DESCRIPTIONS = {
     'index.html': 'The S-NLP research group studies how language models represent knowledge, retrieve evidence and express uncertainty. Explore our results, papers and tools.',
-    'publications.html': 'Search S-NLP papers, edited volumes and theses by title, author, research area, topic, year or venue. Find publication links and verified BibTeX citations.',
+    'publications.html': 'Search S-NLP papers, edited volumes and theses by title, author, research area, topic, year or venue. Find publication links and BibTeX citations.',
     'findings.html': 'Explore S-NLP research findings on retrieval, uncertainty, lexical semantics, multilingual NLP and more, with figures and reading lists by topic.',
     'resources.html': 'Explore Drift Inspector and find datasets, models and software from S-NLP and collaborators, including LM-Polygraph, BRIGHTER and ParaDetox.',
     'events.html': 'Browse NLP conferences, workshops and shared tasks organized by Alexander Panchenko and collaborators.',
@@ -146,14 +146,13 @@ def publication_metadata(r, fields, url, preview):
         f'<meta name="citation_{name}" content="{escape(value)}">' for name, value in tags)
 
 
-def paper_page(r, preview, item, canonical, header, footer, css, script):
-    fields = bibtex.fields(item['source'], item['text']) if item else {}
+def paper_page(r, preview, item, fields, canonical, header, footer, css, script):
     title = escape(r['title'])
     head = publication_metadata(r, fields, canonical, preview)
     info = ' · '.join(escape(str(s)) for s in (r['year'], r['venue'], r['kind']) if s)
     target = preview.get('url') or r['url']
     # Some archive previews link to another edition. Use the reviewed edition on this page.
-    if fields.get('doi') and item and bibtex.provider(item['source']) == 'DBLP':
+    if fields.get('doi') and 'source' in item and bibtex.provider(item['source']) == 'DBLP':
         target = 'https://doi.org/' + plain(fields['doi'])
     actions = []
     if target:
@@ -161,15 +160,19 @@ def paper_page(r, preview, item, canonical, header, footer, css, script):
         actions.append(f'<a href="{escape(target)}">{escape(label)}</a>')
     if r.get('finding'):
         actions.append(f'<a href="../findings.html#{r["finding"]}">{escape(r["findingTitle"])}</a>')
-    citation = ''
-    if item:
+    note = ''
+    label = ''
+    if 'origin' in item:
+        label = f' data-origin="{escape(item["origin"])}"'
+        credit = f'<small>Generated from the {escape(item["origin"])}</small>'
+    else:
         source = escape(item['source'])
         authority = bibtex.provider(item['source'])
-        note = ''
+        credit = f'<a href="{source}">BibTeX from {authority}</a>'
         if fields['year'] != str(r['year']):
             note = f'<p class="edition-year">{authority} lists {fields["year"]} as the publication year for this edition.</p>'
-        citation = f'''{note}<div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
-<a href="{source}">BibTeX from {authority}</a></div>
+    citation = f'''{note}<div class="citation-tools"><button class="bib-copy" type="button"{label} hidden>Copy BibTeX</button>
+{credit}</div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">{escape(item['text'], quote=False)}</pre></details>'''
     excerpt = ''
     if preview.get('text'):
@@ -203,6 +206,8 @@ def paper_page(r, preview, item, canonical, header, footer, css, script):
 
 def generate(root, records, previews, identity, template, script):
     cache = bibtex.read_cache(root)
+    edits = json.loads((root / 'tools/catalogue-edits.json').read_text(encoding='utf-8'))
+    details = edits.get('citationFields', {})
     css = re.search(r'href="(assets/site\.css[^"]*)"', template)[1]
     header = template.split('<body>', 1)[1].split('</header>', 1)[0] + '</header>'
     footer = re.search(r'<footer>.*?</footer>', template, re.S)[0]
@@ -222,15 +227,19 @@ def generate(root, records, previews, identity, template, script):
             item = None
         path = 'papers/' + slug + '.html'
         url = BASE + path
+        r['hasBibtex'] = True
         if item:
-            r['hasBibtex'] = True
+            fields = bibtex.fields(item['source'], item['text'])
             count += 1
             url = canonical.setdefault(item['source'], url)
+        else:
+            item, fields = bibtex.from_citation(r, people(r, {}), details.get(slug, {}))
+            r['generatedBibtex'] = item
         if url == BASE + path:
             urls.append(url)
-        outputs[root / path] = paper_page(r, previews.get(identity(r), {}), item, url,
+        outputs[root / path] = paper_page(r, previews.get(identity(r), {}), item, fields, url,
                                           header, footer, css, script)
-    print(f'{count} records with verified BibTeX, {len(records) - count} without')
+    print(f'{count} records with verified BibTeX, {len(records) - count} generated from citation details')
     outputs[root / 'sitemap.xml'] = ('<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
         ''.join(f'  <url><loc>{escape(url)}</loc></url>\n' for url in urls) + '</urlset>\n')
