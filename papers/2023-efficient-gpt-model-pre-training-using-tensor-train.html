@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Efficient GPT Model Pre-training using Tensor Train Matrix Representation · S-NLP</title>
+<link rel="canonical" href="https://s-nlp.github.io/papers/2023-efficient-gpt-model-pre-training-using-tensor-train.html">
+<meta name="description" content="The authors replace fully connected weight matrices in GPT-2 with tensor-train matrices and adapt the training operations to this compressed representation.">
+<meta property="og:site_name" content="S-NLP research group">
+<meta property="og:url" content="https://s-nlp.github.io/papers/2023-efficient-gpt-model-pre-training-using-tensor-train.html">
+<meta property="og:title" content="Efficient GPT Model Pre-training using Tensor Train Matrix Representation">
+<meta property="og:description" content="The authors replace fully connected weight matrices in GPT-2 with tensor-train matrices and adapt the training operations to this compressed representation.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p128-fig1.webp">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Efficient GPT Model Pre-training using Tensor Train Matrix Representation","url":"https://s-nlp.github.io/papers/2023-efficient-gpt-model-pre-training-using-tensor-train.html","description":"The authors replace fully connected weight matrices in GPT-2 with tensor-train matrices and adapt the training operations to this compressed representation.","@type":"ScholarlyArticle","datePublished":"2023","author":[{"@type":"Person","name":"Chekalina, Viktoriia"},{"@type":"Person","name":"Novikov, Georgiy"},{"@type":"Person","name":"Gusak, Julia"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Oseledets, Ivan"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 37th Pacific Asia Conference on Language, Information and Computation"},"about":["Efficient NLP and active learning","Model compression and fine-tuning"],"sameAs":"https://aclanthology.org/2023.paclic-1.60/","image":"https://s-nlp.github.io/assets/figures/full/p128-fig1.webp"}</script>
+<meta name="citation_title" content="Efficient GPT Model Pre-training using Tensor Train Matrix Representation">
+<meta name="citation_publication_date" content="2023">
+<meta name="citation_author" content="Chekalina, Viktoriia">
+<meta name="citation_author" content="Novikov, Georgiy">
+<meta name="citation_author" content="Gusak, Julia">
+<meta name="citation_author" content="Panchenko, Alexander">
+<meta name="citation_author" content="Oseledets, Ivan">
+<meta name="citation_conference_title" content="Proceedings of the 37th Pacific Asia Conference on Language, Information and Computation">
+<meta name="citation_firstpage" content="600">
+<meta name="citation_lastpage" content="608">
+<meta name="citation_pdf_url" content="https://aclanthology.org/2023.paclic-1.60.pdf">
+<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=f4d43e65259b"></script></head>
+<body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
+<main id="main" class="publication">
+<div class="masthead"><div class="wrap"><p class="kicker">2023 · PACLIC · Conference</p>
+<h1>Efficient GPT Model Pre-training using Tensor Train Matrix Representation</h1><p>Chekalina, V, Novikov, G., Gusak, J., Panchenko, A., and Oseledets, I.</p></div></div>
+<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://aclanthology.org/2023.paclic-1.60/">View publication</a> <a href="../findings.html#efficiency">Model compression and fine-tuning</a></div>
+<div class="publication-body"><div><p class="excerpt"><strong><a href="https://aclanthology.org/2023.paclic-1.60/">Paper summary</a></strong> The authors replace fully connected weight matrices in GPT-2 with tensor-train matrices and adapt the training operations to this compressed representation.</p>
+<section><h2>Citation</h2><p>Chekalina, V, Novikov, G., Gusak, J., Panchenko, A., and Oseledets, I. (2023): Efficient GPT Model Pre-training using Tensor Train Matrix Representation. In Proceedings of the 37th Pacific Asia Conference on Language, Information and Computation (PACLIC 37). December 2–5. Hong Kong.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<a href="https://aclanthology.org/2023.paclic-1.60.bib">BibTeX from ACL Anthology</a></div>
+<details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{chekalina-etal-2023-efficient,
+    title = "Efficient {GPT} Model Pre-training using Tensor Train Matrix Representation",
+    author = "Chekalina, Viktoriia  and
+      Novikov, Georgiy  and
+      Gusak, Julia  and
+      Panchenko, Alexander  and
+      Oseledets, Ivan",
+    editor = "Huang, Chu-Ren  and
+      Harada, Yasunari  and
+      Kim, Jong-Bok  and
+      Chen, Si  and
+      Hsu, Yu-Yin  and
+      Chersoni, Emmanuele  and
+      A, Pranav  and
+      Zeng, Winnie Huiheng  and
+      Peng, Bo  and
+      Li, Yuxi  and
+      Li, Junlin",
+    booktitle = "Proceedings of the 37th Pacific {A}sia Conference on Language, Information and Computation",
+    month = dec,
+    year = "2023",
+    address = "Hong Kong, China",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2023.paclic-1.60/",
+    pages = "600--608"
+}
+
+</pre></details></section></div>
+<figure><a href="../assets/figures/full/p128-fig1.webp"><img src="../assets/figures/full/p128-fig1.webp" alt="The scheme of 4-cores TTM representation of weight matrix in the GPT-2 small FC"></a>
+<figcaption><a href="https://aclanthology.org/2023.paclic-1.60.pdf#page=2">Figure 1 · View source</a></figcaption></figure></div></div>
+</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

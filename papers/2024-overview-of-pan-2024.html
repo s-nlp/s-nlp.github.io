@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overview of PAN 2024: Multi-Author Writing Style Analysis, Multilingual Text Detoxification, Oppositional Thinking Analysis, and Generative AI Authorship Verification · S-NLP</title>
+<link rel="canonical" href="https://s-nlp.github.io/papers/2024-overview-of-pan-2024.html">
+<meta name="description" content="The organizers summarize the PAN 2024 evaluations of multi-author texts, multilingual detoxification, oppositional thinking and AI authorship.">
+<meta property="og:site_name" content="S-NLP research group">
+<meta property="og:url" content="https://s-nlp.github.io/papers/2024-overview-of-pan-2024.html">
+<meta property="og:title" content="Overview of PAN 2024: Multi-Author Writing Style Analysis, Multilingual Text Detoxification, Oppositional Thinking Analysis, and Generative AI Authorship Verification">
+<meta property="og:description" content="The organizers summarize the PAN 2024 evaluations of multi-author texts, multilingual detoxification, oppositional thinking and AI authorship.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p110-fig1.webp">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Overview of PAN 2024: Multi-Author Writing Style Analysis, Multilingual Text Detoxification, Oppositional Thinking Analysis, and Generative AI Authorship Verification","url":"https://s-nlp.github.io/papers/2024-overview-of-pan-2024.html","description":"The organizers summarize the PAN 2024 evaluations of multi-author texts, multilingual detoxification, oppositional thinking and AI authorship.","@type":"ScholarlyArticle","datePublished":"2024","author":[{"@type":"Person","name":"Abinew Ali Ayele"},{"@type":"Person","name":"Nikolay Babakov"},{"@type":"Person","name":"Janek Bevendorff"},{"@type":"Person","name":"Xavier Bonet Casals"},{"@type":"Person","name":"Berta Chulvi"},{"@type":"Person","name":"Daryna Dementieva"},{"@type":"Person","name":"Ashaf Elnagar"},{"@type":"Person","name":"Dayne Freitag"},{"@type":"Person","name":"Maik Fröbe"},{"@type":"Person","name":"Damir Korencic"},{"@type":"Person","name":"Maximilian Mayerl"},{"@type":"Person","name":"Daniil Moskovskiy"},{"@type":"Person","name":"Animesh Mukherjee"},{"@type":"Person","name":"Alexander Panchenko"},{"@type":"Person","name":"Martin Potthast"},{"@type":"Person","name":"Francisco Rangel"},{"@type":"Person","name":"Naquee Rizwan"},{"@type":"Person","name":"Paolo Rosso"},{"@type":"Person","name":"Florian Schneider"},{"@type":"Person","name":"Alisa Smirnova"},{"@type":"Person","name":"Efstathios Stamatatos"},{"@type":"Person","name":"Elisei Stakovskii"},{"@type":"Person","name":"Benno Stein"},{"@type":"Person","name":"Mariona Taulé"},{"@type":"Person","name":"Dmitry Ustalov"},{"@type":"Person","name":"Xintong Wang"},{"@type":"Person","name":"Matti Wiegmann"},{"@type":"Person","name":"Seid Muhie Yimam"},{"@type":"Person","name":"Eva Zangerle"}],"isPartOf":{"@type":"Book","name":"Experimental IR Meets Multilinguality, Multimodality, and Interaction - 15th International Conference of the CLEF Association, CLEF 2024, Grenoble, France, September 9-12, 2024, Proceedings, Part II"},"identifier":"https://doi.org/10.1007/978-3-031-71908-0_11","about":["Text style transfer and moderation","Moderation, privacy and text forensics"],"image":"https://s-nlp.github.io/assets/figures/full/p110-fig1.webp"}</script>
+<meta name="citation_title" content="Overview of PAN 2024: Multi-Author Writing Style Analysis, Multilingual Text Detoxification, Oppositional Thinking Analysis, and Generative AI Authorship Verification">
+<meta name="citation_publication_date" content="2024">
+<meta name="citation_author" content="Abinew Ali Ayele">
+<meta name="citation_author" content="Nikolay Babakov">
+<meta name="citation_author" content="Janek Bevendorff">
+<meta name="citation_author" content="Xavier Bonet Casals">
+<meta name="citation_author" content="Berta Chulvi">
+<meta name="citation_author" content="Daryna Dementieva">
+<meta name="citation_author" content="Ashaf Elnagar">
+<meta name="citation_author" content="Dayne Freitag">
+<meta name="citation_author" content="Maik Fröbe">
+<meta name="citation_author" content="Damir Korencic">
+<meta name="citation_author" content="Maximilian Mayerl">
+<meta name="citation_author" content="Daniil Moskovskiy">
+<meta name="citation_author" content="Animesh Mukherjee">
+<meta name="citation_author" content="Alexander Panchenko">
+<meta name="citation_author" content="Martin Potthast">
+<meta name="citation_author" content="Francisco Rangel">
+<meta name="citation_author" content="Naquee Rizwan">
+<meta name="citation_author" content="Paolo Rosso">
+<meta name="citation_author" content="Florian Schneider">
+<meta name="citation_author" content="Alisa Smirnova">
+<meta name="citation_author" content="Efstathios Stamatatos">
+<meta name="citation_author" content="Elisei Stakovskii">
+<meta name="citation_author" content="Benno Stein">
+<meta name="citation_author" content="Mariona Taulé">
+<meta name="citation_author" content="Dmitry Ustalov">
+<meta name="citation_author" content="Xintong Wang">
+<meta name="citation_author" content="Matti Wiegmann">
+<meta name="citation_author" content="Seid Muhie Yimam">
+<meta name="citation_author" content="Eva Zangerle">
+<meta name="citation_conference_title" content="Experimental IR Meets Multilinguality, Multimodality, and Interaction - 15th International Conference of the CLEF Association, CLEF 2024, Grenoble, France, September 9-12, 2024, Proceedings, Part II">
+<meta name="citation_volume" content="14959">
+<meta name="citation_doi" content="10.1007/978-3-031-71908-0_11">
+<meta name="citation_firstpage" content="231">
+<meta name="citation_lastpage" content="259">
+<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=f4d43e65259b"></script></head>
+<body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
+<main id="main" class="publication">
+<div class="masthead"><div class="wrap"><p class="kicker">2024 · CLEF · Conference</p>
+<h1>Overview of PAN 2024: Multi-Author Writing Style Analysis, Multilingual Text Detoxification, Oppositional Thinking Analysis, and Generative AI Authorship Verification</h1><p>Abinew Ali Ayele, Nikolay Babakov, Janek Bevendorff, Xavier Bonet Casals, Berta Chulvi, Daryna Dementieva, Ashaf Elnagar, Dayne Freitag, Maik Fröbe, Damir Korenčić, Maximilian Mayerl, Daniil Moskovskiy, Animesh Mukherjee, Alexander Panchenko, Martin Potthast, Francisco Rangel, Naquee Rizwan, Paolo Rosso, Florian Schneider, Alisa Smirnova, Efstathios Stamatatos, Elisei Stakovskii, Benno Stein, Mariona Taulé, Dmitry Ustalov, Xintong Wang, Matti Wiegmann, Seid Muhie Yimam &amp; Eva Zangerle</p></div></div>
+<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://doi.org/10.1007/978-3-031-71908-0_11">View publication</a> <a href="../findings.html#moderation">Moderation, privacy and text forensics</a></div>
+<div class="publication-body"><div><p class="excerpt"><strong><a href="https://doi.org/10.1007/978-3-031-71908-0_11">Paper summary</a></strong> The organizers summarize the PAN 2024 evaluations of multi-author texts, multilingual detoxification, oppositional thinking and AI authorship.</p>
+<section><h2>Citation</h2><p>Abinew Ali Ayele, Nikolay Babakov, Janek Bevendorff, Xavier Bonet Casals, Berta Chulvi, Daryna Dementieva, Ashaf Elnagar, Dayne Freitag, Maik Fröbe, Damir Korenčić, Maximilian Mayerl, Daniil Moskovskiy, Animesh Mukherjee, Alexander Panchenko, Martin Potthast, Francisco Rangel, Naquee Rizwan, Paolo Rosso, Florian Schneider, Alisa Smirnova, Efstathios Stamatatos, Elisei Stakovskii, Benno Stein, Mariona Taulé, Dmitry Ustalov, Xintong Wang, Matti Wiegmann, Seid Muhie Yimam &amp; Eva Zangerle (2024): Overview of PAN 2024: Multi-Author Writing Style Analysis, Multilingual Text Detoxification, Oppositional Thinking Analysis, and Generative AI Authorship Verification. In Proceedings of the CLEF 2024 Conference and Labs of the Evaluation Forum Information Access Evaluation meets Multilinguality, Multimodality, and Visualization. Lecture Notes in Computer Science, Springer-Nature. Grenoble, France.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<a href="https://api.dblp.org/v1/rec/conf/clef/AyeleBBCCDEFFKMMMPPRRRS24.bib">BibTeX from DBLP</a></div>
+<details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{DBLP:conf/clef/AyeleBBCCDEFFKMMMPPRRRS24,
+  author       = {Abinew Ali Ayele and
+                  Nikolay Babakov and
+                  Janek Bevendorff and
+                  Xavier Bonet Casals and
+                  Berta Chulvi and
+                  Daryna Dementieva and
+                  Ashaf Elnagar and
+                  Dayne Freitag and
+                  Maik Fr{\"{o}}be and
+                  Damir Korencic and
+                  Maximilian Mayerl and
+                  Daniil Moskovskiy and
+                  Animesh Mukherjee and
+                  Alexander Panchenko and
+                  Martin Potthast and
+                  Francisco Rangel and
+                  Naquee Rizwan and
+                  Paolo Rosso and
+                  Florian Schneider and
+                  Alisa Smirnova and
+                  Efstathios Stamatatos and
+                  Elisei Stakovskii and
+                  Benno Stein and
+                  Mariona Taul{\'{e}} and
+                  Dmitry Ustalov and
+                  Xintong Wang and
+                  Matti Wiegmann and
+                  Seid Muhie Yimam and
+                  Eva Zangerle},
+  editor       = {Lorraine Goeuriot and
+                  Philippe Mulhem and
+                  Georges Qu{\'{e}}not and
+                  Didier Schwab and
+                  Giorgio Maria Di Nunzio and
+                  Laure Soulier and
+                  Petra Galusc{\'{a}}kov{\'{a}} and
+                  Alba Garc{\'{\i}}a Seco de Herrera and
+                  Guglielmo Faggioli and
+                  Nicola Ferro},
+  title        = {Overview of {PAN} 2024: Multi-author Writing Style Analysis, Multilingual
+                  Text Detoxification, Oppositional Thinking Analysis, and Generative
+                  {AI} Authorship Verification Condensed Lab Overview},
+  booktitle    = {Experimental {IR} Meets Multilinguality, Multimodality, and Interaction
+                  - 15th International Conference of the {CLEF} Association, {CLEF}
+                  2024, Grenoble, France, September 9-12, 2024, Proceedings, Part {II}},
+  series       = {Lecture Notes in Computer Science},
+  volume       = {14959},
+  pages        = {231--259},
+  publisher    = {Springer},
+  year         = {2024},
+  url          = {https://doi.org/10.1007/978-3-031-71908-0\_11},
+  doi          = {10.1007/978-3-031-71908-0\_11},
+  timestamp    = {Sat, 15 Nov 2025 13:45:02 +0100},
+  biburl       = {https://dblp.org/rec/conf/clef/AyeleBBCCDEFFKMMMPPRRRS24.bib},
+  bibsource    = {dblp computer science bibliography, https://dblp.org}
+}
+
+</pre></details></section></div>
+<figure><a href="../assets/figures/full/p110-fig1.webp"><img src="../assets/figures/full/p110-fig1.webp" alt="A Telegram text annotated with elements of oppositional narrative."></a>
+<figcaption><a href="https://ethanscuter.github.io/pdf/CLEF2024.pdf#page=9">Figure 1 · View source</a></figcaption></figure></div></div>
+</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

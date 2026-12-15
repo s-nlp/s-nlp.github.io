@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BRIGHTER: BRIdging the Gap in Human-Annotated Textual Emotion Recognition Datasets for 28 Languages · S-NLP</title>
+<link rel="canonical" href="https://s-nlp.github.io/papers/2025-brighter.html">
+<meta name="description" content="BRIGHTER provides human emotion annotations across 28 languages and multiple domains. A text can carry several emotion labels.">
+<meta property="og:site_name" content="S-NLP research group">
+<meta property="og:url" content="https://s-nlp.github.io/papers/2025-brighter.html">
+<meta property="og:title" content="BRIGHTER: BRIdging the Gap in Human-Annotated Textual Emotion Recognition Datasets for 28 Languages">
+<meta property="og:description" content="BRIGHTER provides human emotion annotations across 28 languages and multiple domains. A text can carry several emotion labels.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p057-fig1.webp">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","name":"BRIGHTER: BRIdging the Gap in Human-Annotated Textual Emotion Recognition Datasets for 28 Languages","url":"https://s-nlp.github.io/papers/2025-brighter.html","description":"BRIGHTER provides human emotion annotations across 28 languages and multiple domains. A text can carry several emotion labels.","@type":"ScholarlyArticle","datePublished":"2025","author":[{"@type":"Person","name":"Muhammad, Shamsuddeen Hassan"},{"@type":"Person","name":"Ousidhoum, Nedjma"},{"@type":"Person","name":"Abdulmumin, Idris"},{"@type":"Person","name":"Wahle, Jan Philip"},{"@type":"Person","name":"Ruas, Terry"},{"@type":"Person","name":"Beloucif, Meriem"},{"@type":"Person","name":"de Kock, Christine"},{"@type":"Person","name":"Surange, Nirmal"},{"@type":"Person","name":"Teodorescu, Daniela"},{"@type":"Person","name":"Ahmad, Ibrahim Said"},{"@type":"Person","name":"Adelani, David Ifeoluwa"},{"@type":"Person","name":"Aji, Alham Fikri"},{"@type":"Person","name":"Ali, Felermino D. M. A."},{"@type":"Person","name":"Alimova, Ilseyar"},{"@type":"Person","name":"Araujo, Vladimir"},{"@type":"Person","name":"Babakov, Nikolay"},{"@type":"Person","name":"Baes, Naomi"},{"@type":"Person","name":"Bucur, Ana-Maria"},{"@type":"Person","name":"Bukula, Andiswa"},{"@type":"Person","name":"Cao, Guanqun"},{"@type":"Person","name":"Tufiño, Rodrigo"},{"@type":"Person","name":"Chevi, Rendi"},{"@type":"Person","name":"Chukwuneke, Chiamaka Ijeoma"},{"@type":"Person","name":"Ciobotaru, Alexandra"},{"@type":"Person","name":"Dementieva, Daryna"},{"@type":"Person","name":"Gadanya, Murja Sani"},{"@type":"Person","name":"Geislinger, Robert"},{"@type":"Person","name":"Gipp, Bela"},{"@type":"Person","name":"Hourrane, Oumaima"},{"@type":"Person","name":"Ignat, Oana"},{"@type":"Person","name":"Lawan, Falalu Ibrahim"},{"@type":"Person","name":"Mabuya, Rooweither"},{"@type":"Person","name":"Mahendra, Rahmad"},{"@type":"Person","name":"Marivate, Vukosi"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Piper, Andrew"},{"@type":"Person","name":"Ferreira, Charles Henrique Porto"},{"@type":"Person","name":"Protasov, Vitaly"},{"@type":"Person","name":"Rutunda, Samuel"},{"@type":"Person","name":"Shrivastava, Manish"},{"@type":"Person","name":"Udrea, Aura Cristina"},{"@type":"Person","name":"Wanzare, Lilian Diana Awuor"},{"@type":"Person","name":"Wu, Sophie"},{"@type":"Person","name":"Wunderlich, Florian Valentin"},{"@type":"Person","name":"Zhafran, Hanif Muhammad"},{"@type":"Person","name":"Zhang, Tianhui"},{"@type":"Person","name":"Zhou, Yi"},{"@type":"Person","name":"Mohammad, Saif M."}],"isPartOf":{"@type":"Book","name":"Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"},"identifier":"https://doi.org/10.18653/v1/2025.acl-long.436","about":["Sentiment and emotion analysis","Multilingual emotion recognition"],"sameAs":"https://aclanthology.org/2025.acl-long.436/","image":"https://s-nlp.github.io/assets/figures/full/p057-fig1.webp"}</script>
+<meta name="citation_title" content="BRIGHTER: BRIdging the Gap in Human-Annotated Textual Emotion Recognition Datasets for 28 Languages">
+<meta name="citation_publication_date" content="2025">
+<meta name="citation_author" content="Muhammad, Shamsuddeen Hassan">
+<meta name="citation_author" content="Ousidhoum, Nedjma">
+<meta name="citation_author" content="Abdulmumin, Idris">
+<meta name="citation_author" content="Wahle, Jan Philip">
+<meta name="citation_author" content="Ruas, Terry">
+<meta name="citation_author" content="Beloucif, Meriem">
+<meta name="citation_author" content="de Kock, Christine">
+<meta name="citation_author" content="Surange, Nirmal">
+<meta name="citation_author" content="Teodorescu, Daniela">
+<meta name="citation_author" content="Ahmad, Ibrahim Said">
+<meta name="citation_author" content="Adelani, David Ifeoluwa">
+<meta name="citation_author" content="Aji, Alham Fikri">
+<meta name="citation_author" content="Ali, Felermino D. M. A.">
+<meta name="citation_author" content="Alimova, Ilseyar">
+<meta name="citation_author" content="Araujo, Vladimir">
+<meta name="citation_author" content="Babakov, Nikolay">
+<meta name="citation_author" content="Baes, Naomi">
+<meta name="citation_author" content="Bucur, Ana-Maria">
+<meta name="citation_author" content="Bukula, Andiswa">
+<meta name="citation_author" content="Cao, Guanqun">
+<meta name="citation_author" content="Tufiño, Rodrigo">
+<meta name="citation_author" content="Chevi, Rendi">
+<meta name="citation_author" content="Chukwuneke, Chiamaka Ijeoma">
+<meta name="citation_author" content="Ciobotaru, Alexandra">
+<meta name="citation_author" content="Dementieva, Daryna">
+<meta name="citation_author" content="Gadanya, Murja Sani">
+<meta name="citation_author" content="Geislinger, Robert">
+<meta name="citation_author" content="Gipp, Bela">
+<meta name="citation_author" content="Hourrane, Oumaima">
+<meta name="citation_author" content="Ignat, Oana">
+<meta name="citation_author" content="Lawan, Falalu Ibrahim">
+<meta name="citation_author" content="Mabuya, Rooweither">
+<meta name="citation_author" content="Mahendra, Rahmad">
+<meta name="citation_author" content="Marivate, Vukosi">
+<meta name="citation_author" content="Panchenko, Alexander">
+<meta name="citation_author" content="Piper, Andrew">
+<meta name="citation_author" content="Ferreira, Charles Henrique Porto">
+<meta name="citation_author" content="Protasov, Vitaly">
+<meta name="citation_author" content="Rutunda, Samuel">
+<meta name="citation_author" content="Shrivastava, Manish">
+<meta name="citation_author" content="Udrea, Aura Cristina">
+<meta name="citation_author" content="Wanzare, Lilian Diana Awuor">
+<meta name="citation_author" content="Wu, Sophie">
+<meta name="citation_author" content="Wunderlich, Florian Valentin">
+<meta name="citation_author" content="Zhafran, Hanif Muhammad">
+<meta name="citation_author" content="Zhang, Tianhui">
+<meta name="citation_author" content="Zhou, Yi">
+<meta name="citation_author" content="Mohammad, Saif M.">
+<meta name="citation_conference_title" content="Proceedings of the 63rd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)">
+<meta name="citation_doi" content="10.18653/v1/2025.acl-long.436">
+<meta name="citation_isbn" content="979-8-89176-251-0">
+<meta name="citation_firstpage" content="8895">
+<meta name="citation_lastpage" content="8916">
+<meta name="citation_pdf_url" content="https://aclanthology.org/2025.acl-long.436.pdf">
+<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=f4d43e65259b"></script></head>
+<body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
+<main id="main" class="publication">
+<div class="masthead"><div class="wrap"><p class="kicker">2025 · ACL · Conference</p>
+<h1>BRIGHTER: BRIdging the Gap in Human-Annotated Textual Emotion Recognition Datasets for 28 Languages</h1><p>Muhammad, S. H., Ousidhoum, N., Abdulmumin, I., Wahle, J. P., Ruas, T., Beloucif, M., de Kock, C., Surange, N., Teodorescu, D., Ahmad, I. S., Adelani, D. I., Aji, A. F., Ali, F. D. M. A., Alimova, I., Araujo, V., Babakov, N., Baes, N., Bucur, A.-M., Bukula, A., Cao, G., Cardenas, R. T., Chevi, R., Chukwuneke, C. I., Ciobotaru, A., Dementieva, D., Gadanya, M. S., Geislinger, R., Gipp, B., Hourrane, O., Ignat, O., Lawan, F. I., Mabuya, R., Mahendra, R., Marivate, V., Piper, A., Panchenko, A., Ferreira, C. H. P., Protasov, V., Rutunda, S., Shrivastava, M., Udrea, A. C., Wanzare, L. D. A., Wu, S., Wunderlich, F. V., Zhafran, H. M., Zhang, T., Zhou, Y., Mohammad, S. M.</p></div></div>
+<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://aclanthology.org/2025.acl-long.436/">View publication</a> <a href="../findings.html#emotion">Multilingual emotion recognition</a></div>
+<div class="publication-body"><div><p class="excerpt"><strong><a href="https://aclanthology.org/2025.acl-long.436/">Paper summary</a></strong> BRIGHTER provides human emotion annotations across 28 languages and multiple domains. A text can carry several emotion labels.</p>
+<section><h2>Citation</h2><p>Muhammad, S. H., Ousidhoum, N., Abdulmumin, I., Wahle, J. P., Ruas, T., Beloucif, M., de Kock, C., Surange, N., Teodorescu, D., Ahmad, I. S., Adelani, D. I., Aji, A. F., Ali, F. D. M. A., Alimova, I., Araujo, V., Babakov, N., Baes, N., Bucur, A.-M., Bukula, A., Cao, G., Cardenas, R. T., Chevi, R., Chukwuneke, C. I., Ciobotaru, A., Dementieva, D., Gadanya, M. S., Geislinger, R., Gipp, B., Hourrane, O., Ignat, O., Lawan, F. I., Mabuya, R., Mahendra, R., Marivate, V., Piper, A., Panchenko, A., Ferreira, C. H. P., Protasov, V., Rutunda, S., Shrivastava, M., Udrea, A. C., Wanzare, L. D. A., Wu, S., Wunderlich, F. V., Zhafran, H. M., Zhang, T., Zhou, Y., Mohammad, S. M. (2025): BRIGHTER: BRIdging the Gap in Human-Annotated Textual Emotion Recognition Datasets for 28 Languages. In Proceedings of the 63th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers), Austria, Vienna. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<a href="https://aclanthology.org/2025.acl-long.436.bib">BibTeX from ACL Anthology</a></div>
+<details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{muhammad-etal-2025-brighter,
+    title = "{BRIGHTER}: {BRI}dging the Gap in Human-Annotated Textual Emotion Recognition Datasets for 28 Languages",
+    author = "Muhammad, Shamsuddeen Hassan  and
+      Ousidhoum, Nedjma  and
+      Abdulmumin, Idris  and
+      Wahle, Jan Philip  and
+      Ruas, Terry  and
+      Beloucif, Meriem  and
+      de Kock, Christine  and
+      Surange, Nirmal  and
+      Teodorescu, Daniela  and
+      Ahmad, Ibrahim Said  and
+      Adelani, David Ifeoluwa  and
+      Aji, Alham Fikri  and
+      Ali, Felermino D. M. A.  and
+      Alimova, Ilseyar  and
+      Araujo, Vladimir  and
+      Babakov, Nikolay  and
+      Baes, Naomi  and
+      Bucur, Ana-Maria  and
+      Bukula, Andiswa  and
+      Cao, Guanqun  and
+      Tufi{\~n}o, Rodrigo  and
+      Chevi, Rendi  and
+      Chukwuneke, Chiamaka Ijeoma  and
+      Ciobotaru, Alexandra  and
+      Dementieva, Daryna  and
+      Gadanya, Murja Sani  and
+      Geislinger, Robert  and
+      Gipp, Bela  and
+      Hourrane, Oumaima  and
+      Ignat, Oana  and
+      Lawan, Falalu Ibrahim  and
+      Mabuya, Rooweither  and
+      Mahendra, Rahmad  and
+      Marivate, Vukosi  and
+      Panchenko, Alexander  and
+      Piper, Andrew  and
+      Ferreira, Charles Henrique Porto  and
+      Protasov, Vitaly  and
+      Rutunda, Samuel  and
+      Shrivastava, Manish  and
+      Udrea, Aura Cristina  and
+      Wanzare, Lilian Diana Awuor  and
+      Wu, Sophie  and
+      Wunderlich, Florian Valentin  and
+      Zhafran, Hanif Muhammad  and
+      Zhang, Tianhui  and
+      Zhou, Yi  and
+      Mohammad, Saif M.",
+    editor = "Che, Wanxiang  and
+      Nabende, Joyce  and
+      Shutova, Ekaterina  and
+      Pilehvar, Mohammad Taher",
+    booktitle = "Proceedings of the 63rd Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)",
+    month = jul,
+    year = "2025",
+    address = "Vienna, Austria",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2025.acl-long.436/",
+    doi = "10.18653/v1/2025.acl-long.436",
+    pages = "8895--8916",
+    ISBN = "979-8-89176-251-0"
+}
+
+</pre></details></section></div>
+<figure><a href="../assets/figures/full/p057-fig1.webp"><img src="../assets/figures/full/p057-fig1.webp" alt="Languages included in BRIGHTER and their language families."></a>
+<figcaption><a href="https://aclanthology.org/2025.acl-long.436.pdf#page=1">Figure 1 · View source</a></figcaption></figure></div></div>
+</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

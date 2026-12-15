@@ -1,6 +1,7 @@
 """Offline regression tests. Runs the CLI in a temporary site, never in the checkout."""
 import csv
 import io
+import json
 from html import unescape
 import re
 import shutil
@@ -13,6 +14,7 @@ from pathlib import Path
 
 import openpyxl
 
+import bibtex
 import import_publications as importer
 
 
@@ -81,6 +83,63 @@ class ImportTests(unittest.TestCase):
         self.cli(status=2)
         self.assertEqual(self.records(), records)
 
+    def test_publication_pages(self):
+        self.cli('--allow-removals')
+        cache = bibtex.read_cache(self.site)
+        sitemap = (self.site / 'sitemap.xml').read_text(encoding='utf-8')
+        records = self.records()
+        self.assertEqual(len(records), len({r['slug'] for r in records}))
+        self.assertEqual(len(records), len(list((self.site / 'papers').glob('*.html'))))
+        for record in records:
+            slug = record['slug']
+            page = (self.site / 'papers' / (slug + '.html')).read_text(encoding='utf-8')
+            metadata = json.loads(re.search(r'<script type="application/ld\+json">(.*?)</script>', page)[1])
+            self.assertEqual(metadata['name'], record['title'])
+            self.assertIn('<loc>' + metadata['url'] + '</loc>', sitemap)
+            self.assertIn('name="citation_title"', page)
+            self.assertEqual('id="bib-entry"' in page, bool(record.get('hasBibtex')))
+            if record.get('hasBibtex'):
+                item = cache[slug]
+                self.assertIn(bibtex.provider(item['source']), ('ACL Anthology', 'DBLP'))
+                self.assertEqual(unescape(re.search(r'<pre id="bib-entry">(.*?)</pre>', page, re.S)[1]),
+                                 item['text'])
+        self.assertEqual(bibtex.provider(cache['2026-drift-inspector']['source']), 'ACL Anthology')
+        self.assertEqual(bibtex.provider(cache['2026-factowl']['source']), 'DBLP')
+        # A workshop with a link to a later conference edition needs its own source.
+        workshop = next(r for r in records if r['venue'] == 'WiML @ NeurIPS')
+        self.assertNotIn('hasBibtex', workshop)
+        cache['2026-drift-inspector']['text'] += 'changed'
+        bibtex.write_cache(self.site, cache)
+        self.assertIn('Review outdated BibTeX: 2026-drift-inspector', self.cli())
+        changed = (self.site / 'papers/2026-drift-inspector.html').read_text(encoding='utf-8')
+        self.assertNotIn('id="bib-entry"', changed)
+
+    def test_bibtex_origin_and_record_id(self):
+        cache = bibtex.read_cache(self.site)
+        acl = cache['2026-drift-inspector']
+        dblp = cache['2026-factowl']
+        for url in ['https://scholar.google.com/citations', 'https://aclanthology.org.invalid/1.bib',
+                    'https://aclanthology.org/another.bib', dblp['source']]:
+            with self.assertRaises(ValueError):
+                bibtex.fields(url, acl['text'])
+        with self.assertRaises(ValueError):
+            bibtex.fields(acl['source'], acl['text'] + dblp['text'])
+        with self.assertRaises(ValueError):
+            bibtex.fields(dblp['source'], dblp['text'].replace('DBLP:', 'DBLP:wrong/', 1))
+
+    def test_stable_publication_urls(self):
+        initial = [dict(year=2027, venue='', title='One title', kind=k, citation=k)
+                   for k in ('Conference', 'Workshop')]
+        importer.publication_pages.assign_slugs(initial, [])
+        reordered = [dict(r) for r in reversed(initial)]
+        importer.publication_pages.assign_slugs(reordered, initial)
+        self.assertEqual(initial, list(reversed(reordered)))
+        changed = dict(initial[0], title='Corrected title', permalink=initial[0]['slug'])
+        importer.publication_pages.assign_slugs([changed], initial)
+        self.assertEqual(changed['slug'], initial[0]['slug'])
+        with self.assertRaises(ValueError):
+            importer.publication_pages.assign_slugs([dict(changed, permalink='../path')], initial)
+
     def test_editorial_coverage(self):
         warnings = self.cli('--allow-removals')
         self.assertNotIn('Needs Findings assignment', warnings)
@@ -137,7 +196,6 @@ class ImportTests(unittest.TestCase):
             self.assertEqual(index[key][1], unescape(title))
 
     def test_supplement_yields_to_workbook(self):
-        import json
         supplement = json.loads((self.site / 'tools/catalogue-edits.json').read_text())['supplement']
         record = dict(supplement[0], rank='A')
         records = [record]

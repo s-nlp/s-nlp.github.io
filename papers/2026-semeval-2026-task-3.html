@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SemEval-2026 Task 3: Dimensional Aspect-Based Sentiment Analysis (DimABSA) · S-NLP</title>
+<link rel="canonical" href="https://s-nlp.github.io/papers/2026-semeval-2026-task-3.html">
+<meta name="description" content="The DimABSA shared task asks systems to predict sentiment about particular aspects on two continuous dimensions, valence and arousal.">
+<meta property="og:site_name" content="S-NLP research group">
+<meta property="og:url" content="https://s-nlp.github.io/papers/2026-semeval-2026-task-3.html">
+<meta property="og:title" content="SemEval-2026 Task 3: Dimensional Aspect-Based Sentiment Analysis (DimABSA)">
+<meta property="og:description" content="The DimABSA shared task asks systems to predict sentiment about particular aspects on two continuous dimensions, valence and arousal.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p024-fig1.webp">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","name":"SemEval-2026 Task 3: Dimensional Aspect-Based Sentiment Analysis (DimABSA)","url":"https://s-nlp.github.io/papers/2026-semeval-2026-task-3.html","description":"The DimABSA shared task asks systems to predict sentiment about particular aspects on two continuous dimensions, valence and arousal.","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Yu, Liang-Chih"},{"@type":"Person","name":"Becker, Jonas"},{"@type":"Person","name":"Muhammad, Shamsuddeen Hassan"},{"@type":"Person","name":"Abdulmumin, Idris"},{"@type":"Person","name":"Lee, Lung-Hao"},{"@type":"Person","name":"Lin, Ying-Lung"},{"@type":"Person","name":"Wang, Jin"},{"@type":"Person","name":"Wahle, Jan Philip"},{"@type":"Person","name":"Ruas, Terry"},{"@type":"Person","name":"Loukachevitch, Natalia"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Alimova, Ilseyar"},{"@type":"Person","name":"Wanzare, Lilian Diana Awuor"},{"@type":"Person","name":"Odhiambo, Nelson"},{"@type":"Person","name":"Gipp, Bela"},{"@type":"Person","name":"Chang, Kai-Wei"},{"@type":"Person","name":"Mohammad, Saif"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 20th International Workshop on Semantic Evaluation (2026)"},"identifier":"https://doi.org/10.18653/v1/2026.semeval-1.452","about":["Sentiment and emotion analysis","Aspect-based sentiment and stance"],"sameAs":"https://aclanthology.org/2026.semeval-1.452/","image":"https://s-nlp.github.io/assets/figures/full/p024-fig1.webp"}</script>
+<meta name="citation_title" content="SemEval-2026 Task 3: Dimensional Aspect-Based Sentiment Analysis (DimABSA)">
+<meta name="citation_publication_date" content="2026">
+<meta name="citation_author" content="Yu, Liang-Chih">
+<meta name="citation_author" content="Becker, Jonas">
+<meta name="citation_author" content="Muhammad, Shamsuddeen Hassan">
+<meta name="citation_author" content="Abdulmumin, Idris">
+<meta name="citation_author" content="Lee, Lung-Hao">
+<meta name="citation_author" content="Lin, Ying-Lung">
+<meta name="citation_author" content="Wang, Jin">
+<meta name="citation_author" content="Wahle, Jan Philip">
+<meta name="citation_author" content="Ruas, Terry">
+<meta name="citation_author" content="Loukachevitch, Natalia">
+<meta name="citation_author" content="Panchenko, Alexander">
+<meta name="citation_author" content="Alimova, Ilseyar">
+<meta name="citation_author" content="Wanzare, Lilian Diana Awuor">
+<meta name="citation_author" content="Odhiambo, Nelson">
+<meta name="citation_author" content="Gipp, Bela">
+<meta name="citation_author" content="Chang, Kai-Wei">
+<meta name="citation_author" content="Mohammad, Saif">
+<meta name="citation_conference_title" content="Proceedings of the 20th International Workshop on Semantic Evaluation (2026)">
+<meta name="citation_doi" content="10.18653/v1/2026.semeval-1.452">
+<meta name="citation_isbn" content="979-8-89176-414-9">
+<meta name="citation_firstpage" content="3753">
+<meta name="citation_lastpage" content="3778">
+<meta name="citation_pdf_url" content="https://aclanthology.org/2026.semeval-1.452.pdf">
+<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=f4d43e65259b"></script></head>
+<body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
+<main id="main" class="publication">
+<div class="masthead"><div class="wrap"><p class="kicker">2026 · SemEval · Workshop</p>
+<h1>SemEval-2026 Task 3: Dimensional Aspect-Based Sentiment Analysis (DimABSA)</h1><p>Liang-Chih Yu, Jonas Becker, Shamsuddeen Hassan Muhammad, Idris Abdulmumin, Lung-Hao Lee, Ying-Lung Lin, Jin Wang, Jan Philip Wahle, Terry Ruas, Natalia Loukachevitch, Alexander Panchenko, Ilseyar Alimova, Lilian Wanzare, Nelson Odhiambo, Bela Gipp, Kai-Wei Chang, Saif M. Mohammad</p></div></div>
+<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://aclanthology.org/2026.semeval-1.452/">View publication</a> <a href="../findings.html#sentiment">Aspect-based sentiment and stance</a></div>
+<div class="publication-body"><div><p class="excerpt"><strong><a href="https://aclanthology.org/2026.semeval-1.452/">Paper summary</a></strong> The DimABSA shared task asks systems to predict sentiment about particular aspects on two continuous dimensions, valence and arousal.</p>
+<section><h2>Citation</h2><p>Liang-Chih Yu, Jonas Becker, Shamsuddeen Hassan Muhammad, Idris Abdulmumin, Lung-Hao Lee, Ying-Lung Lin, Jin Wang, Jan Philip Wahle, Terry Ruas, Natalia Loukachevitch, Alexander Panchenko, Ilseyar Alimova, Lilian Wanzare, Nelson Odhiambo, Bela Gipp, Kai-Wei Chang, Saif M. Mohammad (2026): SemEval-2026 Task 3: Dimensional Aspect-Based Sentiment Analysis (DimABSA). In Proceedings of the 20th International Workshop on Semantic Evaluation (SemEval-2026). San-Diego, USA. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<a href="https://aclanthology.org/2026.semeval-1.452.bib">BibTeX from ACL Anthology</a></div>
+<details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{yu-etal-2026-semeval,
+    title = "{S}em{E}val-2026 Task 3: Dimensional Aspect-Based Sentiment Analysis ({D}im{ABSA})",
+    author = "Yu, Liang-Chih  and
+      Becker, Jonas  and
+      Muhammad, Shamsuddeen Hassan  and
+      Abdulmumin, Idris  and
+      Lee, Lung-Hao  and
+      Lin, Ying-Lung  and
+      Wang, Jin  and
+      Wahle, Jan Philip  and
+      Ruas, Terry  and
+      Loukachevitch, Natalia  and
+      Panchenko, Alexander  and
+      Alimova, Ilseyar  and
+      Wanzare, Lilian Diana Awuor  and
+      Odhiambo, Nelson  and
+      Gipp, Bela  and
+      Chang, Kai-Wei  and
+      Mohammad, Saif",
+    editor = "Kochmar, Ekaterina  and
+      Ghosh, Debanjan  and
+      North, Kai  and
+      Komachi, Mamoru  and
+      Zampieri, Marcos",
+    booktitle = "Proceedings of the 20th {I}nternational {W}orkshop on {S}emantic {E}valuation (2026)",
+    month = jul,
+    year = "2026",
+    address = "San Diego, California, USA",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.semeval-1.452/",
+    doi = "10.18653/v1/2026.semeval-1.452",
+    pages = "3753--3778",
+    ISBN = "979-8-89176-414-9"
+}
+
+</pre></details></section></div>
+<figure><a href="../assets/figures/full/p024-fig1.webp"><img src="../assets/figures/full/p024-fig1.webp" alt="Valence–Arousal (VA) space."></a>
+<figcaption><a href="https://aclanthology.org/2026.semeval-1.452.pdf#page=1">Figure 1 · View source</a></figcaption></figure></div></div>
+</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

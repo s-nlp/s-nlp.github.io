@@ -1,6 +1,7 @@
 """Build the publication archive, coverage report and homepage from XLSX. See README.md."""
 import argparse
 import csv
+from html import escape
 import hashlib
 import io
 import sys
@@ -17,6 +18,7 @@ from zipfile import BadZipFile
 import openpyxl
 
 from findings import assignments, paper_key
+import publication_pages
 
 # Keep historical ?topic= bookmarks working. Only Findings determines public labels.
 LEGACY_TOPICS = {
@@ -81,7 +83,7 @@ def read_records(sheet):
     cols = {}
     for cell in sheet[1]:
         name = clean(cell.value).casefold()
-        if name in REQUIRED | {'topic', 'title', 'authors', 'url'}:
+        if name in REQUIRED | {'topic', 'title', 'authors', 'url', 'permalink'}:
             if name in cols:
                 raise ValueError(f'Duplicate header: {name}')
             cols[name] = cell.column - 1
@@ -143,6 +145,8 @@ def read_records(sheet):
             rank=rank if rank not in ('', '-') else 'Unranked',
             topics=legacy or ['Other NLP research'], kind=kind,
             book=bool(re.search(r'volume|monograph|\bbook\b|thesis', kind, re.I)), url=url))
+        if get('permalink'):
+            records[-1]['permalink'] = get('permalink')
         if topics:
             records[-1]['keywords'] = topics
     if not records:
@@ -235,7 +239,8 @@ def build(root, records, allow_removals=False):
     preview_path = root / 'assets/paper-previews.js'
     previews = {tuple(json.loads(k)): v for k, v in read_js(preview_path, 'paperPreviews').items()}
     current = set(map(identity, records))
-    previous = set(map(identity, read_js(catalogue, 'publications'))) if catalogue.exists() else set()
+    prior_records = read_js(catalogue, 'publications') if catalogue.exists() else []
+    previous = set(map(identity, prior_records))
     removed = previous - current
     for key in sorted(removed):
         print('Removed or changed:', *key[:3], file=sys.stderr)
@@ -247,12 +252,25 @@ def build(root, records, allow_removals=False):
     records = [record.copy() for record in records]
     index, topics = assignments(root / "findings.html")
     report = classify_and_report(records, previews, index, topics)
+    publication_pages.assign_slugs(records, prior_records)
+    copy_script = 'assets/cite.js?v=' + hashlib.sha256((root / 'assets/cite.js').read_bytes()).hexdigest()[:12]
+    outputs = publication_pages.generate(root, records, previews, identity,
+                                         (root / 'publications.html').read_text(encoding='utf-8'), copy_script)
     data = 'const publications = ' + json.dumps(records, ensure_ascii=False, indent=2) + ';\n'
-    outputs = {catalogue: data, root / "tools/publication-coverage.csv": report}
+    outputs.update({catalogue: data, root / "tools/publication-coverage.csv": report})
     versions = {'publications.js': data.encode(), 'paper-previews.js': preview_path.read_bytes(),
+                'bibtex.js': (root / 'assets/bibtex.js').read_bytes(),
+                'cite.js': (root / 'assets/cite.js').read_bytes(),
                 'site.js': (root / 'assets/site.js').read_bytes()}
     for path in sorted(root.glob('*.html')):
         html = path.read_text(encoding='utf-8')
+        html = publication_pages.site_head(path.name, html)
+        if path.name == 'publications.html':
+            # Link all records even when scripts or interactive pagination are unavailable.
+            links = ''.join(f'<li><a href="papers/{r["slug"]}.html">{r["year"]} · {escape(r["title"])}</a></li>\n'
+                            for r in records)
+            html = re.sub(r'<noscript>.*?</noscript>', lambda _: '<noscript><ul>\n' + links +
+                          '</ul></noscript>', html, flags=re.S)
         if path.name == 'index.html':
             html, count = re.subn(r'(<div id="chart">).*?(</div>)',
                                   lambda m: m[1] + chart(records) + m[2], html, flags=re.S)
@@ -263,7 +281,7 @@ def build(root, records, allow_removals=False):
                 version = hashlib.sha256(content).hexdigest()[:12]
                 src = f'src="assets/{name}'
                 html = re.sub(re.escape(src) + r'(?:\?v=[\w.-]+)?"', f'{src}?v={version}"', html)
-            outputs[path] = html
+        outputs[path] = html
     for required in ['index.html', 'publications.html']:
         if root / required not in outputs:
             raise ValueError(f'Missing catalogue script on {required}')
@@ -293,6 +311,7 @@ def main():
             changed = True
             print('Would update' if args.check else 'Updating', path.relative_to(ROOT))
             if not args.check:
+                path.parent.mkdir(parents=True, exist_ok=True)
                 with NamedTemporaryFile(dir=path.parent, delete=False) as temp:
                     temp.write(data)
                 staged = Path(temp.name)

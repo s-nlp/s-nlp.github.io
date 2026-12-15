@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fact-Checking the Output of Large Language Models via Token-Level Uncertainty Quantification · S-NLP</title>
+<link rel="canonical" href="https://s-nlp.github.io/papers/2024-fact-checking-the-output-of-large-language-models.html">
+<meta name="description" content="The authors use token-level uncertainty to flag potentially unreliable parts of a generated answer for fact-checking.">
+<meta property="og:site_name" content="S-NLP research group">
+<meta property="og:url" content="https://s-nlp.github.io/papers/2024-fact-checking-the-output-of-large-language-models.html">
+<meta property="og:title" content="Fact-Checking the Output of Large Language Models via Token-Level Uncertainty Quantification">
+<meta property="og:description" content="The authors use token-level uncertainty to flag potentially unreliable parts of a generated answer for fact-checking.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://s-nlp.github.io/assets/figures/top-102-2.webp">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Fact-Checking the Output of Large Language Models via Token-Level Uncertainty Quantification","url":"https://s-nlp.github.io/papers/2024-fact-checking-the-output-of-large-language-models.html","description":"The authors use token-level uncertainty to flag potentially unreliable parts of a generated answer for fact-checking.","@type":"ScholarlyArticle","datePublished":"2024","author":[{"@type":"Person","name":"Fadeeva, Ekaterina"},{"@type":"Person","name":"Rubashevskii, Aleksandr"},{"@type":"Person","name":"Shelmanov, Artem"},{"@type":"Person","name":"Petrakov, Sergey"},{"@type":"Person","name":"Li, Haonan"},{"@type":"Person","name":"Mubarak, Hamdy"},{"@type":"Person","name":"Tsymbalov, Evgenii"},{"@type":"Person","name":"Kuzmin, Gleb"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Baldwin, Timothy"},{"@type":"Person","name":"Nakov, Preslav"},{"@type":"Person","name":"Panov, Maxim"}],"isPartOf":{"@type":"Book","name":"Findings of the Association for Computational Linguistics: ACL 2024"},"identifier":"https://doi.org/10.18653/v1/2024.findings-acl.558","about":["Factuality and uncertainty estimation","Uncertainty and hallucination detection"],"sameAs":"https://aclanthology.org/2024.findings-acl.558/","image":"https://s-nlp.github.io/assets/figures/top-102-2.webp"}</script>
+<meta name="citation_title" content="Fact-Checking the Output of Large Language Models via Token-Level Uncertainty Quantification">
+<meta name="citation_publication_date" content="2024">
+<meta name="citation_author" content="Fadeeva, Ekaterina">
+<meta name="citation_author" content="Rubashevskii, Aleksandr">
+<meta name="citation_author" content="Shelmanov, Artem">
+<meta name="citation_author" content="Petrakov, Sergey">
+<meta name="citation_author" content="Li, Haonan">
+<meta name="citation_author" content="Mubarak, Hamdy">
+<meta name="citation_author" content="Tsymbalov, Evgenii">
+<meta name="citation_author" content="Kuzmin, Gleb">
+<meta name="citation_author" content="Panchenko, Alexander">
+<meta name="citation_author" content="Baldwin, Timothy">
+<meta name="citation_author" content="Nakov, Preslav">
+<meta name="citation_author" content="Panov, Maxim">
+<meta name="citation_conference_title" content="Findings of the Association for Computational Linguistics: ACL 2024">
+<meta name="citation_doi" content="10.18653/v1/2024.findings-acl.558">
+<meta name="citation_firstpage" content="9367">
+<meta name="citation_lastpage" content="9385">
+<meta name="citation_pdf_url" content="https://aclanthology.org/2024.findings-acl.558.pdf">
+<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=f4d43e65259b"></script></head>
+<body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
+<main id="main" class="publication">
+<div class="masthead"><div class="wrap"><p class="kicker">2024 · ACL · Conference</p>
+<h1>Fact-Checking the Output of Large Language Models via Token-Level Uncertainty Quantification</h1><p>Fadeeva, E., Rubashevskii, A., Shelmanov, A, Petrakov, S., Li, H., Mubarak, H., Tsymbalov, E., Kuzmin, G., Panchenko, A., Baldwin, T., Nakov, P., Panov, M.</p></div></div>
+<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://aclanthology.org/2024.findings-acl.558/">View publication</a> <a href="../findings.html#uncertainty">Uncertainty and hallucination detection</a></div>
+<div class="publication-body"><div><p class="excerpt"><strong><a href="https://aclanthology.org/2024.findings-acl.558/">Paper summary</a></strong> The authors use token-level uncertainty to flag potentially unreliable parts of a generated answer for fact-checking.</p>
+<section><h2>Citation</h2><p>Fadeeva, E., Rubashevskii, A., Shelmanov, A, Petrakov, S., Li, H., Mubarak, H., Tsymbalov, E., Kuzmin, G., Panchenko, A., Baldwin, T., Nakov, P., Panov, M. (2024): Fact-Checking the Output of Large Language Models via Token-Level Uncertainty Quantification. In Proceedings of the 62th Annual Meeting of the Association for Computational Linguistics. Bangkok, Thailand. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<a href="https://aclanthology.org/2024.findings-acl.558.bib">BibTeX from ACL Anthology</a></div>
+<details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{fadeeva-etal-2024-fact,
+    title = "Fact-Checking the Output of Large Language Models via Token-Level Uncertainty Quantification",
+    author = "Fadeeva, Ekaterina  and
+      Rubashevskii, Aleksandr  and
+      Shelmanov, Artem  and
+      Petrakov, Sergey  and
+      Li, Haonan  and
+      Mubarak, Hamdy  and
+      Tsymbalov, Evgenii  and
+      Kuzmin, Gleb  and
+      Panchenko, Alexander  and
+      Baldwin, Timothy  and
+      Nakov, Preslav  and
+      Panov, Maxim",
+    editor = "Ku, Lun-Wei  and
+      Martins, Andre  and
+      Srikumar, Vivek",
+    booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {ACL} 2024",
+    month = aug,
+    year = "2024",
+    address = "Bangkok, Thailand",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2024.findings-acl.558/",
+    doi = "10.18653/v1/2024.findings-acl.558",
+    pages = "9367--9385"
+}
+
+</pre></details></section></div>
+<figure><a href="../assets/figures/top-102-2.webp"><img src="../assets/figures/top-102-2.webp" alt="Example of CCP calculation for the word painting in a Vicuna 13b generation."></a>
+<figcaption><a href="https://aclanthology.org/2024.findings-acl.558.pdf#page=4">Figure 2 · View source</a></figcaption></figure></div></div>
+</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

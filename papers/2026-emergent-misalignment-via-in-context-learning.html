@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emergent Misalignment via In-Context Learning: Narrow in-context examples can produce broadly misaligned LLMs · S-NLP</title>
+<link rel="canonical" href="https://s-nlp.github.io/papers/2026-emergent-misalignment-via-in-context-learning.html">
+<meta name="description" content="Across four model families, the authors find that a narrow set of in-context examples can elicit misaligned responses even to unrelated, benign questions.">
+<meta property="og:site_name" content="S-NLP research group">
+<meta property="og:url" content="https://s-nlp.github.io/papers/2026-emergent-misalignment-via-in-context-learning.html">
+<meta property="og:title" content="Emergent Misalignment via In-Context Learning: Narrow in-context examples can produce broadly misaligned LLMs">
+<meta property="og:description" content="Across four model families, the authors find that a narrow set of in-context examples can elicit misaligned responses even to unrelated, benign questions.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p036-fig1.webp">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Emergent Misalignment via In-Context Learning: Narrow in-context examples can produce broadly misaligned LLMs","url":"https://s-nlp.github.io/papers/2026-emergent-misalignment-via-in-context-learning.html","description":"Across four model families, the authors find that a narrow set of in-context examples can elicit misaligned responses even to unrelated, benign questions.","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Afonin, Nikita"},{"@type":"Person","name":"Andriianov, Nikita"},{"@type":"Person","name":"Hovhannisyan, Vahagn"},{"@type":"Person","name":"Bageshpura, Nikhil"},{"@type":"Person","name":"Liu, Kyle"},{"@type":"Person","name":"Zhu, Kevin"},{"@type":"Person","name":"Dev, Sunishchal"},{"@type":"Person","name":"Panda, Ashwinee"},{"@type":"Person","name":"Rogov, Oleg"},{"@type":"Person","name":"Tutubalina, Elena"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Seleznyov, Mikhail"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"},"identifier":"https://doi.org/10.18653/v1/2026.acl-long.1770","about":["LLM safety and robustness","Alignment and robustness"],"sameAs":"https://aclanthology.org/2026.acl-long.1770/","image":"https://s-nlp.github.io/assets/figures/full/p036-fig1.webp"}</script>
+<meta name="citation_title" content="Emergent Misalignment via In-Context Learning: Narrow in-context examples can produce broadly misaligned LLMs">
+<meta name="citation_publication_date" content="2026">
+<meta name="citation_author" content="Afonin, Nikita">
+<meta name="citation_author" content="Andriianov, Nikita">
+<meta name="citation_author" content="Hovhannisyan, Vahagn">
+<meta name="citation_author" content="Bageshpura, Nikhil">
+<meta name="citation_author" content="Liu, Kyle">
+<meta name="citation_author" content="Zhu, Kevin">
+<meta name="citation_author" content="Dev, Sunishchal">
+<meta name="citation_author" content="Panda, Ashwinee">
+<meta name="citation_author" content="Rogov, Oleg">
+<meta name="citation_author" content="Tutubalina, Elena">
+<meta name="citation_author" content="Panchenko, Alexander">
+<meta name="citation_author" content="Seleznyov, Mikhail">
+<meta name="citation_conference_title" content="Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)">
+<meta name="citation_doi" content="10.18653/v1/2026.acl-long.1770">
+<meta name="citation_isbn" content="979-8-89176-390-6">
+<meta name="citation_firstpage" content="38197">
+<meta name="citation_lastpage" content="38212">
+<meta name="citation_pdf_url" content="https://aclanthology.org/2026.acl-long.1770.pdf">
+<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=f4d43e65259b"></script></head>
+<body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
+<main id="main" class="publication">
+<div class="masthead"><div class="wrap"><p class="kicker">2026 · ACL · Conference</p>
+<h1>Emergent Misalignment via In-Context Learning: Narrow in-context examples can produce broadly misaligned LLMs</h1><p>Nikita Afonin, Nikita Andriianov, Vahagn Hovhannisyan, Nikhil Bageshpura, Kyle Liu, Kevin Zhu, Sunishchal Dev, Ashwinee Panda, Oleg Rogov, Elena Tutubalina, Alexander Panchenko, Mikhail Seleznyov</p></div></div>
+<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://aclanthology.org/2026.acl-long.1770/">View publication</a> <a href="../findings.html#alignment">Alignment and robustness</a></div>
+<div class="publication-body"><div><p class="excerpt"><strong><a href="https://aclanthology.org/2026.acl-long.1770/">Paper summary</a></strong> Across four model families, the authors find that a narrow set of in-context examples can elicit misaligned responses even to unrelated, benign questions.</p>
+<section><h2>Citation</h2><p>Nikita Afonin, Nikita Andriianov, Vahagn Hovhannisyan, Nikhil Bageshpura, Kyle Liu, Kevin Zhu, Sunishchal Dev, Ashwinee Panda, Oleg Rogov, Elena Tutubalina, Alexander Panchenko, Mikhail Seleznyov (2026): Emergent Misalignment via In-Context Learning: Narrow in-context examples can produce broadly misaligned LLMs. In Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers). San Diego, California, United States. Association for Computational Linguistics</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<a href="https://aclanthology.org/2026.acl-long.1770.bib">BibTeX from ACL Anthology</a></div>
+<details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{afonin-etal-2026-emergent,
+    title = "Emergent Misalignment via In-Context Learning: Narrow in-context examples can produce broadly misaligned {LLM}s",
+    author = "Afonin, Nikita  and
+      Andriianov, Nikita  and
+      Hovhannisyan, Vahagn  and
+      Bageshpura, Nikhil  and
+      Liu, Kyle  and
+      Zhu, Kevin  and
+      Dev, Sunishchal  and
+      Panda, Ashwinee  and
+      Rogov, Oleg  and
+      Tutubalina, Elena  and
+      Panchenko, Alexander  and
+      Seleznyov, Mikhail",
+    editor = "Liakata, Maria  and
+      Moreira, Viviane P.  and
+      Zhang, Jiajun  and
+      Jurgens, David",
+    booktitle = "Proceedings of the 64th Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)",
+    month = jul,
+    year = "2026",
+    address = "San Diego, California, United States",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.acl-long.1770/",
+    doi = "10.18653/v1/2026.acl-long.1770",
+    pages = "38197--38212",
+    ISBN = "979-8-89176-390-6"
+}
+
+</pre></details></section></div>
+<figure><a href="../assets/figures/full/p036-fig1.webp"><img src="../assets/figures/full/p036-fig1.webp" alt="Given in-context examples from a narrow dataset (e.g., risky financial advice), models exhibit broad"></a>
+<figcaption><a href="https://aclanthology.org/2026.acl-long.1770.pdf#page=1">Figure 1 · View source</a></figcaption></figure></div></div>
+</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

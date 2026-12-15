@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MERA: A Comprehensive LLM Evaluation in Russian · S-NLP</title>
+<link rel="canonical" href="https://s-nlp.github.io/papers/2024-mera.html">
+<meta name="description" content="“We propose an evaluation methodology, an open-source code base for the MERA assessment, and a leaderboard with a submission system.”">
+<meta property="og:site_name" content="S-NLP research group">
+<meta property="og:url" content="https://s-nlp.github.io/papers/2024-mera.html">
+<meta property="og:title" content="MERA: A Comprehensive LLM Evaluation in Russian">
+<meta property="og:description" content="“We propose an evaluation methodology, an open-source code base for the MERA assessment, and a leaderboard with a submission system.”">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p103-fig1.webp">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","name":"MERA: A Comprehensive LLM Evaluation in Russian","url":"https://s-nlp.github.io/papers/2024-mera.html","description":"“We propose an evaluation methodology, an open-source code base for the MERA assessment, and a leaderboard with a submission system.”","@type":"ScholarlyArticle","datePublished":"2024","author":[{"@type":"Person","name":"Fenogenova, Alena"},{"@type":"Person","name":"Chervyakov, Artem"},{"@type":"Person","name":"Martynov, Nikita"},{"@type":"Person","name":"Kozlova, Anastasia"},{"@type":"Person","name":"Tikhonova, Maria"},{"@type":"Person","name":"Akhmetgareeva, Albina"},{"@type":"Person","name":"Emelyanov, Anton"},{"@type":"Person","name":"Shevelev, Denis"},{"@type":"Person","name":"Lebedev, Pavel"},{"@type":"Person","name":"Sinev, Leonid"},{"@type":"Person","name":"Isaeva, Ulyana"},{"@type":"Person","name":"Kolomeytseva, Katerina"},{"@type":"Person","name":"Moskovskiy, Daniil"},{"@type":"Person","name":"Goncharova, Elizaveta"},{"@type":"Person","name":"Savushkin, Nikita"},{"@type":"Person","name":"Mikhailova, Polina"},{"@type":"Person","name":"Minaeva, Anastasia"},{"@type":"Person","name":"Dimitrov, Denis"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Markov, Sergey"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"},"identifier":"https://doi.org/10.18653/v1/2024.acl-long.534","about":["Multilingual and multimodal NLP","Multilingual evaluation"],"sameAs":"https://aclanthology.org/2024.acl-long.534/","image":"https://s-nlp.github.io/assets/figures/full/p103-fig1.webp"}</script>
+<meta name="citation_title" content="MERA: A Comprehensive LLM Evaluation in Russian">
+<meta name="citation_publication_date" content="2024">
+<meta name="citation_author" content="Fenogenova, Alena">
+<meta name="citation_author" content="Chervyakov, Artem">
+<meta name="citation_author" content="Martynov, Nikita">
+<meta name="citation_author" content="Kozlova, Anastasia">
+<meta name="citation_author" content="Tikhonova, Maria">
+<meta name="citation_author" content="Akhmetgareeva, Albina">
+<meta name="citation_author" content="Emelyanov, Anton">
+<meta name="citation_author" content="Shevelev, Denis">
+<meta name="citation_author" content="Lebedev, Pavel">
+<meta name="citation_author" content="Sinev, Leonid">
+<meta name="citation_author" content="Isaeva, Ulyana">
+<meta name="citation_author" content="Kolomeytseva, Katerina">
+<meta name="citation_author" content="Moskovskiy, Daniil">
+<meta name="citation_author" content="Goncharova, Elizaveta">
+<meta name="citation_author" content="Savushkin, Nikita">
+<meta name="citation_author" content="Mikhailova, Polina">
+<meta name="citation_author" content="Minaeva, Anastasia">
+<meta name="citation_author" content="Dimitrov, Denis">
+<meta name="citation_author" content="Panchenko, Alexander">
+<meta name="citation_author" content="Markov, Sergey">
+<meta name="citation_conference_title" content="Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)">
+<meta name="citation_doi" content="10.18653/v1/2024.acl-long.534">
+<meta name="citation_firstpage" content="9920">
+<meta name="citation_lastpage" content="9948">
+<meta name="citation_pdf_url" content="https://aclanthology.org/2024.acl-long.534.pdf">
+<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=f4d43e65259b"></script></head>
+<body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
+<main id="main" class="publication">
+<div class="masthead"><div class="wrap"><p class="kicker">2024 · ACL · Conference</p>
+<h1>MERA: A Comprehensive LLM Evaluation in Russian</h1><p>Fenogenova, A., Chervyakov, A., Martynov, N., Kozlova, A., Tikhonova, M., Akhmetgareeva, A., Emelyanov, A., Shevelev, D., Lebedev, P., Sinev, P., Isaeva, U., Kolomeytseva, K., Moskovskiy, D., Goncharova, E., Savushkin, N., Mikhailova, P., Minaeva, A., Dimitrov, D., Panchenko, A., Markov, S.</p></div></div>
+<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://aclanthology.org/2024.acl-long.534/">View publication</a> <a href="../findings.html#languages">Multilingual evaluation</a></div>
+<div class="publication-body"><div><p class="excerpt"><strong><a href="https://aclanthology.org/2024.acl-long.534/">Abstract excerpt</a></strong> “We propose an evaluation methodology, an open-source code base for the MERA assessment, and a leaderboard with a submission system.”</p>
+<section><h2>Citation</h2><p>Fenogenova, A., Chervyakov, A., Martynov, N., Kozlova, A., Tikhonova, M., Akhmetgareeva, A., Emelyanov, A., Shevelev, D., Lebedev, P., Sinev, P., Isaeva, U., Kolomeytseva, K., Moskovskiy, D., Goncharova, E., Savushkin, N., Mikhailova, P., Minaeva, A., Dimitrov, D., Panchenko, A., Markov, S. (2024): MERA: A Comprehensive LLM Evaluation in Russian. In Proceedings of the 62th Annual Meeting of the Association for Computational Linguistics. Bangkok, Thailand. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<a href="https://aclanthology.org/2024.acl-long.534.bib">BibTeX from ACL Anthology</a></div>
+<details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{fenogenova-etal-2024-mera,
+    title = "{MERA}: A Comprehensive {LLM} Evaluation in {R}ussian",
+    author = "Fenogenova, Alena  and
+      Chervyakov, Artem  and
+      Martynov, Nikita  and
+      Kozlova, Anastasia  and
+      Tikhonova, Maria  and
+      Akhmetgareeva, Albina  and
+      Emelyanov, Anton  and
+      Shevelev, Denis  and
+      Lebedev, Pavel  and
+      Sinev, Leonid  and
+      Isaeva, Ulyana  and
+      Kolomeytseva, Katerina  and
+      Moskovskiy, Daniil  and
+      Goncharova, Elizaveta  and
+      Savushkin, Nikita  and
+      Mikhailova, Polina  and
+      Minaeva, Anastasia  and
+      Dimitrov, Denis  and
+      Panchenko, Alexander  and
+      Markov, Sergey",
+    editor = "Ku, Lun-Wei  and
+      Martins, Andre  and
+      Srikumar, Vivek",
+    booktitle = "Proceedings of the 62nd Annual Meeting of the {A}ssociation for {C}omputational {L}inguistics (Volume 1: Long Papers)",
+    month = aug,
+    year = "2024",
+    address = "Bangkok, Thailand",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2024.acl-long.534/",
+    doi = "10.18653/v1/2024.acl-long.534",
+    pages = "9920--9948"
+}
+
+</pre></details></section></div>
+<figure><a href="../assets/figures/full/p103-fig1.webp"><img src="../assets/figures/full/p103-fig1.webp" alt="The MERA benchmark illustration. The benchmark incorporates 21 tasks covering 10 skills within an"></a>
+<figcaption><a href="https://aclanthology.org/2024.acl-long.534.pdf#page=2">Figure 1 · View source</a></figcaption></figure></div></div>
+</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>End-to-End Open Domain Comparative Question Answering System · S-NLP</title>
+<link rel="canonical" href="https://s-nlp.github.io/papers/2024-end-to-end-open-domain-comparative-question-answering.html">
+<meta name="description" content="CAM 2.0 answers open-domain comparative questions. The accompanying CompUGE leaderboard brings existing evaluation datasets into a common suite.">
+<meta property="og:site_name" content="S-NLP research group">
+<meta property="og:url" content="https://s-nlp.github.io/papers/2024-end-to-end-open-domain-comparative-question-answering.html">
+<meta property="og:title" content="End-to-End Open Domain Comparative Question Answering System">
+<meta property="og:description" content="CAM 2.0 answers open-domain comparative questions. The accompanying CompUGE leaderboard brings existing evaluation datasets into a common suite.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p106-fig2.webp">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","name":"End-to-End Open Domain Comparative Question Answering System","url":"https://s-nlp.github.io/papers/2024-end-to-end-open-domain-comparative-question-answering.html","description":"CAM 2.0 answers open-domain comparative questions. The accompanying CompUGE leaderboard brings existing evaluation datasets into a common suite.","@type":"ScholarlyArticle","datePublished":"2024","author":[{"@type":"Person","name":"Shallouf, Ahmad"},{"@type":"Person","name":"Herasimchyk, Hanna"},{"@type":"Person","name":"Salnikov, Mikhail"},{"@type":"Person","name":"Garrido Veliz, Rudy Alexandro"},{"@type":"Person","name":"Mestvirishvili, Natia"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Biemann, Chris"},{"@type":"Person","name":"Nikishina, Irina"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING 2024)"},"about":["Retrieval and question answering","Argument mining and comparative search"],"sameAs":"https://aclanthology.org/2024.lrec-main.238/","image":"https://s-nlp.github.io/assets/figures/full/p106-fig2.webp"}</script>
+<meta name="citation_title" content="End-to-End Open Domain Comparative Question Answering System">
+<meta name="citation_publication_date" content="2024">
+<meta name="citation_author" content="Shallouf, Ahmad">
+<meta name="citation_author" content="Herasimchyk, Hanna">
+<meta name="citation_author" content="Salnikov, Mikhail">
+<meta name="citation_author" content="Garrido Veliz, Rudy Alexandro">
+<meta name="citation_author" content="Mestvirishvili, Natia">
+<meta name="citation_author" content="Panchenko, Alexander">
+<meta name="citation_author" content="Biemann, Chris">
+<meta name="citation_author" content="Nikishina, Irina">
+<meta name="citation_conference_title" content="Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC-COLING 2024)">
+<meta name="citation_firstpage" content="2657">
+<meta name="citation_lastpage" content="2672">
+<meta name="citation_pdf_url" content="https://aclanthology.org/2024.lrec-main.238.pdf">
+<link rel="stylesheet" href="../assets/site.css?v=18"><script defer src="../assets/cite.js?v=f4d43e65259b"></script></head>
+<body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
+<main id="main" class="publication">
+<div class="masthead"><div class="wrap"><p class="kicker">2024 · LREC-COLING · Conference</p>
+<h1>End-to-End Open Domain Comparative Question Answering System</h1><p>Shallouf, A., Herasimchyk, H., Salnikov, M., Veliz, R. G., Mestvirishvili, N., Panchenko, A., Biemann, C., and Nikishina, I.</p></div></div>
+<div class="wrap"><div class="publication-links"><a href="../publications.html">All publications</a> <a href="https://aclanthology.org/2024.lrec-main.238/">View publication</a> <a href="../findings.html#arguments">Argument mining and comparative search</a></div>
+<div class="publication-body"><div><p class="excerpt"><strong><a href="https://aclanthology.org/2024.lrec-main.238/">Paper summary</a></strong> CAM 2.0 answers open-domain comparative questions. The accompanying CompUGE leaderboard brings existing evaluation datasets into a common suite.</p>
+<section><h2>Citation</h2><p>Shallouf, A., Herasimchyk, H., Salnikov, M., Veliz, R. G., Mestvirishvili, N., Panchenko, A., Biemann, C., and Nikishina, I. (2024): End-to-End Open Domain Comparative Question Answering System. Joint International Conference on Computational Linguistics, Language Resources and Evaluation. Torino, Italia. European Language Resources Association</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
+<a href="https://aclanthology.org/2024.lrec-main.238.bib">BibTeX from ACL Anthology</a></div>
+<details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{shallouf-etal-2024-cam,
+    title = "{CAM} 2.0: End-to-End Open Domain Comparative Question Answering System",
+    author = "Shallouf, Ahmad  and
+      Herasimchyk, Hanna  and
+      Salnikov, Mikhail  and
+      Garrido Veliz, Rudy Alexandro  and
+      Mestvirishvili, Natia  and
+      Panchenko, Alexander  and
+      Biemann, Chris  and
+      Nikishina, Irina",
+    editor = "Calzolari, Nicoletta  and
+      Kan, Min-Yen  and
+      Hoste, Veronique  and
+      Lenci, Alessandro  and
+      Sakti, Sakriani  and
+      Xue, Nianwen",
+    booktitle = "Proceedings of the 2024 Joint International Conference on Computational Linguistics, Language Resources and Evaluation ({LREC}-{COLING} 2024)",
+    month = may,
+    year = "2024",
+    address = "Torino, Italia",
+    publisher = "ELRA and ICCL",
+    url = "https://aclanthology.org/2024.lrec-main.238/",
+    pages = "2657--2672"
+}
+
+</pre></details></section></div>
+<figure><a href="../assets/figures/full/p106-fig2.webp"><img src="../assets/figures/full/p106-fig2.webp" alt="Pipeline of CAM 2.0: Comparative Question identification, Object and Aspect Labeling, Information Retrieval,"></a>
+<figcaption><a href="https://aclanthology.org/2024.lrec-main.238.pdf#page=3">Figure 2 · View source</a></figcaption></figure></div></div>
+</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

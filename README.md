@@ -27,7 +27,7 @@ This is a static GitHub Pages site. Open `index.html` locally or run `python3 -m
 5. Stage the generated files, inspect the staged diff, then publish. GitHub Pages deploys from `main`. Changes to the spreadsheet alone do not trigger a deployment.
 
    ```sh
-   git add assets/publications.js tools/publication-coverage.csv index.html publications.html findings.html resources.html top-papers*.html
+   git add assets/publications.js assets/bibtex.js tools/publication-coverage.csv papers/ sitemap.xml *.html
    git diff --cached --stat
    git commit -m "Refresh S-NLP publications"
    git push origin main
@@ -59,6 +59,32 @@ Rows with no year, missing citations or incomplete author/title information are 
 - The homepage has both HTML bars and a live JavaScript chart. Both start in 2019 and end at the latest paper year. The first complete 2027 paper creates a clickable 2027 bar automatically. Placeholder rows and edited volumes do not create bars. Gaps between years show zero. Earlier papers remain in the archive.
 - The importer refreshes cache versions on all pages loading the catalogue. It regenerates `tools/publication-coverage.csv` with links, text sources and visual sources.
 - Curated Top papers rankings, Findings, alumni references, biographies and event descriptions are editorial content. The workbook does not supply citation rankings, research summaries or student mappings. Maintain these separately. New papers appear in the archive without waiting for a curated preview.
+
+## Publication URLs and search metadata
+
+Click a record’s year to open its permanent page. The importer writes a static HTML file under `papers/` for each record and adds links for visitors without JavaScript. Keep the existing `assets/publications.js` in the checkout when importing. It preserves assigned filenames across row reordering and new additions. The importer reuses an existing filename for a citation correction when the year, venue and title identify a unique record.
+
+For title, venue or year corrections, set the optional `Permalink` column to the previous filename without `papers/` or `.html` before importing. Use lowercase letters, digits and hyphens. Check the original and updated records before using `--allow-removals`. The importer leaves retired files on disk to protect published links. Review any retired page separately if it needs a redirect or removal.
+
+`tools/publication_pages.py` generates page descriptions, canonical URLs, Open Graph tags, JSON-LD and scholarly citation tags. The sitemap lists the main pages and one canonical page per publication when multiple archive appearances share an official BibTeX source. `robots.txt` points crawlers to the sitemap. If the domain changes, update `BASE` and `robots.txt`, then rerun the importer.
+
+## Adding verified BibTeX
+
+The site copies original ACL Anthology and DBLP entries from `assets/bibtex.js`. An unmatched publication still has a page and its catalogue citation. Only a reviewed match enables copying. A newer journal article, a related workshop version or an arXiv preprint can have the same title as the paper in the archive.
+
+1. Import the workbook first. Find the publication filename under `papers/` or follow the year link in Publications. Take the filename without `.html`.
+2. Find the exact edition on ACL Anthology or DBLP. Use the direct Anthology `.bib` link. For a DBLP record at `https://dblp.org/rec/KEY`, use `https://api.dblp.org/v1/rec/KEY.bib`. For older Anthology records with only an embedded citation, use `https://aclanthology.org/ID/#citeBibtex`.
+3. Preview the source alongside the catalogue citation. Either example below prints an existing record without changing files.
+
+   ```sh
+   python3 tools/bibtex.py 2026-drift-inspector https://aclanthology.org/2026.emnlp-demos.13.bib
+   python3 tools/bibtex.py 2026-factowl https://api.dblp.org/v1/rec/conf/sigir/SakhovskiySMKTP26.bib
+   ```
+
+4. Check the authors, title, venue, year and DOI where available. Leave uncertain matches out. To save a verified export, repeat the corresponding command with `--save`. The script checks the provider, record ID and required fields. The editor decides whether it is the right edition.
+5. Rerun the workbook import. Check the page and click BibTeX in Publications. If clipboard access is unavailable the site opens a selected text box. The detail page also provides the source link and full text.
+
+A change to the catalogue citation or saved export disables copying on rebuild and emits `Review outdated BibTeX`. Review the source again before saving. Keep the original export intact even if the group uses an event year and DBLP uses the volume’s publication year. The detail page explains year differences.
 
 ## Maintaining Findings
 

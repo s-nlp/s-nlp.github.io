@@ -11,7 +11,8 @@ const publications = [
     "url": "",
     "legacyTopics": [
       "Other NLP research"
-    ]
+    ],
+    "slug": "2026-recent-advances-in-images-social-networks-and-texts"
   },
   {
     "year": 2026,
@@ -25,7 +26,9 @@ const publications = [
     "url": "",
     "legacyTopics": [
       "Other NLP research"
-    ]
+    ],
+    "slug": "2026-analysis-of-images-social-networks-and-texts",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -43,7 +46,9 @@ const publications = [
     "area": "LLM safety and robustness",
     "finding": "alignment",
     "findingTitle": "Alignment and robustness",
-    "subtopic": "Watermark reliability"
+    "subtopic": "Watermark reliability",
+    "slug": "2026-perturbation-not-provenance",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -62,7 +67,8 @@ const publications = [
     "area": "LLM safety and robustness",
     "finding": "alignment",
     "findingTitle": "Alignment and robustness",
-    "subtopic": "Misalignment and internal monitoring"
+    "subtopic": "Misalignment and internal monitoring",
+    "slug": "2026-what-does-uncertainty-lens-tell-us-about-emergent"
   },
   {
     "year": 2026,
@@ -80,7 +86,8 @@ const publications = [
     "area": "LLM safety and robustness",
     "finding": "unlearning",
     "findingTitle": "Machine unlearning",
-    "subtopic": "Fact removal, retention and salience"
+    "subtopic": "Fact removal, retention and salience",
+    "slug": "2026-thesis-proposal"
   },
   {
     "year": 2026,
@@ -98,7 +105,8 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Medical abstention"
+    "subtopic": "Medical abstention",
+    "slug": "2026-uncertainty-guardrails-for-llm-based-medical-diagnostic-systems-uncertainlp"
   },
   {
     "year": 2026,
@@ -116,7 +124,9 @@ const publications = [
     "area": "LLM safety and robustness",
     "finding": "unlearning",
     "findingTitle": "Machine unlearning",
-    "subtopic": "Fact removal, retention and salience"
+    "subtopic": "Fact removal, retention and salience",
+    "slug": "2026-k-forge",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -134,7 +144,8 @@ const publications = [
     "area": "LLM safety and robustness",
     "finding": "unlearning",
     "findingTitle": "Machine unlearning",
-    "subtopic": "Fact removal, retention and salience"
+    "subtopic": "Fact removal, retention and salience",
+    "slug": "2026-the-silence-of-the-facts-wiml-neurips"
   },
   {
     "year": 2026,
@@ -152,7 +163,9 @@ const publications = [
     "area": "Multilingual and multimodal NLP",
     "finding": "multimodal",
     "findingTitle": "Multimodal learning and dialogue",
-    "subtopic": "Speech, multimodal dialogue and evaluation"
+    "subtopic": "Speech, multimodal dialogue and evaluation",
+    "slug": "2026-a-multimodal-corpus-for-natural-language-understanding",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -170,7 +183,8 @@ const publications = [
     "area": "Multilingual and multimodal NLP",
     "finding": "languages",
     "findingTitle": "Multilingual evaluation",
-    "subtopic": "Russian, Turkic and multilingual reasoning benchmarks"
+    "subtopic": "Russian, Turkic and multilingual reasoning benchmarks",
+    "slug": "2026-pluramath"
   },
   {
     "year": 2026,
@@ -188,7 +202,8 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Long-form claims and popularity effects"
+    "subtopic": "Long-form claims and popularity effects",
+    "slug": "2026-adaptive-self-consistency-for-long-form-factuality"
   },
   {
     "year": 2026,
@@ -206,7 +221,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Hallucination evaluation and mitigation"
+    "subtopic": "Hallucination evaluation and mitigation",
+    "slug": "2026-a-meta-study-of-hallucination-detection-across-provenance",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -224,7 +241,9 @@ const publications = [
     "area": "Efficient NLP and active learning",
     "finding": "soft-compression",
     "findingTitle": "Soft context compression",
-    "subtopic": "Soft context compression and token overflow"
+    "subtopic": "Soft context compression and token overflow",
+    "slug": "2026-token-overflow",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -243,7 +262,8 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "Human and synthetic parallel data"
+    "subtopic": "Human and synthetic parallel data",
+    "slug": "2026-mixdetox"
   },
   {
     "year": 2026,
@@ -261,7 +281,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Medical abstention"
+    "subtopic": "Medical abstention",
+    "slug": "2026-uncertainty-guardrails-for-llm-based-medical-diagnostic-systems",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -279,7 +301,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Token and span localization"
+    "subtopic": "Token and span localization",
+    "slug": "2026-toolhace",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -297,7 +321,9 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "documents",
     "findingTitle": "Document comparison and discovery",
-    "subtopic": "Tracking contributions in research papers"
+    "subtopic": "Tracking contributions in research papers",
+    "slug": "2026-drift-inspector",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -315,7 +341,8 @@ const publications = [
     "area": "Multilingual and multimodal NLP",
     "finding": "generation",
     "findingTitle": "Image generation and visual reasoning",
-    "subtopic": "Image generation and concept fidelity"
+    "subtopic": "Image generation and concept fidelity",
+    "slug": "2026-do-i-look-like-a-cat-n-01"
   },
   {
     "year": 2026,
@@ -334,7 +361,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Long-form claims and popularity effects"
+    "subtopic": "Long-form claims and popularity effects",
+    "slug": "2026-factowl",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -352,7 +381,8 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "kgqa",
     "findingTitle": "Knowledge graph question answering",
-    "subtopic": "Subgraphs, embeddings and answer ranking"
+    "subtopic": "Subgraphs, embeddings and answer ranking",
+    "slug": "2026-reranking-answers-of-large-language-models-with-knowledge"
   },
   {
     "year": 2026,
@@ -371,7 +401,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "retrieval",
     "findingTitle": "Adaptive retrieval",
-    "subtopic": "Deciding when to retrieve"
+    "subtopic": "Deciding when to retrieve",
+    "slug": "2026-efficient-adaptive-retrieval-augmented-generation-via-temporal-questio",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -390,7 +422,8 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Internal signals for hallucination detection"
+    "subtopic": "Internal signals for hallucination detection",
+    "slug": "2026-efficient-hallucination-detection-for-llms-using-uncertainty-aware"
   },
   {
     "year": 2026,
@@ -408,7 +441,9 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "documents",
     "findingTitle": "Document comparison and discovery",
-    "subtopic": "Comparing legal texts"
+    "subtopic": "Comparing legal texts",
+    "slug": "2026-sledoc",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -426,7 +461,9 @@ const publications = [
     "area": "Sentiment and emotion analysis",
     "finding": "sentiment",
     "findingTitle": "Aspect-based sentiment and stance",
-    "subtopic": "Valence and arousal by aspect or stance target"
+    "subtopic": "Valence and arousal by aspect or stance target",
+    "slug": "2026-semeval-2026-task-3",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -444,7 +481,9 @@ const publications = [
     "area": "LLM safety and robustness",
     "finding": "unlearning",
     "findingTitle": "Machine unlearning",
-    "subtopic": "Fact removal, retention and salience"
+    "subtopic": "Fact removal, retention and salience",
+    "slug": "2026-the-silence-of-the-facts",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -462,7 +501,8 @@ const publications = [
     "area": "LLM safety and robustness",
     "finding": "alignment",
     "findingTitle": "Alignment and robustness",
-    "subtopic": "Sensitivity to wording and punctuation"
+    "subtopic": "Sensitivity to wording and punctuation",
+    "slug": "2026-harnessing-non-adversarial-robustness-in-large-language-models"
   },
   {
     "year": 2026,
@@ -480,7 +520,8 @@ const publications = [
     "area": "Efficient NLP and active learning",
     "finding": "efficiency",
     "findingTitle": "Model compression and fine-tuning",
-    "subtopic": "Parameter sensitivity, factorization and pretraining"
+    "subtopic": "Parameter sensitivity, factorization and pretraining",
+    "slug": "2026-scalable-kronecker-factored-fisher-approximation-for-neural-network"
   },
   {
     "year": 2026,
@@ -498,7 +539,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Selecting among sampled answers"
+    "subtopic": "Selecting among sampled answers",
+    "slug": "2026-boosting-self-consistency-with-ranking",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -517,7 +560,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "Language-specific and unsupervised rewriting"
+    "subtopic": "Language-specific and unsupervised rewriting",
+    "slug": "2026-the-tatoxa-system-for-text-detoxification-in-low",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -535,7 +580,9 @@ const publications = [
     "area": "Multilingual and multimodal NLP",
     "finding": "languages",
     "findingTitle": "Multilingual evaluation",
-    "subtopic": "Russian, Turkic and multilingual reasoning benchmarks"
+    "subtopic": "Russian, Turkic and multilingual reasoning benchmarks",
+    "slug": "2026-processing-inconsistency-predicts-language-competence",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -553,7 +600,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Benchmarks, estimators and toolkits"
+    "subtopic": "Benchmarks, estimators and toolkits",
+    "slug": "2026-evolutionary-search-for-automated-design-of-uncertainty-quantification",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -571,7 +620,9 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "documents",
     "findingTitle": "Document comparison and discovery",
-    "subtopic": "Comparing legal texts"
+    "subtopic": "Comparing legal texts",
+    "slug": "2026-fine-grained-semantic-comparison-of-legal-documents-using",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -590,7 +641,9 @@ const publications = [
     "area": "LLM safety and robustness",
     "finding": "unlearning",
     "findingTitle": "Machine unlearning",
-    "subtopic": "Fact removal, retention and salience"
+    "subtopic": "Fact removal, retention and salience",
+    "slug": "2026-anatomy-of-unlearning",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -608,7 +661,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Long-form claims and popularity effects"
+    "subtopic": "Long-form claims and popularity effects",
+    "slug": "2026-the-chronicles-of-ridic",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -626,7 +681,8 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Medical abstention"
+    "subtopic": "Medical abstention",
+    "slug": "2026-uncertainty-aware-abstention-in-medical-diagnosis-based"
   },
   {
     "year": 2026,
@@ -644,7 +700,9 @@ const publications = [
     "area": "LLM safety and robustness",
     "finding": "alignment",
     "findingTitle": "Alignment and robustness",
-    "subtopic": "Misalignment and internal monitoring"
+    "subtopic": "Misalignment and internal monitoring",
+    "slug": "2026-emergent-misalignment-via-in-context-learning",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -663,7 +721,9 @@ const publications = [
     "area": "Sentiment and emotion analysis",
     "finding": "sentiment",
     "findingTitle": "Aspect-based sentiment and stance",
-    "subtopic": "Valence and arousal by aspect or stance target"
+    "subtopic": "Valence and arousal by aspect or stance target",
+    "slug": "2026-dimabsa",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -681,7 +741,9 @@ const publications = [
     "area": "LLM safety and robustness",
     "finding": "alignment",
     "findingTitle": "Alignment and robustness",
-    "subtopic": "Misalignment and internal monitoring"
+    "subtopic": "Misalignment and internal monitoring",
+    "slug": "2026-obfuscated-activations-bypass-llm-latent-space-defenses",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -700,7 +762,8 @@ const publications = [
     "area": "LLM safety and robustness",
     "finding": "unlearning",
     "findingTitle": "Machine unlearning",
-    "subtopic": "Fact removal, retention and salience"
+    "subtopic": "Fact removal, retention and salience",
+    "slug": "2026-the-dual-nature-of-unlearning"
   },
   {
     "year": 2026,
@@ -719,7 +782,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Token and span localization"
+    "subtopic": "Token and span localization",
+    "slug": "2026-smurfcat-at-shroom-visions",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -737,7 +802,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "Measuring detoxification quality"
+    "subtopic": "Measuring detoxification quality",
+    "slug": "2026-evaluating-text-style-transfer",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -755,7 +822,9 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "related",
     "findingTitle": "Teaching NLP and writing support",
-    "subtopic": "Teaching Transformers and LLMs"
+    "subtopic": "Teaching Transformers and LLMs",
+    "slug": "2026-from-standard-transformers-to-modern-llms",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -773,7 +842,9 @@ const publications = [
     "area": "Efficient NLP and active learning",
     "finding": "efficiency",
     "findingTitle": "Model compression and fine-tuning",
-    "subtopic": "Sparse gradients and parameter-efficient updates"
+    "subtopic": "Sparse gradients and parameter-efficient updates",
+    "slug": "2026-acceleration-of-backpropagation-in-linear-layers-of-transformer",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -791,7 +862,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Benchmarks, estimators and toolkits"
+    "subtopic": "Benchmarks, estimators and toolkits",
+    "slug": "2026-deeppavlov-strikes-back",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -810,7 +883,9 @@ const publications = [
     "area": "Efficient NLP and active learning",
     "finding": "soft-compression",
     "findingTitle": "Soft context compression",
-    "subtopic": "Soft context compression and token overflow"
+    "subtopic": "Soft context compression and token overflow",
+    "slug": "2026-detecting-overflow-in-compressed-token-representations-for-retrieval",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -828,7 +903,9 @@ const publications = [
     "area": "Multilingual and multimodal NLP",
     "finding": "multimodal",
     "findingTitle": "Multimodal learning and dialogue",
-    "subtopic": "Speech, multimodal dialogue and evaluation"
+    "subtopic": "Speech, multimodal dialogue and evaluation",
+    "slug": "2026-multimodal-evaluation-of-russian-language-architectures",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -846,7 +923,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
-    "subtopic": "LLMs and taxonomic prediction"
+    "subtopic": "LLMs and taxonomic prediction",
+    "slug": "2026-large-language-models-for-creation-enrichment-and-evaluation",
+    "hasBibtex": true
   },
   {
     "year": 2026,
@@ -864,7 +943,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Selecting among sampled answers"
+    "subtopic": "Selecting among sampled answers",
+    "slug": "2026-structural-signatures-of-correct-mathematical-reasoning-traces",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -883,7 +964,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Hallucination evaluation and mitigation"
+    "subtopic": "Hallucination evaluation and mitigation",
+    "slug": "2025-smurfcat-at-shroom-cap",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -902,7 +985,8 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Internal signals for hallucination detection"
+    "subtopic": "Internal signals for hallucination detection",
+    "slug": "2025-uncertainty-aware-attention-heads"
   },
   {
     "year": 2025,
@@ -920,7 +1004,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Internal signals for hallucination detection"
+    "subtopic": "Internal signals for hallucination detection",
+    "slug": "2025-a-head-to-predict-and-a-head",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -939,7 +1025,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Token and span localization"
+    "subtopic": "Token and span localization",
+    "slug": "2025-when-models-lie-we-learn",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -957,7 +1045,9 @@ const publications = [
     "area": "LLM safety and robustness",
     "finding": "alignment",
     "findingTitle": "Alignment and robustness",
-    "subtopic": "Sensitivity to wording and punctuation"
+    "subtopic": "Sensitivity to wording and punctuation",
+    "slug": "2025-when-punctuation-matters",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -975,7 +1065,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "retrieval",
     "findingTitle": "Adaptive retrieval",
-    "subtopic": "Deciding when to retrieve"
+    "subtopic": "Deciding when to retrieve",
+    "slug": "2025-will-it-still-be-true-tomorrow-multilingual-evergreen",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -993,7 +1085,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "retrieval",
     "findingTitle": "Adaptive retrieval",
-    "subtopic": "Deciding when to retrieve"
+    "subtopic": "Deciding when to retrieve",
+    "slug": "2025-llm-independent-adaptive-rag",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1011,7 +1105,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Benchmarks, estimators and toolkits"
+    "subtopic": "Benchmarks, estimators and toolkits",
+    "slug": "2025-unconditional-truthfulness",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1029,7 +1125,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "moderation",
     "findingTitle": "Moderation, privacy and text forensics",
-    "subtopic": "Toxic spans, sensitive contexts and hate speech policy"
+    "subtopic": "Toxic spans, sensitive contexts and hate speech policy",
+    "slug": "2025-hateprism",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1047,7 +1145,9 @@ const publications = [
     "area": "Sentiment and emotion analysis",
     "finding": "emotion",
     "findingTitle": "Multilingual emotion recognition",
-    "subtopic": "Multilingual emotion labels and intensity"
+    "subtopic": "Multilingual emotion labels and intensity",
+    "slug": "2025-brighter",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1066,7 +1166,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "retrieval",
     "findingTitle": "Adaptive retrieval",
-    "subtopic": "Deciding when to retrieve"
+    "subtopic": "Deciding when to retrieve",
+    "slug": "2025-adaptive-retrieval-without-self-knowledge-bringing-uncertainty-back",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1084,7 +1186,9 @@ const publications = [
     "area": "Multilingual and multimodal NLP",
     "finding": "translation",
     "findingTitle": "Cross-lingual transfer and translation",
-    "subtopic": "Transfer and translation"
+    "subtopic": "Transfer and translation",
+    "slug": "2025-skipclm",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1102,7 +1206,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "moderation",
     "findingTitle": "Moderation, privacy and text forensics",
-    "subtopic": "Personal information detection"
+    "subtopic": "Personal information detection",
+    "slug": "2025-spy-enhancing-privacy-with-synthetic-pii-detection-dataset",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1120,7 +1226,9 @@ const publications = [
     "area": "Multilingual and multimodal NLP",
     "finding": "generation",
     "findingTitle": "Image generation and visual reasoning",
-    "subtopic": "Image realism and commonsense consistency"
+    "subtopic": "Image realism and commonsense consistency",
+    "slug": "2025-through-the-looking-glass",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1138,7 +1246,9 @@ const publications = [
     "area": "Efficient NLP and active learning",
     "finding": "efficiency",
     "findingTitle": "Model compression and fine-tuning",
-    "subtopic": "Sparse gradients and parameter-efficient updates"
+    "subtopic": "Sparse gradients and parameter-efficient updates",
+    "slug": "2025-how-much-knowledge-can-you-pack-into",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1156,7 +1266,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "Human and synthetic parallel data"
+    "subtopic": "Human and synthetic parallel data",
+    "slug": "2025-synthdetoxm",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1175,7 +1287,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "moderation",
     "findingTitle": "Moderation, privacy and text forensics",
-    "subtopic": "PAN lab overviews covering multiple tasks"
+    "subtopic": "PAN lab overviews covering multiple tasks",
+    "slug": "2025-overview-of-pan-2025-ecir",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1193,7 +1307,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "retrieval",
     "findingTitle": "Adaptive retrieval",
-    "subtopic": "Evaluating RAG answers"
+    "subtopic": "Evaluating RAG answers",
+    "slug": "2025-rurage",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1211,7 +1327,9 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "related",
     "findingTitle": "Teaching NLP and writing support",
-    "subtopic": "Writing, feedback and learning"
+    "subtopic": "Writing, feedback and learning",
+    "slug": "2025-beyond-detection",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1229,7 +1347,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Benchmarks, estimators and toolkits"
+    "subtopic": "Benchmarks, estimators and toolkits",
+    "slug": "2025-benchmarking-uncertainty-quantification-methods-for-large-language-mod",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1248,7 +1368,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "Human and synthetic parallel data"
+    "subtopic": "Human and synthetic parallel data",
+    "slug": "2025-multilingual-and-explainable-text-detoxification-with-parallel-corpora",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1266,7 +1388,9 @@ const publications = [
     "area": "Efficient NLP and active learning",
     "finding": "efficiency",
     "findingTitle": "Model compression and fine-tuning",
-    "subtopic": "Parameter sensitivity, factorization and pretraining"
+    "subtopic": "Parameter sensitivity, factorization and pretraining",
+    "slug": "2025-memory-efficient-lm-compression-using-fisher-information-from",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1285,7 +1409,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "news",
     "findingTitle": "Fact-checking and propaganda",
-    "subtopic": "Finding previous fact-checks"
+    "subtopic": "Finding previous fact-checks",
+    "slug": "2025-factdebug-at-semeval-2025-task-7",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1303,7 +1429,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "retrieval",
     "findingTitle": "Adaptive retrieval",
-    "subtopic": "Passages, databases and tables"
+    "subtopic": "Passages, databases and tables",
+    "slug": "2025-tabaqa-at-semeval-2025-task-8",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1321,7 +1449,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "kgqa",
     "findingTitle": "Knowledge graph question answering",
-    "subtopic": "Subgraphs, embeddings and answer ranking"
+    "subtopic": "Subgraphs, embeddings and answer ranking",
+    "slug": "2025-shortpathqa",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1339,7 +1469,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "kgqa",
     "findingTitle": "Knowledge graph question answering",
-    "subtopic": "Querying knowledge graphs across languages"
+    "subtopic": "Querying knowledge graphs across languages",
+    "slug": "2025-the-benefits-of-query-based-kgqa-systems-nldb",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1357,7 +1489,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
-    "subtopic": "LLMs and taxonomic prediction"
+    "subtopic": "LLMs and taxonomic prediction",
+    "slug": "2025-large-language-models-for-creation-enrichment-and-evaluation",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1375,7 +1509,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "Multilingual systems and transfer"
+    "subtopic": "Multilingual systems and transfer",
+    "slug": "2025-nikita-sushko-at-textdetox-clef-2025",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1394,7 +1530,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "moderation",
     "findingTitle": "Moderation, privacy and text forensics",
-    "subtopic": "PAN lab overviews covering multiple tasks"
+    "subtopic": "PAN lab overviews covering multiple tasks",
+    "slug": "2025-overview-of-pan-2025",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1408,7 +1546,9 @@ const publications = [
     "url": "",
     "legacyTopics": [
       "Other NLP research"
-    ]
+    ],
+    "slug": "2025-analysis-of-images-social-networks-and-texts-12th",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1422,7 +1562,9 @@ const publications = [
     "url": "",
     "legacyTopics": [
       "Other NLP research"
-    ]
+    ],
+    "slug": "2025-recent-advances-in-analysis-of-images-social-networks",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1440,7 +1582,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "tools",
     "findingTitle": "Self-correction and tool use",
-    "subtopic": "Correcting answers and API calls"
+    "subtopic": "Correcting answers and API calls",
+    "slug": "2025-toolreflection-realm",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1459,7 +1603,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Hallucination evaluation and mitigation"
+    "subtopic": "Hallucination evaluation and mitigation",
+    "slug": "2025-smurfcat-at-shroom-cap-chomps",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1477,7 +1623,9 @@ const publications = [
     "area": "Sentiment and emotion analysis",
     "finding": "emotion",
     "findingTitle": "Multilingual emotion recognition",
-    "subtopic": "Multilingual emotion labels and intensity"
+    "subtopic": "Multilingual emotion labels and intensity",
+    "slug": "2025-semeval-2025-task-11",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1495,7 +1643,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "Human and synthetic parallel data"
+    "subtopic": "Human and synthetic parallel data",
+    "slug": "2025-think-so-lets-replace-this-phrase-with-insult",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1513,7 +1663,8 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "moderation",
     "findingTitle": "Moderation, privacy and text forensics",
-    "subtopic": "Toxic spans, sensitive contexts and hate speech policy"
+    "subtopic": "Toxic spans, sensitive contexts and hate speech policy",
+    "slug": "2025-hateprism-nlp4pi"
   },
   {
     "year": 2025,
@@ -1531,7 +1682,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "retrieval",
     "findingTitle": "Adaptive retrieval",
-    "subtopic": "Passages, databases and tables"
+    "subtopic": "Passages, databases and tables",
+    "slug": "2025-ragulator",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1549,7 +1702,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Hallucination evaluation and mitigation"
+    "subtopic": "Hallucination evaluation and mitigation",
+    "slug": "2025-on-reducing-factual-hallucinations-in-graph-to-text",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1568,7 +1723,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "TextDetox and RUSSE results"
+    "subtopic": "TextDetox and RUSSE results",
+    "slug": "2025-overview-of-the-multilingual-text-detoxification-task-at",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1586,7 +1743,8 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "kgqa",
     "findingTitle": "Knowledge graph question answering",
-    "subtopic": "Querying knowledge graphs across languages"
+    "subtopic": "Querying knowledge graphs across languages",
+    "slug": "2025-the-benefits-of-query-based-kgqa-systems"
   },
   {
     "year": 2025,
@@ -1604,7 +1762,8 @@ const publications = [
     "area": "Multilingual and multimodal NLP",
     "finding": "generation",
     "findingTitle": "Image generation and visual reasoning",
-    "subtopic": "Image realism and commonsense consistency"
+    "subtopic": "Image realism and commonsense consistency",
+    "slug": "2025-don-t-fight-hallucinations-use-them"
   },
   {
     "year": 2025,
@@ -1622,7 +1781,9 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "medical",
     "findingTitle": "Biomedical and clinical NLP",
-    "subtopic": "Aligning medical graphs with text"
+    "subtopic": "Aligning medical graphs with text",
+    "slug": "2025-bali",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1640,7 +1801,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "tools",
     "findingTitle": "Self-correction and tool use",
-    "subtopic": "Correcting answers and API calls"
+    "subtopic": "Correcting answers and API calls",
+    "slug": "2025-toolreflection",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1658,7 +1821,8 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "tools",
     "findingTitle": "Self-correction and tool use",
-    "subtopic": "Correcting answers and API calls"
+    "subtopic": "Correcting answers and API calls",
+    "slug": "2025-self-taught-self-correction-for-small-language-models"
   },
   {
     "year": 2025,
@@ -1676,7 +1840,8 @@ const publications = [
     "area": "Multilingual and multimodal NLP",
     "finding": "multimodal",
     "findingTitle": "Multimodal learning and dialogue",
-    "subtopic": "Representations and depth prediction"
+    "subtopic": "Representations and depth prediction",
+    "slug": "2025-challenges-of-multi-modal-coreset-selection-for-depth"
   },
   {
     "year": 2025,
@@ -1694,7 +1859,9 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "medical",
     "findingTitle": "Biomedical and clinical NLP",
-    "subtopic": "Clinical coding"
+    "subtopic": "Clinical coding",
+    "slug": "2025-ruccod",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1712,7 +1879,9 @@ const publications = [
     "area": "Efficient NLP and active learning",
     "finding": "efficiency",
     "findingTitle": "Model compression and fine-tuning",
-    "subtopic": "Sparse gradients and parameter-efficient updates"
+    "subtopic": "Sparse gradients and parameter-efficient updates",
+    "slug": "2025-gift-sw",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1730,7 +1899,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Token and span localization"
+    "subtopic": "Token and span localization",
+    "slug": "2025-smurfcat-at-semeval-2025-task-3",
+    "hasBibtex": true
   },
   {
     "year": 2025,
@@ -1748,7 +1919,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Token and span localization"
+    "subtopic": "Token and span localization",
+    "slug": "2025-token-level-density-based-uncertainty-quantification-methods",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -1766,7 +1939,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "Human and synthetic parallel data"
+    "subtopic": "Human and synthetic parallel data",
+    "slug": "2024-multiparadetox",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -1785,7 +1960,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "moderation",
     "findingTitle": "Moderation, privacy and text forensics",
-    "subtopic": "PAN lab overviews covering multiple tasks"
+    "subtopic": "PAN lab overviews covering multiple tasks",
+    "slug": "2024-overview-of-pan-2024-ecir",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -1804,7 +1981,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "retrieval",
     "findingTitle": "Adaptive retrieval",
-    "subtopic": "Passages, databases and tables"
+    "subtopic": "Passages, databases and tables",
+    "slug": "2024-efficient-answer-retrieval-system-ears",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -1822,7 +2001,9 @@ const publications = [
     "area": "Efficient NLP and active learning",
     "finding": "efficiency",
     "findingTitle": "Model compression and fine-tuning",
-    "subtopic": "Sparse gradients and parameter-efficient updates"
+    "subtopic": "Sparse gradients and parameter-efficient updates",
+    "slug": "2024-sparsegrad",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -1840,7 +2021,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "Human and synthetic parallel data"
+    "subtopic": "Human and synthetic parallel data",
+    "slug": "2024-llms-to-replace-crowdsourcing-for-parallel-data-creation",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -1858,7 +2041,9 @@ const publications = [
     "area": "Efficient NLP and active learning",
     "finding": "efficiency",
     "findingTitle": "Model compression and fine-tuning",
-    "subtopic": "Smaller translation evaluators"
+    "subtopic": "Smaller translation evaluators",
+    "slug": "2024-xcomet-lite",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -1876,7 +2061,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
-    "subtopic": "LLMs and taxonomic prediction"
+    "subtopic": "LLMs and taxonomic prediction",
+    "slug": "2024-taxollama",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -1894,7 +2081,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Token and span localization"
+    "subtopic": "Token and span localization",
+    "slug": "2024-fact-checking-the-output-of-large-language-models",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -1912,7 +2101,9 @@ const publications = [
     "area": "Multilingual and multimodal NLP",
     "finding": "languages",
     "findingTitle": "Multilingual evaluation",
-    "subtopic": "Russian, Turkic and multilingual reasoning benchmarks"
+    "subtopic": "Russian, Turkic and multilingual reasoning benchmarks",
+    "slug": "2024-mera",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -1930,7 +2121,9 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "corpora",
     "findingTitle": "Corpora and linguistic structure",
-    "subtopic": "Discourse structure, agreement and word order"
+    "subtopic": "Discourse structure, agreement and word order",
+    "slug": "2024-of-models-and-men",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -1948,7 +2141,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
-    "subtopic": "LLMs and taxonomic prediction"
+    "subtopic": "LLMs and taxonomic prediction",
+    "slug": "2024-are-large-language-models-good-at-lexical-semantics",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -1966,7 +2161,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "arguments",
     "findingTitle": "Argument mining and comparative search",
-    "subtopic": "CAM and comparative answers"
+    "subtopic": "CAM and comparative answers",
+    "slug": "2024-end-to-end-open-domain-comparative-question-answering",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -1984,7 +2181,9 @@ const publications = [
     "area": "Multilingual and multimodal NLP",
     "finding": "multimodal",
     "findingTitle": "Multimodal learning and dialogue",
-    "subtopic": "Speech, multimodal dialogue and evaluation"
+    "subtopic": "Speech, multimodal dialogue and evaluation",
+    "slug": "2024-s3-a-simple-strong-sample-effective-multimodal-dialog",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -2003,7 +2202,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "kgqa",
     "findingTitle": "Knowledge graph question answering",
-    "subtopic": "Querying knowledge graphs across languages"
+    "subtopic": "Querying knowledge graphs across languages",
+    "slug": "2024-konstruktor",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -2017,7 +2218,9 @@ const publications = [
     "url": "",
     "legacyTopics": [
       "Other NLP research"
-    ]
+    ],
+    "slug": "2024-analysis-of-images-social-networks-and-texts-11th",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -2036,7 +2239,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "moderation",
     "findingTitle": "Moderation, privacy and text forensics",
-    "subtopic": "PAN lab overviews covering multiple tasks"
+    "subtopic": "PAN lab overviews covering multiple tasks",
+    "slug": "2024-overview-of-pan-2024",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -2055,7 +2260,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "Multilingual systems and transfer"
+    "subtopic": "Multilingual systems and transfer",
+    "slug": "2024-smurfcat-at-pan-2024-textdetox",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -2073,7 +2280,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "Multilingual systems and transfer"
+    "subtopic": "Multilingual systems and transfer",
+    "slug": "2024-somethingawful-at-pan-2024-textdetox",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -2092,7 +2301,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "Multilingual systems and transfer"
+    "subtopic": "Multilingual systems and transfer",
+    "slug": "2024-pan-2024-multilingual-textdetox",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -2110,7 +2321,9 @@ const publications = [
     "area": "Multilingual and multimodal NLP",
     "finding": "multimodal",
     "findingTitle": "Multimodal learning and dialogue",
-    "subtopic": "Speech, multimodal dialogue and evaluation"
+    "subtopic": "Speech, multimodal dialogue and evaluation",
+    "slug": "2024-omnidialog",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -2124,7 +2337,9 @@ const publications = [
     "url": "",
     "legacyTopics": [
       "Other NLP research"
-    ]
+    ],
+    "slug": "2024-recent-trends-in-analysis-of-images-social-networks",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -2138,7 +2353,9 @@ const publications = [
     "url": "",
     "legacyTopics": [
       "Other NLP research"
-    ]
+    ],
+    "slug": "2024-proceedings-of-textgraphs-17",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -2157,7 +2374,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "TextDetox and RUSSE results"
+    "subtopic": "TextDetox and RUSSE results",
+    "slug": "2024-overview-of-the-multilingual-text-detoxification-task-at",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -2176,7 +2395,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "kgqa",
     "findingTitle": "Knowledge graph question answering",
-    "subtopic": "Querying knowledge graphs across languages"
+    "subtopic": "Querying knowledge graphs across languages",
+    "slug": "2024-textgraphs-2024-shared-task-on-text-graph-representations",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -2194,7 +2415,9 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "related",
     "findingTitle": "Teaching NLP and writing support",
-    "subtopic": "Teaching Transformers and LLMs"
+    "subtopic": "Teaching Transformers and LLMs",
+    "slug": "2024-industry-vs-academia",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -2212,7 +2435,9 @@ const publications = [
     "area": "Multilingual and multimodal NLP",
     "finding": "translation",
     "findingTitle": "Cross-lingual transfer and translation",
-    "subtopic": "Transfer and translation"
+    "subtopic": "Transfer and translation",
+    "slug": "2024-super-donors-and-super-recipients",
+    "hasBibtex": true
   },
   {
     "year": 2024,
@@ -2230,7 +2455,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Hallucination evaluation and mitigation"
+    "subtopic": "Hallucination evaluation and mitigation",
+    "slug": "2024-smurfcat-at-semeval-2024-task-6",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2248,7 +2475,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Benchmarks, estimators and toolkits"
+    "subtopic": "Benchmarks, estimators and toolkits",
+    "slug": "2023-lm-polygraph",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2266,7 +2495,9 @@ const publications = [
     "area": "Multilingual and multimodal NLP",
     "finding": "generation",
     "findingTitle": "Image generation and visual reasoning",
-    "subtopic": "Image generation and concept fidelity"
+    "subtopic": "Image generation and concept fidelity",
+    "slug": "2023-kandinsky",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2284,7 +2515,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "kgqa",
     "findingTitle": "Knowledge graph question answering",
-    "subtopic": "Querying knowledge graphs across languages"
+    "subtopic": "Querying knowledge graphs across languages",
+    "slug": "2023-a-system-for-answering-simple-questions-in-multiple",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2302,7 +2535,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Prediction errors, ambiguity and distribution shift"
+    "subtopic": "Prediction errors, ambiguity and distribution shift",
+    "slug": "2023-efficient-out-of-domain-detection-for-sequence",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2320,7 +2555,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Prediction errors, ambiguity and distribution shift"
+    "subtopic": "Prediction errors, ambiguity and distribution shift",
+    "slug": "2023-hybrid-uncertainty-quantification-for-selective-text-classification",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2338,7 +2575,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "kgqa",
     "findingTitle": "Knowledge graph question answering",
-    "subtopic": "Querying knowledge graphs across languages"
+    "subtopic": "Querying knowledge graphs across languages",
+    "slug": "2023-large-language-models-meet-knowledge-graphs-to-answer",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2356,7 +2595,9 @@ const publications = [
     "area": "Efficient NLP and active learning",
     "finding": "efficiency",
     "findingTitle": "Model compression and fine-tuning",
-    "subtopic": "Parameter sensitivity, factorization and pretraining"
+    "subtopic": "Parameter sensitivity, factorization and pretraining",
+    "slug": "2023-efficient-gpt-model-pre-training-using-tensor-train",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2374,7 +2615,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Prediction errors, ambiguity and distribution shift"
+    "subtopic": "Prediction errors, ambiguity and distribution shift",
+    "slug": "2023-uncertainty-estimation-for-debiased-models",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2393,7 +2636,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "Multilingual systems and transfer"
+    "subtopic": "Multilingual systems and transfer",
+    "slug": "2023-exploring-methods-for-cross-lingual-text-style-transfer",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2411,7 +2656,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
-    "subtopic": "LLMs and taxonomic prediction"
+    "subtopic": "LLMs and taxonomic prediction",
+    "slug": "2023-predicting-terms-in-is-a-relations-with-pre",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2429,7 +2676,9 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "medical",
     "findingTitle": "Biomedical and clinical NLP",
-    "subtopic": "Aligning medical graphs with text"
+    "subtopic": "Aligning medical graphs with text",
+    "slug": "2023-graph-enriched-biomedical-language-models",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2447,7 +2696,9 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "related",
     "findingTitle": "Teaching NLP and writing support",
-    "subtopic": "Writing, feedback and learning"
+    "subtopic": "Writing, feedback and learning",
+    "slug": "2023-error-syntax-aware-augmentation-of-feedback-comment-generation",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2465,7 +2716,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "style",
     "findingTitle": "Style transfer and paraphrasing",
-    "subtopic": "Preserving meaning and named entities"
+    "subtopic": "Preserving meaning and named entities",
+    "slug": "2023-dont-lose-the-message-while-paraphrasing",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2483,7 +2736,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Lexical substitution and frame representations"
+    "subtopic": "Lexical substitution and frame representations",
+    "slug": "2023-text-augmentation-for-semantic-frame-induction-and-parsing",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2501,7 +2756,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "moderation",
     "findingTitle": "Moderation, privacy and text forensics",
-    "subtopic": "Toxic spans, sensitive contexts and hate speech policy"
+    "subtopic": "Toxic spans, sensitive contexts and hate speech policy",
+    "slug": "2023-beyond-plain-toxic",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2519,7 +2776,9 @@ const publications = [
     "area": "Efficient NLP and active learning",
     "finding": "efficiency",
     "findingTitle": "Model compression and fine-tuning",
-    "subtopic": "Parameter sensitivity, factorization and pretraining"
+    "subtopic": "Parameter sensitivity, factorization and pretraining",
+    "slug": "2023-transformers-compression",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2537,7 +2796,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
-    "subtopic": "LLMs and taxonomic prediction"
+    "subtopic": "LLMs and taxonomic prediction",
+    "slug": "2023-leveraging-lexical-taxonomy-data-in-large-language-models",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2555,7 +2816,9 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "entities",
     "findingTitle": "Entity linking and information extraction",
-    "subtopic": "Entity typing and skill extraction"
+    "subtopic": "Entity typing and skill extraction",
+    "slug": "2023-unsupervised-ultra-fine-entity-typing-with-distributionally-induced",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2573,7 +2836,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "news",
     "findingTitle": "Fact-checking and propaganda",
-    "subtopic": "Cross-lingual evidence for news verification"
+    "subtopic": "Cross-lingual evidence for news verification",
+    "slug": "2023-multiverse",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2591,7 +2856,9 @@ const publications = [
     "area": "Multilingual and multimodal NLP",
     "finding": "multimodal",
     "findingTitle": "Multimodal learning and dialogue",
-    "subtopic": "Representations and depth prediction"
+    "subtopic": "Representations and depth prediction",
+    "slug": "2023-on-isotropy-of-multimodal-embeddings",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2609,7 +2876,9 @@ const publications = [
     "area": "Multilingual and multimodal NLP",
     "finding": "translation",
     "findingTitle": "Cross-lingual transfer and translation",
-    "subtopic": "Scoring translation and summarization"
+    "subtopic": "Scoring translation and summarization",
+    "slug": "2023-team-nllg-submission-for-eval4nlp-2023-shared-task",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2627,7 +2896,9 @@ const publications = [
     "area": "Multilingual and multimodal NLP",
     "finding": "translation",
     "findingTitle": "Cross-lingual transfer and translation",
-    "subtopic": "Scoring translation and summarization"
+    "subtopic": "Scoring translation and summarization",
+    "slug": "2023-semantically-informed-regressive-encoder-score",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2646,7 +2917,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "kgqa",
     "findingTitle": "Knowledge graph question answering",
-    "subtopic": "Querying knowledge graphs across languages"
+    "subtopic": "Querying knowledge graphs across languages",
+    "slug": "2023-answer-candidate-type-selection",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2664,7 +2937,8 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "related",
     "findingTitle": "Teaching NLP and writing support",
-    "subtopic": "Teaching Transformers and LLMs"
+    "subtopic": "Teaching Transformers and LLMs",
+    "slug": "2023-industry-vs-academia"
   },
   {
     "year": 2023,
@@ -2682,7 +2956,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "style",
     "findingTitle": "Style transfer and paraphrasing",
-    "subtopic": "Formality detection"
+    "subtopic": "Formality detection",
+    "slug": "2023-detecting-text-formality",
+    "hasBibtex": true
   },
   {
     "year": 2023,
@@ -2700,7 +2976,9 @@ const publications = [
     "area": "Efficient NLP and active learning",
     "finding": "efficiency",
     "findingTitle": "Model compression and fine-tuning",
-    "subtopic": "Parameter sensitivity, factorization and pretraining"
+    "subtopic": "Parameter sensitivity, factorization and pretraining",
+    "slug": "2023-a-computational-study-of-matrix-decomposition-methods",
+    "hasBibtex": true
   },
   {
     "year": 2022,
@@ -2718,7 +2996,9 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "entities",
     "findingTitle": "Entity linking and information extraction",
-    "subtopic": "Entity linking and disambiguation"
+    "subtopic": "Entity linking and disambiguation",
+    "slug": "2022-neural-entity-linking",
+    "hasBibtex": true
   },
   {
     "year": 2022,
@@ -2736,7 +3016,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
-    "subtopic": "Enrichment, visualization and evaluation"
+    "subtopic": "Enrichment, visualization and evaluation",
+    "slug": "2022-taxonomy-enrichment-with-text-and-graph-vector-representations",
+    "hasBibtex": true
   },
   {
     "year": 2022,
@@ -2750,7 +3032,9 @@ const publications = [
     "url": "",
     "legacyTopics": [
       "Other NLP research"
-    ]
+    ],
+    "slug": "2022-proceedings-of-textgraphs-16",
+    "hasBibtex": true
   },
   {
     "year": 2022,
@@ -2768,7 +3052,9 @@ const publications = [
     "area": "Efficient NLP and active learning",
     "finding": "active",
     "findingTitle": "Active learning",
-    "subtopic": "Choosing diverse documents for summarization"
+    "subtopic": "Choosing diverse documents for summarization",
+    "slug": "2022-active-learning-for-abstractive-text-summarization",
+    "hasBibtex": true
   },
   {
     "year": 2022,
@@ -2786,7 +3072,8 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "related",
     "findingTitle": "Teaching NLP and writing support",
-    "subtopic": "Writing, feedback and learning"
+    "subtopic": "Writing, feedback and learning",
+    "slug": "2022-error-syntax-aware-augmentation-of-feedback-comment-generation"
   },
   {
     "year": 2022,
@@ -2804,7 +3091,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
-    "subtopic": "Enrichment, visualization and evaluation"
+    "subtopic": "Enrichment, visualization and evaluation",
+    "slug": "2022-taxfree",
+    "hasBibtex": true
   },
   {
     "year": 2022,
@@ -2823,7 +3112,8 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "TextDetox and RUSSE results"
+    "subtopic": "TextDetox and RUSSE results",
+    "slug": "2022-russe-2022"
   },
   {
     "year": 2022,
@@ -2841,7 +3131,8 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "arguments",
     "findingTitle": "Argument mining and comparative search",
-    "subtopic": "Finding arguments and identifying stance"
+    "subtopic": "Finding arguments and identifying stance",
+    "slug": "2022-ruarg-2022"
   },
   {
     "year": 2022,
@@ -2859,7 +3150,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "style",
     "findingTitle": "Style transfer and paraphrasing",
-    "subtopic": "Preserving meaning and named entities"
+    "subtopic": "Preserving meaning and named entities",
+    "slug": "2022-studying-the-role-of-named-entities-for-content",
+    "hasBibtex": true
   },
   {
     "year": 2022,
@@ -2877,7 +3170,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "arguments",
     "findingTitle": "Argument mining and comparative search",
-    "subtopic": "Touché task designs and evaluations"
+    "subtopic": "Touché task designs and evaluations",
+    "slug": "2022-overview-of-touche-2022",
+    "hasBibtex": true
   },
   {
     "year": 2022,
@@ -2895,7 +3190,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
-    "subtopic": "Enrichment, visualization and evaluation"
+    "subtopic": "Enrichment, visualization and evaluation",
+    "slug": "2022-cross-modal-contextualized-hidden-state-projection-method",
+    "hasBibtex": true
   },
   {
     "year": 2022,
@@ -2913,7 +3210,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "arguments",
     "findingTitle": "Argument mining and comparative search",
-    "subtopic": "Ranking comparative passages"
+    "subtopic": "Ranking comparative passages",
+    "slug": "2022-retrieving-comparative-arguments-using-deep-language-models",
+    "hasBibtex": true
   },
   {
     "year": 2022,
@@ -2931,7 +3230,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "Measuring detoxification quality"
+    "subtopic": "Measuring detoxification quality",
+    "slug": "2022-a-study-on-manual-and-automatic-evaluation",
+    "hasBibtex": true
   },
   {
     "year": 2022,
@@ -2950,7 +3251,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "news",
     "findingTitle": "Fact-checking and propaganda",
-    "subtopic": "News similarity and propaganda techniques"
+    "subtopic": "News similarity and propaganda techniques",
+    "slug": "2022-skoltechnlp-at-semeval-2022-task-8",
+    "hasBibtex": true
   },
   {
     "year": 2022,
@@ -2968,7 +3271,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "style",
     "findingTitle": "Style transfer and paraphrasing",
-    "subtopic": "Preserving meaning and named entities"
+    "subtopic": "Preserving meaning and named entities",
+    "slug": "2022-a-large-scale-computational-study-of-content-preservation",
+    "hasBibtex": true
   },
   {
     "year": 2022,
@@ -2987,7 +3292,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "Multilingual systems and transfer"
+    "subtopic": "Multilingual systems and transfer",
+    "slug": "2022-exploring-cross-lingual-text-detoxification-with-large-multilingual",
+    "hasBibtex": true
   },
   {
     "year": 2022,
@@ -3006,7 +3313,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "kgqa",
     "findingTitle": "Knowledge graph question answering",
-    "subtopic": "Subgraphs, embeddings and answer ranking"
+    "subtopic": "Subgraphs, embeddings and answer ranking",
+    "slug": "2022-meker",
+    "hasBibtex": true
   },
   {
     "year": 2022,
@@ -3024,7 +3333,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "Human and synthetic parallel data"
+    "subtopic": "Human and synthetic parallel data",
+    "slug": "2022-paradetox",
+    "hasBibtex": true
   },
   {
     "year": 2022,
@@ -3042,7 +3353,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Prediction errors, ambiguity and distribution shift"
+    "subtopic": "Prediction errors, ambiguity and distribution shift",
+    "slug": "2022-uncertainty-estimation-of-transformer-predictions-for-misclassificatio",
+    "hasBibtex": true
   },
   {
     "year": 2022,
@@ -3060,7 +3373,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "arguments",
     "findingTitle": "Argument mining and comparative search",
-    "subtopic": "Touché task designs and evaluations"
+    "subtopic": "Touché task designs and evaluations",
+    "slug": "2022-overview-of-touche-2022-ecir",
+    "hasBibtex": true
   },
   {
     "year": 2022,
@@ -3078,7 +3393,9 @@ const publications = [
     "area": "Multilingual and multimodal NLP",
     "finding": "generation",
     "findingTitle": "Image generation and visual reasoning",
-    "subtopic": "Image generation and concept fidelity"
+    "subtopic": "Image generation and concept fidelity",
+    "slug": "2022-pixel-level-bpe-for-auto-regressive-image-generation",
+    "hasBibtex": true
   },
   {
     "year": 2022,
@@ -3096,7 +3413,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "style",
     "findingTitle": "Style transfer and paraphrasing",
-    "subtopic": "Paraphrase identification"
+    "subtopic": "Paraphrase identification",
+    "slug": "2022-rupaws",
+    "hasBibtex": true
   },
   {
     "year": 2021,
@@ -3115,7 +3434,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "Language-specific and unsupervised rewriting"
+    "subtopic": "Language-specific and unsupervised rewriting",
+    "slug": "2021-methods-for-detoxification-of-texts-for-the-russian-journal-articles",
+    "hasBibtex": true
   },
   {
     "year": 2021,
@@ -3129,7 +3450,9 @@ const publications = [
     "url": "https://www.aclweb.org/anthology/volumes/2021.textgraphs-1/",
     "legacyTopics": [
       "Other NLP research"
-    ]
+    ],
+    "slug": "2021-proceedings-of-the-fifteenth-workshop-on-graph-based",
+    "hasBibtex": true
   },
   {
     "year": 2021,
@@ -3147,7 +3470,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "Language-specific and unsupervised rewriting"
+    "subtopic": "Language-specific and unsupervised rewriting",
+    "slug": "2021-text-detoxification-using-large-pre-trained-neural-models",
+    "hasBibtex": true
   },
   {
     "year": 2021,
@@ -3165,7 +3490,9 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "corpora",
     "findingTitle": "Corpora and linguistic structure",
-    "subtopic": "Discourse structure, agreement and word order"
+    "subtopic": "Discourse structure, agreement and word order",
+    "slug": "2021-documents-representation-via-generalized-coupled-tensor-chain",
+    "hasBibtex": true
   },
   {
     "year": 2021,
@@ -3183,7 +3510,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "news",
     "findingTitle": "Fact-checking and propaganda",
-    "subtopic": "Cross-lingual evidence for news verification"
+    "subtopic": "Cross-lingual evidence for news verification",
+    "slug": "2021-cross-lingual-evidence-improves-monolingual-fake-news-detection",
+    "hasBibtex": true
   },
   {
     "year": 2021,
@@ -3202,7 +3531,8 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "Language-specific and unsupervised rewriting"
+    "subtopic": "Language-specific and unsupervised rewriting",
+    "slug": "2021-methods-for-detoxification-of-texts-for-the-russian"
   },
   {
     "year": 2021,
@@ -3220,7 +3550,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "arguments",
     "findingTitle": "Argument mining and comparative search",
-    "subtopic": "CAM and comparative answers"
+    "subtopic": "CAM and comparative answers",
+    "slug": "2021-which-is-better-for-deep-learning",
+    "hasBibtex": true
   },
   {
     "year": 2021,
@@ -3238,7 +3570,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "arguments",
     "findingTitle": "Argument mining and comparative search",
-    "subtopic": "Touché task designs and evaluations"
+    "subtopic": "Touché task designs and evaluations",
+    "slug": "2021-overview-of-touche-2021",
+    "hasBibtex": true
   },
   {
     "year": 2021,
@@ -3256,7 +3590,9 @@ const publications = [
     "area": "Efficient NLP and active learning",
     "finding": "active",
     "findingTitle": "Active learning",
-    "subtopic": "Sequence tagging and clinical annotation"
+    "subtopic": "Sequence tagging and clinical annotation",
+    "slug": "2021-active-learning-for-sequence-tagging-with-deep-pre",
+    "hasBibtex": true
   },
   {
     "year": 2021,
@@ -3274,7 +3610,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "uncertainty",
     "findingTitle": "Uncertainty and hallucination detection",
-    "subtopic": "Prediction errors, ambiguity and distribution shift"
+    "subtopic": "Prediction errors, ambiguity and distribution shift",
+    "slug": "2021-how-certain-is-your-transformer",
+    "hasBibtex": true
   },
   {
     "year": 2021,
@@ -3292,7 +3630,8 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
-    "subtopic": "Enrichment, visualization and evaluation"
+    "subtopic": "Enrichment, visualization and evaluation",
+    "slug": "2021-exploring-graph-based-representations-for-taxonomy-enrichment"
   },
   {
     "year": 2021,
@@ -3310,7 +3649,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "arguments",
     "findingTitle": "Argument mining and comparative search",
-    "subtopic": "Ranking comparative passages"
+    "subtopic": "Ranking comparative passages",
+    "slug": "2021-retrieving-comparative-arguments-using-ensemble-methods-and-neural",
+    "hasBibtex": true
   },
   {
     "year": 2021,
@@ -3328,7 +3669,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "Human and synthetic parallel data"
+    "subtopic": "Human and synthetic parallel data",
+    "slug": "2021-crowdsourcing-of-parallel-corpora",
+    "hasBibtex": true
   },
   {
     "year": 2021,
@@ -3346,7 +3689,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Sense induction and disambiguation"
+    "subtopic": "Sense induction and disambiguation",
+    "slug": "2021-skoltechnlp-at-semeval-2021-task-2",
+    "hasBibtex": true
   },
   {
     "year": 2021,
@@ -3364,7 +3709,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "moderation",
     "findingTitle": "Moderation, privacy and text forensics",
-    "subtopic": "Toxic spans, sensitive contexts and hate speech policy"
+    "subtopic": "Toxic spans, sensitive contexts and hate speech policy",
+    "slug": "2021-skoltechnlp-at-semeval-2021-task-5",
+    "hasBibtex": true
   },
   {
     "year": 2021,
@@ -3383,7 +3730,8 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "detox",
     "findingTitle": "Text detoxification",
-    "subtopic": "Language-specific and unsupervised rewriting"
+    "subtopic": "Language-specific and unsupervised rewriting",
+    "slug": "2021-methods-for-detoxification-of-texts-for-the-russian-workshop"
   },
   {
     "year": 2021,
@@ -3401,7 +3749,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "moderation",
     "findingTitle": "Moderation, privacy and text forensics",
-    "subtopic": "Toxic spans, sensitive contexts and hate speech policy"
+    "subtopic": "Toxic spans, sensitive contexts and hate speech policy",
+    "slug": "2021-detecting-inappropriate-messages-on-sensitive-topics-that-could",
+    "hasBibtex": true
   },
   {
     "year": 2021,
@@ -3419,7 +3769,8 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Sense induction and disambiguation"
+    "subtopic": "Sense induction and disambiguation",
+    "slug": "2021-deepmistake"
   },
   {
     "year": 2020,
@@ -3433,7 +3784,9 @@ const publications = [
     "url": "https://www.springer.com/gp/book/9783030726096",
     "legacyTopics": [
       "Other NLP research"
-    ]
+    ],
+    "slug": "2020-the-9th-international-conference-on-analysis-of-images",
+    "hasBibtex": true
   },
   {
     "year": 2020,
@@ -3451,7 +3804,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Lexical substitution and frame representations"
+    "subtopic": "Lexical substitution and frame representations",
+    "slug": "2020-always-keep-your-target-in-mind",
+    "hasBibtex": true
   },
   {
     "year": 2020,
@@ -3469,7 +3824,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
-    "subtopic": "Enrichment, visualization and evaluation"
+    "subtopic": "Enrichment, visualization and evaluation",
+    "slug": "2020-studying-taxonomy-enrichment-on-diachronic-wordnet-versions",
+    "hasBibtex": true
   },
   {
     "year": 2020,
@@ -3487,7 +3844,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "arguments",
     "findingTitle": "Argument mining and comparative search",
-    "subtopic": "Touché task designs and evaluations"
+    "subtopic": "Touché task designs and evaluations",
+    "slug": "2020-touche",
+    "hasBibtex": true
   },
   {
     "year": 2020,
@@ -3505,7 +3864,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "arguments",
     "findingTitle": "Argument mining and comparative search",
-    "subtopic": "Comparative questions and preferences"
+    "subtopic": "Comparative questions and preferences",
+    "slug": "2020-comparative-web-search-questions",
+    "hasBibtex": true
   },
   {
     "year": 2020,
@@ -3519,7 +3880,9 @@ const publications = [
     "url": "https://www.aclweb.org/anthology/2020.knlp-1.0.pdf",
     "legacyTopics": [
       "Other NLP research"
-    ]
+    ],
+    "slug": "2020-proceedings-of-knowledgeable-nlp",
+    "hasBibtex": true
   },
   {
     "year": 2020,
@@ -3533,7 +3896,9 @@ const publications = [
     "url": "https://www.aclweb.org/anthology/2020.textgraphs-1.0.pdf",
     "legacyTopics": [
       "Other NLP research"
-    ]
+    ],
+    "slug": "2020-proceedings-of-the-graph-based-methods-for-natural",
+    "hasBibtex": true
   },
   {
     "year": 2020,
@@ -3547,7 +3912,9 @@ const publications = [
     "url": "https://www.springer.com/gp/book/9783030712136",
     "legacyTopics": [
       "Other NLP research"
-    ]
+    ],
+    "slug": "2020-recent-trends-in-analysis-of-images-social-networks",
+    "hasBibtex": true
   },
   {
     "year": 2020,
@@ -3565,7 +3932,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "arguments",
     "findingTitle": "Argument mining and comparative search",
-    "subtopic": "CAM and comparative answers"
+    "subtopic": "CAM and comparative answers",
+    "slug": "2020-answering-comparative-questions-with-arguments",
+    "hasBibtex": true
   },
   {
     "year": 2020,
@@ -3583,7 +3952,9 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "corpora",
     "findingTitle": "Corpora and linguistic structure",
-    "subtopic": "Discourse structure, agreement and word order"
+    "subtopic": "Discourse structure, agreement and word order",
+    "slug": "2020-rst-discourse-parser-for-russian",
+    "hasBibtex": true
   },
   {
     "year": 2020,
@@ -3601,7 +3972,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "news",
     "findingTitle": "Fact-checking and propaganda",
-    "subtopic": "Cross-lingual evidence for news verification"
+    "subtopic": "Cross-lingual evidence for news verification",
+    "slug": "2020-fake-news-detection-using-multilingual-evidence",
+    "hasBibtex": true
   },
   {
     "year": 2020,
@@ -3619,7 +3992,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Sense induction and disambiguation"
+    "subtopic": "Sense induction and disambiguation",
+    "slug": "2020-word-sense-disambiguation-for-158-languages-using-word",
+    "hasBibtex": true
   },
   {
     "year": 2020,
@@ -3637,7 +4012,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Lexical substitution and frame representations"
+    "subtopic": "Lexical substitution and frame representations",
+    "slug": "2020-generating-lexical-representations-of-frames-using-lexical-substitutio",
+    "hasBibtex": true
   },
   {
     "year": 2020,
@@ -3655,7 +4032,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "arguments",
     "findingTitle": "Argument mining and comparative search",
-    "subtopic": "Touché task designs and evaluations"
+    "subtopic": "Touché task designs and evaluations",
+    "slug": "2020-overview-of-touche-2020",
+    "hasBibtex": true
   },
   {
     "year": 2020,
@@ -3673,7 +4052,9 @@ const publications = [
     "area": "Factuality and uncertainty estimation",
     "finding": "news",
     "findingTitle": "Fact-checking and propaganda",
-    "subtopic": "News similarity and propaganda techniques"
+    "subtopic": "News similarity and propaganda techniques",
+    "slug": "2020-skoltechnlp-at-semeval-2020-task-11",
+    "hasBibtex": true
   },
   {
     "year": 2020,
@@ -3691,7 +4072,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "arguments",
     "findingTitle": "Argument mining and comparative search",
-    "subtopic": "Ranking comparative passages"
+    "subtopic": "Ranking comparative passages",
+    "slug": "2020-retrieving-comparative-arguments-using-deep-pre-trained-language",
+    "hasBibtex": true
   },
   {
     "year": 2020,
@@ -3709,7 +4092,8 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "arguments",
     "findingTitle": "Argument mining and comparative search",
-    "subtopic": "CAM and comparative answers"
+    "subtopic": "CAM and comparative answers",
+    "slug": "2020-answering-comparative-questions-with-web-based-arguments"
   },
   {
     "year": 2020,
@@ -3727,7 +4111,8 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
-    "subtopic": "Enrichment, visualization and evaluation"
+    "subtopic": "Enrichment, visualization and evaluation",
+    "slug": "2020-russe2020"
   },
   {
     "year": 2020,
@@ -3745,7 +4130,8 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
-    "subtopic": "Enrichment, visualization and evaluation"
+    "subtopic": "Enrichment, visualization and evaluation",
+    "slug": "2020-blending-fasttext-and-bert-predictions-for-taxonomy-enrichment"
   },
   {
     "year": 2019,
@@ -3763,7 +4149,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Sense representations and synonym sets"
+    "subtopic": "Sense representations and synonym sets",
+    "slug": "2019-watset",
+    "hasBibtex": true
   },
   {
     "year": 2019,
@@ -3781,7 +4169,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Multiword compositionality"
+    "subtopic": "Multiword compositionality",
+    "slug": "2019-on-the-compositionality-prediction-of-noun-phrases-using",
+    "hasBibtex": true
   },
   {
     "year": 2019,
@@ -3799,7 +4189,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "similarity",
     "findingTitle": "Semantic similarity and relations",
-    "subtopic": "Graph distances and similarity"
+    "subtopic": "Graph distances and similarity",
+    "slug": "2019-making-fast-graph-based-algorithms-with-graph-metric",
+    "hasBibtex": true
   },
   {
     "year": 2019,
@@ -3817,7 +4209,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
-    "subtopic": "Enrichment, visualization and evaluation"
+    "subtopic": "Enrichment, visualization and evaluation",
+    "slug": "2019-every-child-should-have-parents",
+    "hasBibtex": true
   },
   {
     "year": 2019,
@@ -3835,7 +4229,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "arguments",
     "findingTitle": "Argument mining and comparative search",
-    "subtopic": "Finding arguments and identifying stance"
+    "subtopic": "Finding arguments and identifying stance",
+    "slug": "2019-targer",
+    "hasBibtex": true
   },
   {
     "year": 2019,
@@ -3853,7 +4249,9 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "entities",
     "findingTitle": "Entity linking and information extraction",
-    "subtopic": "Entity linking and disambiguation"
+    "subtopic": "Entity linking and disambiguation",
+    "slug": "2019-improving-neural-entity-disambiguation-with-graph-embeddings",
+    "hasBibtex": true
   },
   {
     "year": 2019,
@@ -3871,7 +4269,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Multiword compositionality"
+    "subtopic": "Multiword compositionality",
+    "slug": "2019-noun-compositionality-detection-using-distributional-semantics",
+    "hasBibtex": true
   },
   {
     "year": 2019,
@@ -3889,7 +4289,9 @@ const publications = [
     "area": "Efficient NLP and active learning",
     "finding": "active",
     "findingTitle": "Active learning",
-    "subtopic": "Sequence tagging and clinical annotation"
+    "subtopic": "Sequence tagging and clinical annotation",
+    "slug": "2019-active-learning-with-deep-pre-trained-models",
+    "hasBibtex": true
   },
   {
     "year": 2019,
@@ -3907,7 +4309,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Sense induction and disambiguation"
+    "subtopic": "Sense induction and disambiguation",
+    "slug": "2019-combining-lexical-substitutes-in-neural-word-sense-induction",
+    "hasBibtex": true
   },
   {
     "year": 2019,
@@ -3925,7 +4329,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "similarity",
     "findingTitle": "Semantic similarity and relations",
-    "subtopic": "Graph distances and similarity"
+    "subtopic": "Graph distances and similarity",
+    "slug": "2019-learning-graph-embeddings-from-wordnet-based-similarity-measures",
+    "hasBibtex": true
   },
   {
     "year": 2019,
@@ -3943,7 +4349,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "arguments",
     "findingTitle": "Argument mining and comparative search",
-    "subtopic": "CAM and comparative answers"
+    "subtopic": "CAM and comparative answers",
+    "slug": "2019-answering-comparative-questions",
+    "hasBibtex": true
   },
   {
     "year": 2019,
@@ -3961,7 +4369,9 @@ const publications = [
     "area": "Retrieval and question answering",
     "finding": "arguments",
     "findingTitle": "Argument mining and comparative search",
-    "subtopic": "Comparative questions and preferences"
+    "subtopic": "Comparative questions and preferences",
+    "slug": "2019-categorizing-comparative-sentences",
+    "hasBibtex": true
   },
   {
     "year": 2019,
@@ -3979,7 +4389,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Multiword compositionality"
+    "subtopic": "Multiword compositionality",
+    "slug": "2019-a-dataset-for-noun-compositionality-detection",
+    "hasBibtex": true
   },
   {
     "year": 2019,
@@ -3997,7 +4409,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Semantic frames and roles"
+    "subtopic": "Semantic frames and roles",
+    "slug": "2019-neural-granny-at-semeval-2019-task-2",
+    "hasBibtex": true
   },
   {
     "year": 2019,
@@ -4015,7 +4429,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Semantic frames and roles"
+    "subtopic": "Semantic frames and roles",
+    "slug": "2019-hhmm-at-semeval-2019-task-2",
+    "hasBibtex": true
   },
   {
     "year": 2018,
@@ -4029,7 +4445,9 @@ const publications = [
     "url": "https://link.springer.com/book/10.1007/978-3-030-11027-7",
     "legacyTopics": [
       "Other NLP research"
-    ]
+    ],
+    "slug": "2018-the-7th-international-conference-on-analysis-of-images",
+    "hasBibtex": true
   },
   {
     "year": 2018,
@@ -4047,7 +4465,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
-    "subtopic": "Enrichment, visualization and evaluation"
+    "subtopic": "Enrichment, visualization and evaluation",
+    "slug": "2018-a-framework-for-enriching-lexical-semantic-resources",
+    "hasBibtex": true
   },
   {
     "year": 2018,
@@ -4065,7 +4485,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
-    "subtopic": "Hypernyms, synonyms and taxonomy induction"
+    "subtopic": "Hypernyms, synonyms and taxonomy induction",
+    "slug": "2018-unsupervised-sense-aware-hypernymy-extraction",
+    "hasBibtex": true
   },
   {
     "year": 2018,
@@ -4083,7 +4505,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Semantic frames and roles"
+    "subtopic": "Semantic frames and roles",
+    "slug": "2018-unsupervised-semantic-frame-induction-using-triclustering",
+    "hasBibtex": true
   },
   {
     "year": 2018,
@@ -4102,7 +4526,8 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Sense induction and disambiguation"
+    "subtopic": "Sense induction and disambiguation",
+    "slug": "2018-russe2018"
   },
   {
     "year": 2018,
@@ -4120,7 +4545,8 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Sense induction and disambiguation"
+    "subtopic": "Sense induction and disambiguation",
+    "slug": "2018-how-much-does-a-word-weigh-weighting-word"
   },
   {
     "year": 2018,
@@ -4138,7 +4564,9 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "corpora",
     "findingTitle": "Corpora and linguistic structure",
-    "subtopic": "Web corpora and lexical change"
+    "subtopic": "Web corpora and lexical change",
+    "slug": "2018-building-a-web-scale-dependency-parsed-corpus-from",
+    "hasBibtex": true
   },
   {
     "year": 2018,
@@ -4156,7 +4584,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Sense induction and disambiguation"
+    "subtopic": "Sense induction and disambiguation",
+    "slug": "2018-an-unsupervised-word-sense-disambiguation-system-for-under",
+    "hasBibtex": true
   },
   {
     "year": 2018,
@@ -4174,7 +4604,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Lexical substitution and frame representations"
+    "subtopic": "Lexical substitution and frame representations",
+    "slug": "2018-enriching-frame-representations-with-distributionally-induced-senses",
+    "hasBibtex": true
   },
   {
     "year": 2018,
@@ -4192,7 +4624,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
-    "subtopic": "Hypernyms, synonyms and taxonomy induction"
+    "subtopic": "Hypernyms, synonyms and taxonomy induction",
+    "slug": "2018-improving-hypernymy-extraction-with-distributional-semantic-classes",
+    "hasBibtex": true
   },
   {
     "year": 2017,
@@ -4206,7 +4640,9 @@ const publications = [
     "url": "http://www.springer.com/us/book/9783319730127",
     "legacyTopics": [
       "Other NLP research"
-    ]
+    ],
+    "slug": "2017-the-6th-international-conference-on-analysis-of-images",
+    "hasBibtex": true
   },
   {
     "year": 2017,
@@ -4224,7 +4660,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Sense induction and disambiguation"
+    "subtopic": "Sense induction and disambiguation",
+    "slug": "2017-unsupervised-knowledge-free-and-interpretable-word-sense-disambiguatio",
+    "hasBibtex": true
   },
   {
     "year": 2017,
@@ -4242,7 +4680,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
-    "subtopic": "Hypernyms, synonyms and taxonomy induction"
+    "subtopic": "Hypernyms, synonyms and taxonomy induction",
+    "slug": "2017-fighting-with-the-sparsity-of-synonymy-dictionaries",
+    "hasBibtex": true
   },
   {
     "year": 2017,
@@ -4260,7 +4700,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Sense representations and synonym sets"
+    "subtopic": "Sense representations and synonym sets",
+    "slug": "2017-watset",
+    "hasBibtex": true
   },
   {
     "year": 2017,
@@ -4278,7 +4720,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
-    "subtopic": "Hypernyms, synonyms and taxonomy induction"
+    "subtopic": "Hypernyms, synonyms and taxonomy induction",
+    "slug": "2017-negative-sampling-improves-hypernymy-extraction-based-on-projection",
+    "hasBibtex": true
   },
   {
     "year": 2017,
@@ -4296,7 +4740,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
-    "subtopic": "Hypernyms, synonyms and taxonomy induction"
+    "subtopic": "Hypernyms, synonyms and taxonomy induction",
+    "slug": "2017-the-contrastmedium-algorithm",
+    "hasBibtex": true
   },
   {
     "year": 2017,
@@ -4314,7 +4760,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Sense induction and disambiguation"
+    "subtopic": "Sense induction and disambiguation",
+    "slug": "2017-unsupervised-does-not-mean-uninterpretable",
+    "hasBibtex": true
   },
   {
     "year": 2017,
@@ -4332,7 +4780,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Sense induction and disambiguation"
+    "subtopic": "Sense induction and disambiguation",
+    "slug": "2017-using-linked-disambiguated-distributional-networks-for-word-sense",
+    "hasBibtex": true
   },
   {
     "year": 2016,
@@ -4346,7 +4796,9 @@ const publications = [
     "url": "http://www.springer.com/de/book/9783319529196",
     "legacyTopics": [
       "Other NLP research"
-    ]
+    ],
+    "slug": "2016-the-5th-international-conference-on-analysis-of-images",
+    "hasBibtex": true
   },
   {
     "year": 2016,
@@ -4360,7 +4812,9 @@ const publications = [
     "url": "https://cla2016.hse.ru/data/2016/07/24/1119022942/CDUD2016.pdf",
     "legacyTopics": [
       "Other NLP research"
-    ]
+    ],
+    "slug": "2016-the-3rd-international-workshop-on-concept-discovery",
+    "hasBibtex": true
   },
   {
     "year": 2016,
@@ -4374,7 +4828,9 @@ const publications = [
     "url": "http://ceur-ws.org/Vol-1710/",
     "legacyTopics": [
       "Other NLP research"
-    ]
+    ],
+    "slug": "2016-supplementary-proceedings-of-the-fifth-international-conference",
+    "hasBibtex": true
   },
   {
     "year": 2016,
@@ -4392,7 +4848,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Sense representations and synonym sets"
+    "subtopic": "Sense representations and synonym sets",
+    "slug": "2016-linked-disambiguated-distributional-semantic-networks",
+    "hasBibtex": true
   },
   {
     "year": 2016,
@@ -4410,7 +4868,8 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
-    "subtopic": "Hypernyms, synonyms and taxonomy induction"
+    "subtopic": "Hypernyms, synonyms and taxonomy induction",
+    "slug": "2016-learning-word-subsumption-projections-for-the-russian-language"
   },
   {
     "year": 2016,
@@ -4428,7 +4887,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Sense induction and disambiguation"
+    "subtopic": "Sense induction and disambiguation",
+    "slug": "2016-noun-sense-induction-and-disambiguation-using-graph-based",
+    "hasBibtex": true
   },
   {
     "year": 2016,
@@ -4446,7 +4907,9 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "documents",
     "findingTitle": "Document comparison and discovery",
-    "subtopic": "Exploring document collections for journalism"
+    "subtopic": "Exploring document collections for journalism",
+    "slug": "2016-new-s-leak-information-extraction-and-visualization",
+    "hasBibtex": true
   },
   {
     "year": 2016,
@@ -4464,7 +4927,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Sense representations and synonym sets"
+    "subtopic": "Sense representations and synonym sets",
+    "slug": "2016-best-of-both-worlds",
+    "hasBibtex": true
   },
   {
     "year": 2016,
@@ -4482,7 +4947,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "similarity",
     "findingTitle": "Semantic similarity and relations",
-    "subtopic": "Similarity judgments and word exploration"
+    "subtopic": "Similarity judgments and word exploration",
+    "slug": "2016-human-and-machine-judgements-about-russian-semantic-relatedness",
+    "hasBibtex": true
   },
   {
     "year": 2016,
@@ -4500,7 +4967,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "lexical",
     "findingTitle": "Word senses and semantic frames",
-    "subtopic": "Sense representations and synonym sets"
+    "subtopic": "Sense representations and synonym sets",
+    "slug": "2016-making-sense-of-word-embeddings",
+    "hasBibtex": true
   },
   {
     "year": 2016,
@@ -4518,7 +4987,8 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "documents",
     "findingTitle": "Document comparison and discovery",
-    "subtopic": "Exploring document collections for journalism"
+    "subtopic": "Exploring document collections for journalism",
+    "slug": "2016-new-s-leak-a-tool-for-visual-exploration"
   },
   {
     "year": 2016,
@@ -4536,7 +5006,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
-    "subtopic": "Hypernyms, synonyms and taxonomy induction"
+    "subtopic": "Hypernyms, synonyms and taxonomy induction",
+    "slug": "2016-taxi-at-semeval-2016-task-13",
+    "hasBibtex": true
   },
   {
     "year": 2015,
@@ -4550,7 +5022,9 @@ const publications = [
     "url": "http://www.springer.com/de/book/9783319529196",
     "legacyTopics": [
       "Other NLP research"
-    ]
+    ],
+    "slug": "2015-the-4th-international-conference-on-analysis-of-images",
+    "hasBibtex": true
   },
   {
     "year": 2015,
@@ -4568,7 +5042,9 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "entities",
     "findingTitle": "Entity linking and information extraction",
-    "subtopic": "Identity resolution and name analysis"
+    "subtopic": "Identity resolution and name analysis",
+    "slug": "2015-large-scale-parallel-matching-of-social-network-profiles",
+    "hasBibtex": true
   },
   {
     "year": 2015,
@@ -4586,7 +5062,8 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "similarity",
     "findingTitle": "Semantic similarity and relations",
-    "subtopic": "Similarity judgments and word exploration"
+    "subtopic": "Similarity judgments and word exploration",
+    "slug": "2015-russe"
   },
   {
     "year": 2015,
@@ -4604,7 +5081,8 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "similarity",
     "findingTitle": "Semantic similarity and relations",
-    "subtopic": "Similarity judgments and word exploration"
+    "subtopic": "Similarity judgments and word exploration",
+    "slug": "2015-evaluating-three-corpus-based-semantic-similarity-systems"
   },
   {
     "year": 2014,
@@ -4618,7 +5096,9 @@ const publications = [
     "url": "http://www.springer.com/us/book/9783319125794",
     "legacyTopics": [
       "Other NLP research"
-    ]
+    ],
+    "slug": "2014-the-3rd-international-conference-on-analysis-of-images",
+    "hasBibtex": true
   },
   {
     "year": 2014,
@@ -4637,7 +5117,8 @@ const publications = [
     "area": "Sentiment and emotion analysis",
     "finding": "sentiment",
     "findingTitle": "Aspect-based sentiment and stance",
-    "subtopic": "Sentiment in Russian social media"
+    "subtopic": "Sentiment in Russian social media",
+    "slug": "2014-sentiment-index-of-the-russian-speaking-facebook"
   },
   {
     "year": 2014,
@@ -4655,7 +5136,8 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "corpora",
     "findingTitle": "Corpora and linguistic structure",
-    "subtopic": "Web corpora and lexical change"
+    "subtopic": "Web corpora and lexical change",
+    "slug": "2014-neologisms-on-facebook"
   },
   {
     "year": 2014,
@@ -4673,7 +5155,9 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "entities",
     "findingTitle": "Entity linking and information extraction",
-    "subtopic": "Identity resolution and name analysis"
+    "subtopic": "Identity resolution and name analysis",
+    "slug": "2014-gender-detection-by-full-name",
+    "hasBibtex": true
   },
   {
     "year": 2013,
@@ -4687,7 +5171,9 @@ const publications = [
     "url": "http://panchenko.me/thesis.pdf",
     "legacyTopics": [
       "Lexical semantics & knowledge graphs"
-    ]
+    ],
+    "slug": "2013-similarity-measures-for-semantic-relation-extraction-phd-thesis",
+    "hasBibtex": true
   },
   {
     "year": 2013,
@@ -4705,7 +5191,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "similarity",
     "findingTitle": "Semantic similarity and relations",
-    "subtopic": "Similarity judgments and word exploration"
+    "subtopic": "Similarity judgments and word exploration",
+    "slug": "2013-recherche-et-visualization-de-mots-semantiquement-lies",
+    "hasBibtex": true
   },
   {
     "year": 2013,
@@ -4723,7 +5211,9 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "moderation",
     "findingTitle": "Moderation, privacy and text forensics",
-    "subtopic": "Historical filename classification studies"
+    "subtopic": "Historical filename classification studies",
+    "slug": "2013-towards-detection-of-child-sexual-abuse-media",
+    "hasBibtex": true
   },
   {
     "year": 2013,
@@ -4741,7 +5231,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "similarity",
     "findingTitle": "Semantic similarity and relations",
-    "subtopic": "Similarity judgments and word exploration"
+    "subtopic": "Similarity judgments and word exploration",
+    "slug": "2013-serelex",
+    "hasBibtex": true
   },
   {
     "year": 2013,
@@ -4759,7 +5251,9 @@ const publications = [
     "area": "Information extraction and applied NLP",
     "finding": "entities",
     "findingTitle": "Entity linking and information extraction",
-    "subtopic": "Entity typing and skill extraction"
+    "subtopic": "Entity typing and skill extraction",
+    "slug": "2013-a-graph-based-approach-to-skill-extraction-from",
+    "hasBibtex": true
   },
   {
     "year": 2012,
@@ -4777,7 +5271,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "similarity",
     "findingTitle": "Semantic similarity and relations",
-    "subtopic": "Extracting relations from similarity signals"
+    "subtopic": "Extracting relations from similarity signals",
+    "slug": "2012-a-semantic-similarity-measure-based-on-lexico-syntactic",
+    "hasBibtex": true
   },
   {
     "year": 2012,
@@ -4795,7 +5291,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "similarity",
     "findingTitle": "Semantic similarity and relations",
-    "subtopic": "Extracting relations from similarity signals"
+    "subtopic": "Extracting relations from similarity signals",
+    "slug": "2012-a-study-of-heterogeneous-similarity-measures-for-semantic",
+    "hasBibtex": true
   },
   {
     "year": 2012,
@@ -4813,7 +5311,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "similarity",
     "findingTitle": "Semantic similarity and relations",
-    "subtopic": "Extracting relations from similarity signals"
+    "subtopic": "Extracting relations from similarity signals",
+    "slug": "2012-a-study-of-hybrid-similarity-measures-for-semantic",
+    "hasBibtex": true
   },
   {
     "year": 2012,
@@ -4831,7 +5331,8 @@ const publications = [
     "area": "Text style transfer and moderation",
     "finding": "moderation",
     "findingTitle": "Moderation, privacy and text forensics",
-    "subtopic": "Historical filename classification studies"
+    "subtopic": "Historical filename classification studies",
+    "slug": "2012-detection-of-child-sexual-abuse-media-on-p2p"
   },
   {
     "year": 2012,
@@ -4849,7 +5350,8 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "similarity",
     "findingTitle": "Semantic similarity and relations",
-    "subtopic": "Extracting relations from similarity signals"
+    "subtopic": "Extracting relations from similarity signals",
+    "slug": "2012-extraction-of-semantic-relations-between-concepts-with-knn"
   },
   {
     "year": 2012,
@@ -4868,7 +5370,8 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "similarity",
     "findingTitle": "Semantic similarity and relations",
-    "subtopic": "Extracting relations from similarity signals"
+    "subtopic": "Extracting relations from similarity signals",
+    "slug": "2012-towards-an-efficient-combination-of-similarity-measures"
   },
   {
     "year": 2011,
@@ -4886,7 +5389,9 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "similarity",
     "findingTitle": "Semantic similarity and relations",
-    "subtopic": "Extracting relations from similarity signals"
+    "subtopic": "Extracting relations from similarity signals",
+    "slug": "2011-comparison-of-the-knowledge-corpus-and-web-based",
+    "hasBibtex": true
   },
   {
     "year": 2010,
@@ -4905,7 +5410,8 @@ const publications = [
     "area": "Lexical semantics",
     "finding": "taxonomy",
     "findingTitle": "Taxonomy induction and enrichment",
-    "subtopic": "Hypernyms, synonyms and taxonomy induction"
+    "subtopic": "Hypernyms, synonyms and taxonomy induction",
+    "slug": "2010-can-we-automatically-reproduce-semantic-relations"
   },
   {
     "year": 2008,
@@ -4919,6 +5425,7 @@ const publications = [
     "url": "",
     "legacyTopics": [
       "Lexical semantics & knowledge graphs"
-    ]
+    ],
+    "slug": "2008-automatic-thesaurus-construction-system-graduation-thesis-moscow-state"
   }
 ];

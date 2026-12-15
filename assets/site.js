@@ -45,14 +45,22 @@ function paperCard(record) {
   const metadata = [record.venue, record.rank, record.kind].filter(Boolean).join(' · ');
   const preview = paperPreviews[JSON.stringify([record.year, record.venue, record.title, record.citation])] || {};
   const paperUrl = preview.url || record.url;
+  const permalink = 'papers/' + record.slug + '.html';
   const heading = element('h3', record.title);
-  if (paperUrl && !preview.linkLabel) {
+  if (!preview.linkLabel || !paperUrl) {
     const link = element('a', record.title);
-    link.href = paperUrl;
+    link.href = paperUrl || permalink;
     heading.replaceChildren(link);
   }
   const citation = element('details');
-  citation.append(element('summary', 'Full citation'), element('p', record.citation));
+  const bib = record.hasBibtex && typeof bibliography !== 'undefined' && bibliography[record.slug];
+  const summary = element('summary', bib ? 'Cite' : 'Full citation');
+  summary.setAttribute('aria-label', 'Full citation for ' + record.title);
+  const permanentLink = element('a', 'Permanent page');
+  permanentLink.href = permalink;
+  const full = element('p', record.citation + ' ');
+  full.append(permanentLink);
+  citation.append(summary, full);
   details.append(element('div', metadata, 'meta'), heading, element('p', record.authors));
   if (preview.linkLabel && paperUrl) {
     const version = element('a', preview.linkLabel, 'version-link');
@@ -107,9 +115,24 @@ function paperCard(record) {
     tags.append(link);
     foot.append(tags);
   }
+  if (bib) {
+    const copy = element('button', 'BibTeX', 'bib-copy');
+    copy.type = 'button';
+    copy.dataset.slug = record.slug;
+    const source = new URL(bib.source).hostname === 'aclanthology.org' ? 'ACL Anthology' : 'DBLP';
+    copy.title = 'Copy BibTeX from ' + source;
+    copy.setAttribute('aria-label', copy.title + ' for ' + record.title);
+    foot.append(copy);
+  }
   foot.append(citation);
   details.append(foot);
-  card.append(element('strong', record.year), details);
+  const year = element('strong');
+  const link = element('a', record.year, 'permalink');
+  link.href = permalink;
+  link.title = 'Permanent publication page';
+  link.setAttribute('aria-label', record.year + ' · Permanent page for ' + record.title);
+  year.append(link);
+  card.append(year, details);
   return card;
 }
 
