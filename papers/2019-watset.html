@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Watset: Local-Global Graph Clustering with Applications in Sense and Frame Induction · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2019-watset.html">
-<meta name="description" content="“We present a detailed theoretical and computational analysis of the Watset meta-algorithm for fuzzy graph clustering, which has been found to be widely applicable…”">
+<meta name="description" content="Watset first separates the different meanings of each word in its local neighborhood and then clusters the resulting senses across the whole graph.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2019-watset.html">
 <meta property="og:title" content="Watset: Local-Global Graph Clustering with Applications in Sense and Frame Induction">
-<meta property="og:description" content="“We present a detailed theoretical and computational analysis of the Watset meta-algorithm for fuzzy graph clustering, which has been found to be widely applicable…”">
+<meta property="og:description" content="Watset first separates the different meanings of each word in its local neighborhood and then clusters the resulting senses across the whole graph.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p201-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Watset: Local-Global Graph Clustering with Applications in Sense and Frame Induction","url":"https://s-nlp.github.io/papers/2019-watset.html","description":"“We present a detailed theoretical and computational analysis of the Watset meta-algorithm for fuzzy graph clustering, which has been found to be widely applicable…”","@type":"ScholarlyArticle","datePublished":"2019","author":[{"@type":"Person","name":"Ustalov, Dmitry"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Biemann, Chris"},{"@type":"Person","name":"Ponzetto, Simone Paolo"}],"isPartOf":{"@type":"Periodical","name":"Computational Linguistics"},"identifier":"https://doi.org/10.1162/coli_a_00354","about":["Lexical semantics","Word senses and semantic frames"],"sameAs":"https://aclanthology.org/J19-3002/","image":"https://s-nlp.github.io/assets/figures/full/p201-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Watset: Local-Global Graph Clustering with Applications in Sense and Frame Induction","url":"https://s-nlp.github.io/papers/2019-watset.html","description":"Watset first separates the different meanings of each word in its local neighborhood and then clusters the resulting senses across the whole graph.","@type":"ScholarlyArticle","datePublished":"2019","author":[{"@type":"Person","name":"Ustalov, Dmitry"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Biemann, Chris"},{"@type":"Person","name":"Ponzetto, Simone Paolo"}],"isPartOf":{"@type":"Periodical","name":"Computational Linguistics"},"identifier":"https://doi.org/10.1162/coli_a_00354","about":["Lexical semantics","Word senses and semantic frames"],"sameAs":"https://aclanthology.org/J19-3002/","keywords":"Watset","image":"https://s-nlp.github.io/assets/figures/full/p201-fig1.webp"}</script>
 <meta name="citation_title" content="Watset: Local-Global Graph Clustering with Applications in Sense and Frame Induction">
 <meta name="citation_publication_date" content="2019">
 <meta name="citation_author" content="Ustalov, Dmitry">
@@ -23,15 +23,16 @@
 <meta name="citation_doi" content="10.1162/coli_a_00354">
 <meta name="citation_firstpage" content="423">
 <meta name="citation_lastpage" content="479">
-<meta name="citation_pdf_url" content="https://aclanthology.org/J19-3002.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2019 – Computational Linguistics</p><div class="shortcuts"><a href="https://aclanthology.org/J19-3002.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="../resources.html#watset">Resources</a></div></div>
+<div class="paper-heading"><p class="meta">2019 – Computational Linguistics</p><div class="shortcuts"><a href="https://aclanthology.org/J19-3002/">Original paper</a> <a href="https://aclanthology.org/J19-3002.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a> <a href="https://github.com/nlpub/watset-java">Java implementation</a></div></div>
 <h1><a href="https://aclanthology.org/J19-3002/">Watset: Local-Global Graph Clustering with Applications in Sense and Frame Induction</a></h1>
 <p class="meta authors">Ustalov, D., Panchenko., A., Biemann., C., Ponzetto. S.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/J19-3002/">ACL Anthology</a></div>
+<p>We present a detailed theoretical and computational analysis of the Watset meta-algorithm for fuzzy graph clustering, which has been found to be widely applicable in a variety of domains. This algorithm creates an intermediate representation of the input graph, which reflects the “ambiguity” of its nodes. Then, it uses hard clustering to discover clusters in this “disambiguated” intermediate graph. After outlining the approach and analyzing its computational complexity, we demonstrate that Watset shows competitive results in three applications: unsupervised synset induction from a synonymy graph, unsupervised semantic frame induction from dependency triples, and unsupervised semantic class induction from a distributional thesaurus. Our algorithm is generic and can also be applied to other networks of linguistic data.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> Watset first separates the different meanings of each word in its local neighborhood and then clusters the resulting senses across the whole graph.</p>
 <p><strong>Research impact.</strong> A word can belong to several groups without merging unrelated concepts. The authors test the idea on synonym sets, semantic classes and frames.</p>
 <p><strong>Potential application.</strong> A thesaurus builder could group “bank” with financial institutions in one cluster and river edges in another.</p>
@@ -40,8 +41,8 @@
 <a class="figure-button" href="../assets/figures/full/p201-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p201-fig1.webp" alt="Local clustering separates meanings before the global step groups related senses."></a>
 <figcaption><a href="https://aclanthology.org/J19-3002.pdf#page=9">Figure 1</a>. Local clustering separates meanings before the global step groups related senses.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/J19-3002/">ACL Anthology</a></div>
-<p>We present a detailed theoretical and computational analysis of the Watset meta-algorithm for fuzzy graph clustering, which has been found to be widely applicable in a variety of domains. This algorithm creates an intermediate representation of the input graph, which reflects the “ambiguity” of its nodes. Then, it uses hard clustering to discover clusters in this “disambiguated” intermediate graph. After outlining the approach and analyzing its computational complexity, we demonstrate that Watset shows competitive results in three applications: unsupervised synset induction from a synonymy graph, unsupervised semantic frame induction from dependency triples, and unsupervised semantic class induction from a distributional thesaurus. Our algorithm is generic and can also be applied to other networks of linguistic data.</p></section>
+
+<p class="compare-more"><a href="../research/word-sense-induction.html">Word senses and semantic frames · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Ustalov, D., Panchenko., A., Biemann., C., Ponzetto. S. (2019): Watset: Local-Global Graph Clustering with Applications in Sense and Frame Induction. Computational Linguistics. MIT Press.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/J19-3002.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@article{ustalov-etal-2019-watset,
@@ -62,9 +63,13 @@
     pages = "423--479"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2017-watset.html">Watset: Automatic Induction of Synsets from a Graph of Synonyms</a> <small>2017 · ACL-17</small><p>Watset finds groups of synonyms even when one word belongs to several groups. It first separates meanings in each word’s neighborhood, then clusters the resulting senses across the graph.</p></li>
+<li><a href="../papers/2016-making-sense-of-word-embeddings.html">Making Sense of Word Embeddings</a> <small>2016 · Workshop</small><p>The method separates a word’s meanings by clustering its neighbors in an existing embedding space. For “table”, furniture and data appear in different clusters, each with its own sense vector.</p></li>
+<li><a href="../papers/2018-unsupervised-semantic-frame-induction-using-triclustering.html">Unsupervised Semantic Frame Induction using Triclustering</a> <small>2018 · ACL-18</small><p>The method groups subjects, verbs and objects together to discover recurring situations in text. A group of verbs and their typical participants forms a candidate semantic frame.</p></li></ul></section>
 </article>
-<div class="explore"><a href="../findings.html#lexical">Word senses and semantic frames</a> <a href="../publications.html">All publications</a></div>
+<div class="explore"><a href="../resources.html#watset">Resources</a> <a href="../findings.html#lexical">Word senses and semantic frames</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">
   <div class="viewer-panel">
     <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>

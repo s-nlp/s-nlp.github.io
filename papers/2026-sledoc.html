@@ -2,14 +2,14 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SLeDoC: System for Legal Document Comparison · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2026-sledoc.html">
-<meta name="description" content="SLeDoC compares pairs of documents and identifies the text spans that support a judgment about a change in meaning.">
+<meta name="description" content="SLeDoC compares two versions of a legal document and highlights the passages that support its judgment about whether the meaning has changed.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2026-sledoc.html">
 <meta property="og:title" content="SLeDoC: System for Legal Document Comparison">
-<meta property="og:description" content="SLeDoC compares pairs of documents and identifies the text spans that support a judgment about a change in meaning.">
+<meta property="og:description" content="SLeDoC compares two versions of a legal document and highlights the passages that support its judgment about whether the meaning has changed.">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"SLeDoC: System for Legal Document Comparison","url":"https://s-nlp.github.io/papers/2026-sledoc.html","description":"SLeDoC compares pairs of documents and identifies the text spans that support a judgment about a change in meaning.","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Elisei Rykov"},{"@type":"Person","name":"Nikolay Ivanov"},{"@type":"Person","name":"Kseniia Petrushina"},{"@type":"Person","name":"Maria Bandulevich"},{"@type":"Person","name":"Valentin Malykh"},{"@type":"Person","name":"Vasily Konovalov"},{"@type":"Person","name":"Alexander Panchenko"},{"@type":"Person","name":"Ilseyar Alimova"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval, SIGIR 2026, MelbourneVICAustralia, July 20-24, 2026"},"identifier":"https://doi.org/10.1145/3805712.3808381","about":["Information extraction and applied NLP","Document comparison and discovery"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"SLeDoC: System for Legal Document Comparison","url":"https://s-nlp.github.io/papers/2026-sledoc.html","description":"SLeDoC compares two versions of a legal document and highlights the passages that support its judgment about whether the meaning has changed.","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Elisei Rykov"},{"@type":"Person","name":"Nikolay Ivanov"},{"@type":"Person","name":"Kseniia Petrushina"},{"@type":"Person","name":"Maria Bandulevich"},{"@type":"Person","name":"Valentin Malykh"},{"@type":"Person","name":"Vasily Konovalov"},{"@type":"Person","name":"Alexander Panchenko"},{"@type":"Person","name":"Ilseyar Alimova"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retrieval, SIGIR 2026, MelbourneVICAustralia, July 20-24, 2026"},"identifier":"https://doi.org/10.1145/3805712.3808381","about":["Information extraction and applied NLP","Document comparison and discovery"],"keywords":"SLeDoC"}</script>
 <meta name="citation_title" content="SLeDoC: System for Legal Document Comparison">
 <meta name="citation_publication_date" content="2026">
 <meta name="citation_author" content="Elisei Rykov">
@@ -24,21 +24,23 @@
 <meta name="citation_doi" content="10.1145/3805712.3808381">
 <meta name="citation_firstpage" content="5198">
 <meta name="citation_lastpage" content="5203">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2026 – SIGIR</p><div class="shortcuts"><a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2026 – SIGIR</p><div class="shortcuts"><a href="https://doi.org/10.1145/3805712.3808381">Original paper</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a> <a href="https://github.com/s-nlp/SLeDoC">GitHub</a></div></div>
 <h1><a href="https://doi.org/10.1145/3805712.3808381">SLeDoC: System for Legal Document Comparison</a></h1>
 <p class="meta authors">Elisey Rykov, Nikolay Ivanov, Kseniia Petrushina, Maria Bandulevich, Valentin Malykh, Vasiliy Konovalov, Alexander Panchenko, Ilseyar Alimova</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://openalex.org/W7167911589">OpenAlex</a></div>
+<p>Frequent revisions of complex, lengthy regulatory documents in large organizations often create inconsistencies and contradictions that lawyers and auditors find difficult to detect manually. Existing tools rely on character-level diffs that fail to capture paraphrases and semantic shifts. We present SLeDoC, a system for pairwise, span-aware semantic document comparison that moves beyond token- or character-level matching to semantic judgments. SLeDoC combines information-retrieval (IR) techniques with state-of-the-art large language models (LLMs). We evaluated SLeDoC on the new RuLeSM benchmark, which contains manually annotated legal paragraph pairs. The demo video and code for SLeDoC are publicly available to facilitate reproducibility and further research. https://github.com/s-nlp/SLeDoC.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> SLeDoC compares two versions of a legal document and highlights the passages that support its judgment about whether the meaning has changed.</p>
 <p><strong>Research impact.</strong> The highlighted evidence lets a reader distinguish a change in wording from a change in the obligations a clause imposes.</p>
 <p><strong>Potential application.</strong> A lawyer reviewing a revised contract could inspect the exact wording behind a flagged change to a payment deadline.</p>
 </div>
 
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://openalex.org/W7167911589">OpenAlex</a></div>
-<p>Frequent revisions of complex, lengthy regulatory documents in large organizations often create inconsistencies and contradictions that lawyers and auditors find difficult to detect manually. Existing tools rely on character-level diffs that fail to capture paraphrases and semantic shifts. We present SLeDoC, a system for pairwise, span-aware semantic document comparison that moves beyond token- or character-level matching to semantic judgments. SLeDoC combines information-retrieval (IR) techniques with state-of-the-art large language models (LLMs). We evaluated SLeDoC on the new RuLeSM benchmark, which contains manually annotated legal paragraph pairs. The demo video and code for SLeDoC are publicly available to facilitate reproducibility and further research. https://github.com/s-nlp/SLeDoC.</p></section>
+
+<p class="compare-more"><a href="../research/document-comparison.html">Document comparison and research trends · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Elisey Rykov, Nikolay Ivanov, Kseniia Petrushina, Maria Bandulevich, Valentin Malykh, Vasiliy Konovalov, Alexander Panchenko, Ilseyar Alimova (2026): SLeDoC: System for Legal Document Comparison. In Proceedings of the 49th International ACM SIGIR Conference on Research and Development in Information Retreival. Syndney, Australia.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://api.dblp.org/v1/rec/conf/sigir/RykovIPBMKPA26.bib">BibTeX from DBLP</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{DBLP:conf/sigir/RykovIPBMKPA26,
@@ -69,7 +71,10 @@
   bibsource    = {dblp computer science bibliography, https://dblp.org}
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2026-fine-grained-semantic-comparison-of-legal-documents-using.html">Fine-Grained Semantic Comparison of Legal Documents using LLMs</a> <small>2026 · ACL</small><p>LegDiff pairs successive versions of legal provisions and marks the phrases responsible for changes in meaning.</p></li>
+<li><a href="../papers/2026-drift-inspector.html">Drift Inspector: Exploring and Measuring Scientific Drift with Atomic Contribution Claims</a> <small>2026 · EMNLP Demo</small><p>Drift Inspector turns the contributions reported in research abstracts into individual claims. Readers can explore clusters of claims over time and open the papers behind a trend.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#documents">Document comparison and discovery</a> <a href="../publications.html">All publications</a></div>
 </main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

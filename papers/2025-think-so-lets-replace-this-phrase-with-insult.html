@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>&lt;think&gt; So let’s replace this phrase with insult... &lt;/think&gt; Lessons learned from generation of toxic texts with LLMs · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2025-think-so-lets-replace-this-phrase-with-insult.html">
-<meta name="description" content="“This paper explores the possibility of using LLM-generated synthetic toxic data as an alternative to human-generated data for training models for detoxification.”">
+<meta name="description" content="The authors start with neutral text and generate offensive counterparts to train a system to reverse that transformation.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2025-think-so-lets-replace-this-phrase-with-insult.html">
 <meta property="og:title" content="&lt;think&gt; So let’s replace this phrase with insult... &lt;/think&gt; Lessons learned from generation of toxic texts with LLMs">
-<meta property="og:description" content="“This paper explores the possibility of using LLM-generated synthetic toxic data as an alternative to human-generated data for training models for detoxification.”">
+<meta property="og:description" content="The authors start with neutral text and generate offensive counterparts to train a system to reverse that transformation.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p082-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"\u003cthink> So let’s replace this phrase with insult... \u003c/think> Lessons learned from generation of toxic texts with LLMs","url":"https://s-nlp.github.io/papers/2025-think-so-lets-replace-this-phrase-with-insult.html","description":"“This paper explores the possibility of using LLM-generated synthetic toxic data as an alternative to human-generated data for training models for detoxification.”","@type":"ScholarlyArticle","datePublished":"2025","author":[{"@type":"Person","name":"Pletenev, Sergey"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Moskovskiy, Daniil"}],"isPartOf":{"@type":"Book","name":"Proceedings of Interdisciplinary Workshop on Observations of Misunderstood, Misguided and Malicious Use of Language Models"},"about":["Text style transfer and moderation","Text detoxification"],"sameAs":"https://aclanthology.org/2025.ommm-1.7/","image":"https://s-nlp.github.io/assets/figures/full/p082-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"\u003cthink> So let’s replace this phrase with insult... \u003c/think> Lessons learned from generation of toxic texts with LLMs","url":"https://s-nlp.github.io/papers/2025-think-so-lets-replace-this-phrase-with-insult.html","description":"The authors start with neutral text and generate offensive counterparts to train a system to reverse that transformation.","@type":"ScholarlyArticle","datePublished":"2025","author":[{"@type":"Person","name":"Pletenev, Sergey"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Moskovskiy, Daniil"}],"isPartOf":{"@type":"Book","name":"Proceedings of Interdisciplinary Workshop on Observations of Misunderstood, Misguided and Malicious Use of Language Models"},"about":["Text style transfer and moderation","Text detoxification"],"sameAs":"https://aclanthology.org/2025.ommm-1.7/","image":"https://s-nlp.github.io/assets/figures/full/p082-fig1.webp"}</script>
 <meta name="citation_title" content="&lt;think&gt; So let’s replace this phrase with insult... &lt;/think&gt; Lessons learned from generation of toxic texts with LLMs">
 <meta name="citation_publication_date" content="2025">
 <meta name="citation_author" content="Pletenev, Sergey">
@@ -19,15 +19,16 @@
 <meta name="citation_conference_title" content="Proceedings of Interdisciplinary Workshop on Observations of Misunderstood, Misguided and Malicious Use of Language Models">
 <meta name="citation_firstpage" content="59">
 <meta name="citation_lastpage" content="63">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2025.ommm-1.7.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2025 – RANLP OMMM</p><div class="shortcuts"><a href="https://aclanthology.org/2025.ommm-1.7.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2025 – RANLP OMMM</p><div class="shortcuts"><a href="https://aclanthology.org/2025.ommm-1.7/">Original paper</a> <a href="https://aclanthology.org/2025.ommm-1.7.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/2025.ommm-1.7/">&lt;think&gt; So let’s replace this phrase with insult... &lt;/think&gt; Lessons learned from generation of toxic texts with LLMs</a></h1>
 <p class="meta authors">Sergey Pletenev, Daniil Moskovskiy and Alexander Panchenko</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2025.ommm-1.7/">ACL Anthology</a></div>
+<p>Modern Large Language Models (LLMs) are excellent at generating synthetic data. However, their performance in sensitive domains such as text detoxification has not received proper attention from the scientific community. This paper explores the possibility of using LLM-generated synthetic toxic data as an alternative to human-generated data for training models for detoxification. Using Llama 3 and Qwen activation-patched models, we generated synthetic toxic counterparts for neutral texts from ParaDetox and SST-2 datasets. Our experiments show that models fine-tuned on synthetic data consistently perform worse than those trained on human data, with a drop in performance of up to 30% in joint metrics. The root cause is identified as a critical lexical diversity gap: LLMs generate toxic content using a small, repetitive vocabulary of insults that fails to capture the nuances and variety of human toxicity. These findings highlight the limitations of current LLMs in this domain and emphasize the continued importance of diverse, human-annotated data for building robust detoxification systems.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> The authors start with neutral text and generate offensive counterparts to train a system to reverse that transformation.</p>
 <p><strong>Research impact.</strong> The generated insults did not capture the diversity of human examples. The experiments identify limits to replacing annotated data with synthetic pairs.</p>
 <p><strong>Potential application.</strong> A dataset curator could compare generated examples against real comments before deciding which kinds still need human annotation.</p>
@@ -36,8 +37,8 @@
 <a class="figure-button" href="../assets/figures/full/p082-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p082-fig1.webp" alt="The side-by-side evaluation compares competing rewrites."></a>
 <figcaption><a href="https://aclanthology.org/2025.ommm-1.7.pdf#page=2">Figure 1</a>. The side-by-side evaluation compares competing rewrites.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2025.ommm-1.7/">ACL Anthology</a></div>
-<p>Modern Large Language Models (LLMs) are excellent at generating synthetic data. However, their performance in sensitive domains such as text detoxification has not received proper attention from the scientific community. This paper explores the possibility of using LLM-generated synthetic toxic data as an alternative to human-generated data for training models for detoxification. Using Llama 3 and Qwen activation-patched models, we generated synthetic toxic counterparts for neutral texts from ParaDetox and SST-2 datasets. Our experiments show that models fine-tuned on synthetic data consistently perform worse than those trained on human data, with a drop in performance of up to 30% in joint metrics. The root cause is identified as a critical lexical diversity gap: LLMs generate toxic content using a small, repetitive vocabulary of insults that fails to capture the nuances and variety of human toxicity. These findings highlight the limitations of current LLMs in this domain and emphasize the continued importance of diverse, human-annotated data for building robust detoxification systems.</p></section>
+
+<p class="compare-more"><a href="../research/text-detoxification.html">Text detoxification · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Sergey Pletenev, Daniil Moskovskiy and Alexander Panchenko (2025): &lt;think&gt; So let&#x27;s replace this phrase with insult... &lt;/think&gt; Lessons from Generating Toxic Texts with LLMs In Processing of The first Interdisciplinary Workshop on Observations of Misunderstood, Misguided and Malicious Use of Language Models (OMMM 2025), Varna, Bulgaria</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2025.ommm-1.7.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{pletenev-etal-2025-think,
@@ -58,7 +59,11 @@
     pages = "59--63"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2026-mixdetox.html">MixDetox: A Hybrid Data-Driven Approach to Text Detoxification for Low-Resource Languages</a> <small>2026 · AIST</small><p>MixDetox trains a rewriting system on a mixture of human edits, synthetic examples and translated pairs of offensive and neutral sentences.</p></li>
+<li><a href="../papers/2025-synthdetoxm.html">SynthDetoxM: Modern LLMs are Few-Shot Parallel Detoxification Data Annotators</a> <small>2025 · NAACL</small><p>SynthDetoxM uses language models to create pairs of offensive sentences and neutral rewrites in multiple languages.</p></li>
+<li><a href="../papers/2025-multilingual-and-explainable-text-detoxification-with-parallel-corpora.html">Multilingual and Explainable Text Detoxification with Parallel Corpora</a> <small>2025 · COLING</small><p>The authors expand the collection of offensive sentences paired with neutral rewrites and investigate how descriptions of offensive language can guide rewriting.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#detox">Text detoxification</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SmurfCat at SHROOM-CAP: Factual but Awkward? Fluent but Wrong? Tackling Both in LLM Scientific QA · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2025-smurfcat-at-shroom-cap.html">
-<meta name="description" content="Smurfcat combines uncertainty estimates, encoder-based classifiers and other signals to detect hallucinations in the SHROOM-CAP shared task.">
+<meta name="description" content="SmurfCat checks multilingual scientific writing for two kinds of problems. A sentence may state a false fact or express a valid claim awkwardly.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2025-smurfcat-at-shroom-cap.html">
 <meta property="og:title" content="SmurfCat at SHROOM-CAP: Factual but Awkward? Fluent but Wrong? Tackling Both in LLM Scientific QA">
-<meta property="og:description" content="Smurfcat combines uncertainty estimates, encoder-based classifiers and other signals to detect hallucinations in the SHROOM-CAP shared task.">
+<meta property="og:description" content="SmurfCat checks multilingual scientific writing for two kinds of problems. A sentence may state a false fact or express a valid claim awkwardly.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p080-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"SmurfCat at SHROOM-CAP: Factual but Awkward? Fluent but Wrong? Tackling Both in LLM Scientific QA","url":"https://s-nlp.github.io/papers/2025-smurfcat-at-shroom-cap.html","description":"Smurfcat combines uncertainty estimates, encoder-based classifiers and other signals to detect hallucinations in the SHROOM-CAP shared task.","@type":"ScholarlyArticle","datePublished":"2025","author":[{"@type":"Person","name":"Ionov, Timur"},{"@type":"Person","name":"Nikolaev, Evgenii"},{"@type":"Person","name":"Vazhentsev, Artem"},{"@type":"Person","name":"Chaichuk, Mikhail"},{"@type":"Person","name":"Korznikov, Anton"},{"@type":"Person","name":"Tutubalina, Elena"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Konovalov, Vasily"},{"@type":"Person","name":"Rykov, Elisei"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 1st Workshop on Confabulation, Hallucinations and Overgeneration in Multilingual and Practical Settings (CHOMPS 2025)"},"identifier":"https://doi.org/10.18653/v1/2025.chomps-main.8","about":["Factuality and uncertainty estimation","Uncertainty and hallucination detection"],"sameAs":"https://aclanthology.org/2025.chomps-main.8/","image":"https://s-nlp.github.io/assets/figures/full/p080-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"SmurfCat at SHROOM-CAP: Factual but Awkward? Fluent but Wrong? Tackling Both in LLM Scientific QA","url":"https://s-nlp.github.io/papers/2025-smurfcat-at-shroom-cap.html","description":"SmurfCat checks multilingual scientific writing for two kinds of problems. A sentence may state a false fact or express a valid claim awkwardly.","@type":"ScholarlyArticle","datePublished":"2025","author":[{"@type":"Person","name":"Ionov, Timur"},{"@type":"Person","name":"Nikolaev, Evgenii"},{"@type":"Person","name":"Vazhentsev, Artem"},{"@type":"Person","name":"Chaichuk, Mikhail"},{"@type":"Person","name":"Korznikov, Anton"},{"@type":"Person","name":"Tutubalina, Elena"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Konovalov, Vasily"},{"@type":"Person","name":"Rykov, Elisei"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 1st Workshop on Confabulation, Hallucinations and Overgeneration in Multilingual and Practical Settings (CHOMPS 2025)"},"identifier":"https://doi.org/10.18653/v1/2025.chomps-main.8","about":["Factuality and uncertainty estimation","Uncertainty and hallucination detection"],"sameAs":"https://aclanthology.org/2025.chomps-main.8/","image":"https://s-nlp.github.io/assets/figures/full/p080-fig1.webp"}</script>
 <meta name="citation_title" content="SmurfCat at SHROOM-CAP: Factual but Awkward? Fluent but Wrong? Tackling Both in LLM Scientific QA">
 <meta name="citation_publication_date" content="2025">
 <meta name="citation_author" content="Ionov, Timur">
@@ -27,15 +27,16 @@
 <meta name="citation_isbn" content="979-8-89176-308-1">
 <meta name="citation_firstpage" content="81">
 <meta name="citation_lastpage" content="89">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2025.chomps-main.8.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2025 – CHOMPS</p><div class="shortcuts"><a href="https://aclanthology.org/2025.chomps-main.8.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2025 – CHOMPS</p><div class="shortcuts"><a href="https://aclanthology.org/2025.chomps-main.8/">Original paper</a> <a href="https://aclanthology.org/2025.chomps-main.8.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/2025.chomps-main.8/">SmurfCat at SHROOM-CAP: Factual but Awkward? Fluent but Wrong? Tackling Both in LLM Scientific QA</a></h1>
 <p class="meta authors">Timur Ionov, Evgenii Nikolaev, Artem Vazhentsev, Mikhail Chaichuk, Anton Korznikov, Elena Tutubalina, Alexander Panchenko, Vasily Konovalov, Elisei Rykov</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2025.chomps-main.8/">ACL Anthology</a></div>
+<p>Large Language Models (LLMs) often generate hallucinations, a critical issue in domains like scientific communication where factual accuracy and fluency are essential. The SHROOM-CAP shared task addresses this challenge by evaluating Factual Mistakes and Fluency Mistakes across diverse languages, extending earlier SHROOM editions to the scientific domain. We present Smurfcat, our system for SHROOM-CAP, which integrates three complementary approaches: uncertainty estimation (white-box and black-box signals), encoder-based classifiers (Multilingual Modern BERT), and decoder-based judges (instruction-tuned LLMs with classification heads). Results show that decoder-based judges achieve the strongest overall performance, while uncertainty methods and encoders provide complementary strengths. Our findings highlight the value of combining uncertainty signals with encoder and decoder architectures for robust, multilingual detection of hallucinations and related errors in scientific publications.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> SmurfCat checks multilingual scientific writing for two kinds of problems. A sentence may state a false fact or express a valid claim awkwardly.</p>
 <p><strong>Research impact.</strong> Combining uncertainty estimates with several types of language model helps distinguish factual errors from fluency problems.</p>
 <p><strong>Potential application.</strong> An editorial assistant could route questionable claims to a subject expert and phrasing issues to a copy editor.</p>
@@ -44,8 +45,8 @@
 <a class="figure-button" href="../assets/figures/full/p080-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p080-fig1.webp" alt="The chart shows how translation changes the distribution of training examples."></a>
 <figcaption><a href="https://aclanthology.org/2025.chomps-main.8.pdf#page=3">Figure 1</a>. The chart shows how translation changes the distribution of training examples.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2025.chomps-main.8/">ACL Anthology</a></div>
-<p>Large Language Models (LLMs) often generate hallucinations, a critical issue in domains like scientific communication where factual accuracy and fluency are essential. The SHROOM-CAP shared task addresses this challenge by evaluating Factual Mistakes and Fluency Mistakes across diverse languages, extending earlier SHROOM editions to the scientific domain. We present Smurfcat, our system for SHROOM-CAP, which integrates three complementary approaches: uncertainty estimation (white-box and black-box signals), encoder-based classifiers (Multilingual Modern BERT), and decoder-based judges (instruction-tuned LLMs with classification heads). Results show that decoder-based judges achieve the strongest overall performance, while uncertainty methods and encoders provide complementary strengths. Our findings highlight the value of combining uncertainty signals with encoder and decoder architectures for robust, multilingual detection of hallucinations and related errors in scientific publications.</p></section>
+
+<p class="compare-more"><a href="../research/hallucination-detection.html">Hallucination detection and uncertainty estimation · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Timur Ionov, Evgenii Nikolaev, Artem Vazhentsev, Mikhail Chaichuk, Anton Korznikov, Elena Tutubalina, Alexander Panchenko, Vasily Konovalov, Elisei Rykov (2025): SmurfCat at SHROOM-CAP: Factual but Awkward? Fluent but Wrong? Tackling Both in LLM Scientific QA. In Proceedings of CHOMPS 2025 Shared Task: SHROOM-CAP. The Shared-task on Hallucinations and Related Observable Overgeneration Mistakes in Crosslingual Analyses of Publications. Co-located with IJCNP-AACL-2025. Mumbai, India. Association of Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2025.chomps-main.8.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{ionov-etal-2025-smurfcat,
@@ -79,7 +80,11 @@
     ISBN = "979-8-89176-308-1"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2026-a-meta-study-of-hallucination-detection-across-provenance.html">A Meta-Study of Hallucination Detection Across Provenance, Typology, and Granularities</a> <small>2026 · AIST</small><p>This review compares what hallucination benchmarks count as an error, what evidence annotators see and how precisely they mark each mistake.</p></li>
+<li><a href="../papers/2025-on-reducing-factual-hallucinations-in-graph-to-text.html">On Reducing Factual Hallucinations in Graph-to-Text Generation Using Large Language Models</a> <small>2025 · COLING GenKG</small><p>The authors study what goes wrong when a model turns a graph of facts into prose. They compare prompts and examine unsupported statements in the resulting descriptions.</p></li>
+<li><a href="../papers/2024-smurfcat-at-semeval-2024-task-6.html">SmurfCat at SemEval-2024 Task 6: Leveraging Synthetic Data for Hallucination Detection</a> <small>2024 · SemEval</small><p>SmurfCat compares generated answers with reference material to detect hallucinations. The team tests individual classifiers and combinations of several models.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#uncertainty">Uncertainty and hallucination detection</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

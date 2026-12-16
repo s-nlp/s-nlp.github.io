@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Multiverse: Multilingual Evidence for Fake News Detection · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2023-multiverse.html">
-<meta name="description" content="“In this work, we propose Multiverse-a new feature based on multilingual evidence that can be used for fake news detection and improve existing approaches.”">
+<meta name="description" content="Multiverse looks for coverage of a news claim in other languages and combines that evidence with clues in the original text.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2023-multiverse.html">
 <meta property="og:title" content="Multiverse: Multilingual Evidence for Fake News Detection">
-<meta property="og:description" content="“In this work, we propose Multiverse-a new feature based on multilingual evidence that can be used for fake news detection and improve existing approaches.”">
+<meta property="og:description" content="Multiverse looks for coverage of a news claim in other languages and combines that evidence with clues in the original text.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p140-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Multiverse: Multilingual Evidence for Fake News Detection","url":"https://s-nlp.github.io/papers/2023-multiverse.html","description":"“In this work, we propose Multiverse-a new feature based on multilingual evidence that can be used for fake news detection and improve existing approaches.”","@type":"ScholarlyArticle","datePublished":"2023","author":[{"@type":"Person","name":"Daryna Dementieva"},{"@type":"Person","name":"Mikhail Kuimov"},{"@type":"Person","name":"Alexander Panchenko"}],"isPartOf":{"@type":"Periodical","name":"J. Imaging"},"identifier":"https://doi.org/10.3390/JIMAGING9040077","about":["Factuality and uncertainty estimation","Fact-checking and propaganda"],"image":"https://s-nlp.github.io/assets/figures/full/p140-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Multiverse: Multilingual Evidence for Fake News Detection","url":"https://s-nlp.github.io/papers/2023-multiverse.html","description":"Multiverse looks for coverage of a news claim in other languages and combines that evidence with clues in the original text.","@type":"ScholarlyArticle","datePublished":"2023","author":[{"@type":"Person","name":"Daryna Dementieva"},{"@type":"Person","name":"Mikhail Kuimov"},{"@type":"Person","name":"Alexander Panchenko"}],"isPartOf":{"@type":"Periodical","name":"J. Imaging"},"identifier":"https://doi.org/10.3390/JIMAGING9040077","about":["Factuality and uncertainty estimation","Fact-checking and propaganda"],"keywords":"Multiverse","image":"https://s-nlp.github.io/assets/figures/full/p140-fig1.webp"}</script>
 <meta name="citation_title" content="Multiverse: Multilingual Evidence for Fake News Detection">
 <meta name="citation_publication_date" content="2023">
 <meta name="citation_author" content="Daryna Dementieva">
@@ -20,14 +20,16 @@
 <meta name="citation_volume" content="9">
 <meta name="citation_issue" content="4">
 <meta name="citation_doi" content="10.3390/JIMAGING9040077">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2023 – Imaging</p><div class="shortcuts"><a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2023 – Imaging</p><div class="shortcuts"><a href="https://doi.org/10.3390/JIMAGING9040077">Original paper</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://doi.org/10.3390/JIMAGING9040077">Multiverse: Multilingual Evidence for Fake News Detection</a></h1>
 <p class="meta authors">Dementieva D, Kuimov M, Panchenko A.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://doi.org/10.3390/jimaging9040077">Source</a></div>
+<p>The rapid spread of deceptive information on the internet can have severe and irreparable consequences. As a result, it is important to develop technology that can detect fake news. Although significant progress has been made in this area, current methods are limited because they focus only on one language and do not incorporate multilingual information. In this work, we propose Multiverse—a new feature based on multilingual evidence that can be used for fake news detection and improve existing approaches. Our hypothesis that cross-lingual evidence can be used as a feature for fake news detection is supported by manual experiments based on a set of true (legit) and fake news. Furthermore, we compared our fake news classification system based on the proposed feature with several baselines on two multi-domain datasets of general-topic news and one fake COVID-19 news dataset, showing that (in combination with linguistic features) it yields significant improvements over the baseline models, bringing additional useful signals to the classifier.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> Multiverse looks for coverage of a news claim in other languages and combines that evidence with clues in the original text.</p>
 <p><strong>Research impact.</strong> On a COVID-19 news dataset, multilingual evidence improved classification over the baselines. Agreement between sources still needs interpretation.</p>
 <p><strong>Potential application.</strong> A fact-checker could follow a video across languages to see when its caption or claimed origin changed.</p>
@@ -36,8 +38,8 @@
 <a class="figure-button" href="../assets/figures/full/p140-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p140-fig1.webp" alt="A circulating video illustrates the importance of checking the original context."></a>
 <figcaption><a href="https://www.mdpi.com/2313-433X/9/4/77/pdf?version=1679908161#page=2">Figure 1</a>. A circulating video illustrates the importance of checking the original context.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://doi.org/10.3390/jimaging9040077">Source</a></div>
-<p>The rapid spread of deceptive information on the internet can have severe and irreparable consequences. As a result, it is important to develop technology that can detect fake news. Although significant progress has been made in this area, current methods are limited because they focus only on one language and do not incorporate multilingual information. In this work, we propose Multiverse—a new feature based on multilingual evidence that can be used for fake news detection and improve existing approaches. Our hypothesis that cross-lingual evidence can be used as a feature for fake news detection is supported by manual experiments based on a set of true (legit) and fake news. Furthermore, we compared our fake news classification system based on the proposed feature with several baselines on two multi-domain datasets of general-topic news and one fake COVID-19 news dataset, showing that (in combination with linguistic features) it yields significant improvements over the baseline models, bringing additional useful signals to the classifier.</p></section>
+
+<p class="compare-more"><a href="../research/fact-checking.html">Cross-lingual fact-checking and propaganda · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Dementieva D, Kuimov M, Panchenko A. (2023): Multiverse: Multilingual Evidence for Fake News Detection. Journal of Imaging; 9(4):77. MDPI</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://api.dblp.org/v1/rec/journals/jimaging/DementievaKP23.bib">BibTeX from DBLP</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@article{DBLP:journals/jimaging/DementievaKP23,
@@ -57,7 +59,10 @@
   bibsource    = {dblp computer science bibliography, https://dblp.org}
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2021-cross-lingual-evidence-improves-monolingual-fake-news-detection.html">Cross-lingual Evidence Improves Monolingual Fake News Detection</a> <small>2021 · ACL</small><p>The authors search for evidence in other languages to help assess a news item written in a single language.</p></li>
+<li><a href="../papers/2020-fake-news-detection-using-multilingual-evidence.html">Fake News Detection using Multilingual Evidence</a> <small>2020 · IEEE DSAA</small><p>The paper asks whether reports in other languages provide useful evidence for judging a news item.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#news">Fact-checking and propaganda</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

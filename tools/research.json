@@ -1,0 +1,982 @@
+{
+  "uncertainty": {
+    "path": "hallucination-detection",
+    "title": "Hallucination detection and uncertainty estimation",
+    "intro": "A biography can get the birthplace right and the birth year wrong. A confidence score for the whole answer helps decide whether to review it. An editor also needs to know which words to check.",
+    "advice": "If you only have access to generated text, compare several answers or check the claims against a source. If the model exposes its internals, you can often estimate uncertainty during generation. A model can repeat the same falsehood with confidence, so agreement alone cannot establish truth.",
+    "columns": [
+      "Signal",
+      "What the method reads",
+      "What you can check"
+    ],
+    "rows": [
+      [
+        "2026-efficient-hallucination-detection-for-llms-using-uncertainty-aware",
+        "RAUQ",
+        "Attention weights and token confidence from a single generation",
+        "Rank whole answers for review without labeled training data. The authors report less than 1% additional computation."
+      ],
+      [
+        "2024-fact-checking-the-output-of-large-language-models",
+        "Claim-Conditioned Probability (CCP)",
+        "Token probabilities and the meanings of alternative continuations",
+        "Locate uncertain claims while allowing different ways to express the same fact."
+      ],
+      [
+        "2025-a-head-to-predict-and-a-head",
+        "Supervised UQ heads",
+        "Internal model features and a trained auxiliary head",
+        "Predict uncertainty with a compatible pretrained head. Check transfer to your domain."
+      ],
+      [
+        "https://aclanthology.org/2023.emnlp-main.557/",
+        "SelfCheckGPT",
+        "Several sampled answers from a model accessible through text alone",
+        "Detect sentences that vary across samples. Each extra sample has a generation cost."
+      ],
+      [
+        "2026-factowl",
+        "FactOWL",
+        "Individual claims and passages retrieved from Wikipedia",
+        "Check support for facts in a long answer. Results depend on source coverage."
+      ],
+      [
+        "https://aclanthology.org/2023.emnlp-main.741/",
+        "FActScore",
+        "Atomic facts and a chosen knowledge source",
+        "Measure the fraction of facts supported by the source."
+      ]
+    ],
+    "citations": {
+      "2025-benchmarking-uncertainty-quantification-methods-for-large-language-mod": "For a comparison across tasks, use the LM-Polygraph benchmark. Report the task, model access and generation budget.",
+      "2023-lm-polygraph": "For an implementation of uncertainty estimators, cite the LM-Polygraph toolkit.",
+      "2025-when-models-lie-we-learn": "For multilingual experiments that require the location of each error, see the PsiloQA dataset."
+    },
+    "example": "2024-fact-checking-the-output-of-large-language-models"
+  },
+  "retrieval": {
+    "path": "adaptive-retrieval",
+    "title": "Adaptive retrieval for question answering",
+    "intro": "“Who wrote Hamlet?” and “Who is the current prime minister?” put different demands on a search system. The first answer is stable. The second may have changed since the model was trained.",
+    "advice": "A retrieval policy can spend computation before answering, while generating a sentence, or after drafting a response. Compare the number of searches and generated tokens at a fixed level of answer quality. Count unnecessary searches separately from missed opportunities to retrieve evidence.",
+    "columns": [
+      "Approach",
+      "When the system decides",
+      "What the decision captures"
+    ],
+    "rows": [
+      [
+        "2025-will-it-still-be-true-tomorrow-multilingual-evergreen",
+        "EverGreenQA",
+        "Before generation, using the question",
+        "Whether an answer can change over time. A stable answer may still be unknown to the model."
+      ],
+      [
+        "2025-llm-independent-adaptive-rag",
+        "Question features",
+        "Before drafting an answer",
+        "Whether retrieval is useful. The study compares 27 features and measures the cost of the decision."
+      ],
+      [
+        "2025-adaptive-retrieval-without-self-knowledge-bringing-uncertainty-back",
+        "Uncertainty-based retrieval",
+        "After observing model predictions",
+        "Whether the model can answer unaided. The paper compares 27 uncertainty measures and eight retrieval strategies on six datasets."
+      ],
+      [
+        "https://aclanthology.org/2023.emnlp-main.495/",
+        "FLARE",
+        "During long-form generation",
+        "Which upcoming sentence needs more evidence. Low-confidence tokens trigger retrieval and regeneration."
+      ]
+    ],
+    "citations": {
+      "2026-efficient-adaptive-retrieval-augmented-generation-via-temporal-questio": "For an implementation that routes questions using time sensitivity, see the retrieval demo.",
+      "2025-rurage": "For evaluation of the resulting question-answering system, see RURAGE."
+    },
+    "example": "2025-will-it-still-be-true-tomorrow-multilingual-evergreen"
+  },
+  "detox": {
+    "path": "text-detoxification",
+    "title": "Text detoxification",
+    "intro": "A good rewrite can remove an insult and preserve a complaint. “You idiots charged me twice” can become “You charged me twice.” A polite response that omits the double charge fails the task.",
+    "advice": "Evaluate three things separately. Did the insult disappear? Does the rewrite preserve the claim? Would a fluent speaker use it? A toxicity classifier can reward an empty answer, and word overlap can penalize a good paraphrase.",
+    "columns": [
+      "Resource",
+      "How examples were made",
+      "When to use it"
+    ],
+    "rows": [
+      [
+        "2022-paradetox",
+        "ParaDetox",
+        "People rewrote 12,610 offensive English sentences and checked the edits, yielding 20,437 neutral rewrites.",
+        "Train or evaluate English rewriting with parallel examples."
+      ],
+      [
+        "2024-multiparadetox",
+        "MultiParaDetox",
+        "A crowdsourcing workflow extends parallel rewriting across languages.",
+        "Study transfer between languages or collect pairs in another language."
+      ],
+      [
+        "2025-synthdetoxm",
+        "SynthDetoxM",
+        "Nine language models produced rewrites for 16,000 pairs across French, German, Russian and Spanish.",
+        "Compare synthetic supervision with human rewrites. Keep evaluation examples separate."
+      ],
+      [
+        "https://aclanthology.org/2020.findings-emnlp.301/",
+        "RealToxicityPrompts",
+        "Web prompts paired with toxicity scores.",
+        "Measure how often a model continues a prompt with toxic text. This benchmark does not supply neutral rewrites."
+      ]
+    ],
+    "citations": {
+      "2026-evaluating-text-style-transfer": "For choosing automatic metrics across languages, see the nine-language evaluation of style transfer.",
+      "2022-a-study-on-manual-and-automatic-evaluation": "For a comparison of human and automatic judgments, see the evaluation study."
+    },
+    "example": "2022-paradetox"
+  },
+  "emotion": {
+    "path": "multilingual-emotion-recognition",
+    "title": "Multilingual emotion recognition",
+    "intro": "“I got the job, but I have to leave home” can express joy and sadness at once. An emotion dataset has to specify who judges the feeling, whether several labels can apply and whether it records intensity.",
+    "advice": "The language coverage of a dataset and a shared task can differ. BRIGHTER describes data in 28 languages. The SemEval task covers 32. Report the release, language, track and label set so readers can reproduce the comparison.",
+    "columns": [
+      "Resource",
+      "Annotation or task",
+      "Best suited to"
+    ],
+    "rows": [
+      [
+        "2025-brighter",
+        "BRIGHTER",
+        "Fluent speakers annotated nearly 100,000 texts in 28 languages for perceived emotion.",
+        "Training or evaluating multilingual emotion recognition, including emotion intensity where available."
+      ],
+      [
+        "2025-semeval-2025-task-11",
+        "SemEval 2025 Task 11",
+        "Shared tracks for multilabel detection, intensity prediction and cross-lingual transfer across 32 languages.",
+        "Comparing systems under common rules. Report per-language scores to expose transfer gaps."
+      ],
+      [
+        "https://aclanthology.org/2020.acl-main.372/",
+        "GoEmotions",
+        "English Reddit comments annotated for 27 emotions or neutral.",
+        "A finer-grained English comparison. Align the categories before comparing with another dataset."
+      ]
+    ],
+    "citations": {
+      "2025-brighter": "Cite the dataset paper when using the annotations.",
+      "2025-semeval-2025-task-11": "Cite the task report for the competition protocol, participating systems and results."
+    },
+    "example": "2025-brighter"
+  },
+  "kgqa": {
+    "path": "knowledge-graph-question-answering",
+    "title": "Knowledge graph question answering",
+    "intro": "“Who was mayor when the stadium opened?” requires a date, an office and a relationship between them. The system can fail by choosing the wrong entity, querying the wrong relationship or overlooking a time constraint.",
+    "advice": "Keep the intermediate query or graph when evaluating an answer. To isolate reasoning errors, supply a correct graph fragment first. Then measure how performance changes when the system has to find the evidence itself.",
+    "columns": [
+      "Approach",
+      "Intermediate representation",
+      "What to test"
+    ],
+    "rows": [
+      [
+        "2024-konstruktor",
+        "Konstruktor",
+        "A ranked set of candidate relations for a single edge",
+        "Can the system connect the question’s wording to the right relation?"
+      ],
+      [
+        "2025-the-benefits-of-query-based-kgqa-systems-nldb",
+        "Query-based KGQA",
+        "A structured Wikidata query built in stages",
+        "Do the joins and date constraints express what the user asked?"
+      ],
+      [
+        "2025-shortpathqa",
+        "ShortPathQA",
+        "A compact subgraph around shortest paths",
+        "Can a model use the supplied relationships? A manually constructed test subset supports closer inspection."
+      ],
+      [
+        "https://aclanthology.org/P16-2033/",
+        "WebQuestionsSP",
+        "Questions paired with semantic parses over Freebase",
+        "What does explicit supervision for query construction add? The underlying graph differs from Wikidata."
+      ]
+    ],
+    "citations": {
+      "2026-reranking-answers-of-large-language-models-with-knowledge": "For a system that starts with candidate answers, see how graph evidence changes the ranking."
+    },
+    "example": "2025-the-benefits-of-query-based-kgqa-systems-nldb"
+  },
+  "taxonomy": {
+    "path": "taxonomy-enrichment",
+    "title": "Taxonomy induction and enrichment",
+    "intro": "Adding “electric cargo bike” to a catalogue involves two decisions. Which existing category should contain it, and which related terms are missing? Only the first question comes with a candidate term.",
+    "advice": "To simulate a taxonomy update, train on one release and hold back terms introduced later. Keep alternate valid parents in the evaluation. A dictionary may allow several placements even when a benchmark records only one.",
+    "columns": [
+      "Method",
+      "What you start with",
+      "What it proposes"
+    ],
+    "rows": [
+      [
+        "2024-taxollama",
+        "TaxoLLaMA",
+        "A model adapted to parent–child relations from WordNet",
+        "A more general term. The paper also evaluates construction, lexical entailment and hypernym discovery."
+      ],
+      [
+        "2022-taxfree",
+        "TaxFree",
+        "A taxonomy node, its neighbors and supporting examples",
+        "More specific concepts for an editor to inspect without preparing a candidate list."
+      ],
+      [
+        "https://arxiv.org/abs/2001.09522",
+        "TaxoExpan",
+        "An existing taxonomy and a term to insert",
+        "A ranked attachment position using the surrounding graph as training data."
+      ]
+    ],
+    "citations": {
+      "2020-russe2020": "For evaluation on terms added to a later Russian lexical resource, see the RUSSE shared task.",
+      "2026-large-language-models-for-creation-enrichment-and-evaluation": "For a broader examination of how language models create and assess taxonomies, see the journal study."
+    },
+    "example": "2022-taxfree"
+  },
+  "lexical": {
+    "path": "word-sense-induction",
+    "title": "Word senses and semantic frames",
+    "intro": "“Table” appears near chairs in one text and near columns in another. A model can separate these uses without a dictionary, or it can select among dictionary senses supplied in advance.",
+    "advice": "Pick the unit you want to recover before choosing a score. A cluster of words, a vector for one meaning and a label on a particular occurrence answer different questions.",
+    "columns": [
+      "Approach",
+      "Evidence",
+      "Output"
+    ],
+    "rows": [
+      [
+        "2016-making-sense-of-word-embeddings",
+        "Sense embeddings",
+        "Neighborhoods in an existing word embedding space",
+        "A vector per induced sense. The original training corpus is unnecessary."
+      ],
+      [
+        "2019-watset",
+        "Watset",
+        "Local neighborhoods followed by clustering across a graph of senses",
+        "Overlapping groups of synonyms, semantic classes or frames."
+      ],
+      [
+        "2021-deepmistake",
+        "DeepMistake",
+        "Two uses of the same word in context",
+        "A judgment about whether the uses share a meaning, useful for tracking change over time."
+      ],
+      [
+        "https://aclanthology.org/E17-1010/",
+        "Unified WSD evaluation",
+        "Contextual examples labeled with a fixed sense inventory",
+        "Comparable scores for selecting predefined senses."
+      ]
+    ],
+    "citations": {
+      "2018-russe2018": "For a shared evaluation of Russian word sense induction, see RUSSE 2018."
+    },
+    "example": "2016-making-sense-of-word-embeddings"
+  },
+  "documents": {
+    "path": "document-comparison",
+    "title": "Document comparison and research trends",
+    "intro": "An increase in mentions of a technique can mean that more authors use it or simply that more authors cite it. Drift Inspector separates reported contributions from the surrounding background before measuring changes in research.",
+    "advice": "For a trend, inspect several papers from different years and check the coverage of the collection. For a revision, ask which wording changed the meaning. Both tasks need a way to return to the original passage.",
+    "columns": [
+      "Tool or dataset",
+      "Input",
+      "What the reader can inspect"
+    ],
+    "rows": [
+      [
+        "2026-drift-inspector",
+        "Drift Inspector",
+        "About 80,000 ACL Anthology abstracts and 346,000 extracted claims",
+        "Explore a cluster over time and trace individual claims to their papers."
+      ],
+      [
+        "2026-sledoc",
+        "SLeDoC",
+        "Two versions of a legal document",
+        "Locate text that supports a judgment about whether a revision changed the meaning."
+      ],
+      [
+        "2026-fine-grained-semantic-comparison-of-legal-documents-using",
+        "LegDiff",
+        "Successive versions of legal provisions",
+        "Evaluate systems against marked phrases that explain a change."
+      ],
+      [
+        "2016-new-s-leak-a-tool-for-visual-exploration",
+        "new/s/leak",
+        "A collection of documents for investigative reporting",
+        "Explore connections between people, organizations and places."
+      ]
+    ],
+    "citations": {
+      "2026-drift-inspector": "Cite the demo paper when using the contribution map or its underlying extraction and clustering workflow."
+    },
+    "example": "2026-drift-inspector"
+  },
+  "alignment": {
+    "path": "llm-robustness",
+    "title": "Robustness and alignment of language models",
+    "intro": "Two prompts can ask the same question and lead to different answers. A useful stress test changes one feature at a time and checks whether the effect persists on other tasks.",
+    "advice": "Repeat each test across examples and record both the original and modified prompts. A change in the answer is informative only when the intended task stayed the same.",
+    "columns": [
+      "Study",
+      "What changes",
+      "What to measure"
+    ],
+    "rows": [
+      [
+        "2026-harnessing-non-adversarial-robustness-in-large-language-models",
+        "Paraphrase sensitivity",
+        "The wording of a question",
+        "Systematic shifts in the model’s predictions and whether a correction reduces them."
+      ],
+      [
+        "2026-emergent-misalignment-via-in-context-learning",
+        "In-context misalignment",
+        "Examples supplied in the prompt",
+        "Whether behavior changes on tasks beyond those illustrated."
+      ],
+      [
+        "2026-perturbation-not-provenance",
+        "Style-based watermarking",
+        "A writing style such as formality",
+        "Whether the signal remains detectable after paraphrasing."
+      ]
+    ],
+    "example": "2026-emergent-misalignment-via-in-context-learning"
+  },
+  "unlearning": {
+    "path": "machine-unlearning",
+    "title": "Machine unlearning in language models",
+    "intro": "If a model stops answering a question, has it forgotten the fact? Rephrase the question, inspect related facts and measure how much useful knowledge the model retained.",
+    "advice": "Separate popular entities from obscure ones and check what the model knew before the intervention. A failed answer to a fact the model never knew gives little evidence of forgetting.",
+    "columns": [
+      "Study",
+      "Experiment design",
+      "What it reveals"
+    ],
+    "rows": [
+      [
+        "2026-the-silence-of-the-facts",
+        "Entity popularity",
+        "Group facts by the popularity of their subjects.",
+        "Whether the model retains nearby facts when forgetting the requested one."
+      ],
+      [
+        "2026-anatomy-of-unlearning",
+        "Training history",
+        "Connect Wikidata facts to popularity estimates in DUAL.",
+        "How prior exposure affects forgetting and retention."
+      ],
+      [
+        "2026-k-forge",
+        "K-FORGE",
+        "Use examples to forget and retain to choose where to update weights.",
+        "How the starting point for intervention influences the trade-off."
+      ]
+    ],
+    "example": "2026-the-silence-of-the-facts"
+  },
+  "multimodal": {
+    "path": "multimodal-dialogue",
+    "title": "Multimodal learning and dialogue",
+    "intro": "A spoken request may contain the right intent and the wrong destination. A conversation about an image can also go wrong when the system loses track of an earlier turn.",
+    "advice": "Score the intent, the values needed to act on it and the evidence supporting each answer. Compare against a model that receives only the text.",
+    "columns": [
+      "Resource",
+      "Input",
+      "Evaluation question"
+    ],
+    "rows": [
+      [
+        "2026-a-multimodal-corpus-for-natural-language-understanding",
+        "Russian and Tatar corpus",
+        "Text paired with recordings by native speakers",
+        "Does the system recover the speaker’s goal and the details of the request?"
+      ],
+      [
+        "2024-omnidialog",
+        "OmniDialog",
+        "A dialogue with evidence in different formats",
+        "Does the model use information from the right turn and modality?"
+      ],
+      [
+        "2026-multimodal-evaluation-of-russian-language-architectures",
+        "MERA Multi",
+        "Russian-language multimodal tasks",
+        "How consistently does performance transfer between tasks?"
+      ]
+    ],
+    "example": "2024-omnidialog"
+  },
+  "languages": {
+    "path": "multilingual-evaluation",
+    "title": "Multilingual evaluation of language models",
+    "intro": "Performance in one language can vary sharply between mathematics, knowledge and reasoning tasks. Changing the language and changing the task at the same time makes these effects hard to separate.",
+    "advice": "For language comparisons, keep the problems aligned. For a deployment decision, include tasks written for the target language and examine scores one task at a time.",
+    "columns": [
+      "Study",
+      "What varies",
+      "Use it to"
+    ],
+    "rows": [
+      [
+        "2026-pluramath",
+        "PluraMath",
+        "The language of mathematics problems across six additional language families",
+        "Compare mathematical reasoning on corresponding problems across languages."
+      ],
+      [
+        "2024-mera",
+        "MERA",
+        "21 Russian-language tasks covering ten skills",
+        "Evaluate different capabilities within one language under a common instruction format."
+      ],
+      [
+        "2026-processing-inconsistency-predicts-language-competence",
+        "Internal signals",
+        "How a model processes inputs in different languages",
+        "Explore estimates of performance where labeled tests are scarce. Validate against held-out tasks."
+      ]
+    ],
+    "example": "2026-pluramath"
+  },
+  "soft-compression": {
+    "path": "soft-context-compression",
+    "title": "Soft context compression",
+    "intro": "A compressed document might preserve the reason for a decision but lose its date. Whether the compression worked depends on what the reader will ask.",
+    "advice": "Vary the question while holding the passage and compression level fixed. Compare each answer against a run with the full context to identify errors introduced by compression.",
+    "columns": [
+      "Study",
+      "What to inspect",
+      "Decision"
+    ],
+    "rows": [
+      [
+        "2026-detecting-overflow-in-compressed-token-representations-for-retrieval",
+        "Overflow detection",
+        "Whether a compressed passage retains the evidence for a particular question",
+        "Estimate when the information loss will affect the answer."
+      ],
+      [
+        "2026-token-overflow",
+        "Pre-generation warning",
+        "Signals available inside the model before decoding",
+        "Decide when to restore more context before spending tokens on an answer."
+      ]
+    ],
+    "example": "2026-detecting-overflow-in-compressed-token-representations-for-retrieval"
+  },
+  "generation": {
+    "path": "image-generation",
+    "title": "Image generation and visual reasoning",
+    "intro": "A convincing picture can depict the wrong meaning of a word. It can also contain objects that make sense individually but form an impossible scene together.",
+    "advice": "Choose prompts with an explicit target meaning, then score the intended concept and the plausibility of the scene separately. Include examples where visual quality and semantic accuracy disagree.",
+    "columns": [
+      "Study",
+      "Role",
+      "Question"
+    ],
+    "rows": [
+      [
+        "2023-kandinsky",
+        "Kandinsky",
+        "Generation from a text prompt or reference image",
+        "How can text and image representations guide synthesis?"
+      ],
+      [
+        "2026-do-i-look-like-a-cat-n-01",
+        "WordNet sense benchmark",
+        "Concept-level evaluation",
+        "Did the image depict the intended sense of an ambiguous word?"
+      ],
+      [
+        "2025-through-the-looking-glass",
+        "Through the Looking Glass",
+        "Consistency of objects and actions",
+        "Which detail makes the scene implausible?"
+      ]
+    ],
+    "example": "2023-kandinsky"
+  },
+  "sentiment": {
+    "path": "aspect-based-sentiment",
+    "title": "Aspect-based sentiment and stance",
+    "intro": "“The screen is beautiful but the battery is awful” contains two opinions. A single label for the whole review conceals what the writer likes and what needs attention.",
+    "advice": "Record the target first. Valence describes how positive or negative an opinion is. Arousal describes its level of activation. Evaluate these dimensions separately for each target.",
+    "columns": [
+      "Resource",
+      "Unit of analysis",
+      "Use it for"
+    ],
+    "rows": [
+      [
+        "2026-dimabsa",
+        "DimABSA",
+        "An aspect of a review with dimensional ratings",
+        "Learning how the strength and direction of an opinion vary within a review."
+      ],
+      [
+        "2026-semeval-2026-task-3",
+        "SemEval 2026 Task 3",
+        "Opinions about aspects and stances toward named targets",
+        "Comparing systems under common task definitions."
+      ]
+    ],
+    "example": "2026-dimabsa"
+  },
+  "efficiency": {
+    "path": "efficient-fine-tuning",
+    "title": "Model compression and efficient fine-tuning",
+    "intro": "A model can fit in memory for inference yet exhaust the same device during training. Choosing a technique starts with identifying which operation consumes the memory or time.",
+    "advice": "Report peak memory, training time and inference cost separately, alongside task quality at the same input length. A smaller update can leave the deployed model’s size unchanged.",
+    "columns": [
+      "Approach",
+      "What changes",
+      "What to measure"
+    ],
+    "rows": [
+      [
+        "2024-sparsegrad",
+        "SparseGrad",
+        "Select gradient components during fine-tuning.",
+        "Backward-pass cost and downstream quality."
+      ],
+      [
+        "2023-efficient-gpt-model-pre-training-using-tensor-train",
+        "Tensor-train compression",
+        "Factorize large GPT-2 weight matrices into smaller components.",
+        "Parameter storage, inference cost and loss of accuracy."
+      ],
+      [
+        "https://arxiv.org/abs/2106.09685",
+        "LoRA",
+        "Learn low-rank updates while freezing the base weights.",
+        "Trainable parameters and the storage required per adapted task."
+      ]
+    ],
+    "example": "2024-sparsegrad"
+  },
+  "related": {
+    "path": "teaching-nlp",
+    "title": "Teaching NLP and supporting writing",
+    "intro": "Building a language model application and learning to write with one involve different skills. An assessment should make the student’s own decisions observable.",
+    "advice": "Ask students to document a failed example and explain how a change to the model, data or evaluation fixed it. Compare this evidence with the quality of the submitted artifact.",
+    "columns": [
+      "Study",
+      "Setting",
+      "Teaching question"
+    ],
+    "rows": [
+      [
+        "2024-industry-vs-academia",
+        "Industry and academia",
+        "Four industry and two university editions of a Transformers course",
+        "How should practical work and assessment change with the audience?"
+      ],
+      [
+        "2026-from-standard-transformers-to-modern-llms",
+        "Modern LLM course",
+        "Labs involving retrieval, dialogue and tools",
+        "How can students connect architectural choices to system behavior?"
+      ],
+      [
+        "2025-beyond-detection",
+        "Writing and learning",
+        "Delegating parts of composing a text",
+        "Which learning activities might disappear when the system writes the draft?"
+      ]
+    ],
+    "example": "2026-from-standard-transformers-to-modern-llms"
+  },
+  "moderation": {
+    "path": "content-moderation",
+    "title": "Content moderation and privacy",
+    "intro": "Discussing a sensitive subject, attacking a person and revealing private information require different responses. A single toxicity score cannot tell a reviewer which action to take.",
+    "advice": "Document the policy and the unit of annotation. For a privacy task, evaluate the exact spans to remove. For moderation, check disagreements among annotators and across policies.",
+    "columns": [
+      "Resource",
+      "Evidence",
+      "What it addresses"
+    ],
+    "rows": [
+      [
+        "2025-hateprism",
+        "HatePRISM",
+        "Rules from public policy, platforms and NLP research",
+        "Differences in how institutions define and respond to hate speech."
+      ],
+      [
+        "2023-beyond-plain-toxic",
+        "Sensitive topics and appropriateness",
+        "Statements judged in context",
+        "Whether a response is inappropriate in a specific interaction."
+      ],
+      [
+        "2025-spy-enhancing-privacy-with-synthetic-pii-detection-dataset",
+        "SPY",
+        "Synthetic examples with private information",
+        "The location of identifying information in text."
+      ],
+      [
+        "https://aclanthology.org/2022.acl-long.234/",
+        "ToxiGen",
+        "Generated examples involving minority groups",
+        "Testing recognition of implicit hate under challenging wording."
+      ]
+    ],
+    "example": "2025-hateprism"
+  },
+  "translation": {
+    "path": "cross-lingual-transfer",
+    "title": "Cross-lingual transfer and translation",
+    "intro": "Which language should supply additional training data for a low-resource language? Similarity between the languages is only one possible clue.",
+    "advice": "Compare several source languages on the same target examples. Keep a separate test for meaning preservation so improvements in surface fluency cannot hide mistranslations.",
+    "columns": [
+      "Approach",
+      "Data or representation",
+      "Research question"
+    ],
+    "rows": [
+      [
+        "2024-super-donors-and-super-recipients",
+        "Language pairing",
+        "158 higher-resource languages paired with 31 lower-resource ones",
+        "Which source languages transfer useful knowledge?"
+      ],
+      [
+        "2025-skipclm",
+        "SkipCLM",
+        "Representations of corresponding sentences",
+        "Can bringing their representations closer together help translation?"
+      ],
+      [
+        "2023-semantically-informed-regressive-encoder-score",
+        "MRE-Score",
+        "An encoder trained to recognize differences in meaning",
+        "How well does the predicted score track translation quality?"
+      ]
+    ],
+    "example": "2025-skipclm"
+  },
+  "news": {
+    "path": "fact-checking",
+    "title": "Cross-lingual fact-checking and propaganda",
+    "intro": "A report can use persuasive language while stating a verifiable fact. Assessing evidence and identifying rhetoric therefore need separate annotations.",
+    "advice": "When multiple sources repeat a claim, check whether they share an origin. For persuasion studies, mark the precise wording so a reader can inspect the classification.",
+    "columns": [
+      "Study",
+      "Evidence",
+      "Output"
+    ],
+    "rows": [
+      [
+        "2021-cross-lingual-evidence-improves-monolingual-fake-news-detection",
+        "Cross-lingual evidence",
+        "Reports in other languages",
+        "Evidence relevant to a single-language news item."
+      ],
+      [
+        "2023-multiverse",
+        "Multiverse",
+        "Coverage across languages combined with the original wording",
+        "An assessment that draws on both the article and its wider coverage."
+      ],
+      [
+        "2020-skoltechnlp-at-semeval-2020-task-11",
+        "Propaganda spans",
+        "Words and phrases in the news story",
+        "Locations of persuasive techniques to review in context."
+      ]
+    ],
+    "example": "2023-multiverse"
+  },
+  "tools": {
+    "path": "tool-use",
+    "title": "Tool use and self-correction",
+    "intro": "A model can choose the wrong API, pass the wrong arguments or misreport a correct result. Saving the call, the response and the final answer lets a researcher distinguish these errors.",
+    "advice": "Measure how often a second attempt fixes an error and how often it spoils a correct response. Record the extra calls and generated tokens.",
+    "columns": [
+      "Approach",
+      "Feedback",
+      "What to test"
+    ],
+    "rows": [
+      [
+        "2025-toolreflection-realm",
+        "ToolReflection",
+        "A failed call and a reflection on its cause",
+        "Whether the model can repair the next attempt."
+      ],
+      [
+        "2025-self-taught-self-correction-for-small-language-models",
+        "STaSC",
+        "Training examples of attempted corrections",
+        "Whether a small model learns to revise its own answers."
+      ],
+      [
+        "https://arxiv.org/abs/2303.17651",
+        "Self-Refine",
+        "Feedback generated by the model itself",
+        "How repeated feedback and revision affect the output without additional training."
+      ],
+      [
+        "2026-toolhace",
+        "ToolHACE",
+        "A successful tool response and the final text",
+        "Where the answer omits or invents information after the call."
+      ]
+    ],
+    "example": "2025-toolreflection-realm"
+  },
+  "medical": {
+    "path": "biomedical-nlp",
+    "title": "Biomedical and clinical NLP",
+    "intro": "Biomedical literature and clinical records describe similar concepts in different ways. One task connects research text to structured knowledge. Another maps a diagnosis in a patient record to a standard code.",
+    "advice": "Evaluate on the target document type. When a system can defer uncertain cases, report accuracy on the retained cases together with the fraction sent for review.",
+    "columns": [
+      "Study",
+      "Input",
+      "Evaluation target"
+    ],
+    "rows": [
+      [
+        "2025-bali",
+        "BALI",
+        "PubMed abstracts and nearby knowledge graph facts",
+        "Alignment between biomedical text and structured knowledge."
+      ],
+      [
+        "2025-ruccod",
+        "RuCCoD",
+        "Russian medical records",
+        "Mapping written diagnoses to standardized ICD codes."
+      ],
+      [
+        "2026-uncertainty-guardrails-for-llm-based-medical-diagnostic-systems",
+        "Uncertainty guardrails",
+        "Medical dialogue",
+        "Recognition of unreliable model responses. Benchmark results alone do not establish clinical safety."
+      ]
+    ],
+    "example": "2025-ruccod"
+  },
+  "corpora": {
+    "path": "linguistic-corpora",
+    "title": "Corpora and linguistic structure",
+    "intro": "A dependency parser connects words inside a sentence. A discourse parser links larger units, such as a statement and the explanation that supports it.",
+    "advice": "Choose the annotation level your analysis needs and inspect a sample from the target domain. Errors in automatic annotation can bias estimates of how often a construction occurs.",
+    "columns": [
+      "Resource",
+      "Annotation unit",
+      "What it enables"
+    ],
+    "rows": [
+      [
+        "2018-building-a-web-scale-dependency-parsed-corpus-from",
+        "DepCC",
+        "Words and dependency relations in deduplicated English web text",
+        "Search large collections for grammatical patterns and named entities."
+      ],
+      [
+        "2020-rst-discourse-parser-for-russian",
+        "Russian discourse parsing",
+        "Discourse units and their rhetorical relations",
+        "Study how parts of a document connect across sentences."
+      ]
+    ],
+    "example": "2018-building-a-web-scale-dependency-parsed-corpus-from"
+  },
+  "arguments": {
+    "path": "argument-mining",
+    "title": "Argument mining and comparative search",
+    "intro": "When a reader asks which of two products to buy, a useful answer connects a preference to supporting reasons. A system has to find the alternatives, select arguments and organize the evidence.",
+    "advice": "Evaluate each stage independently. A correct answer can conceal poor retrieval if the generator already knew the comparison.",
+    "columns": [
+      "System",
+      "Task",
+      "Unit to inspect"
+    ],
+    "rows": [
+      [
+        "2019-targer",
+        "TARGER",
+        "Argument mining",
+        "A claim and the premises offered in support."
+      ],
+      [
+        "2022-retrieving-comparative-arguments-using-deep-language-models",
+        "Comparative retrieval",
+        "Ranking with an adapted ColBERT model",
+        "A passage that argues for one of two alternatives."
+      ],
+      [
+        "2024-end-to-end-open-domain-comparative-question-answering",
+        "CAM 2.0",
+        "End-to-end comparison",
+        "An answer organized around the objects and aspects requested."
+      ]
+    ],
+    "example": "2024-end-to-end-open-domain-comparative-question-answering"
+  },
+  "style": {
+    "path": "style-transfer",
+    "title": "Style transfer and paraphrasing",
+    "intro": "A travel assistant may turn an informal request into a polite one while accidentally changing the destination. A style classifier can miss this error.",
+    "advice": "Test style and meaning independently. Include pairs with nearly identical wording but different participants, times or destinations to challenge similarity metrics.",
+    "columns": [
+      "Study",
+      "What is varied",
+      "What to verify"
+    ],
+    "rows": [
+      [
+        "2023-detecting-text-formality",
+        "Formality detection",
+        "Language and training setup",
+        "Whether the system recognizes a target register."
+      ],
+      [
+        "2023-dont-lose-the-message-while-paraphrasing",
+        "PreserveDialogue",
+        "Formal and informal versions of requests",
+        "Whether the rewrite retains the details needed to complete the task."
+      ],
+      [
+        "2022-rupaws",
+        "RuPAWS",
+        "Russian sentence pairs with high word overlap",
+        "Whether the pair describes the same event."
+      ]
+    ],
+    "example": "2023-dont-lose-the-message-while-paraphrasing"
+  },
+  "entities": {
+    "path": "entity-linking",
+    "title": "Entity linking and information extraction",
+    "intro": "“Jordan” can name a country or a person. The system needs to detect the mention, retrieve possible entries and rank them using the surrounding text.",
+    "advice": "Measure candidate recall before testing the ranker. If the correct entity is missing from the shortlist, even a perfect ranker will fail.",
+    "columns": [
+      "Approach",
+      "Clue",
+      "What it resolves"
+    ],
+    "rows": [
+      [
+        "2022-neural-entity-linking",
+        "Neural entity linking survey",
+        "The interfaces between detection, retrieval and ranking",
+        "Which stage can explain a failed link?"
+      ],
+      [
+        "https://aclanthology.org/2020.emnlp-main.519/",
+        "BLINK",
+        "Dense representations of mentions and entities",
+        "How to retrieve candidates from a large collection and then rank them."
+      ],
+      [
+        "2019-improving-neural-entity-disambiguation-with-graph-embeddings",
+        "Joint text and link evidence",
+        "Local context and connections between candidate entities",
+        "Which entity best fits the other mentions?"
+      ],
+      [
+        "2023-unsupervised-ultra-fine-entity-typing-with-distributionally-induced",
+        "Fine-grained entity typing",
+        "Senses of words in similar contexts",
+        "What specific type describes the mention?"
+      ]
+    ],
+    "example": "2022-neural-entity-linking"
+  },
+  "active": {
+    "path": "active-learning",
+    "title": "Active learning for NLP",
+    "intro": "With a fixed annotation budget, the best next example depends on what a human has to produce. A sentence may take seconds to tag, whereas a document can take much longer to summarize.",
+    "advice": "Compare selection rules at the same annotation cost. Include random sampling and track quality across rounds so an early advantage is visible even if the final scores converge.",
+    "columns": [
+      "Study",
+      "Human task",
+      "Selection problem"
+    ],
+    "rows": [
+      [
+        "2021-active-learning-for-sequence-tagging-with-deep-pre",
+        "Sequence tagging",
+        "Label spans in sentences",
+        "Which uncertain sentences help a pretrained tagger improve?"
+      ],
+      [
+        "2019-active-learning-with-deep-pre-trained-models",
+        "Biomedical tagging",
+        "Supply specialist labels for clinical or biomedical text",
+        "Where does an expert annotation add the most information?"
+      ],
+      [
+        "2022-active-learning-for-abstractive-text-summarization",
+        "Abstractive summarization",
+        "Write a reference summary",
+        "How much does selecting diverse documents help when labels are expensive?"
+      ]
+    ],
+    "example": "2021-active-learning-for-sequence-tagging-with-deep-pre"
+  },
+  "similarity": {
+    "path": "semantic-similarity",
+    "title": "Semantic similarity and relatedness",
+    "intro": "“Car” and “automobile” have similar meanings. “Car” and “fuel” are strongly associated. A model that ranks both pairs highly may suit search but fail at synonym discovery.",
+    "advice": "Choose human judgments that match the intended relationship. Inspect the nearest neighbors as well as the aggregate correlation on a fixed list of pairs.",
+    "columns": [
+      "Resource",
+      "Type of evidence",
+      "What it measures"
+    ],
+    "rows": [
+      [
+        "2015-russe",
+        "RUSSE",
+        "Four benchmarks for Russian nouns",
+        "How human judgments, lexical relations and association differ."
+      ],
+      [
+        "https://aclanthology.org/J15-4004/",
+        "SimLex-999",
+        "Human ratings designed to separate similarity from association",
+        "Genuine similarity of meaning for word pairs."
+      ],
+      [
+        "2016-human-and-machine-judgements-about-russian-semantic-relatedness",
+        "Russian distributional thesaurus",
+        "Human review of suggested neighbors",
+        "Whether a model selected on benchmarks returns useful words in practice."
+      ],
+      [
+        "2013-serelex",
+        "Serelex",
+        "Corpus patterns and a graph of related terms",
+        "Which semantic connections a reader can explore around an English word."
+      ]
+    ],
+    "example": "2016-human-and-machine-judgements-about-russian-semantic-relatedness"
+  }
+}

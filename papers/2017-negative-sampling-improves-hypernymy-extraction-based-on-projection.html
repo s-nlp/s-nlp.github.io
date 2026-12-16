@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Negative Sampling Improves Hypernymy Extraction Based on Projection Learning · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2017-negative-sampling-improves-hypernymy-extraction-based-on-projection.html">
-<meta name="description" content="“We present a new approach to extraction of hypernyms based on projection learning and word embeddings.”">
+<meta name="description" content="The authors trained a mapping from word vectors to broader categories using explicit counterexamples.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2017-negative-sampling-improves-hypernymy-extraction-based-on-projection.html">
 <meta property="og:title" content="Negative Sampling Improves Hypernymy Extraction Based on Projection Learning">
-<meta property="og:description" content="“We present a new approach to extraction of hypernyms based on projection learning and word embeddings.”">
+<meta property="og:description" content="The authors trained a mapping from word vectors to broader categories using explicit counterexamples.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p230-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Negative Sampling Improves Hypernymy Extraction Based on Projection Learning","url":"https://s-nlp.github.io/papers/2017-negative-sampling-improves-hypernymy-extraction-based-on-projection.html","description":"“We present a new approach to extraction of hypernyms based on projection learning and word embeddings.”","@type":"ScholarlyArticle","datePublished":"2017","author":[{"@type":"Person","name":"Ustalov, Dmitry"},{"@type":"Person","name":"Arefyev, Nikolay"},{"@type":"Person","name":"Biemann, Chris"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 15th Conference of the European Chapter of the Association for Computational Linguistics: Volume 2, Short Papers"},"about":["Lexical semantics","Taxonomy induction and enrichment"],"sameAs":"https://aclanthology.org/E17-2087/","image":"https://s-nlp.github.io/assets/figures/full/p230-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Negative Sampling Improves Hypernymy Extraction Based on Projection Learning","url":"https://s-nlp.github.io/papers/2017-negative-sampling-improves-hypernymy-extraction-based-on-projection.html","description":"The authors trained a mapping from word vectors to broader categories using explicit counterexamples.","@type":"ScholarlyArticle","datePublished":"2017","author":[{"@type":"Person","name":"Ustalov, Dmitry"},{"@type":"Person","name":"Arefyev, Nikolay"},{"@type":"Person","name":"Biemann, Chris"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 15th Conference of the European Chapter of the Association for Computational Linguistics: Volume 2, Short Papers"},"about":["Lexical semantics","Taxonomy induction and enrichment"],"sameAs":"https://aclanthology.org/E17-2087/","image":"https://s-nlp.github.io/assets/figures/full/p230-fig1.webp"}</script>
 <meta name="citation_title" content="Negative Sampling Improves Hypernymy Extraction Based on Projection Learning">
 <meta name="citation_publication_date" content="2017">
 <meta name="citation_author" content="Ustalov, Dmitry">
@@ -20,15 +20,16 @@
 <meta name="citation_conference_title" content="Proceedings of the 15th Conference of the European Chapter of the Association for Computational Linguistics: Volume 2, Short Papers">
 <meta name="citation_firstpage" content="543">
 <meta name="citation_lastpage" content="550">
-<meta name="citation_pdf_url" content="https://aclanthology.org/E17-2087.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2017 – EACL – 42 citations <span class="history">Before S-NLP</span></p><div class="shortcuts"><a href="https://aclanthology.org/E17-2087.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2017 – EACL – 42 citations <span class="history">Before S-NLP</span></p><div class="shortcuts"><a href="https://aclanthology.org/E17-2087/">Original paper</a> <a href="https://aclanthology.org/E17-2087.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/E17-2087/">Negative Sampling Improves Hypernymy Extraction Based on Projection Learning</a></h1>
 <p class="meta authors">Ustalov D., Arefyev N., Biemann C., Panchenko A.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/E17-2087/">ACL Anthology</a></div>
+<p>We present a new approach to extraction of hypernyms based on projection learning and word embeddings. In contrast to classification-based approaches, projection-based methods require no candidate hyponym-hypernym pairs. While it is natural to use both positive and negative training examples in supervised relation extraction, the impact of positive examples on hypernym prediction was not studied so far. In this paper, we show that explicit negative examples used for regularization of the model significantly improve performance compared to the state-of-the-art approach of Fu et al. (2014) on three datasets from different languages.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> The authors trained a mapping from word vectors to broader categories using explicit counterexamples. Synonyms and terms that share a parent teach the model which related words to reject.</p>
 <p><strong>Research impact.</strong> The experiments showed how negative examples and a penalty for reversing the relation can improve extraction. A useful prediction must distinguish the direction of a hierarchy as well as semantic closeness.</p>
 <p><strong>Potential application.</strong> A taxonomy editor could flag suggestions that mistake a sibling category for a parent, such as placing “piano” under “violin”.</p>
@@ -37,8 +38,8 @@
 <figure><button type="button" class="figure-button" aria-haspopup="dialog" aria-label="Enlarge Illustrative example from Negative Sampling Improves Hypernymy Extraction Based on Projection Learning"><img src="../assets/highlights/negatives.svg" width="1600" height="880" loading="lazy" alt="Choosing informative counterexamples"></button><figcaption><a href="https://aclanthology.org/E17-2087/">Illustrative example</a>. Choosing informative counterexamples.</figcaption></figure>
 <figure><button type="button" class="figure-button" aria-haspopup="dialog" aria-label="Enlarge Figure 1 from Negative Sampling Improves Hypernymy Extraction Based on Projection Learning"><img src="../assets/figures/full/p230-fig1.webp" width="2801" height="840" loading="lazy" alt="The authors compare projection models with baseline methods"></button><figcaption><a href="https://aclanthology.org/E17-2087.pdf#page=4">Figure 1</a>. The authors compare projection models with baseline methods.</figcaption></figure>
 </div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/E17-2087/">ACL Anthology</a></div>
-<p>We present a new approach to extraction of hypernyms based on projection learning and word embeddings. In contrast to classification-based approaches, projection-based methods require no candidate hyponym-hypernym pairs. While it is natural to use both positive and negative training examples in supervised relation extraction, the impact of positive examples on hypernym prediction was not studied so far. In this paper, we show that explicit negative examples used for regularization of the model significantly improve performance compared to the state-of-the-art approach of Fu et al. (2014) on three datasets from different languages.</p></section>
+
+<p class="compare-more"><a href="../research/taxonomy-enrichment.html">Taxonomy induction and enrichment · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Ustalov D., Arefyev N., Biemann C., Panchenko A. (2017): Negative Sampling Improves Hypernymy Extraction Based on Projection Learning. In Proceedings of the 15th Conference of the European Chapter of the Association for Computational Linguistics (EACL’2017). Valencia, Spain. Association for Computational Linguistics</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/E17-2087.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{ustalov-etal-2017-negative,
@@ -59,7 +60,11 @@
     pages = "543--550"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2018-unsupervised-sense-aware-hypernymy-extraction.html">Unsupervised Sense-Aware Hypernymy Extraction</a> <small>2018 · KONVENS</small><p>This work identifies broader concepts separately for each meaning of an ambiguous word using senses induced from text.</p></li>
+<li><a href="../papers/2018-improving-hypernymy-extraction-with-distributional-semantic-classes.html">Improving Hypernymy Extraction with Distributional Semantic Classes</a> <small>2018 · LREC</small><p>The authors group related words into semantic classes and use those classes to improve extraction of broader and narrower concepts.</p></li>
+<li><a href="../papers/2017-fighting-with-the-sparsity-of-synonymy-dictionaries.html">Fighting with the Sparsity of Synonymy Dictionaries</a> <small>2017 · AIST</small><p>A missing link in a synonym dictionary can split one group of equivalent words into several pieces. The authors test two ways to reduce this effect.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../top-papers-5.html#paper-negatives">Top papers</a> <a href="../findings.html#taxonomy">Taxonomy induction and enrichment</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Large Language Models for Creation, Enrichment and Evaluation of Taxonomic Graphs · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2026-large-language-models-for-creation-enrichment-and-evaluation.html">
-<meta name="description" content="“In this paper, we explore the potential of contemporary LLMs in learning, evaluating and predicting taxonomic relations across multiple lexical semantic tasks.”">
+<meta name="description" content="The authors study whether language models can infer which concepts are broader or narrower, then use those judgments to extend and revise a taxonomy.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2026-large-language-models-for-creation-enrichment-and-evaluation.html">
 <meta property="og:title" content="Large Language Models for Creation, Enrichment and Evaluation of Taxonomic Graphs">
-<meta property="og:description" content="“In this paper, we explore the potential of contemporary LLMs in learning, evaluating and predicting taxonomic relations across multiple lexical semantic tasks.”">
+<meta property="og:description" content="The authors study whether language models can infer which concepts are broader or narrower, then use those judgments to extend and revise a taxonomy.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p074-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Large Language Models for Creation, Enrichment and Evaluation of Taxonomic Graphs","url":"https://s-nlp.github.io/papers/2026-large-language-models-for-creation-enrichment-and-evaluation.html","description":"“In this paper, we explore the potential of contemporary LLMs in learning, evaluating and predicting taxonomic relations across multiple lexical semantic tasks.”","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Viktor Moskvoretskii"},{"@type":"Person","name":"Irina Nikishina"},{"@type":"Person","name":"Ekaterina Neminova"},{"@type":"Person","name":"Alina Lobanova"},{"@type":"Person","name":"Alexander Panchenko"},{"@type":"Person","name":"Chris Biemann"}],"isPartOf":{"@type":"Periodical","name":"Semantic Web"},"identifier":"https://doi.org/10.1177/22104968251404186","about":["Lexical semantics","Taxonomy induction and enrichment"],"image":"https://s-nlp.github.io/assets/figures/full/p074-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Large Language Models for Creation, Enrichment and Evaluation of Taxonomic Graphs","url":"https://s-nlp.github.io/papers/2026-large-language-models-for-creation-enrichment-and-evaluation.html","description":"The authors study whether language models can infer which concepts are broader or narrower, then use those judgments to extend and revise a taxonomy.","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Viktor Moskvoretskii"},{"@type":"Person","name":"Irina Nikishina"},{"@type":"Person","name":"Ekaterina Neminova"},{"@type":"Person","name":"Alina Lobanova"},{"@type":"Person","name":"Alexander Panchenko"},{"@type":"Person","name":"Chris Biemann"}],"isPartOf":{"@type":"Periodical","name":"Semantic Web"},"identifier":"https://doi.org/10.1177/22104968251404186","about":["Lexical semantics","Taxonomy induction and enrichment"],"image":"https://s-nlp.github.io/assets/figures/full/p074-fig1.webp"}</script>
 <meta name="citation_title" content="Large Language Models for Creation, Enrichment and Evaluation of Taxonomic Graphs">
 <meta name="citation_publication_date" content="2026">
 <meta name="citation_author" content="Viktor Moskvoretskii">
@@ -23,14 +23,15 @@
 <meta name="citation_volume" content="17">
 <meta name="citation_issue" content="1">
 <meta name="citation_doi" content="10.1177/22104968251404186">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2025 – SWJ</p><div class="shortcuts"><a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2025 – SWJ</p><div class="shortcuts"><a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1>Large Language Models for Creation, Enrichment and Evaluation of Taxonomic Graphs</h1>
 <p class="meta authors">Viktor Moskvoretskii, Irina Nikishina, Ekaterina Neminova, Alina Lobanova, Alexander Panchenko, Chris Biemann</p><p class="version"><a href="https://doi.org/10.1177/22104968251404186">Journal article</a></p>
-<div class="overview">
+
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> The authors study whether language models can infer which concepts are broader or narrower, then use those judgments to extend and revise a taxonomy.</p>
 <p><strong>Research impact.</strong> Evaluating proposed links individually and as part of a graph exposes mistakes that only become visible when several relationships interact.</p>
 <p><strong>Potential application.</strong> A terminology database could suggest a broader category for a new entry and flag conflicting placements.</p>
@@ -40,6 +41,7 @@
 <figcaption><a href="https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2026-moskvoretskiietal-swj.pdf#page=4">Figure 1</a>. Examples illustrate how the expected model output changes with the taxonomy task.</figcaption>
 </figure></div>
 
+<p class="compare-more"><a href="../research/taxonomy-enrichment.html">Taxonomy induction and enrichment · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Viktor Moskvoretskii, Irina Nikishina, Ekaterina Neminova, Alina Lobanova, Alexander Panchenko, Chris Biemann (2025): Large Language Models for Creation, Enrichment and Evaluation of Taxonomic Graphs. In Semantic Web Journal. IOS Press.</p><p class="edition-year">DBLP lists 2026 as the publication year for this edition.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://api.dblp.org/v1/rec/journals/semweb/MoskvoretskiiNN26.bib">BibTeX from DBLP</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@article{DBLP:journals/semweb/MoskvoretskiiNN26,
@@ -62,7 +64,11 @@
   bibsource    = {dblp computer science bibliography, https://dblp.org}
 }
 
-</pre></details></section>
+</pre></details>
+<p class="edition-year">Related publication · <a href="../papers/2026-large-language-models-for-creation-enrichment-and-evaluation.html">Large Language Models for Creation, Enrichment and Evaluation of Taxonomic Graphs</a> (2026 · SWJ)</p></section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2024-taxollama.html">TaxoLLaMA: WordNet-based Model for Solving Multiple Lexical Semantic Tasks</a> <small>2024 · ACL</small><p>TaxoLLaMA trains a compact adapter on parent–child relations from WordNet. A common prediction task teaches a language model to propose a broader term for a given concept.</p></li>
+<li><a href="../papers/2024-are-large-language-models-good-at-lexical-semantics.html">Are Large Language Models Good at Lexical Semantics? A Case of Taxonomy Learning</a> <small>2024 · LREC-COLING</small><p>The authors test whether large language models can recover relationships such as “a robin is a bird” and use them to build taxonomies.</p></li>
+<li><a href="../papers/2023-predicting-terms-in-is-a-relations-with-pre.html">Predicting Terms in IS-A Relations with Pre-trained Transformers</a> <small>2023 · Findings of IJCNLP</small><p>The authors train generative models to supply a broader concept for a word or propose narrower terms for a category using its neighbors.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#taxonomy">Taxonomy induction and enrichment</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Unconditional Truthfulness: Learning Unconditional Uncertainty of Large Language Models · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2025-unconditional-truthfulness.html">
-<meta name="description" content="The authors estimate uncertainty across generation steps using attention maps, current token probabilities and recursively computed uncertainty scores.">
+<meta name="description" content="TAD learns how confidence in one generated token depends on earlier tokens. It uses attention patterns to trace those dependencies.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2025-unconditional-truthfulness.html">
 <meta property="og:title" content="Unconditional Truthfulness: Learning Unconditional Uncertainty of Large Language Models">
-<meta property="og:description" content="The authors estimate uncertainty across generation steps using attention maps, current token probabilities and recursively computed uncertainty scores.">
+<meta property="og:description" content="TAD learns how confidence in one generated token depends on earlier tokens. It uses attention patterns to trace those dependencies.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p055-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Unconditional Truthfulness: Learning Unconditional Uncertainty of Large Language Models","url":"https://s-nlp.github.io/papers/2025-unconditional-truthfulness.html","description":"The authors estimate uncertainty across generation steps using attention maps, current token probabilities and recursively computed uncertainty scores.","@type":"ScholarlyArticle","datePublished":"2025","author":[{"@type":"Person","name":"Vazhentsev, Artem"},{"@type":"Person","name":"Fadeeva, Ekaterina"},{"@type":"Person","name":"Xing, Rui"},{"@type":"Person","name":"Kuzmin, Gleb"},{"@type":"Person","name":"Lazichny, Ivan"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Nakov, Preslav"},{"@type":"Person","name":"Baldwin, Timothy"},{"@type":"Person","name":"Panov, Maxim"},{"@type":"Person","name":"Shelmanov, Artem"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing"},"identifier":"https://doi.org/10.18653/v1/2025.emnlp-main.1807","about":["Factuality and uncertainty estimation","Uncertainty and hallucination detection"],"sameAs":"https://aclanthology.org/2025.emnlp-main.1807/","image":"https://s-nlp.github.io/assets/figures/full/p055-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Unconditional Truthfulness: Learning Unconditional Uncertainty of Large Language Models","url":"https://s-nlp.github.io/papers/2025-unconditional-truthfulness.html","description":"TAD learns how confidence in one generated token depends on earlier tokens. It uses attention patterns to trace those dependencies.","@type":"ScholarlyArticle","datePublished":"2025","author":[{"@type":"Person","name":"Vazhentsev, Artem"},{"@type":"Person","name":"Fadeeva, Ekaterina"},{"@type":"Person","name":"Xing, Rui"},{"@type":"Person","name":"Kuzmin, Gleb"},{"@type":"Person","name":"Lazichny, Ivan"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Nakov, Preslav"},{"@type":"Person","name":"Baldwin, Timothy"},{"@type":"Person","name":"Panov, Maxim"},{"@type":"Person","name":"Shelmanov, Artem"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing"},"identifier":"https://doi.org/10.18653/v1/2025.emnlp-main.1807","about":["Factuality and uncertainty estimation","Uncertainty and hallucination detection"],"sameAs":"https://aclanthology.org/2025.emnlp-main.1807/","image":"https://s-nlp.github.io/assets/figures/full/p055-fig1.webp"}</script>
 <meta name="citation_title" content="Unconditional Truthfulness: Learning Unconditional Uncertainty of Large Language Models">
 <meta name="citation_publication_date" content="2025">
 <meta name="citation_author" content="Vazhentsev, Artem">
@@ -28,15 +28,16 @@
 <meta name="citation_isbn" content="979-8-89176-332-6">
 <meta name="citation_firstpage" content="35673">
 <meta name="citation_lastpage" content="35694">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2025.emnlp-main.1807.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2025 – EMNLP</p><div class="shortcuts"><a href="https://aclanthology.org/2025.emnlp-main.1807.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2025 – EMNLP</p><div class="shortcuts"><a href="https://aclanthology.org/2025.emnlp-main.1807/">Original paper</a> <a href="https://aclanthology.org/2025.emnlp-main.1807.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/2025.emnlp-main.1807/">Unconditional Truthfulness: Learning Unconditional Uncertainty of Large Language Models</a></h1>
 <p class="meta authors">Artem Vazhentsev, Ekaterina Fadeeva, Rui Xing, Gleb Kuzmin, Ivan Lazichny, Alexander Panchenko, Preslav Nakov, Timothy Baldwin, Maxim Panov, Artem Shelmanov</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2025.emnlp-main.1807/">ACL Anthology</a></div>
+<p>Uncertainty quantification (UQ) has emerged as a promising approach for detecting hallucinations and low-quality output of Large Language Models (LLMs). However, obtaining proper uncertainty scores is complicated by the conditional dependency between the generation steps of an autoregressive LLM, because it is hard to model it explicitly. Here, we propose to learn this dependency from attention-based features. In particular, we train a regression model that leverages LLM attention maps, probabilities on the current generation step, and recurrently computed uncertainty scores from previously generated tokens. To incorporate the recurrent features, we also suggest a two-staged training procedure. Our experimental evaluation on ten datasets and three LLMs shows that the proposed method is highly effective for selective generation, achieving substantial improvements over rivaling unsupervised and supervised approaches.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> TAD learns how confidence in one generated token depends on earlier tokens. It uses attention patterns to trace those dependencies.</p>
 <p><strong>Research impact.</strong> Across ten datasets and three language models, accounting for these links improved decisions about when to withhold an unreliable answer.</p>
 <p><strong>Potential application.</strong> An assistant could request a source check when several claims depend on an uncertain name introduced early in the response.</p>
@@ -45,8 +46,8 @@
 <a class="figure-button" href="../assets/figures/full/p055-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p055-fig1.webp" alt="The diagram follows how uncertainty propagates from one generation step to the next."></a>
 <figcaption><a href="https://aclanthology.org/2025.emnlp-main.1807.pdf#page=2">Figure 1</a>. The diagram follows how uncertainty propagates from one generation step to the next.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2025.emnlp-main.1807/">ACL Anthology</a></div>
-<p>Uncertainty quantification (UQ) has emerged as a promising approach for detecting hallucinations and low-quality output of Large Language Models (LLMs). However, obtaining proper uncertainty scores is complicated by the conditional dependency between the generation steps of an autoregressive LLM, because it is hard to model it explicitly. Here, we propose to learn this dependency from attention-based features. In particular, we train a regression model that leverages LLM attention maps, probabilities on the current generation step, and recurrently computed uncertainty scores from previously generated tokens. To incorporate the recurrent features, we also suggest a two-staged training procedure. Our experimental evaluation on ten datasets and three LLMs shows that the proposed method is highly effective for selective generation, achieving substantial improvements over rivaling unsupervised and supervised approaches.</p></section>
+
+<p class="compare-more"><a href="../research/hallucination-detection.html">Hallucination detection and uncertainty estimation · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Artem Vazhentsev, Ekaterina Fadeeva, Rui Xing, Gleb Kuzmin, Ivan Lazichny, Alexander Panchenko, Preslav Nakov, Timothy Baldwin, Maxim Panov, Artem Shelmanov (2025): Unconditional Truthfulness: Learning Unconditional Uncertainty of Large Language Models. In Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, Suzhou, China. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2025.emnlp-main.1807.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{vazhentsev-etal-2025-unconditional,
@@ -76,7 +77,11 @@
     ISBN = "979-8-89176-332-6"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2026-evolutionary-search-for-automated-design-of-uncertainty-quantification.html">Evolutionary Search for Automated Design of Uncertainty Quantification Methods</a> <small>2026 · ACL</small><p>The authors ask a language model to write programs that score uncertainty. An evolutionary search tests these programs and revises the most promising ones.</p></li>
+<li><a href="../papers/2026-deeppavlov-strikes-back.html">DeepPavlov Strikes Back: A Toolkit for Improving LLM Reliability and Trustworthiness</a> <small>2026 · EACL</small><p>DeepPavlov 1.1 brings language processing tools and methods for checking generated answers into an open-source toolkit.</p></li>
+<li><a href="../papers/2025-benchmarking-uncertainty-quantification-methods-for-large-language-mod.html">Benchmarking Uncertainty Quantification Methods for Large Language Models with LM-Polygraph</a> <small>2025 · TACL</small><p>The LM-Polygraph benchmark compares uncertainty estimates and confidence normalization across eleven generation tasks. It tests how answer quality changes as a system sets aside its least certain responses.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#uncertainty">Uncertainty and hallucination detection</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

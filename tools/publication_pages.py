@@ -9,6 +9,7 @@ import unicodedata
 from urllib.parse import urlsplit
 
 import bibtex
+import discovery
 
 
 BASE = 'https://s-nlp.github.io/'
@@ -109,7 +110,7 @@ def people(record, fields):
     return [s.strip() for s in re.split(r',\s*(?!\s*(?:[A-Z]\.\s*)+(?:,|$))', text) if s.strip()]
 
 
-def publication_metadata(r, fields, url, preview):
+def publication_metadata(r, fields, url, preview, notes, contribution):
     people_list = people(r, fields)
     role = 'editor' if r['kind'].lower().startswith('edited') else 'author'
     kind = 'Book' if r['book'] else 'ScholarlyArticle'
@@ -135,8 +136,13 @@ def publication_metadata(r, fields, url, preview):
         schema['about'] = [r['area'], r['findingTitle']]
     if fields.get('url', '').startswith('https://aclanthology.org/'):
         schema['sameAs'] = fields['url']
-        tags.append(('pdf_url', fields['url'].rstrip('/') + '.pdf'))
-    description = preview.get('text') or r['citation']
+    if notes.get('aclCopy'):
+        tags.append(('pdf_url', BASE + 'papers/' + r['slug'] + '.pdf'))
+    if notes.get('method'):
+        schema['keywords'] = notes['method']
+    description = contribution or preview.get('text') or r['citation']
+    if notes.get('method') and notes['method'].split(' · ')[0] not in description:
+        description = notes['method'].split(' · ')[0] + ' · ' + description
     description = ' '.join(description.split())
     if len(description) > 168:
         end = description.rfind('. ', 75, 168)
@@ -160,16 +166,6 @@ def highlights(root):
                 raise ValueError(f'Check Top papers article {page.name}#{key}')
             result[key] = (info[1], '\n'.join(overview), figures[0].replace('src="assets/', 'src="../assets/'),
                            f'../{page.name}#{key}')
-    return result
-
-
-def resource_links(root):
-    """Connect only projects that explicitly cite the paper on the Resources page."""
-    result = {}
-    html = (root / 'resources.html').read_text(encoding='utf-8')
-    for key, block in re.findall(r'<article [^>]*id="([^"]+)"[^>]*>(.*?)</article>', html, re.S):
-        for url in re.findall(r'<a href="([^"]+)">Paper</a>', block):
-            result[unescape(url)] = f'../resources.html#{key}'
     return result
 
 
@@ -243,9 +239,12 @@ def citation_html(r, item, fields):
 <details><summary>View BibTeX</summary><pre id="bib-entry">{escape(item['text'], quote=False)}</pre></details>'''
 
 
-def paper_page(r, preview, item, fields, canonical, notes, featured, resources, template):
+def paper_page(r, preview, item, fields, canonical, notes, featured, library, template):
     header, footer, css, scripts, viewer = template
-    head = publication_metadata(r, fields, canonical, preview)
+    slug = r['slug']
+    if notes.get('doi') and not fields.get('doi'):
+        fields = dict(fields, doi=notes['doi'])
+    head = publication_metadata(r, fields, canonical, preview, notes, library.contributions[slug])
     title = escape(r['title'])
     link = preview.get('url') or r['url']
     target = link
@@ -275,16 +274,37 @@ def paper_page(r, preview, item, fields, canonical, notes, featured, resources, 
     pdf = notes.get('pdf')
     if not version and link.startswith('https://aclanthology.org/') and not r['book']:
         pdf = link.rstrip('/') + '.pdf'
-    if pdf:
+    if notes.get('aclCopy'):
+        pdf = slug + '.pdf'
+    if target and not version:
+        label = 'Original source' if r['book'] else 'Original paper'
+        actions.append(f'<a href="{escape(target)}">{label}</a>')
+    if pdf and pdf != target:
         actions.append(f'<a href="{escape(pdf)}">PDF</a>')
     if abstract:
         actions.append('<a href="#abstract">Abstract</a>')
     actions.append('<a href="#cite">Cite</a>')
-    if link in resources and not version:
-        actions.append(f'<a href="{resources[link]}">Resources</a>')
+    if overview:
+        actions.append('<a href="#summary">Summary</a>')
+    if notes.get('dataset'):
+        actions.append('<a href="#example">Python example</a>')
+    direct = discovery.anchors(library.links[slug])
+    if direct:
+        actions.append(direct)
+    guide = library.guides.get(r.get('finding'))
+    guide_link = ''
+    if guide:
+        guide_link = (f'<p class="compare-more"><a href="../research/{guide["path"]}.html">'
+                      f'{escape(guide["title"])} · Compare approaches →</a></p>')
+    project = notes.get('project') or notes.get('implementation')
+    if project:
+        more.append(f'<a href="../resources.html#{project}">Resources</a>')
     if r.get('finding'):
         more.append(f'<a href="../findings.html#{r["finding"]}">{escape(r["findingTitle"])}</a>')
     more.append('<a href="../publications.html">All publications</a>')
+    method = notes.get('method', '')
+    subtitle = '' if not method or method.lower() in r['title'].lower() else (
+        f'<p class="method-name">{escape(method)}</p>')
     reference = ''
     if version and link:
         reference = f'<p class="version"><a href="{escape(link)}">{escape(version)}</a></p>'
@@ -297,27 +317,37 @@ def paper_page(r, preview, item, fields, canonical, notes, featured, resources, 
 <main id="main" class="publication wrap">
 <article>
 <div class="paper-heading"><p class="meta">{info}</p><div class="shortcuts">{' '.join(actions)}</div></div>
-<h1>{title}</h1>
+<h1>{title}</h1>{subtitle}
 <p class="meta authors">{escape(r['authors'])}</p>{reference}
-<div class="overview">
+{abstract}
+<div class="overview" id="summary">
 {overview}
 </div>
 {figure}
-{abstract}
-<section id="cite"><h2>Citation</h2><p>{escape(r['citation'])}</p>{citation_html(r, item, fields)}</section>
+{library.dataset_example(slug)}
+{guide_link}
+<section id="cite"><h2>Citation</h2><p>{escape(r['citation'])}</p>{citation_html(r, item, fields)}
+{library.paper_resources(slug)}</section>
+{library.related(r)}
 </article>
 <div class="explore">{' '.join(more)}</div>
 </main>{viewer if figure else ''}{footer}</body></html>
 '''
 
 
-def generate(root, records, previews, identity, template, script):
+def generate(root, records, previews, identity, library, template, script):
     cache = bibtex.read_cache(root)
     edits = json.loads((root / 'tools/catalogue-edits.json').read_text(encoding='utf-8'))
     details = edits.get('citationFields', {})
-    notes = json.loads((root / 'tools/paper-notes.json').read_text(encoding='utf-8'))
     featured = highlights(root)
-    resources = resource_links(root)
+    for slug in library.records:
+        note = library.notes[slug]
+        if 'highlight' in note:
+            paragraph = featured[note['highlight']][1].split('</strong>', 1)[1].split('</p>', 1)[0]
+            library.contributions[slug] = unescape(re.sub('<[^>]+>', '', paragraph)).strip()
+        else:
+            library.contributions[slug] = note.get('contribution', '')
+
     def asset(name):
         version = hashlib.sha256((root / 'assets' / name).read_bytes()).hexdigest()[:12]
         return f'assets/{name}?v={version}'
@@ -328,11 +358,21 @@ def generate(root, records, previews, identity, template, script):
     footer = re.search(r'<footer>.*?</footer>', template, re.S)[0]
     def relative(html):
         return re.sub(r'href="(?!https?://|#)', 'href="../', html)
+    main_header, main_footer = header, footer
     header = relative(header).replace('aria-current="page"', 'aria-current="location"')
     footer = relative(footer)
     layout = (header, footer, css, scripts, viewer)
     urls = [BASE + ('' if name == 'index.html' else name) for name in DESCRIPTIONS]
-    outputs = {}
+    index_path = 'publication-index.html'
+    urls.append(BASE + index_path)
+    index_meta = metadata('Publications by year', 'All S-NLP publications, grouped by year.',
+                          BASE + index_path, {'@type': 'CollectionPage'})
+    index_page = (f'<!doctype html>\n<html lang="en"><head><meta charset="utf-8">'
+                  f'<meta name="viewport" content="width=device-width, initial-scale=1">'
+                  f'<title>Publications by year · S-NLP</title>\n{index_meta}\n'
+                  f'<link rel="stylesheet" href="{css}"></head>\n'
+                  f'<body>{main_header}\n{library.index()}\n{main_footer}</body></html>\n')
+    outputs = {root / index_path: index_page}
     canonical = {}
     count = 0
     for r in sorted(records, key=lambda r: (-r['year'], r['slug'])):
@@ -351,11 +391,26 @@ def generate(root, records, previews, identity, template, script):
         else:
             item, fields = bibtex.from_citation(r, people(r, {}), details.get(slug, {}))
             r['generatedBibtex'] = item
+        if fields.get('doi'):
+            library.notes[slug]['doi'] = plain(fields['doi'])
         if url == BASE + path:
             urls.append(url)
-        content = {**notes.get(slug, {}), **r.pop('paperNotes', {})}
+        content = library.notes[slug]
         outputs[root / path] = paper_page(r, previews.get(identity(r), {}), item, fields, url,
-                                          content, featured, resources, layout)
+                                          content, featured, library, layout)
+    for topic, guide in library.guides.items():
+        if not library.by_topic[topic]:
+            continue
+        if not re.fullmatch('[a-z0-9-]+', guide['path']):
+            raise ValueError(f'Invalid topic URL for {topic}')
+        path = 'research/' + guide['path'] + '.html'
+        if root / path in outputs:
+            raise ValueError(f'Duplicate URL for {topic}')
+        urls.append(BASE + path)
+        meta = metadata(guide['title'], guide['intro'], BASE + path, {'@type': 'CollectionPage'})
+        guide_header = header.replace('aria-current="location" ', '').replace(
+            'href="../findings.html"', 'aria-current="location" href="../findings.html"')
+        outputs[root / path] = library.guide(topic, guide, (guide_header, footer, css), meta, outputs)
     print(f'{count} records with verified BibTeX, {len(records) - count} generated from citation details')
     outputs[root / 'sitemap.xml'] = ('<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +

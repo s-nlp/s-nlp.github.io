@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>S3: A Simple Strong Sample-effective Multimodal Dialog System · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2024-s3-a-simple-strong-sample-effective-multimodal-dialog.html">
-<meta name="description" content="“In this work, we present a conceptually simple yet powerful baseline for multimodal dialog task, an S3 model, that achieves near state-of-the-art results on…”">
+<meta name="description" content="S3 builds a visual dialogue model on a strong language model using a relatively small collection of multimodal examples.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2024-s3-a-simple-strong-sample-effective-multimodal-dialog.html">
 <meta property="og:title" content="S3: A Simple Strong Sample-effective Multimodal Dialog System">
-<meta property="og:description" content="“In this work, we present a conceptually simple yet powerful baseline for multimodal dialog task, an S3 model, that achieves near state-of-the-art results on…”">
+<meta property="og:description" content="S3 builds a visual dialogue model on a strong language model using a relatively small collection of multimodal examples.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p107-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"S3: A Simple Strong Sample-effective Multimodal Dialog System","url":"https://s-nlp.github.io/papers/2024-s3-a-simple-strong-sample-effective-multimodal-dialog.html","description":"“In this work, we present a conceptually simple yet powerful baseline for multimodal dialog task, an S3 model, that achieves near state-of-the-art results on…”","@type":"ScholarlyArticle","datePublished":"2024","author":[{"@type":"Person","name":"Elisei Rykov"},{"@type":"Person","name":"Egor Malkershin"},{"@type":"Person","name":"Alexander Panchenko"}],"isPartOf":{"@type":"Book","name":"Natural Language Processing and Information Systems - 29th International Conference on Applications of Natural Language to Information Systems, NLDB 2024, Turin, Italy, June 25-27, 2024, Proceedings, Part I"},"identifier":"https://doi.org/10.1007/978-3-031-70239-6_17","about":["Multilingual and multimodal NLP","Multimodal learning and dialogue"],"image":"https://s-nlp.github.io/assets/figures/full/p107-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"S3: A Simple Strong Sample-effective Multimodal Dialog System","url":"https://s-nlp.github.io/papers/2024-s3-a-simple-strong-sample-effective-multimodal-dialog.html","description":"S3 builds a visual dialogue model on a strong language model using a relatively small collection of multimodal examples.","@type":"ScholarlyArticle","datePublished":"2024","author":[{"@type":"Person","name":"Elisei Rykov"},{"@type":"Person","name":"Egor Malkershin"},{"@type":"Person","name":"Alexander Panchenko"}],"isPartOf":{"@type":"Book","name":"Natural Language Processing and Information Systems - 29th International Conference on Applications of Natural Language to Information Systems, NLDB 2024, Turin, Italy, June 25-27, 2024, Proceedings, Part I"},"identifier":"https://doi.org/10.1007/978-3-031-70239-6_17","about":["Multilingual and multimodal NLP","Multimodal learning and dialogue"],"image":"https://s-nlp.github.io/assets/figures/full/p107-fig1.webp"}</script>
 <meta name="citation_title" content="S3: A Simple Strong Sample-effective Multimodal Dialog System">
 <meta name="citation_publication_date" content="2024">
 <meta name="citation_author" content="Elisei Rykov">
@@ -21,14 +21,16 @@
 <meta name="citation_doi" content="10.1007/978-3-031-70239-6_17">
 <meta name="citation_firstpage" content="241">
 <meta name="citation_lastpage" content="255">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2024 – NLDB</p><div class="shortcuts"><a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2024 – NLDB</p><div class="shortcuts"><a href="https://doi.org/10.1007/978-3-031-70239-6_17">Original paper</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://doi.org/10.1007/978-3-031-70239-6_17">S3: A Simple Strong Sample-effective Multimodal Dialog System</a></h1>
 <p class="meta authors">Rykov. E., Malkershin, E., Panchenko, A.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://arxiv.org/abs/2406.18305">arXiv preprint</a></div>
+<p>In this work, we present a conceptually simple yet powerful baseline for the multimodal dialog task, an S3 model, that achieves near state-of-the-art results on two compelling leaderboards: MMMU and AI Journey Contest 2023. The system is based on a pre-trained large language model, pre-trained modality encoders for image and audio, and a trainable modality projector. The proposed effective data mixture for training such an architecture demonstrates that a multimodal model based on a strong language model and trained on a small amount of multimodal data can perform efficiently in the task of multimodal dialog.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> S3 builds a visual dialogue model on a strong language model using a relatively small collection of multimodal examples.</p>
 <p><strong>Research impact.</strong> Its results establish a useful baseline for measuring how much additional image–dialogue training contributes.</p>
 <p><strong>Potential application.</strong> A museum could prototype a system that answers follow-up questions about an exhibit from a small set of annotated images.</p>
@@ -37,8 +39,8 @@
 <a class="figure-button" href="../assets/figures/full/p107-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p107-fig1.webp" alt="An example conversation shows how an image supplies context across turns."></a>
 <figcaption><a href="https://arxiv.org/pdf/2406.18305#page=2">Figure 1</a>. An example conversation shows how an image supplies context across turns.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://arxiv.org/abs/2406.18305">arXiv preprint</a></div>
-<p>In this work, we present a conceptually simple yet powerful baseline for the multimodal dialog task, an S3 model, that achieves near state-of-the-art results on two compelling leaderboards: MMMU and AI Journey Contest 2023. The system is based on a pre-trained large language model, pre-trained modality encoders for image and audio, and a trainable modality projector. The proposed effective data mixture for training such an architecture demonstrates that a multimodal model based on a strong language model and trained on a small amount of multimodal data can perform efficiently in the task of multimodal dialog.</p></section>
+
+<p class="compare-more"><a href="../research/multimodal-dialogue.html">Multimodal learning and dialogue · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Rykov. E., Malkershin, E., Panchenko, A. (2024): S3: A Simple Strong Sample-effective Multimodal Dialog System. In Proceedings of the 29th International Conference on Natural Language &amp; Information Systems (NLDB). Turin, Italy. Lecture Notes in Computer Science, Springer-Nature.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://api.dblp.org/v1/rec/conf/nldb/RykovMP24.bib">BibTeX from DBLP</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{DBLP:conf/nldb/RykovMP24,
@@ -66,7 +68,11 @@
   bibsource    = {dblp computer science bibliography, https://dblp.org}
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2026-a-multimodal-corpus-for-natural-language-understanding.html">A Multimodal Corpus for Natural Language Understanding in Russian and Tatar</a> <small>2026 · IJCNLP</small><p>This corpus pairs Russian and Tatar text with native-speaker recordings. A system has to infer the speaker’s goal and extract details such as a place or date.</p></li>
+<li><a href="../papers/2026-multimodal-evaluation-of-russian-language-architectures.html">Multimodal Evaluation of Russian-language Architectures</a> <small>2026 · EACL</small><p>MERA Multi brings several kinds of multimodal evaluation into a common Russian-language benchmark.</p></li>
+<li><a href="../papers/2024-omnidialog.html">OmniDialog: A Multimodal Benchmark for Generalization Across Text, Visual, and Audio Modalities</a> <small>2024 · GenBench @ EMNLP</small><p>OmniDialog tests whether a conversational model can use evidence supplied in different formats as a dialogue unfolds.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#multimodal">Multimodal learning and dialogue</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

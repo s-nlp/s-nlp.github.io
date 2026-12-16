@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Predicting Terms in IS-A Relations with Pre-trained Transformers · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2023-predicting-terms-in-is-a-relations-with-pre.html">
-<meta name="description" content="“In this paper, we explore the ability of the generative transformers to predict objects in IS-A (hypo-hypernym) relations.”">
+<meta name="description" content="The authors train generative models to supply a broader concept for a word or propose narrower terms for a category using its neighbors.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2023-predicting-terms-in-is-a-relations-with-pre.html">
 <meta property="og:title" content="Predicting Terms in IS-A Relations with Pre-trained Transformers">
-<meta property="og:description" content="“In this paper, we explore the ability of the generative transformers to predict objects in IS-A (hypo-hypernym) relations.”">
+<meta property="og:description" content="The authors train generative models to supply a broader concept for a word or propose narrower terms for a category using its neighbors.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p131-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Predicting Terms in IS-A Relations with Pre-trained Transformers","url":"https://s-nlp.github.io/papers/2023-predicting-terms-in-is-a-relations-with-pre.html","description":"“In this paper, we explore the ability of the generative transformers to predict objects in IS-A (hypo-hypernym) relations.”","@type":"ScholarlyArticle","datePublished":"2023","author":[{"@type":"Person","name":"Nikishina, Irina"},{"@type":"Person","name":"Chernomorchenko, Polina"},{"@type":"Person","name":"Demidova, Anastasiia"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Biemann, Chris"}],"isPartOf":{"@type":"Book","name":"Findings of the Association for Computational Linguistics: IJCNLP-AACL 2023 (Findings)"},"identifier":"https://doi.org/10.18653/v1/2023.findings-ijcnlp.12","about":["Lexical semantics","Taxonomy induction and enrichment"],"sameAs":"https://aclanthology.org/2023.findings-ijcnlp.12/","image":"https://s-nlp.github.io/assets/figures/full/p131-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Predicting Terms in IS-A Relations with Pre-trained Transformers","url":"https://s-nlp.github.io/papers/2023-predicting-terms-in-is-a-relations-with-pre.html","description":"The authors train generative models to supply a broader concept for a word or propose narrower terms for a category using its neighbors.","@type":"ScholarlyArticle","datePublished":"2023","author":[{"@type":"Person","name":"Nikishina, Irina"},{"@type":"Person","name":"Chernomorchenko, Polina"},{"@type":"Person","name":"Demidova, Anastasiia"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Biemann, Chris"}],"isPartOf":{"@type":"Book","name":"Findings of the Association for Computational Linguistics: IJCNLP-AACL 2023 (Findings)"},"identifier":"https://doi.org/10.18653/v1/2023.findings-ijcnlp.12","about":["Lexical semantics","Taxonomy induction and enrichment"],"sameAs":"https://aclanthology.org/2023.findings-ijcnlp.12/","image":"https://s-nlp.github.io/assets/figures/full/p131-fig1.webp"}</script>
 <meta name="citation_title" content="Predicting Terms in IS-A Relations with Pre-trained Transformers">
 <meta name="citation_publication_date" content="2023">
 <meta name="citation_author" content="Nikishina, Irina">
@@ -22,15 +22,16 @@
 <meta name="citation_doi" content="10.18653/v1/2023.findings-ijcnlp.12">
 <meta name="citation_firstpage" content="134">
 <meta name="citation_lastpage" content="148">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2023.findings-ijcnlp.12.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2023 – AACL</p><div class="shortcuts"><a href="https://aclanthology.org/2023.findings-ijcnlp.12.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2023 – Findings of IJCNLP</p><div class="shortcuts"><a href="https://aclanthology.org/2023.findings-ijcnlp.12/">Original paper</a> <a href="https://aclanthology.org/2023.findings-ijcnlp.12.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/2023.findings-ijcnlp.12/">Predicting Terms in IS-A Relations with Pre-trained Transformers</a></h1>
 <p class="meta authors">Nikishina, I., Chernomorchenko, P., Demidova, A., Panchenko, A., and Biemann, C.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2023.findings-ijcnlp.12/">ACL Anthology</a></div>
+<p>In this paper, we explore the ability of the generative transformers to predict objects in IS-A (hypo-hypernym) relations. We solve the task for both directions of the relations: we learn to predict hypernyms given the input word and hyponyms, given the input concept and its neighbourhood from the taxonomy. To the best of our knowledge, this is the first paper which provides a comprehensive analysis of transformer-based models for the task of hypernymy extraction. Apart from the standard finetuning of various generative models, we experiment with different input formats and prefixes, zeroand few-shot learning strategies, and generation parameters. Results show that higher performance on both subtasks can be achieved by generative transformers with no additional data (like definitions or lemma names). Such models have phenomenally high abilities at the task given a little training and proper prompts in comparison to specialized rule-based and statistical methods as well as encoder-based transformer models.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> The authors train generative models to supply a broader concept for a word or propose narrower terms for a category using its neighbors.</p>
 <p><strong>Research impact.</strong> A small amount of training and carefully framed prompts made generative models competitive with specialized methods in both directions.</p>
 <p><strong>Potential application.</strong> A terminology editor could look for missing subtypes of “vehicle” or find where to attach a newly coined term.</p>
@@ -39,8 +40,8 @@
 <a class="figure-button" href="../assets/figures/full/p131-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p131-fig1.webp" alt="Two versions of the task ask the model to extend a taxonomy in opposite directions."></a>
 <figcaption><a href="https://aclanthology.org/2023.findings-ijcnlp.12.pdf#page=1">Figure 1</a>. Two versions of the task ask the model to extend a taxonomy in opposite directions.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2023.findings-ijcnlp.12/">ACL Anthology</a></div>
-<p>In this paper, we explore the ability of the generative transformers to predict objects in IS-A (hypo-hypernym) relations. We solve the task for both directions of the relations: we learn to predict hypernyms given the input word and hyponyms, given the input concept and its neighbourhood from the taxonomy. To the best of our knowledge, this is the first paper which provides a comprehensive analysis of transformer-based models for the task of hypernymy extraction. Apart from the standard finetuning of various generative models, we experiment with different input formats and prefixes, zeroand few-shot learning strategies, and generation parameters. Results show that higher performance on both subtasks can be achieved by generative transformers with no additional data (like definitions or lemma names). Such models have phenomenally high abilities at the task given a little training and proper prompts in comparison to specialized rule-based and statistical methods as well as encoder-based transformer models.</p></section>
+
+<p class="compare-more"><a href="../research/taxonomy-enrichment.html">Taxonomy induction and enrichment · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Nikishina, I., Chernomorchenko, P., Demidova, A., Panchenko, A., and Biemann, C. (2023): Predicting Terms in IS-A Relations with Pre-trained Transformers. In Proceedings of the 13th International Joint Conference on Natural Language Processing and the 3rd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (AACL-IJCNLP). Nusa Dua, Bali, Indonesia. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2023.findings-ijcnlp.12.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{nikishina-etal-2023-predicting,
@@ -67,7 +68,11 @@
     pages = "134--148"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2026-large-language-models-for-creation-enrichment-and-evaluation.html">Large Language Models for Creation, Enrichment and Evaluation of Taxonomic Graphs</a> <small>2026 · SWJ</small><p>The study examines whether language models can build a hierarchy of concepts, extend it with new terms and repair incorrect links.</p></li>
+<li><a href="../papers/2024-taxollama.html">TaxoLLaMA: WordNet-based Model for Solving Multiple Lexical Semantic Tasks</a> <small>2024 · ACL</small><p>TaxoLLaMA trains a compact adapter on parent–child relations from WordNet. A common prediction task teaches a language model to propose a broader term for a given concept.</p></li>
+<li><a href="../papers/2024-are-large-language-models-good-at-lexical-semantics.html">Are Large Language Models Good at Lexical Semantics? A Case of Taxonomy Learning</a> <small>2024 · LREC-COLING</small><p>The authors test whether large language models can recover relationships such as “a robin is a bird” and use them to build taxonomies.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#taxonomy">Taxonomy induction and enrichment</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

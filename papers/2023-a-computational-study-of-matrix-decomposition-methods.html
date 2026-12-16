@@ -2,14 +2,14 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A Computational Study of Matrix Decomposition Methods for Compression of Pre-trained Transformers · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2023-a-computational-study-of-matrix-decomposition-methods.html">
-<meta name="description" content="The authors compare matrix decompositions for compressing Transformers and test whether Fisher information helps preserve task performance.">
+<meta name="description" content="This computational study compares ways to split a Transformer’s large weight matrices into smaller components.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2023-a-computational-study-of-matrix-decomposition-methods.html">
 <meta property="og:title" content="A Computational Study of Matrix Decomposition Methods for Compression of Pre-trained Transformers">
-<meta property="og:description" content="The authors compare matrix decompositions for compressing Transformers and test whether Fisher information helps preserve task performance.">
+<meta property="og:description" content="This computational study compares ways to split a Transformer’s large weight matrices into smaller components.">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"A Computational Study of Matrix Decomposition Methods for Compression of Pre-trained Transformers","url":"https://s-nlp.github.io/papers/2023-a-computational-study-of-matrix-decomposition-methods.html","description":"The authors compare matrix decompositions for compressing Transformers and test whether Fisher information helps preserve task performance.","@type":"ScholarlyArticle","datePublished":"2023","author":[{"@type":"Person","name":"Pletenev, Sergey"},{"@type":"Person","name":"Chekalina, Viktoriia"},{"@type":"Person","name":"Moskovskiy, Daniil"},{"@type":"Person","name":"Seleznev, Mikhail"},{"@type":"Person","name":"Zagoruyko, Sergey"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 37th Pacific Asia Conference on Language, Information and Computation"},"about":["Efficient NLP and active learning","Model compression and fine-tuning"],"sameAs":"https://aclanthology.org/2023.paclic-1.73/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"A Computational Study of Matrix Decomposition Methods for Compression of Pre-trained Transformers","url":"https://s-nlp.github.io/papers/2023-a-computational-study-of-matrix-decomposition-methods.html","description":"This computational study compares ways to split a Transformer’s large weight matrices into smaller components.","@type":"ScholarlyArticle","datePublished":"2023","author":[{"@type":"Person","name":"Pletenev, Sergey"},{"@type":"Person","name":"Chekalina, Viktoriia"},{"@type":"Person","name":"Moskovskiy, Daniil"},{"@type":"Person","name":"Seleznev, Mikhail"},{"@type":"Person","name":"Zagoruyko, Sergey"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 37th Pacific Asia Conference on Language, Information and Computation"},"about":["Efficient NLP and active learning","Model compression and fine-tuning"],"sameAs":"https://aclanthology.org/2023.paclic-1.73/"}</script>
 <meta name="citation_title" content="A Computational Study of Matrix Decomposition Methods for Compression of Pre-trained Transformers">
 <meta name="citation_publication_date" content="2023">
 <meta name="citation_author" content="Pletenev, Sergey">
@@ -21,22 +21,23 @@
 <meta name="citation_conference_title" content="Proceedings of the 37th Pacific Asia Conference on Language, Information and Computation">
 <meta name="citation_firstpage" content="723">
 <meta name="citation_lastpage" content="742">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2023.paclic-1.73.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2023 – PACLIC</p><div class="shortcuts"><a href="https://aclanthology.org/2023.paclic-1.73.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2023 – PACLIC</p><div class="shortcuts"><a href="https://aclanthology.org/2023.paclic-1.73/">Original paper</a> <a href="https://aclanthology.org/2023.paclic-1.73.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/2023.paclic-1.73/">A Computational Study of Matrix Decomposition Methods for Compression of Pre-trained Transformers</a></h1>
 <p class="meta authors">Sergey Pletenev, Viktoriia Chekalina, Daniil Moskovskiy, Mikhail Seleznev, Sergey Zagoruyko, Alexander Panchenko</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2023.paclic-1.73/">ACL Anthology</a></div>
+<p>Transformer-based models have significantly advanced the field of Natural Language Processing. However, their large size and computational complexity present challenges. As a result, there is considerable interest in developing approaches to compress these models without compromising their performance on specific tasks. This paper presents a comparative study of low-rank matrix and tensor factorization techniques for compressing Transformer-based models. Specifically, we apply Singular Value Decomposition (SVD) and Tensor Train Matrix (TTM) decomposition to represent the fully connected layers in a compressed form. Following Hsu et al. (2022), we extend the FWSVD approach by adding Fisher information to the TTM decomposition and present a novel method called FWTTM. Our experimental results indicate that the efficiency of these methods varies with the compression level. Notably, integrating Fisher information to align task and decomposition objectives enhances the performance of factorized with TTM transformer-based models and encoder-decoders.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> This computational study compares ways to split a Transformer’s large weight matrices into smaller components.</p>
 <p><strong>Research impact.</strong> The best choice depends on the compression target. Weighting the approximation by how much parameters matter to the task improved results for tensor-train models.</p>
 <p><strong>Potential application.</strong> A model engineer could compare decompositions at the same parameter budget before selecting one for a device.</p>
 </div>
 
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2023.paclic-1.73/">ACL Anthology</a></div>
-<p>Transformer-based models have significantly advanced the field of Natural Language Processing. However, their large size and computational complexity present challenges. As a result, there is considerable interest in developing approaches to compress these models without compromising their performance on specific tasks. This paper presents a comparative study of low-rank matrix and tensor factorization techniques for compressing Transformer-based models. Specifically, we apply Singular Value Decomposition (SVD) and Tensor Train Matrix (TTM) decomposition to represent the fully connected layers in a compressed form. Following Hsu et al. (2022), we extend the FWSVD approach by adding Fisher information to the TTM decomposition and present a novel method called FWTTM. Our experimental results indicate that the efficiency of these methods varies with the compression level. Notably, integrating Fisher information to align task and decomposition objectives enhances the performance of factorized with TTM transformer-based models and encoder-decoders.</p></section>
+
+<p class="compare-more"><a href="../research/efficient-fine-tuning.html">Model compression and efficient fine-tuning · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Sergey Pletenev, Viktoriia Chekalina, Daniil Moskovskiy, Mikhail Seleznev, Sergey Zagoruyko, Alexander Panchenko (2023): A Computational Study of Matrix Decomposition Methods for Compression of Pre-trained Transformers. Proceedings of the 37th Pacific Asia Conference on Language, Information and Computation. 2023.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2023.paclic-1.73.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{pletenev-etal-2023-computational,
@@ -67,7 +68,11 @@
     pages = "723--742"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2026-scalable-kronecker-factored-fisher-approximation-for-neural-network.html">Scalable Kronecker-Factored Fisher Approximation for Neural Network Parameter Sensitivity</a> <small>2026 · ICML</small><p>The Fisher information matrix estimates how sensitive a network is to changes in its parameters. Matrix-free Fisher Factorization captures correlations without storing the enormous full matrix.</p></li>
+<li><a href="../papers/2025-memory-efficient-lm-compression-using-fisher-information-from.html">Memory Efficient LM Compression using Fisher Information from Low-Rank Representations</a> <small>2025 · NLDB</small><p>The study reduces the memory needed to compress a language model by estimating which parts of its weight matrices matter most.</p></li>
+<li><a href="../papers/2023-efficient-gpt-model-pre-training-using-tensor-train.html">Efficient GPT Model Pre-training using Tensor Train Matrix Representation</a> <small>2023 · PACLIC</small><p>This study replaces large weight matrices in GPT-2 with a sequence of smaller components called a tensor train.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#efficiency">Model compression and fine-tuning</a> <a href="../publications.html">All publications</a></div>
 </main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

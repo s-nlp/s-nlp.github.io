@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RuCCoD: Towards Automated ICD Coding in Russian · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2025-ruccod.html">
-<meta name="description" content="“We present a new dataset for ICD coding, which includes diagnosis fields from electronic health records (EHRs) annotated with over 10,000 entities and more…”">
+<meta name="description" content="RuCCoD links diagnoses written in Russian medical records to standardized ICD codes.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2025-ruccod.html">
 <meta property="og:title" content="RuCCoD: Towards Automated ICD Coding in Russian">
-<meta property="og:description" content="“We present a new dataset for ICD coding, which includes diagnosis fields from electronic health records (EHRs) annotated with over 10,000 entities and more…”">
+<meta property="og:description" content="RuCCoD links diagnoses written in Russian medical records to standardized ICD codes.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p093-fig2.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"RuCCoD: Towards Automated ICD Coding in Russian","url":"https://s-nlp.github.io/papers/2025-ruccod.html","description":"“We present a new dataset for ICD coding, which includes diagnosis fields from electronic health records (EHRs) annotated with over 10,000 entities and more…”","@type":"ScholarlyArticle","datePublished":"2025","author":[{"@type":"Person","name":"Nesterov, Alexandr"},{"@type":"Person","name":"Sakhovskiy, Andrey"},{"@type":"Person","name":"Sviridov, Ivan"},{"@type":"Person","name":"Valiev, Airat"},{"@type":"Person","name":"Makharev, Vladimir"},{"@type":"Person","name":"Anokhin, Petr"},{"@type":"Person","name":"Zubkova, Galina"},{"@type":"Person","name":"Tutubalina, Elena"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing"},"identifier":"https://doi.org/10.18653/v1/2025.emnlp-main.129","about":["Information extraction and applied NLP","Biomedical and clinical NLP"],"sameAs":"https://aclanthology.org/2025.emnlp-main.129/","image":"https://s-nlp.github.io/assets/figures/full/p093-fig2.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"RuCCoD: Towards Automated ICD Coding in Russian","url":"https://s-nlp.github.io/papers/2025-ruccod.html","description":"RuCCoD links diagnoses written in Russian medical records to standardized ICD codes.","@type":"ScholarlyArticle","datePublished":"2025","author":[{"@type":"Person","name":"Nesterov, Alexandr"},{"@type":"Person","name":"Sakhovskiy, Andrey"},{"@type":"Person","name":"Sviridov, Ivan"},{"@type":"Person","name":"Valiev, Airat"},{"@type":"Person","name":"Makharev, Vladimir"},{"@type":"Person","name":"Anokhin, Petr"},{"@type":"Person","name":"Zubkova, Galina"},{"@type":"Person","name":"Tutubalina, Elena"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing"},"identifier":"https://doi.org/10.18653/v1/2025.emnlp-main.129","about":["Information extraction and applied NLP","Biomedical and clinical NLP"],"sameAs":"https://aclanthology.org/2025.emnlp-main.129/","keywords":"RuCCoD","image":"https://s-nlp.github.io/assets/figures/full/p093-fig2.webp"}</script>
 <meta name="citation_title" content="RuCCoD: Towards Automated ICD Coding in Russian">
 <meta name="citation_publication_date" content="2025">
 <meta name="citation_author" content="Nesterov, Alexandr">
@@ -26,15 +26,17 @@
 <meta name="citation_isbn" content="979-8-89176-332-6">
 <meta name="citation_firstpage" content="2558">
 <meta name="citation_lastpage" content="2585">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2025.emnlp-main.129.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<meta name="citation_pdf_url" content="https://s-nlp.github.io/papers/2025-ruccod.pdf">
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2025 – EMNLP</p><div class="shortcuts"><a href="https://aclanthology.org/2025.emnlp-main.129.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="../resources.html#ruccod">Resources</a></div></div>
+<div class="paper-heading"><p class="meta">2025 – EMNLP</p><div class="shortcuts"><a href="https://aclanthology.org/2025.emnlp-main.129/">Original paper</a> <a href="2025-ruccod.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a> <a href="https://github.com/auto-icd-coding/ruccod">Data and code</a></div></div>
 <h1><a href="https://aclanthology.org/2025.emnlp-main.129/">RuCCoD: Towards Automated ICD Coding in Russian</a></h1>
 <p class="meta authors">Alexandr Nesterov, Andrey Sakhovskiy, Ivan Sviridov, Airat Valiev, Vladimir Makharev, Petr Anokhin, Galina Zubkova, Elena Tutubalina</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2025.emnlp-main.129/">ACL Anthology</a></div>
+<p>This study investigates the feasibility of automating clinical coding in Russian, a language with limited biomedical resources. We present a new dataset for ICD coding, which includes diagnosis fields from electronic health records (EHRs) annotated with over 10,000 entities and more than 1,500 unique ICD codes. This dataset serves as a benchmark for several state-of-the-art models, including BERT, LLaMA with LoRA, and RAG, with additional experiments examining transfer learning across domains (from PubMed abstracts to medical diagnosis) and terminologies (from UMLS concepts to ICD codes). We then apply the best-performing model to label an in-house EHR dataset containing patient histories from 2017 to 2021. Our experiments, conducted on a carefully curated test set, demonstrate that training with the automated predicted codes leads to a significant improvement in accuracy compared to manually annotated data from physicians. We believe our findings offer valuable insights into the potential for automating clinical coding in resource-limited languages like Russian, which could enhance clinical efficiency and data accuracy in these contexts. Our code and dataset are available at https://github.com/auto-icd-coding/ruccod.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> RuCCoD links diagnoses written in Russian medical records to standardized ICD codes.</p>
 <p><strong>Research impact.</strong> The resource separates recognizing a diagnosis in text from mapping it to the correct code. Researchers can evaluate errors at each step.</p>
 <p><strong>Potential application.</strong> A clinical coding team could use the annotated examples to test a suggestion tool before expert review.</p>
@@ -43,8 +45,8 @@
 <a class="figure-button" href="../assets/figures/full/p093-fig2.webp" aria-label="Enlarge Figure 2"><img src="../assets/figures/full/p093-fig2.webp" alt="Diagnosis prediction and code assignment use different inputs and targets."></a>
 <figcaption><a href="https://aclanthology.org/2025.emnlp-main.129.pdf#page=2">Figure 2</a>. Diagnosis prediction and code assignment use different inputs and targets.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2025.emnlp-main.129/">ACL Anthology</a></div>
-<p>This study investigates the feasibility of automating clinical coding in Russian, a language with limited biomedical resources. We present a new dataset for ICD coding, which includes diagnosis fields from electronic health records (EHRs) annotated with over 10,000 entities and more than 1,500 unique ICD codes. This dataset serves as a benchmark for several state-of-the-art models, including BERT, LLaMA with LoRA, and RAG, with additional experiments examining transfer learning across domains (from PubMed abstracts to medical diagnosis) and terminologies (from UMLS concepts to ICD codes). We then apply the best-performing model to label an in-house EHR dataset containing patient histories from 2017 to 2021. Our experiments, conducted on a carefully curated test set, demonstrate that training with the automated predicted codes leads to a significant improvement in accuracy compared to manually annotated data from physicians. We believe our findings offer valuable insights into the potential for automating clinical coding in resource-limited languages like Russian, which could enhance clinical efficiency and data accuracy in these contexts. Our code and dataset are available at https://github.com/auto-icd-coding/ruccod.</p></section>
+
+<p class="compare-more"><a href="../research/biomedical-nlp.html">Biomedical and clinical NLP · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Alexandr Nesterov, Andrey Sakhovskiy, Ivan Sviridov, Airat Valiev, Vladimir Makharev, Petr Anokhin, Galina Zubkova, Elena Tutubalina (2025): RuCCoD: Towards Automated ICD Coding in Russian. In Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, Suzhou, China. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2025.emnlp-main.129.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{nesterov-etal-2025-ruccod,
@@ -72,9 +74,13 @@
     ISBN = "979-8-89176-332-6"
 }
 
-</pre></details></section>
+</pre></details>
+<p class="license"><a href="https://aclanthology.org/2025.emnlp-main.129.pdf">Original PDF</a> © Association for Computational Linguistics. Shared unchanged under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p></section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2025-bali.html">BALI: Enhancing Biomedical Language Representations through Knowledge Graph and Language Model Alignment</a> <small>2025 · SIGIR</small><p>BALI teaches a biomedical model to connect passages from PubMed abstracts with nearby facts in a knowledge graph.</p></li>
+<li><a href="../papers/2026-uncertainty-guardrails-for-llm-based-medical-diagnostic-systems.html">Uncertainty Guardrails for LLM-Based Medical Diagnostic Systems</a> <small>2026 · EMNLP Industry</small><p>A diagnostic assistant may return a plausible answer even when the evidence is weak. The authors compare 16 ways to estimate uncertainty and adapt two to medical dialogue.</p></li>
+<li><a href="../papers/2026-uncertainty-aware-abstention-in-medical-diagnosis-based.html">Uncertainty-aware abstention in medical diagnosis based on medical texts</a> <small>2026 · npj Artificial Intelligence</small><p>A medical coding system can be confident about one diagnosis and uncertain about another in the same record. This study tests when the system should withhold a prediction.</p></li></ul></section>
 </article>
-<div class="explore"><a href="../findings.html#medical">Biomedical and clinical NLP</a> <a href="../publications.html">All publications</a></div>
+<div class="explore"><a href="../resources.html#ruccod">Resources</a> <a href="../findings.html#medical">Biomedical and clinical NLP</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">
   <div class="viewer-panel">
     <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>

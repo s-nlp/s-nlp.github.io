@@ -43,16 +43,14 @@ function drawChart() {
 function paperCard(record) {
   const card = element('article', undefined, 'paper');
   const details = element('div');
-  const metadata = [record.venue, record.rank, record.kind].filter(Boolean).join(' · ');
+  const metadata = [record.displayVenue || record.venue, record.rank, record.kind].filter(Boolean).join(' · ');
   const preview = paperPreviews[JSON.stringify([record.year, record.venue, record.title, record.citation])] || {};
   const paperUrl = preview.url || record.url;
   const permalink = 'papers/' + record.slug + '.html';
   const heading = element('h3', record.title);
-  if (!preview.linkLabel || !paperUrl) {
-    const link = element('a', record.title);
-    link.href = paperUrl || permalink;
-    heading.replaceChildren(link);
-  }
+  const title = element('a', record.title);
+  title.href = permalink;
+  heading.replaceChildren(title);
   const citation = element('details');
   const bib = record.generatedBibtex ||
     (record.hasBibtex && typeof bibliography !== 'undefined' && bibliography[record.slug]);
@@ -64,10 +62,8 @@ function paperCard(record) {
   full.append(permanentLink);
   citation.append(summary, full);
   details.append(element('div', metadata, 'meta'), heading, element('p', record.authors));
-  if (preview.linkLabel && paperUrl) {
-    const version = element('a', preview.linkLabel, 'version-link');
-    version.href = paperUrl;
-    details.append(version);
+  if (record.method && !record.title.toLowerCase().includes(record.method.toLowerCase())) {
+    heading.before(element('span', record.method, 'method-name'));
   }
   if (preview.visual) {
     const visual = preview.visual;
@@ -105,7 +101,7 @@ function paperCard(record) {
   if (preview.text) {
     const summary = element('p', undefined, 'paper-summary');
     const label = element('a', preview.proseLabel || 'Abstract excerpt', 'preview-label');
-    label.href = preview.textSource || paperUrl;
+    label.href = preview.textSource || paperUrl || permalink;
     summary.append(label, ' ', preview.text);
     details.append(summary);
   }
@@ -116,6 +112,12 @@ function paperCard(record) {
     const tags = element('span', record.area + ' › ', 'tags');
     tags.append(link);
     foot.append(tags);
+  }
+  if (paperUrl) {
+    const source = element('a', record.sourceLabel || preview.linkLabel ||
+      (record.book ? 'Original source' : 'Original paper'), 'paper-source');
+    source.href = paperUrl;
+    foot.append(source);
   }
   if (bib) {
     const copy = element('button', 'BibTeX', 'bib-copy');
@@ -176,7 +178,24 @@ function setupFigureViewer() {
   });
 }
 
+// Match method names across hyphens, accents and spacing. Short acronyms
+// must match whole tokens, so CCP does not also match a longer identifier.
+function words(value) {
+  return value.normalize('NFKD').replace(/\p{M}/gu, '').toLowerCase()
+    .replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+}
+
+function searchFields(record) {
+  const title = [record.method, record.title, record.authors, record.citation, record.venue, record.displayVenue,
+    record.area, record.findingTitle, record.subtopic, record.keywords].join(' ');
+  const primary = words(title);
+  const prose = words(paperSearch[record.slug] || '');
+  const all = primary + ' ' + prose;
+  return {primary, all, compact: all.replaceAll(' ', ''), tokens: new Set(all.split(' '))};
+}
+
 function archive() {
+  const index = new Map(publications.map(r => [r, searchFields(r)]));
   const counts = histogram(papers, 'rank');
   const weight = label => labelOrder.includes(label) ? labelOrder.indexOf(label) : labelOrder.length;
   const rankOrder = (a,b) => weight(a) - weight(b) || a.localeCompare(b);
@@ -232,15 +251,27 @@ function archive() {
     byId('topic').disabled = books && !byId('topic').value;
     byId('finding').disabled = books || byId('finding').options.length === 1;
     const state = Object.fromEntries(Object.keys(defaults).map(key => [key, byId(key).value]));
-    const query = state.q.trim().toLowerCase();
+    const query = words(state.q);
+    const terms = query.split(' ');
+    const compact = terms.join('');
+    function matchesQuery(r) {
+      if (!query) return true;
+      const fields = index.get(r);
+      if (compact.length >= 5 && fields.compact.includes(compact)) return true;
+      return terms.every(t => t.length < 4 ? fields.tokens.has(t) : fields.all.includes(t));
+    }
     matches = publications.filter(r =>
       (state.collection === 'all' || r.book === (state.collection === 'books')) &&
       (!state.year || r.year === Number(state.year)) &&
       (!state.rank || r.rank === state.rank) && (!state.topic || (areas.includes(state.topic)
         ? r.area === state.topic : r.legacyTopics.includes(state.topic))) &&
       (!state.finding || r.finding === state.finding) &&
-      (!query || [r.title, r.authors, r.citation, r.venue, r.area, r.findingTitle, r.subtopic, r.keywords].join(' ').toLowerCase().includes(query)));
+      matchesQuery(r));
     matches.sort((a,b) => {
+      if (query && state.sort === 'newest') {
+        const priority = r => index.get(r).primary.includes(query) ? 0 : 1;
+        if (priority(a) !== priority(b)) return priority(a) - priority(b);
+      }
       if (state.sort === 'rank' && a.rank !== b.rank) return rankOrder(a.rank,b.rank);
       if (state.sort === 'topic') {
         const difference = Number(!a.area) - Number(!b.area) || (a.area || '').localeCompare(b.area || '');

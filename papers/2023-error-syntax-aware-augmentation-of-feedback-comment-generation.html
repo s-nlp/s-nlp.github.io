@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Error syntax aware augmentation of feedback comment generation dataset · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2023-error-syntax-aware-augmentation-of-feedback-comment-generation.html">
-<meta name="description" content="“This paper presents a solution to the GenChal 2022 shared task dedicated to feedback comment generation for writing learning.”">
+<meta name="description" content="The team uses grammatical relationships inside a marked error to create training examples for a system that writes feedback for learners.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2023-error-syntax-aware-augmentation-of-feedback-comment-generation.html">
 <meta property="og:title" content="Error syntax aware augmentation of feedback comment generation dataset">
-<meta property="og:description" content="“This paper presents a solution to the GenChal 2022 shared task dedicated to feedback comment generation for writing learning.”">
+<meta property="og:description" content="The team uses grammatical relationships inside a marked error to create training examples for a system that writes feedback for learners.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p133-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Error syntax aware augmentation of feedback comment generation dataset","url":"https://s-nlp.github.io/papers/2023-error-syntax-aware-augmentation-of-feedback-comment-generation.html","description":"“This paper presents a solution to the GenChal 2022 shared task dedicated to feedback comment generation for writing learning.”","@type":"ScholarlyArticle","datePublished":"2023","author":[{"@type":"Person","name":"Babakov, Nikolay"},{"@type":"Person","name":"Lysyuk, Maria"},{"@type":"Person","name":"Shvets, Alexander"},{"@type":"Person","name":"Kazakova, Lilya"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 16th International Natural Language Generation Conference: Generation Challenges"},"about":["Information extraction and applied NLP","Teaching NLP and writing support"],"sameAs":"https://aclanthology.org/2023.inlg-genchal.6/","image":"https://s-nlp.github.io/assets/figures/full/p133-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Error syntax aware augmentation of feedback comment generation dataset","url":"https://s-nlp.github.io/papers/2023-error-syntax-aware-augmentation-of-feedback-comment-generation.html","description":"The team uses grammatical relationships inside a marked error to create training examples for a system that writes feedback for learners.","@type":"ScholarlyArticle","datePublished":"2023","author":[{"@type":"Person","name":"Babakov, Nikolay"},{"@type":"Person","name":"Lysyuk, Maria"},{"@type":"Person","name":"Shvets, Alexander"},{"@type":"Person","name":"Kazakova, Lilya"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 16th International Natural Language Generation Conference: Generation Challenges"},"about":["Information extraction and applied NLP","Teaching NLP and writing support"],"sameAs":"https://aclanthology.org/2023.inlg-genchal.6/","image":"https://s-nlp.github.io/assets/figures/full/p133-fig1.webp"}</script>
 <meta name="citation_title" content="Error syntax aware augmentation of feedback comment generation dataset">
 <meta name="citation_publication_date" content="2023">
 <meta name="citation_author" content="Babakov, Nikolay">
@@ -21,15 +21,16 @@
 <meta name="citation_conference_title" content="Proceedings of the 16th International Natural Language Generation Conference: Generation Challenges">
 <meta name="citation_firstpage" content="37">
 <meta name="citation_lastpage" content="44">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2023.inlg-genchal.6.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2023 – INLG</p><div class="shortcuts"><a href="https://aclanthology.org/2023.inlg-genchal.6.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2023 – INLG</p><div class="shortcuts"><a href="https://aclanthology.org/2023.inlg-genchal.6/">Original paper</a> <a href="https://aclanthology.org/2023.inlg-genchal.6.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/2023.inlg-genchal.6/">Error syntax aware augmentation of feedback comment generation dataset</a></h1>
 <p class="meta authors">Babakov, N., Lysyuk, M., Shvets, A., Kazakova, L., and Panchenko, A.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2023.inlg-genchal.6/">ACL Anthology</a></div>
+<p>This paper presents a solution to the GenChal 2022 shared task dedicated to feedback comment generation for writing learning. In terms of this task given a text with an error and a span of the error, a system generates an explanatory note that helps the writer (language learner) to improve their writing skills. Our solution is based on fine-tuning the T5 model on the initial dataset augmented according to syntactical dependencies of the words located within indicated error span. The solution of our team ‘nigula’ obtained second place according to manual evaluation by the organizers.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> The team uses grammatical relationships inside a marked error to create training examples for a system that writes feedback for learners.</p>
 <p><strong>Research impact.</strong> The system placed second in the organizers’ manual evaluation, demonstrating the value of linguistic structure in generating comments.</p>
 <p><strong>Potential application.</strong> A writing tutor could explain which words disagree in a sentence and ask the learner to revise them.</p>
@@ -38,8 +39,8 @@
 <a class="figure-button" href="../assets/figures/full/p133-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p133-fig1.webp" alt="The system moves from an annotated error to a feedback comment."></a>
 <figcaption><a href="https://aclanthology.org/2023.inlg-genchal.6.pdf#page=3">Figure 1</a>. The system moves from an annotated error to a feedback comment.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2023.inlg-genchal.6/">ACL Anthology</a></div>
-<p>This paper presents a solution to the GenChal 2022 shared task dedicated to feedback comment generation for writing learning. In terms of this task given a text with an error and a span of the error, a system generates an explanatory note that helps the writer (language learner) to improve their writing skills. Our solution is based on fine-tuning the T5 model on the initial dataset augmented according to syntactical dependencies of the words located within indicated error span. The solution of our team ‘nigula’ obtained second place according to manual evaluation by the organizers.</p></section>
+
+<p class="compare-more"><a href="../research/teaching-nlp.html">Teaching NLP and supporting writing · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Babakov, N., Lysyuk, M., Shvets, A., Kazakova, L., and Panchenko, A. (2023): Error syntax aware augmentation of feedback comment generation dataset In Proceedings of the 16th International Natural Language Generation Conference. 11-15 September. Prague, Czech Republiс</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2023.inlg-genchal.6.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{babakov-etal-2023-error,
@@ -59,7 +60,9 @@
     pages = "37--44"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2025-beyond-detection.html">Beyond Detection: Rethinking Education in the Age of AI-writing</a> <small>2025 · AIED</small><p>The paper asks what students lose when a system does the writing for them. It draws on research into how composing text supports learning.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#related">Teaching NLP and writing support</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

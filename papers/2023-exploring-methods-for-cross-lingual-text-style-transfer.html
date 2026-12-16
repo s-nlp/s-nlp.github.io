@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Exploring Methods for Cross-lingual Text Style Transfer: The Case of Text Detoxification · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2023-exploring-methods-for-cross-lingual-text-style-transfer.html">
-<meta name="description" content="“In this work, we present a large-scale study of strategies for cross-lingual text detoxification – given a parallel detoxification corpus for one language; the…”">
+<meta name="description" content="The study compares how to transfer the ability to rewrite offensive language when few neutral rewrites exist in the target language.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2023-exploring-methods-for-cross-lingual-text-style-transfer.html">
 <meta property="og:title" content="Exploring Methods for Cross-lingual Text Style Transfer: The Case of Text Detoxification">
-<meta property="og:description" content="“In this work, we present a large-scale study of strategies for cross-lingual text detoxification – given a parallel detoxification corpus for one language; the…”">
+<meta property="og:description" content="The study compares how to transfer the ability to rewrite offensive language when few neutral rewrites exist in the target language.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p130-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Exploring Methods for Cross-lingual Text Style Transfer: The Case of Text Detoxification","url":"https://s-nlp.github.io/papers/2023-exploring-methods-for-cross-lingual-text-style-transfer.html","description":"“In this work, we present a large-scale study of strategies for cross-lingual text detoxification – given a parallel detoxification corpus for one language; the…”","@type":"ScholarlyArticle","datePublished":"2023","author":[{"@type":"Person","name":"Dementieva, Daryna"},{"@type":"Person","name":"Moskovskiy, Daniil"},{"@type":"Person","name":"Dale, David"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 13th International Joint Conference on Natural Language Processing and the 3rd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)"},"identifier":"https://doi.org/10.18653/v1/2023.ijcnlp-main.70","about":["Text style transfer and moderation","Text detoxification"],"sameAs":"https://aclanthology.org/2023.ijcnlp-main.70/","image":"https://s-nlp.github.io/assets/figures/full/p130-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Exploring Methods for Cross-lingual Text Style Transfer: The Case of Text Detoxification","url":"https://s-nlp.github.io/papers/2023-exploring-methods-for-cross-lingual-text-style-transfer.html","description":"The study compares how to transfer the ability to rewrite offensive language when few neutral rewrites exist in the target language.","@type":"ScholarlyArticle","datePublished":"2023","author":[{"@type":"Person","name":"Dementieva, Daryna"},{"@type":"Person","name":"Moskovskiy, Daniil"},{"@type":"Person","name":"Dale, David"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 13th International Joint Conference on Natural Language Processing and the 3rd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)"},"identifier":"https://doi.org/10.18653/v1/2023.ijcnlp-main.70","about":["Text style transfer and moderation","Text detoxification"],"sameAs":"https://aclanthology.org/2023.ijcnlp-main.70/","image":"https://s-nlp.github.io/assets/figures/full/p130-fig1.webp"}</script>
 <meta name="citation_title" content="Exploring Methods for Cross-lingual Text Style Transfer: The Case of Text Detoxification">
 <meta name="citation_publication_date" content="2023">
 <meta name="citation_author" content="Dementieva, Daryna">
@@ -21,15 +21,16 @@
 <meta name="citation_doi" content="10.18653/v1/2023.ijcnlp-main.70">
 <meta name="citation_firstpage" content="1083">
 <meta name="citation_lastpage" content="1101">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2023.ijcnlp-main.70.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2023 – AACL</p><div class="shortcuts"><a href="https://aclanthology.org/2023.ijcnlp-main.70.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2023 – AACL</p><div class="shortcuts"><a href="https://aclanthology.org/2023.ijcnlp-main.70/">Original paper</a> <a href="https://aclanthology.org/2023.ijcnlp-main.70.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/2023.ijcnlp-main.70/">Exploring Methods for Cross-lingual Text Style Transfer: The Case of Text Detoxification</a></h1>
 <p class="meta authors">Dementieva, D., Moskovskiy, D., Dale, D, and Panchenko, A.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2023.ijcnlp-main.70/">ACL Anthology</a></div>
+<p>Text detoxification is the task of transferring the style of text from toxic to neutral. While there are approaches yielding promising results in monolingual setup, e.g., (Dale et al., 2021; Hallinan et al., 2022), cross-lingual transfer for this task remains a challenging open problem (Moskovskiy et al., 2022). In this work, we present a large-scale study of strategies for cross-lingual text detoxification – given a parallel detoxification corpus for one language; the goal is to transfer detoxification ability to another language for which we do not have such a corpus. Moreover, we are the first to explore a new task where text translation and detoxification are performed simultaneously, providing several strong baselines for this task. Finally, we introduce new automatic detoxification evaluation metrics with higher correlations with human judgments than previous benchmarks. We assess the most promising approaches also with manual markup, determining the answer for the best strategy to transfer the knowledge of text detoxification between languages.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> The study compares how to transfer the ability to rewrite offensive language when few neutral rewrites exist in the target language.</p>
 <p><strong>Research impact.</strong> Human evaluation complements automatic scores to test whether translating through another language preserves the writer’s message.</p>
 <p><strong>Potential application.</strong> A moderation team could compare a translation-based workflow with training a multilingual model directly.</p>
@@ -38,8 +39,8 @@
 <a class="figure-button" href="../assets/figures/full/p130-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p130-fig1.webp" alt="The sentence travels through a language with more training data before being translated back."></a>
 <figcaption><a href="https://aclanthology.org/2023.ijcnlp-main.70.pdf#page=3">Figure 1</a>. The sentence travels through a language with more training data before being translated back.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2023.ijcnlp-main.70/">ACL Anthology</a></div>
-<p>Text detoxification is the task of transferring the style of text from toxic to neutral. While there are approaches yielding promising results in monolingual setup, e.g., (Dale et al., 2021; Hallinan et al., 2022), cross-lingual transfer for this task remains a challenging open problem (Moskovskiy et al., 2022). In this work, we present a large-scale study of strategies for cross-lingual text detoxification – given a parallel detoxification corpus for one language; the goal is to transfer detoxification ability to another language for which we do not have such a corpus. Moreover, we are the first to explore a new task where text translation and detoxification are performed simultaneously, providing several strong baselines for this task. Finally, we introduce new automatic detoxification evaluation metrics with higher correlations with human judgments than previous benchmarks. We assess the most promising approaches also with manual markup, determining the answer for the best strategy to transfer the knowledge of text detoxification between languages.</p></section>
+
+<p class="compare-more"><a href="../research/text-detoxification.html">Text detoxification · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Dementieva, D., Moskovskiy, D., Dale, D, and Panchenko, A. (2023): Exploring Methods for Cross-lingual Text Style Transfer: The Case of Text Detoxification. In Proceedings of the 13th International Joint Conference on Natural Language Processing and the 3rd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (AACL-IJCNLP). Nusa Dua, Bali, Indonesia. Association for Computational Linguistics</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2023.ijcnlp-main.70.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{dementieva-etal-2023-exploring,
@@ -65,7 +66,11 @@
     pages = "1083--1101"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2025-nikita-sushko-at-textdetox-clef-2025.html">nikita.sushko at TextDetox CLEF 2025: Exploring A Sage-T5-Like Approach For Text Detoxification</a> <small>2025 · CLEF CEUR-WS</small><p>This TextDetox system combines training for paraphrasing, toxicity detection and preservation of meaning. Synthetic examples supplement scarce annotations across 15 languages.</p></li>
+<li><a href="../papers/2024-smurfcat-at-pan-2024-textdetox.html">SmurfCat at PAN 2024 TextDetox: Alignment of Multilingual Transformers for Text Detoxification</a> <small>2024 · CLEF CEUR-WS</small><p>The SmurfCat team trained multilingual models to remove offensive language while retaining the original message.</p></li>
+<li><a href="../papers/2024-somethingawful-at-pan-2024-textdetox.html">SomethingAwful at PAN 2024 TextDetox: Uncensored Llama 3 Helps to Censor Better</a> <small>2024 · CLEF CEUR-WS</small><p>The SomethingAwful team investigates how a Llama 3 model responds when asked to rewrite offensive text in several languages.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#detox">Text detoxification</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

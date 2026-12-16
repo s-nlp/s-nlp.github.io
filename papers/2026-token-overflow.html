@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Token Overflow: Detecting and Mitigating Failures in Soft Context Compression · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2026-token-overflow.html">
-<meta name="description" content="The authors test whether a model has lost information needed to answer a question when its context is compressed, before it begins generating the answer.">
+<meta name="description" content="A model that compresses a long document can lose the very detail it needs to answer a question.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2026-token-overflow.html">
 <meta property="og:title" content="Token Overflow: Detecting and Mitigating Failures in Soft Context Compression">
-<meta property="og:description" content="The authors test whether a model has lost information needed to answer a question when its context is compressed, before it begins generating the answer.">
+<meta property="og:description" content="A model that compresses a long document can lose the very detail it needs to answer a question.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p013-fig6.png">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Token Overflow: Detecting and Mitigating Failures in Soft Context Compression","url":"https://s-nlp.github.io/papers/2026-token-overflow.html","description":"The authors test whether a model has lost information needed to answer a question when its context is compressed, before it begins generating the answer.","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Julia Belikova"},{"@type":"Person","name":"Danila Rozhevskii"},{"@type":"Person","name":"Dennis Svirin"},{"@type":"Person","name":"Maksim Makarenko"},{"@type":"Person","name":"Alexander Panchenko"}],"isPartOf":{"@type":"Book","name":"Analysis of Images, Social Networks and Texts - 13th International Conference, AIST 2026, Astana, Kazakhstan, October 16-18, 2026, Proceedings"},"identifier":"https://doi.org/10.1007/978-3-032-41546-2_1","about":["Efficient NLP and active learning","Soft context compression"],"image":"https://s-nlp.github.io/assets/figures/full/p013-fig6.png"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Token Overflow: Detecting and Mitigating Failures in Soft Context Compression","url":"https://s-nlp.github.io/papers/2026-token-overflow.html","description":"A model that compresses a long document can lose the very detail it needs to answer a question.","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Julia Belikova"},{"@type":"Person","name":"Danila Rozhevskii"},{"@type":"Person","name":"Dennis Svirin"},{"@type":"Person","name":"Maksim Makarenko"},{"@type":"Person","name":"Alexander Panchenko"}],"isPartOf":{"@type":"Book","name":"Analysis of Images, Social Networks and Texts - 13th International Conference, AIST 2026, Astana, Kazakhstan, October 16-18, 2026, Proceedings"},"identifier":"https://doi.org/10.1007/978-3-032-41546-2_1","about":["Efficient NLP and active learning","Soft context compression"],"image":"https://s-nlp.github.io/assets/figures/full/p013-fig6.png"}</script>
 <meta name="citation_title" content="Token Overflow: Detecting and Mitigating Failures in Soft Context Compression">
 <meta name="citation_publication_date" content="2026">
 <meta name="citation_author" content="Julia Belikova">
@@ -23,14 +23,16 @@
 <meta name="citation_doi" content="10.1007/978-3-032-41546-2_1">
 <meta name="citation_firstpage" content="3">
 <meta name="citation_lastpage" content="20">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2026 – AIST</p><div class="shortcuts"><a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2026 – AIST</p><div class="shortcuts"><a href="https://doi.org/10.1007/978-3-032-41546-2_1">Original paper</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://doi.org/10.1007/978-3-032-41546-2_1">Token Overflow: Detecting and Mitigating Failures in Soft Context Compression</a></h1>
 <p class="meta authors">Julia Belikova, Danila Rozhevskii, Dennis Svirin, Maksim Makarenko, Alexander Panchenko</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://doi.org/10.1007/978-3-032-41546-2_1">Source</a></div>
+<p>Soft context compression reduces the token budget of large language models (LLMs) by encoding passages into a small set of dense representations. However, compression may discard information required for a particular query, leading to an instance-level failure that we term token overflow. We systematically study whether such failures can be detected before answer generation and which signals are most informative. Our analysis shows that intrinsic properties of compressed representations and simple query–context similarity provide only weak predictive signals, whereas learned representation-based probes are substantially more effective. Query-conditioned representations perform best, reaching up to 0.83 ROC-AUC across the evaluated compression settings, with predictive information already present before decoding. We further show that these predictions can support adaptive fallback to full-context inference, improving the accuracy–cost trade-off. Overall, the results characterize token overflow as a detectable failure mode of soft context compression and identify representation-level signals that generalize across different compression settings.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> A model that compresses a long document can lose the very detail it needs to answer a question. The authors look for signs of this failure in the model before it writes a response.</p>
 <p><strong>Research impact.</strong> The signals can guide a second attempt using the full document. In the experiments, this improved the balance between accuracy and computation.</p>
 <p><strong>Potential application.</strong> A document assistant could reopen the original text when a compressed representation appears to have lost a requested detail.</p>
@@ -39,8 +41,8 @@
 <a class="figure-button" href="../assets/figures/full/p013-fig6.png" aria-label="Enlarge Figure 6"><img src="../assets/figures/full/p013-fig6.png" alt="The experiment examines when a model needs access to the full context."></a>
 <figcaption><a href="https://media.springernature.com/lw685/springer-static/image/chp%3A10.1007%2F978-3-032-41546-2_1/MediaObjects/697623_1_En_1_Fig6_HTML.png">Figure 6</a>. The experiment examines when a model needs access to the full context.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://doi.org/10.1007/978-3-032-41546-2_1">Source</a></div>
-<p>Soft context compression reduces the token budget of large language models (LLMs) by encoding passages into a small set of dense representations. However, compression may discard information required for a particular query, leading to an instance-level failure that we term token overflow. We systematically study whether such failures can be detected before answer generation and which signals are most informative. Our analysis shows that intrinsic properties of compressed representations and simple query–context similarity provide only weak predictive signals, whereas learned representation-based probes are substantially more effective. Query-conditioned representations perform best, reaching up to 0.83 ROC-AUC across the evaluated compression settings, with predictive information already present before decoding. We further show that these predictions can support adaptive fallback to full-context inference, improving the accuracy–cost trade-off. Overall, the results characterize token overflow as a detectable failure mode of soft context compression and identify representation-level signals that generalize across different compression settings.</p></section>
+
+<p class="compare-more"><a href="../research/soft-context-compression.html">Soft context compression · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Julia Belikova, Danila Rozhevskii, Dennis Svirin, Maksim Makarenko, Alexander Panchenko (2026): Token Overflow: Detecting and Mitigating Failures in Soft Context Compression. In Proceedings of the 13-th Conference on Analysis of Images, Social Networks, and Texts (AIST). Astana, Kazakhstan. Springer Lecture Notes in Computer Science (LNCS). Springer-Nature.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://api.dblp.org/v1/rec/conf/aist/BelikovaRSMP26.bib">BibTeX from DBLP</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{DBLP:conf/aist/BelikovaRSMP26,
@@ -78,7 +80,9 @@
   bibsource    = {dblp computer science bibliography, https://dblp.org}
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2026-detecting-overflow-in-compressed-token-representations-for-retrieval.html">Detecting Overflow in Compressed Token Representations for Retrieval-Augmented Generation</a> <small>2026 · EACL</small><p>Compressing a passage can erase information needed by one question but leave enough for another. The authors train detectors to predict when that happens.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#soft-compression">Soft context compression</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

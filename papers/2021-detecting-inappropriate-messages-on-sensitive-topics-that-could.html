@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Detecting Inappropriate Messages on Sensitive Topics that Could Harm a Company’s Reputation · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2021-detecting-inappropriate-messages-on-sensitive-topics-that-could.html">
-<meta name="description" content="“We collect and release two datasets for Russian: a topic-labelled dataset and an appropriateness-labelled dataset.”">
+<meta name="description" content="The authors release two Russian datasets, one identifying the topic of a message and another judging whether the message is appropriate.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2021-detecting-inappropriate-messages-on-sensitive-topics-that-could.html">
 <meta property="og:title" content="Detecting Inappropriate Messages on Sensitive Topics that Could Harm a Company’s Reputation">
-<meta property="og:description" content="“We collect and release two datasets for Russian: a topic-labelled dataset and an appropriateness-labelled dataset.”">
+<meta property="og:description" content="The authors release two Russian datasets, one identifying the topic of a message and another judging whether the message is appropriate.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p183-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Detecting Inappropriate Messages on Sensitive Topics that Could Harm a Company’s Reputation","url":"https://s-nlp.github.io/papers/2021-detecting-inappropriate-messages-on-sensitive-topics-that-could.html","description":"“We collect and release two datasets for Russian: a topic-labelled dataset and an appropriateness-labelled dataset.”","@type":"ScholarlyArticle","datePublished":"2021","author":[{"@type":"Person","name":"Babakov, Nikolay"},{"@type":"Person","name":"Logacheva, Varvara"},{"@type":"Person","name":"Kozlova, Olga"},{"@type":"Person","name":"Semenov, Nikita"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 8th Workshop on Balto-Slavic Natural Language Processing"},"about":["Text style transfer and moderation","Moderation, privacy and text forensics"],"sameAs":"https://aclanthology.org/2021.bsnlp-1.4/","image":"https://s-nlp.github.io/assets/figures/full/p183-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Detecting Inappropriate Messages on Sensitive Topics that Could Harm a Company’s Reputation","url":"https://s-nlp.github.io/papers/2021-detecting-inappropriate-messages-on-sensitive-topics-that-could.html","description":"The authors release two Russian datasets, one identifying the topic of a message and another judging whether the message is appropriate.","@type":"ScholarlyArticle","datePublished":"2021","author":[{"@type":"Person","name":"Babakov, Nikolay"},{"@type":"Person","name":"Logacheva, Varvara"},{"@type":"Person","name":"Kozlova, Olga"},{"@type":"Person","name":"Semenov, Nikita"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 8th Workshop on Balto-Slavic Natural Language Processing"},"about":["Text style transfer and moderation","Moderation, privacy and text forensics"],"sameAs":"https://aclanthology.org/2021.bsnlp-1.4/","image":"https://s-nlp.github.io/assets/figures/full/p183-fig1.webp"}</script>
 <meta name="citation_title" content="Detecting Inappropriate Messages on Sensitive Topics that Could Harm a Company’s Reputation">
 <meta name="citation_publication_date" content="2021">
 <meta name="citation_author" content="Babakov, Nikolay">
@@ -21,15 +21,16 @@
 <meta name="citation_conference_title" content="Proceedings of the 8th Workshop on Balto-Slavic Natural Language Processing">
 <meta name="citation_firstpage" content="26">
 <meta name="citation_lastpage" content="36">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2021.bsnlp-1.4.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2021 – BSNLP</p><div class="shortcuts"><a href="https://aclanthology.org/2021.bsnlp-1.4.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2021 – BSNLP</p><div class="shortcuts"><a href="https://aclanthology.org/2021.bsnlp-1.4/">Original paper</a> <a href="https://aclanthology.org/2021.bsnlp-1.4.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/2021.bsnlp-1.4/">Detecting Inappropriate Messages on Sensitive Topics that Could Harm a Company’s Reputation</a></h1>
 <p class="meta authors">Babakov N., Logacheva, V., Kozlova, O., Semenov, N., Panchenko, A.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2021.bsnlp-1.4/">ACL Anthology</a></div>
+<p>Not all topics are equally “flammable” in terms of toxicity: a calm discussion of turtles or fishing less often fuels inappropriate toxic dialogues than a discussion of politics or sexual minorities. We define a set of sensitive topics that can yield inappropriate and toxic messages and describe the methodology of collecting and labelling a dataset for appropriateness. While toxicity in user-generated data is well-studied, we aim at defining a more fine-grained notion of inappropriateness. The core of inappropriateness is that it can harm the reputation of a speaker. This is different from toxicity in two respects: (i) inappropriateness is topic-related, and (ii) inappropriate message is not toxic but still unacceptable. We collect and release two datasets for Russian: a topic-labelled dataset and an appropriateness-labelled dataset. We also release pre-trained classification models trained on this data.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> The authors release two Russian datasets, one identifying the topic of a message and another judging whether the message is appropriate.</p>
 <p><strong>Research impact.</strong> Keeping the labels separate lets a model learn that a sensitive topic can be discussed in an appropriate way.</p>
 <p><strong>Potential application.</strong> A dialogue evaluator could compare helpful and insensitive responses to the same subject.</p>
@@ -38,8 +39,8 @@
 <a class="figure-button" href="../assets/figures/full/p183-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p183-fig1.webp" alt="An annotation example shows how readers identify the topic of a message."></a>
 <figcaption><a href="https://aclanthology.org/2021.bsnlp-1.4.pdf#page=6">Figure 1</a>. An annotation example shows how readers identify the topic of a message.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2021.bsnlp-1.4/">ACL Anthology</a></div>
-<p>Not all topics are equally “flammable” in terms of toxicity: a calm discussion of turtles or fishing less often fuels inappropriate toxic dialogues than a discussion of politics or sexual minorities. We define a set of sensitive topics that can yield inappropriate and toxic messages and describe the methodology of collecting and labelling a dataset for appropriateness. While toxicity in user-generated data is well-studied, we aim at defining a more fine-grained notion of inappropriateness. The core of inappropriateness is that it can harm the reputation of a speaker. This is different from toxicity in two respects: (i) inappropriateness is topic-related, and (ii) inappropriate message is not toxic but still unacceptable. We collect and release two datasets for Russian: a topic-labelled dataset and an appropriateness-labelled dataset. We also release pre-trained classification models trained on this data.</p></section>
+
+<p class="compare-more"><a href="../research/content-moderation.html">Content moderation and privacy · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Babakov N., Logacheva, V., Kozlova, O., Semenov, N., Panchenko, A. (2021): Detecting Inappropriate Messages on Sensitive Topics that Could Harm a Company’s Reputation. In Proceeding of the 8th Workshop on Balto-Slavic Natural Language Processing (BSNLP 2021). The 2021 Conference of the European Chapter of the Association for Computational Linguistics. Kyiv, Ukraine (Online)</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2021.bsnlp-1.4.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{babakov-etal-2021-detecting,
@@ -70,7 +71,11 @@
     pages = "26--36"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2025-hateprism.html">HatePRISM: Policies, Platforms, and Research Integration. Advancing NLP for Hate Speech Proactive Mitigation</a> <small>2025 · Findings of ACL</small><p>HatePRISM compares how platform rules, public policies and NLP research define hate speech and respond to it.</p></li>
+<li><a href="../papers/2023-beyond-plain-toxic.html">Beyond plain toxic: Building datasets for detection of flammable topics and inappropriate statements</a> <small>2023 · LRE</small><p>The authors build datasets for recognizing sensitive subjects and judging when a statement is inappropriate in its context.</p></li>
+<li><a href="../papers/2021-skoltechnlp-at-semeval-2021-task-5.html">SkoltechNLP at SemEval-2021 Task 5: Leveraging Sentence-level Pre-training for Toxic Span Detection</a> <small>2021 · SemEval</small><p>The authors mark the precise parts of a sentence that make it offensive. They train a sequence tagger and investigate the value of examples labeled only at sentence level.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#moderation">Moderation, privacy and text forensics</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

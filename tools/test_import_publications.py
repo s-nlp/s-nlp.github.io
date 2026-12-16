@@ -26,11 +26,11 @@ class ImportTests(unittest.TestCase):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         self.site = Path(tmp.name)
-        for folder in ['assets', 'tools']:
+        for folder in ['assets', 'tools', 'papers']:
             (self.site / folder).mkdir()
         for path in [*importer.ROOT.glob('*.html'), *importer.ROOT.glob('assets/*.js'),
-                     *importer.ROOT.glob('tools/*.py'), importer.ROOT / 'tools/catalogue-edits.json',
-                     importer.ROOT / 'tools/paper-notes.json', importer.ROOT / 'assets/site.css']:
+                     *importer.ROOT.glob('tools/*.py'), *importer.ROOT.glob('papers/*.pdf'), importer.ROOT / 'tools/catalogue-edits.json',
+                     importer.ROOT / 'tools/paper-notes.json', importer.ROOT / 'tools/research.json', importer.ROOT / 'assets/site.css']:
             shutil.copy(path, self.site / path.relative_to(importer.ROOT))
         self.source = self.site / 'source.xlsx'
         shutil.copy(FIXTURE, self.source)
@@ -61,7 +61,8 @@ class ImportTests(unittest.TestCase):
         wb.create_sheet('publications')  # Must not silently prefer a different tab.
         sheet.append([None, 'Conference', 2027, 'A', 'Test', 'A. Author (2027): New work. In Test.'])
         sheet[f'F{sheet.max_row}'].hyperlink = 'https://example.org/paper'
-        for name, value in [('Contribution', 'Compare A & B.'), ('Research impact', 'Error < 5%.'),
+        for name, value in [('Method', 'XYZ'), ('Aliases', 'A-B-C'),
+                            ('Contribution', 'Compare A & B.'), ('Research impact', 'Error < 5%.'),
                             ('Potential application', 'A possible use.'), ('Abstract', 'An abstract.'),
                             ('Abstract source', 'https://example.org/abstract')]:
             column = sheet.max_column + 1
@@ -81,6 +82,8 @@ class ImportTests(unittest.TestCase):
         self.assertEqual(new['url'], 'https://example.org/paper')
         self.assertNotIn('area', new)
         self.assertNotIn('paperNotes', new)
+        self.assertEqual(new['method'], 'XYZ')
+        self.assertIn('A-B-C', (self.site / 'assets/paper-search.js').read_text(encoding='utf-8'))
         page = (self.site / 'papers/2027-new-work.html').read_text(encoding='utf-8')
         self.assertIn('Compare A &amp; B.', page)
         self.assertIn('Error &lt; 5%.', page)
@@ -130,6 +133,61 @@ class ImportTests(unittest.TestCase):
                 self.assertIn('>PMLR</a>', page)
                 self.assertIn('rauq-truthfulqa.webp', page)
                 self.assertIn('vazhentsev26a.pdf#page=4', page)
+
+    def test_discovery_and_authority(self):
+        self.cli('--allow-removals')
+        index = (self.site / 'publication-index.html').read_text(encoding='utf-8')
+        sitemap = (self.site / 'sitemap.xml').read_text(encoding='utf-8')
+        notes = json.loads((self.site / 'tools/paper-notes.json').read_text(encoding='utf-8'))
+        topics = json.loads((self.site / 'tools/research.json').read_text(encoding='utf-8'))
+        search = importer.read_js(self.site / 'assets/paper-search.js', 'paperSearch')
+        self.assertIn('RAUQ', search['2026-efficient-hallucination-detection-for-llms-using-uncertainty-aware'])
+        self.assertIn('Claim-Conditioned Probability', search['2024-fact-checking-the-output-of-large-language-models'])
+        findings = (self.site / 'findings.html').read_text(encoding='utf-8')
+        self.assertEqual(len(topics), 28)
+        for topic, guide in topics.items():
+            path = 'research/' + guide['path'] + '.html'
+            self.assertIn(path, sitemap)
+            self.assertIn('href="' + path + '"', findings)
+            content = (self.site / path).read_text(encoding='utf-8')
+            self.assertIn('<table>', content)
+            self.assertIn('<figure class="example">', content)
+            for record in self.records():
+                if record.get('finding') == topic:
+                    self.assertIn('../papers/' + record['slug'] + '.html#cite', content)
+        for record in self.records():
+            slug = record['slug']
+            self.assertIn(f'href="papers/{slug}.html"', index)
+            page = (self.site / 'papers' / (slug + '.html')).read_text(encoding='utf-8')
+            if not record['book']:
+                self.assertIn('id="related"', page, slug)
+            if 'abstract' in notes[slug]:
+                self.assertLess(page.index('id="abstract"'), page.index('id="summary"'))
+            if 'aclCopy' in notes[slug]:
+                self.assertIn(f'name="citation_pdf_url" content="https://s-nlp.github.io/papers/{slug}.pdf"', page)
+                self.assertIn('CC BY 4.0', page)
+            else:
+                self.assertNotIn('name="citation_pdf_url"', page)
+        self.assertEqual(sum(f.read_text(encoding='utf-8').count('class="top-actions"')
+                             for f in self.site.glob('top-papers*.html')), 50)
+        self.assertIn('Cite benchmark', (self.site / 'resources.html').read_text(encoding='utf-8'))
+        self.cli('--check')
+        copy = self.site / 'papers/2025-brighter.pdf'
+        copy.write_bytes(b'changed')
+        self.assertIn('checksum', self.cli('--check', status=2))
+
+    def test_project_citation(self):
+        import project_citations
+        self.cli('--allow-removals')
+        slug = '2025-brighter'
+        output = project_citations.markdown(self.site, slug)
+        self.assertIn('@inproceedings{muhammad-etal-2025-brighter,', output)
+        self.assertIn('2025-brighter.html#cite', output)
+        self.assertEqual(project_citations.preferred(self.site, slug)['doi'], '10.18653/v1/2025.acl-long.436')
+        page = self.site / 'papers' / (slug + '.html')
+        page.write_text('stale content', encoding='utf-8')
+        with self.assertRaisesRegex(ValueError, 'Rebuild'):
+            project_citations.markdown(self.site, slug)
 
     def test_publication_pages(self):
         self.cli('--allow-removals')

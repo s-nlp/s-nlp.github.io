@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MEKER: Memory Efficient Knowledge Embedding Representation for Link Prediction and Question Answering · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2022-meker.html">
-<meta name="description" content="“We propose a MEKER, a memory-efficient KG embedding model, which yields SOTA-comparable performance on link prediction tasks and KG-based Question Answering.”">
+<meta name="description" content="MEKER represents entities and their relationships using a compact factorization of a knowledge graph.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2022-meker.html">
 <meta property="og:title" content="MEKER: Memory Efficient Knowledge Embedding Representation for Link Prediction and Question Answering">
-<meta property="og:description" content="“We propose a MEKER, a memory-efficient KG embedding model, which yields SOTA-comparable performance on link prediction tasks and KG-based Question Answering.”">
+<meta property="og:description" content="MEKER represents entities and their relationships using a compact factorization of a knowledge graph.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p163-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"MEKER: Memory Efficient Knowledge Embedding Representation for Link Prediction and Question Answering","url":"https://s-nlp.github.io/papers/2022-meker.html","description":"“We propose a MEKER, a memory-efficient KG embedding model, which yields SOTA-comparable performance on link prediction tasks and KG-based Question Answering.”","@type":"ScholarlyArticle","datePublished":"2022","author":[{"@type":"Person","name":"Chekalina, Viktoriia"},{"@type":"Person","name":"Razzhigaev, Anton"},{"@type":"Person","name":"Sayapin, Albert"},{"@type":"Person","name":"Frolov, Evgeny"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics: Student Research Workshop"},"identifier":"https://doi.org/10.18653/v1/2022.acl-srw.27","about":["Retrieval and question answering","Knowledge graph question answering"],"sameAs":"https://aclanthology.org/2022.acl-srw.27/","image":"https://s-nlp.github.io/assets/figures/full/p163-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"MEKER: Memory Efficient Knowledge Embedding Representation for Link Prediction and Question Answering","url":"https://s-nlp.github.io/papers/2022-meker.html","description":"MEKER represents entities and their relationships using a compact factorization of a knowledge graph.","@type":"ScholarlyArticle","datePublished":"2022","author":[{"@type":"Person","name":"Chekalina, Viktoriia"},{"@type":"Person","name":"Razzhigaev, Anton"},{"@type":"Person","name":"Sayapin, Albert"},{"@type":"Person","name":"Frolov, Evgeny"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics: Student Research Workshop"},"identifier":"https://doi.org/10.18653/v1/2022.acl-srw.27","about":["Retrieval and question answering","Knowledge graph question answering"],"sameAs":"https://aclanthology.org/2022.acl-srw.27/","image":"https://s-nlp.github.io/assets/figures/full/p163-fig1.webp"}</script>
 <meta name="citation_title" content="MEKER: Memory Efficient Knowledge Embedding Representation for Link Prediction and Question Answering">
 <meta name="citation_publication_date" content="2022">
 <meta name="citation_author" content="Chekalina, Viktoriia">
@@ -22,15 +22,16 @@
 <meta name="citation_doi" content="10.18653/v1/2022.acl-srw.27">
 <meta name="citation_firstpage" content="355">
 <meta name="citation_lastpage" content="365">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2022.acl-srw.27.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2022 – ACL-22 SRW</p><div class="shortcuts"><a href="https://aclanthology.org/2022.acl-srw.27.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2022 – ACL-22 SRW</p><div class="shortcuts"><a href="https://aclanthology.org/2022.acl-srw.27/">Original paper</a> <a href="https://aclanthology.org/2022.acl-srw.27.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/2022.acl-srw.27/">MEKER: Memory Efficient Knowledge Embedding Representation for Link Prediction and Question Answering</a></h1>
 <p class="meta authors">Chekalina, V., Razzhigaev, A., Sayapin, A., Frolov, E., and Panchenko, A.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2022.acl-srw.27/">ACL Anthology</a></div>
+<p>Knowledge Graphs (KGs) are symbolically structured storages of facts. The KG embedding contains concise data used in NLP tasks requiring implicit information about the real world. Furthermore, the size of KGs that may be useful in actual NLP assignments is enormous, and creating embedding over it has memory cost issues. We represent KG as a 3rd-order binary tensor and move beyond the standard CP decomposition (CITATION) by using a data-specific generalized version of it (CITATION). The generalization of the standard CP-ALS algorithm allows obtaining optimization gradients without a backpropagation mechanism. It reduces the memory needed in training while providing computational benefits. We propose a MEKER, a memory-efficient KG embedding model, which yields SOTA-comparable performance on link prediction tasks and KG-based Question Answering.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> MEKER represents entities and their relationships using a compact factorization of a knowledge graph.</p>
 <p><strong>Research impact.</strong> It reduced memory requirements while remaining competitive on predicting missing links and answering questions about the graph.</p>
 <p><strong>Potential application.</strong> A developer could fit a larger collection of facts on the same hardware.</p>
@@ -39,8 +40,8 @@
 <a class="figure-button" href="../assets/figures/full/p163-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p163-fig1.webp" alt="The factorization separates entity and relationship representations."></a>
 <figcaption><a href="https://aclanthology.org/2022.acl-srw.27.pdf#page=2">Figure 1</a>. The factorization separates entity and relationship representations.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2022.acl-srw.27/">ACL Anthology</a></div>
-<p>Knowledge Graphs (KGs) are symbolically structured storages of facts. The KG embedding contains concise data used in NLP tasks requiring implicit information about the real world. Furthermore, the size of KGs that may be useful in actual NLP assignments is enormous, and creating embedding over it has memory cost issues. We represent KG as a 3rd-order binary tensor and move beyond the standard CP decomposition (CITATION) by using a data-specific generalized version of it (CITATION). The generalization of the standard CP-ALS algorithm allows obtaining optimization gradients without a backpropagation mechanism. It reduces the memory needed in training while providing computational benefits. We propose a MEKER, a memory-efficient KG embedding model, which yields SOTA-comparable performance on link prediction tasks and KG-based Question Answering.</p></section>
+
+<p class="compare-more"><a href="../research/knowledge-graph-question-answering.html">Knowledge graph question answering · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Chekalina, V., Razzhigaev, A., Sayapin, A., Frolov, E., and Panchenko, A. (2022): MEKER: Memory Efficient Knowledge Embedding Representation for Link Prediction and Question Answering. In Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics: Student Research Workshop, pages 355–365, Dublin, Ireland. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2022.acl-srw.27.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{chekalina-etal-2022-meker,
@@ -63,7 +64,10 @@
     pages = "355--365"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2026-reranking-answers-of-large-language-models-with-knowledge.html">Reranking Answers of Large Language Models with Knowledge Graphs</a> <small>2026 · SWJ</small><p>A language model may produce a correct answer among several guesses but rank it too low. The authors connect entities in the question to each candidate through short paths in Wikidata.</p></li>
+<li><a href="../papers/2025-shortpathqa.html">ShortPathQA: A Dataset for Controllable Fusion of Large Language Models with Knowledge Graphs</a> <small>2025 · NLDB</small><p>ShortPathQA pairs questions with small sections of a knowledge graph built around shortest paths. It includes a manually constructed test subset.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#kgqa">Knowledge graph question answering</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

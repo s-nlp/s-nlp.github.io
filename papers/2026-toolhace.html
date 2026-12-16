@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ToolHACE: A Dataset for Detecting Hallucinations in Tool-Based LLM Responses · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2026-toolhace.html">
-<meta name="description" content="ToolHACE marks hallucinated spans in responses from tool-augmented language models and distinguishes five categories of error.">
+<meta name="description" content="ToolHACE marks the exact words where an assistant misreports the output of a tool.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2026-toolhace.html">
 <meta property="og:title" content="ToolHACE: A Dataset for Detecting Hallucinations in Tool-Based LLM Responses">
-<meta property="og:description" content="ToolHACE marks hallucinated spans in responses from tool-augmented language models and distinguishes five categories of error.">
+<meta property="og:description" content="ToolHACE marks the exact words where an assistant misreports the output of a tool.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p016-fig2.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"ToolHACE: A Dataset for Detecting Hallucinations in Tool-Based LLM Responses","url":"https://s-nlp.github.io/papers/2026-toolhace.html","description":"ToolHACE marks hallucinated spans in responses from tool-augmented language models and distinguishes five categories of error.","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Ivanov, Nikolay"},{"@type":"Person","name":"Pletenev, Sergey"},{"@type":"Person","name":"Rykov, Elisei"},{"@type":"Person","name":"Anatolii, Frolov"},{"@type":"Person","name":"Monogov, Bogdan"},{"@type":"Person","name":"Potekhin, Alexander"},{"@type":"Person","name":"Marina, Maria"},{"@type":"Person","name":"Moskovskiy, Daniil"},{"@type":"Person","name":"Moskvoretskii, Viktor"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Alimova, Ilseyar"}],"isPartOf":{"@type":"Book","name":"Findings of the Association for Computational Linguistics: EMNLP 2026"},"identifier":"https://doi.org/10.18653/2026.findings-emnlp.1919","about":["Factuality and uncertainty estimation","Uncertainty and hallucination detection"],"sameAs":"https://aclanthology.org/2026.findings-emnlp.1919/","image":"https://s-nlp.github.io/assets/figures/full/p016-fig2.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"ToolHACE: A Dataset for Detecting Hallucinations in Tool-Based LLM Responses","url":"https://s-nlp.github.io/papers/2026-toolhace.html","description":"ToolHACE marks the exact words where an assistant misreports the output of a tool.","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Ivanov, Nikolay"},{"@type":"Person","name":"Pletenev, Sergey"},{"@type":"Person","name":"Rykov, Elisei"},{"@type":"Person","name":"Anatolii, Frolov"},{"@type":"Person","name":"Monogov, Bogdan"},{"@type":"Person","name":"Potekhin, Alexander"},{"@type":"Person","name":"Marina, Maria"},{"@type":"Person","name":"Moskovskiy, Daniil"},{"@type":"Person","name":"Moskvoretskii, Viktor"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Alimova, Ilseyar"}],"isPartOf":{"@type":"Book","name":"Findings of the Association for Computational Linguistics: EMNLP 2026"},"identifier":"https://doi.org/10.18653/2026.findings-emnlp.1919","about":["Factuality and uncertainty estimation","Uncertainty and hallucination detection"],"sameAs":"https://aclanthology.org/2026.findings-emnlp.1919/","keywords":"ToolHACE","image":"https://s-nlp.github.io/assets/figures/full/p016-fig2.webp"}</script>
 <meta name="citation_title" content="ToolHACE: A Dataset for Detecting Hallucinations in Tool-Based LLM Responses">
 <meta name="citation_publication_date" content="2026">
 <meta name="citation_author" content="Ivanov, Nikolay">
@@ -29,15 +29,16 @@
 <meta name="citation_isbn" content="979-8-89176-462-0">
 <meta name="citation_firstpage" content="40915">
 <meta name="citation_lastpage" content="40934">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2026.findings-emnlp.1919.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2026 – EMNLP</p><div class="shortcuts"><a href="https://aclanthology.org/2026.findings-emnlp.1919.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="../resources.html#toolhace">Resources</a></div></div>
+<div class="paper-heading"><p class="meta">2026 – Findings of EMNLP</p><div class="shortcuts"><a href="https://aclanthology.org/2026.findings-emnlp.1919/">Original paper</a> <a href="https://aclanthology.org/2026.findings-emnlp.1919.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a> <a href="#example">Python example</a> <a href="https://huggingface.co/datasets/s-nlp/toolHACE">Dataset</a> <a href="https://huggingface.co/s-nlp/ToolHACE_qwen3.5_2B_span">Model</a> <a href="https://github.com/s-nlp/Tool-Call-HD">GitHub</a></div></div>
 <h1><a href="https://aclanthology.org/2026.findings-emnlp.1919/">ToolHACE: A Dataset for Detecting Hallucinations in Tool-Based LLM Responses</a></h1>
 <p class="meta authors">Nikolay Ivanov, Sergey Pletenev, Elisei Rykov, Anatolii Frolov, Bogdan Monogov, Alexander Potekhin, Maria Marina, Daniil Moskovskiy, Viktor Moskvoretskii, Alexander Panchenko, and Ilseyar Alimova</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2026.findings-emnlp.1919/">ACL Anthology</a></div>
+<p>Tool-augmented language models ground their responses in external tool outputs, improving reliability beyond parametric knowledge alone. However, even when the correct tool is called and returns accurate information, models may still contradict such outputs, omit critical details, or generate unsupported claims. Existing hallucination benchmarks for tool-augmented dialogue primarily focus on the tool-calling stage, evaluating whether the correct tool and arguments are selected, while overlooking errors that arise during post-tool response generation. To address this gap, we introduce , a span-level benchmark for hallucination detection in tool-augmented LLM responses, covering five fine-grained hallucination categories. Through extensive experiments with modern hallucination detectors, we show that post-tool-call hallucinations are widespread and remain challenging to detect. Our results further demonstrate that effective detection requires training on specialized tool-augmented corpora, while transfer from tool-agnostic hallucination datasets performs poorly in this setting. These findings highlight the need for dedicated benchmarks and models for reliable hallucination detection in tool-augmented language systems.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> ToolHACE marks the exact words where an assistant misreports the output of a tool. The dataset distinguishes five kinds of error, including omitted details and unsupported claims.</p>
 <p><strong>Research impact.</strong> A successful tool call can still lead to an incorrect answer. Detectors trained on ordinary text transferred poorly to this setting.</p>
 <p><strong>Potential application.</strong> A travel assistant could check that the fare and dates in its reply agree with the booking service’s response.</p>
@@ -46,8 +47,11 @@
 <a class="figure-button" href="../assets/figures/full/p016-fig2.webp" aria-label="Enlarge Figure 2"><img src="../assets/figures/full/p016-fig2.webp" alt="The construction process separates dialogues that need one tool call from those requiring several steps."></a>
 <figcaption><a href="https://aclanthology.org/2026.findings-emnlp.1919.pdf#page=3">Figure 2</a>. The construction process separates dialogues that need one tool call from those requiring several steps.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2026.findings-emnlp.1919/">ACL Anthology</a></div>
-<p>Tool-augmented language models ground their responses in external tool outputs, improving reliability beyond parametric knowledge alone. However, even when the correct tool is called and returns accurate information, models may still contradict such outputs, omit critical details, or generate unsupported claims. Existing hallucination benchmarks for tool-augmented dialogue primarily focus on the tool-calling stage, evaluating whether the correct tool and arguments are selected, while overlooking errors that arise during post-tool response generation. To address this gap, we introduce , a span-level benchmark for hallucination detection in tool-augmented LLM responses, covering five fine-grained hallucination categories. Through extensive experiments with modern hallucination detectors, we show that post-tool-call hallucinations are widespread and remain challenging to detect. Our results further demonstrate that effective detection requires training on specialized tool-augmented corpora, while transfer from tool-agnostic hallucination datasets performs poorly in this setting. These findings highlight the need for dedicated benchmarks and models for reliable hallucination detection in tool-augmented language systems.</p></section>
+<section id="example"><h2>Explore the dataset</h2><p>Install <code>datasets</code> with <code>python -m pip install datasets</code>. This example streams the first training record and prints its field names.</p><pre><code>from datasets import load_dataset
+
+rows = load_dataset('s-nlp/toolHACE', split="train", streaming=True)
+print(list(next(iter(rows))))</code></pre></section>
+<p class="compare-more"><a href="../research/hallucination-detection.html">Hallucination detection and uncertainty estimation · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Nikolay Ivanov, Sergey Pletenev, Elisei Rykov, Anatolii Frolov, Bogdan Monogov, Alexander Potekhin, Maria Marina, Daniil Moskovskiy, Viktor Moskvoretskii, Alexander Panchenko, and Ilseyar Alimova (2026): ToolHACE: A Dataset for Detecting Hallucinations in Tool-Based LLM Responses. In Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP). Budapest, Hungary. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2026.findings-emnlp.1919.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{ivanov-etal-2026-toolhace,
@@ -78,9 +82,13 @@
     ISBN = "979-8-89176-462-0"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2025-when-models-lie-we-learn.html">When Models Lie, We Learn: Multilingual Span-Level Hallucination Detection with PsiloQA</a> <small>2025 · Findings of EMNLP</small><p>PsiloQA marks the specific parts of multilingual answers that contain hallucinations. Its construction process generates fine-grained annotations at scale.</p></li>
+<li><a href="../papers/2025-toolreflection-realm.html">ToolReflection: Improving Large Language Models for Real-World API Calls with Self-Generated Data</a> <small>2025 · REALM</small><p>ToolReflection teaches a model to examine a failed tool call and correct its next attempt.</p></li>
+<li><a href="../papers/2024-fact-checking-the-output-of-large-language-models.html">Fact-Checking the Output of Large Language Models via Token-Level Uncertainty Quantification</a> <small>2024 · Findings of ACL</small><p>Claim-Conditioned Probability (CCP) pinpoints uncertainty about individual facts in generated text. It distinguishes alternative wordings of the same claim from alternatives that change its meaning.</p></li></ul></section>
 </article>
-<div class="explore"><a href="../findings.html#uncertainty">Uncertainty and hallucination detection</a> <a href="../publications.html">All publications</a></div>
+<div class="explore"><a href="../resources.html#toolhace">Resources</a> <a href="../findings.html#uncertainty">Uncertainty and hallucination detection</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">
   <div class="viewer-panel">
     <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>

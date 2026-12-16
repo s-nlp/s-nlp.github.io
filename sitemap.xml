@@ -13,6 +13,7 @@
   <url><loc>https://s-nlp.github.io/top-papers-3.html</loc></url>
   <url><loc>https://s-nlp.github.io/top-papers-4.html</loc></url>
   <url><loc>https://s-nlp.github.io/top-papers-5.html</loc></url>
+  <url><loc>https://s-nlp.github.io/publication-index.html</loc></url>
   <url><loc>https://s-nlp.github.io/papers/2026-a-meta-study-of-hallucination-detection-across-provenance.html</loc></url>
   <url><loc>https://s-nlp.github.io/papers/2026-a-multimodal-corpus-for-natural-language-understanding.html</loc></url>
   <url><loc>https://s-nlp.github.io/papers/2026-acceleration-of-backpropagation-in-linear-layers-of-transformer.html</loc></url>
@@ -286,4 +287,32 @@
   <url><loc>https://s-nlp.github.io/papers/2011-comparison-of-the-knowledge-corpus-and-web-based.html</loc></url>
   <url><loc>https://s-nlp.github.io/papers/2010-can-we-automatically-reproduce-semantic-relations.html</loc></url>
   <url><loc>https://s-nlp.github.io/papers/2008-automatic-thesaurus-construction-system-graduation-thesis-moscow-state.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/hallucination-detection.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/adaptive-retrieval.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/text-detoxification.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/multilingual-emotion-recognition.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/knowledge-graph-question-answering.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/taxonomy-enrichment.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/word-sense-induction.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/document-comparison.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/llm-robustness.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/machine-unlearning.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/multimodal-dialogue.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/multilingual-evaluation.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/soft-context-compression.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/image-generation.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/aspect-based-sentiment.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/efficient-fine-tuning.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/teaching-nlp.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/content-moderation.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/cross-lingual-transfer.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/fact-checking.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/tool-use.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/biomedical-nlp.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/linguistic-corpora.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/argument-mining.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/style-transfer.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/entity-linking.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/active-learning.html</loc></url>
+  <url><loc>https://s-nlp.github.io/research/semantic-similarity.html</loc></url>
 </urlset>

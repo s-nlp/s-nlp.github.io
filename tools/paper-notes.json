@@ -15,7 +15,11 @@
     "application": "A watermark evaluator could include a random direction as a control to test what the detector actually recognizes.",
     "caption": "The curves compare how easily a mark can be detected with how much the text changes.",
     "abstract": "Linear directions in the activation space of large language models causally and universally influence model behavior. This suggests that they might serve as a basis for a robust text watermark. The idea is to steer the generation along a specific semantic direction and then recover the mark by probing the activations of the re-encoded text. We test this hypothesis by conducting a series of experiments. We vary the strength of the steering and use four different directions (formality, sentiment, complexity, and a random control) across two different model families. We also test two paraphrasing attacks: a sentence-level one and a stronger paragraph-level one. The results show that activation-steering watermarks are outperformed by a standard logit-based watermark (KGW) in terms of detection accuracy. At a matched level of fluency (within 1.15 times the original text’s perplexity), KGW achieved an AUC of 0.81 against a sentence-level paraphraser, while the best steering direction only reached 0.65. A stronger paragraph-level paraphraser lowered both (0.65 for KGW and 0.59 for steering), narrowing the gap but not reversing it. On Qwen, it left the two indistinguishable but at near-chance levels for both. We further showed that the detectability provided by steering was not semantic: a random direction was just as detectable as a meaningful one. The signal was independent of which layer was probed and whether a surface feature control was used. We conclude that, in this case, semantic activation does not encode a localized, recoverable semantic mark, but rather a global, content-independent shift that can only be strongly detected when the text is degraded.",
-    "source": "https://aclanthology.org/2026.insights-1.16/"
+    "source": "https://aclanthology.org/2026.insights-1.16/",
+    "related": [
+      "2026-harnessing-non-adversarial-robustness-in-large-language-models",
+      "2025-when-punctuation-matters"
+    ]
   },
   "2026-what-does-uncertainty-lens-tell-us-about-emergent": {
     "contribution": "The study asks whether a language model that learns harmful behavior also changes how confidently it writes. It follows the uncertainty of successive tokens after two kinds of fine-tuning.",
@@ -32,7 +36,8 @@
     "contribution": "This workshop study asks when a diagnostic assistant should defer to a clinician. It compares 16 ways to estimate uncertainty and adapts two to the steps of a diagnostic conversation.",
     "impact": "A small open model can supply confidence signals when the diagnostic model exposes only its text. This approach performed best in the reported comparison.",
     "application": "A clinical research team could test which uncertain conversations to prioritize for expert review.",
-    "caption": "An example conversation illustrates where a diagnostic assistant can indicate uncertainty."
+    "caption": "An example conversation illustrates where a diagnostic assistant can indicate uncertainty.",
+    "published": "2026-uncertainty-guardrails-for-llm-based-medical-diagnostic-systems"
   },
   "2026-k-forge": {
     "contribution": "K-FORGE uses examples a model should forget and examples it should retain to choose where to begin changing its parameters.",
@@ -40,13 +45,16 @@
     "application": "An unlearning audit could include a retraining test to see how quickly removed information returns.",
     "caption": "The curves track the probability of reproducing targeted answers over training steps.",
     "abstract": "Preference-based LLM unlearning methods such as NPO and SimNPO must discover directions that suppress forget-set behavior without damaging retained capability. K-FORGE uses forget- and retain-set Fisher information to construct a retain-aware low-rank edit, then starts NPO or SimNPO from the edited checkpoint. On the TOFU forget10 split, where 10% of the original dataset is designated for forgetting, stronger one-shot edits lower both Forget Q/A Probability and Model Utility. With Llama 3.2 1B, K-FORGE reduces Forget Q/A Probability by 22.3% under NPO while improving utility and using less total time and compute than scratch. SimNPO shows a smaller descriptive probability reduction with lower utility. On the same split, random and weight-SVD initializers yield higher forget probability than K-FORGE at 50 and 100 steps. Experiments with Gemma 3 1B also yield lower mean forget probability for both optimizers at 100 steps. MUSE results vary by metric, and direct relearning recovers forgotten behavior.",
-    "source": "https://aclanthology.org/2026.findings-aacl.214/"
+    "source": "https://aclanthology.org/2026.findings-aacl.214/",
+    "method": "K-FORGE",
+    "venue": "Findings of AACL-IJCNLP"
   },
   "2026-the-silence-of-the-facts-wiml-neurips": {
     "contribution": "The study compares how easily language models forget facts about famous and little-known entities.",
     "impact": "In the tested models, removing knowledge about popular entities was harder and could damage related knowledge. Rare facts were often easier to remove selectively.",
     "application": "An evaluator could report results separately for widely known people and for people who appear rarely in training data.",
-    "caption": "The examples illustrate different ways an attempt to remove knowledge can fail."
+    "caption": "The examples illustrate different ways an attempt to remove knowledge can fail.",
+    "published": "2026-the-silence-of-the-facts"
   },
   "2026-a-multimodal-corpus-for-natural-language-understanding": {
     "contribution": "This corpus pairs Russian and Tatar text with native-speaker recordings. A system has to infer the speaker’s goal and extract details such as a place or date.",
@@ -54,7 +62,11 @@
     "application": "A voice assistant team could check whether a weather request failed during transcription or when the system tried to identify the city.",
     "caption": "Russian and Tatar weather requests annotated with the speaker’s intent and the details to extract.",
     "abstract": "Task-oriented dialogue systems rely on natural language understanding (NLU) to map utterances to intents and slot values. Although voice assistants are widely deployed, Russian and — especially — Tatar remain low-resource for NLU: annotated corpora are scarce and manual cultural adaptation is costly. To address this gap, we construct parallel Russian and Tatar NLU resources based on the xSID benchmark: test and validation splits are manually translated and culturally adapted; the training set is machine-translated with large language models (LLMs) and manually corrected. We additionally record native-speaker audio for both languages and evaluate spoken NLU through automatic speech recognition (ASR)→NLU. In-language training substantially outperforms English-only fine-tuning; typologically close pivot languages transfer better than distant ones on slot filling; and instruction-tuned generative models achieve strong intent scores but trail fine-tuned encoders on slot extraction.",
-    "source": "https://aclanthology.org/2026.icnlsp-1.28/"
+    "source": "https://aclanthology.org/2026.icnlsp-1.28/",
+    "related": [
+      "2024-omnidialog",
+      "2026-multimodal-evaluation-of-russian-language-architectures"
+    ]
   },
   "2026-pluramath": {
     "contribution": "PluraMath extends a multilingual mathematics benchmark to 18 more languages across six language families.",
@@ -62,7 +74,8 @@
     "application": "A teacher evaluating a multilingual tutor could check whether it misunderstood the requested answer format before attributing an error to arithmetic.",
     "caption": "PluraMath expands the language coverage of the PolyMath benchmark.",
     "abstract": "Mathematical reasoning has become a central task for evaluating and tuning reasoning Large Language Models (LLMs), yet existing benchmarks remain heavily biased toward high-resource languages, with English and Chinese dominating both pre-training corpora and evaluation suites. The recently released PolyMath (Wang et al., 2025) dataset represents a significant step forward, yet its coverage is still limited to 18 only high-resource languages. To address this gap, we introduce PluraMath, an extension of PolyMath to 18 additional {underrepresented languages spanning 6 language families -- ranging from mid-resource to extreme low-resource settings. We constructed the dataset through a human-curated pipeline, where native speakers thoroughly validated pre-computed translations. Using PluraMath, we then benchmark 27 reasoning LLMs across four model scales -- small, mid-size, large, and closed-source ensembles -- probing the multilingual mathematical reasoning capabilities of state-of-the-art models under diverse linguistic conditions. Our fine-grained analysis confirms a persistent gap in mathematical reasoning performance between high-resource and underrepresented languages, with stronger results largely associated with better instruction-following ability. We fully open-source our dataset, data acquisition pipeline, and evaluation framework, with the goal of lowering the barrier to multilingual benchmark development for underrepresented communities.",
-    "source": "https://arxiv.org/abs/2607.05992"
+    "source": "https://arxiv.org/abs/2607.05992",
+    "method": "PluraMath"
   },
   "2026-adaptive-self-consistency-for-long-form-factuality": {
     "contribution": "How many answers should a model draft before combining them? This study compares individual facts across answers about both famous and obscure subjects and predicts a sampling budget for each question.",
@@ -70,7 +83,11 @@
     "application": "A biography service could spend more computation on difficult questions and stop earlier on easier ones.",
     "caption": "Several drafts of the same answer supply facts for a combined response.",
     "abstract": "Long-form question answering for rare entities remains challenging for large language models, while inference-time methods for improving factual precision in this setting are underexplored. We study multi-sample self-consistency for long-form generation across various Wikipedia entity popularity tiers using the RiDiC dataset (Braslavski et al., 2026), using fact-level evaluation. We compare several aggregation strategies and find that LLM-based aggregation consistently outperforms voting and selection baselines, including a compute-matched best-of-K logprob selector, across languages and domains, with most gains achieved at relatively small sample budgets. Motivated by this early-saturation effect, we introduce an adaptive policy that predicts an appropriate generation budget from pre-generation features. Against a conservative full-budget self-consistency reference (99 generations per question), the adaptive policy retains over 99% of factual precision while reducing the number of sampled generations by 2–29% across various language–domain pairs. We further investigate how these savings depend on the reference budget and identify the regime where adaptive routing helps most.",
-    "source": "https://www.korpuslab.uni-hamburg.de/en/konvens2026/9.pdf"
+    "source": "https://www.korpuslab.uni-hamburg.de/en/konvens2026/9.pdf",
+    "related": [
+      "2026-boosting-self-consistency-with-ranking",
+      "2026-structural-signatures-of-correct-mathematical-reasoning-traces"
+    ]
   },
   "2026-a-meta-study-of-hallucination-detection-across-provenance": {
     "contribution": "This review compares what hallucination benchmarks count as an error, what evidence annotators see and how precisely they mark each mistake.",
@@ -78,7 +95,12 @@
     "application": "A team comparing detectors could check how their ranking changes when slightly different span boundaries receive credit.",
     "caption": "The comparison separates the unit being judged from the evidence and annotation process.",
     "abstract": "Hallucination detection is increasingly important for evaluating and deploying large language models, yet existing methods are commonly compared across benchmarks that operationalize hallucination in substantially different ways. This meta-study examines hallucination detection as a benchmark-conditioned measurement problem and introduces a common analytical space structured around three axes: provenance, describing how outputs and evidence conditions are produced or selected, typology, describing the factuality and faithfulness failures represented by benchmark labels, and granularity, describing the unit at which hallucinations are annotated, predicted, and evaluated. We provide a comprehensive analysis of modern benchmarks along these dimensions, including their construction, annotation protocols, evidence regimes, and evaluation metrics. We further systematize hallucination detectors by relating their mechanisms, access assumptions, and output units to the benchmark conditions under which their performance is measured. We further examine metric choice in span-level evaluation and propose Span Coverage F1, a containment-based metric motivated by non-unique annotation boundaries and intended to complement exact- and overlap-based measures. This perspective clarifies the meaning of reported detector scores, exposes limitations in cross-benchmark comparison, and identifies underexplored directions for evaluating generalization and transfer across hallucination detection settings.",
-    "source": "https://doi.org/10.1007/978-3-032-41546-2_17"
+    "source": "https://doi.org/10.1007/978-3-032-41546-2_17",
+    "related": [
+      "2025-when-models-lie-we-learn",
+      "2025-benchmarking-uncertainty-quantification-methods-for-large-language-mod",
+      "2024-fact-checking-the-output-of-large-language-models"
+    ]
   },
   "2026-token-overflow": {
     "contribution": "A model that compresses a long document can lose the very detail it needs to answer a question. The authors look for signs of this failure in the model before it writes a response.",
@@ -91,7 +113,11 @@
   "2026-mixdetox": {
     "contribution": "MixDetox trains a rewriting system on a mixture of human edits, synthetic examples and translated pairs of offensive and neutral sentences.",
     "impact": "Experiments in Tatar, Amharic and Spanish examine how much help each source can offer when examples written by native speakers are scarce.",
-    "application": "A moderation team preparing a Tatar writing assistant could compare the value of commissioning more edits with translating an existing corpus."
+    "application": "A moderation team preparing a Tatar writing assistant could compare the value of commissioning more edits with translating an existing corpus.",
+    "method": "MixDetox",
+    "links": {
+      "GitHub": "https://github.com/s-nlp/tatoxa"
+    }
   },
   "2026-uncertainty-guardrails-for-llm-based-medical-diagnostic-systems": {
     "contribution": "A diagnostic assistant may return a plausible answer even when the evidence is weak. The authors compare 16 ways to estimate uncertainty and adapt two to medical dialogue.",
@@ -99,7 +125,11 @@
     "application": "Researchers could use the score to select conversations for clinician review and measure how many diagnostic errors that review catches.",
     "caption": "A sample diagnostic conversation shows where the assistant has to decide whether to offer an answer.",
     "abstract": "Large language models (LLMs) are increasingly being adopted in clinical practice, e.g., in medical diagnostic systems. However, their reliability is still a concern, as LLMs are prone to hallucinations and could lead to misdiagnosis, inappropriate treatment decisions, and potential harm to patients. To mitigate these risks, LLM-based medical diagnostic systems should incorporate safety guardrails capable of detecting suspicious predictions and flagging them for human review or further clinical assessment. In this work, we employ uncertainty quantification (UQ) as a safety mechanism within an enterprise diagnostic system. We evaluate 16 UQ methods and propose two task-specific modifications tailored to the medical diagnostic workflow. First, we show that methods based on semantic similarity between generated samples substantially benefit from replacing a general-purpose NLI model with a domain-specific model. Second, we adapt a supervised UQ method that relies on LLM internal states for the detection of erroneous generation from a black-box enterprise LLM accessible only through a text-generation API. Our approach leverages the internal states of an open-source, lightweight proxy white-box model. We demonstrate that this approach outperforms all other UQ methods in the considered setting.",
-    "source": "https://aclanthology.org/2026.emnlp-industry.225/"
+    "source": "https://aclanthology.org/2026.emnlp-industry.225/",
+    "related": [
+      "2026-uncertainty-aware-abstention-in-medical-diagnosis-based",
+      "2025-ruccod"
+    ]
   },
   "2026-toolhace": {
     "contribution": "ToolHACE marks the exact words where an assistant misreports the output of a tool. The dataset distinguishes five kinds of error, including omitted details and unsupported claims.",
@@ -107,7 +137,17 @@
     "application": "A travel assistant could check that the fare and dates in its reply agree with the booking service’s response.",
     "caption": "The construction process separates dialogues that need one tool call from those requiring several steps.",
     "abstract": "Tool-augmented language models ground their responses in external tool outputs, improving reliability beyond parametric knowledge alone. However, even when the correct tool is called and returns accurate information, models may still contradict such outputs, omit critical details, or generate unsupported claims. Existing hallucination benchmarks for tool-augmented dialogue primarily focus on the tool-calling stage, evaluating whether the correct tool and arguments are selected, while overlooking errors that arise during post-tool response generation. To address this gap, we introduce , a span-level benchmark for hallucination detection in tool-augmented LLM responses, covering five fine-grained hallucination categories. Through extensive experiments with modern hallucination detectors, we show that post-tool-call hallucinations are widespread and remain challenging to detect. Our results further demonstrate that effective detection requires training on specialized tool-augmented corpora, while transfer from tool-agnostic hallucination datasets performs poorly in this setting. These findings highlight the need for dedicated benchmarks and models for reliable hallucination detection in tool-augmented language systems.",
-    "source": "https://aclanthology.org/2026.findings-emnlp.1919/"
+    "source": "https://aclanthology.org/2026.findings-emnlp.1919/",
+    "method": "ToolHACE",
+    "related": [
+      "2025-when-models-lie-we-learn",
+      "2025-toolreflection-realm",
+      "2024-fact-checking-the-output-of-large-language-models"
+    ],
+    "dataset": [
+      "s-nlp/toolHACE"
+    ],
+    "venue": "Findings of EMNLP"
   },
   "2026-drift-inspector": {
     "contribution": "Drift Inspector turns the contributions reported in research abstracts into individual claims. Readers can explore clusters of claims over time and open the papers behind a trend.",
@@ -121,7 +161,23 @@
       "label": "Figure 2",
       "source": "https://aclanthology.org/2026.emnlp-demos.13.pdf#page=3",
       "caption": "A language model extracts individual claims from abstracts. Drift Inspector groups similar claims across years to show how research topics change."
-    }
+    },
+    "aclCopy": {
+      "source": "https://aclanthology.org/2026.emnlp-demos.13.pdf",
+      "sha256": "f58f089d383adbd45ac302e0f86526cd25a695b46c29616edc028d7a280fa0ee"
+    },
+    "method": "Drift Inspector",
+    "aliases": "scientific trends atomic contribution claims ACC",
+    "related": [
+      "2026-sledoc",
+      "2026-fine-grained-semantic-comparison-of-legal-documents-using",
+      "2016-new-s-leak-a-tool-for-visual-exploration"
+    ],
+    "dataset": [
+      "Hamyrappy/acl-anthology-atomic-claims",
+      "claims"
+    ],
+    "citeAs": "demo"
   },
   "2026-do-i-look-like-a-cat-n-01": {
     "contribution": "Can an image generator illustrate a particular dictionary sense of a word? This benchmark tests whether pictures match concepts in WordNet as well as whether they look convincing.",
@@ -137,7 +193,15 @@
     "application": "An editor could inspect the unsupported claims in a draft biography first, then check those details against primary sources.",
     "caption": "FactOWL gives both models higher factuality scores as it retrieves more passages to check their claims.",
     "abstract": "Recent years have seen increasing interest in assessing the factuality of Large Language Models’ (LLMs) long-form generations, driven by a severe problem of factual hallucinations. A prominent approach to this challenge is the extract-then-verify framework, which decomposes long-form responses into a set of atomic facts and verifies each using external evidence. Among these methods, FActScore (Min et al., 2023a) stands out as a foundational and widely adopted. However, the research still lacks a unified open-access, up-to-date and cost-effective factuality evaluation tool since FActScore relies on outdated Wikipedia dump and proprietary LLMs available via paid API. To fill this gap, we propose FactOWL, a FActScore-based Factuality evaluation tool which adopts an Open LLM and real-time Wikipedia search for evaluation of Long-form LLM responses. The proposed tool effectively addresses the problems of obsolete knowledge, incomplete contexts, and entity ambiguity by performing multi-page context aggregation and supporting additional sources, e.g., passages generated from Wikidata triples while showing about a 10x speed-up compared to FActScore. Experiments on FActScore’s manually annotated data indicates that FactOWL’s scores are close to human-judged factuality scores. Our tool is freely available at: https://github.com/s-nlp/factowl under the MIT license and can be installed via pip install factowl.",
-    "source": "https://raw.githubusercontent.com/s-nlp/factowl/refs/heads/landing-page/static/pdfs/FactOWL.pdf"
+    "source": "https://raw.githubusercontent.com/s-nlp/factowl/refs/heads/landing-page/static/pdfs/FactOWL.pdf",
+    "method": "FactOWL",
+    "project": "factowl",
+    "related": [
+      "2024-fact-checking-the-output-of-large-language-models",
+      "2025-when-models-lie-we-learn",
+      "2026-efficient-hallucination-detection-for-llms-using-uncertainty-aware"
+    ],
+    "resourcePaper": "https://raw.githubusercontent.com/s-nlp/factowl/refs/heads/landing-page/static/pdfs/FactOWL.pdf"
   },
   "2026-reranking-answers-of-large-language-models-with-knowledge": {
     "contribution": "A language model may produce a correct answer among several guesses but rank it too low. The authors connect entities in the question to each candidate through short paths in Wikidata.",
@@ -152,7 +216,16 @@
     "impact": "In the reported tests, selective search matched the accuracy of always retrieving evidence. On queries the system classified confidently, replies were up to five times faster.",
     "application": "A help desk could search current notices for service outages while answering stable questions about terminology immediately.",
     "abstract": "Retrieval-Augmented Generation (RAG) improves the factual accuracy of Large Language Models (LLMs) but wastes latency and cost by retrieving for every query, even when the model’s parametric knowledge already suffices. We present EverGreen-RAG, an interactive system that decides when to retrieve via lightweight temporal question classification. The EG-E5 classifier (90.6 F1 across 7 languages) routes a query as either evergreen (temporally stable) or mutable (time-sensitive); evergreen queries bypass retrieval, guarded by a confidence check – P(True), or a no-extra-pass perplexity/mean-token-entropy signal – that triggers a fallback search only when the LLM is unsure. On 191k real queries (WildChat, MS MARCO), 91% are evergreen; on the FreshQA benchmark, selective retrieval matches the accuracy of always-on RAG while cutting end-to-end latency by up to 5× on confident queries. The demo offers a side-by-side comparison with classical RAG, real-time metrics, and decision-path visualization, supports vLLM-served models in seven languages, and is available online (https://github.com/s-nlp/EvergreenRAGDemo).",
-    "source": "https://doi.org/10.1007/978-3-032-37685-5_50"
+    "source": "https://doi.org/10.1007/978-3-032-37685-5_50",
+    "method": "EverGreen-RAG",
+    "links": {
+      "GitHub": "https://github.com/s-nlp/EvergreenRAGDemo"
+    },
+    "related": [
+      "2025-will-it-still-be-true-tomorrow-multilingual-evergreen",
+      "2025-llm-independent-adaptive-rag",
+      "2025-adaptive-retrieval-without-self-knowledge-bringing-uncertainty-back"
+    ]
   },
   "2026-efficient-hallucination-detection-for-llms-using-uncertainty-aware": {
     "contribution": "When a model invents a detail, some of its attention heads pay less attention to preceding words. RAUQ identifies those heads and combines their signals with the model’s confidence in each new token to estimate how reliable the whole answer is.",
@@ -167,19 +240,37 @@
       "label": "Figure 2",
       "source": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/vazhentsev26a/vazhentsev26a.pdf#page=4",
       "caption": "On TruthfulQA, the highlighted heads pay more attention to the preceding token in the ten highest-scoring answers (left) than in the ten lowest-scoring ones (right)."
-    }
+    },
+    "method": "RAUQ · Recurrent Attention-based Uncertainty Quantification",
+    "aliases": "RAUQ self attention white box UQ",
+    "related": [
+      "2024-fact-checking-the-output-of-large-language-models",
+      "2025-benchmarking-uncertainty-quantification-methods-for-large-language-mod",
+      "2023-lm-polygraph",
+      "2025-a-head-to-predict-and-a-head"
+    ],
+    "implementation": "lm-polygraph"
   },
   "2026-sledoc": {
     "contribution": "SLeDoC compares two versions of a legal document and highlights the passages that support its judgment about whether the meaning has changed.",
     "impact": "The highlighted evidence lets a reader distinguish a change in wording from a change in the obligations a clause imposes.",
     "application": "A lawyer reviewing a revised contract could inspect the exact wording behind a flagged change to a payment deadline.",
     "abstract": "Frequent revisions of complex, lengthy regulatory documents in large organizations often create inconsistencies and contradictions that lawyers and auditors find difficult to detect manually. Existing tools rely on character-level diffs that fail to capture paraphrases and semantic shifts. We present SLeDoC, a system for pairwise, span-aware semantic document comparison that moves beyond token- or character-level matching to semantic judgments. SLeDoC combines information-retrieval (IR) techniques with state-of-the-art large language models (LLMs). We evaluated SLeDoC on the new RuLeSM benchmark, which contains manually annotated legal paragraph pairs. The demo video and code for SLeDoC are publicly available to facilitate reproducibility and further research. https://github.com/s-nlp/SLeDoC.",
-    "source": "https://openalex.org/W7167911589"
+    "source": "https://openalex.org/W7167911589",
+    "method": "SLeDoC",
+    "links": {
+      "GitHub": "https://github.com/s-nlp/SLeDoC"
+    },
+    "related": [
+      "2026-fine-grained-semantic-comparison-of-legal-documents-using",
+      "2026-drift-inspector"
+    ]
   },
   "2026-semeval-2026-task-3": {
     "highlight": "paper-dimensions",
     "abstract": "We present the SemEval-2026 shared task on Dimensional Aspect-Based Sentiment Analysis (DimABSA), which improves traditional ABSA by modeling sentiment along valence–arousal (VA) dimensions rather than using categorical polarity labels. To extend ABSA beyond consumer reviews to public-issue discourse (e.g., political, energy, and climate issues), we introduce an additional task, Dimensional Stance Analysis (DimStance), which treats stance targets as aspects and reformulates stance detection as regression in the VA space. The task consists of two tracks: Track A (DimABSA) and Track B (DimStance). Track A includes three subtasks: (1) dimensional aspect sentiment regression, (2) dimensional aspect sentiment triplet extraction, and (3) dimensional aspect sentiment quadruplet extraction, while Track B includes only the regression subtask for stance targets. We also introduce a continuous F1 (cF1) metric to jointly evaluate structured extraction and VA regression. The task attracted more than 400 participants, resulting in 112 final submissions and 42 system description papers. We report baseline results, discuss top-performing systems, and analyze key design choices to provide insights into dimensional sentiment analysis at the aspect and stance-target levels. All resources are available on our GitHub repository.",
-    "source": "https://aclanthology.org/2026.semeval-1.452/"
+    "source": "https://aclanthology.org/2026.semeval-1.452/",
+    "method": "DimABSA"
   },
   "2026-the-silence-of-the-facts": {
     "contribution": "The authors test whether a model can forget a specified fact without losing related knowledge. They group facts by the popularity of the entities involved.",
@@ -196,7 +287,11 @@
     "caption": "Small changes to a prompt can move a prediction preferentially in one direction.",
     "abstract": "The work presents an approach for addressing the challenge of robustness in Large Language Models (LLMs) to alterations and potential errors caused by semantically similar but textually different prompts. Recent works have shown that these kinds of prompt variations can significantly impact the performance of LLMs on tasks. The central question is: can LLMs’ robustness to semantically-neutral prompt alterations be acquired without expensive retraining of the entire model? We address this question both theoretically and through experiments. Our theoretical analysis reveals a crucial factor impacting model robustness – a systematic expected shift or perturbation-induced bias in neural network module outputs. Motivated by this analysis, we show that robustness can be achieved via a simple fine-tuning process: debiasing for robustness. We identify conditions when debiasing helps and when it does not, and demonstrate, through both theory and extensive experiments, that debiasing for robustness may indeed be a quick and efficient tool to enhance robustness and provide certification against random prompt perturbations.",
     "source": "https://proceedings.mlr.press/v306/zhou26a.html",
-    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhou26a/zhou26a.pdf"
+    "pdf": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhou26a/zhou26a.pdf",
+    "related": [
+      "2025-when-punctuation-matters",
+      "2026-emergent-misalignment-via-in-context-learning"
+    ]
   },
   "2026-scalable-kronecker-factored-fisher-approximation-for-neural-network": {
     "contribution": "The Fisher information matrix estimates how sensitive a network is to changes in its parameters. Matrix-free Fisher Factorization captures correlations without storing the enormous full matrix.",
@@ -221,7 +316,8 @@
     "application": "A Tatar writing assistant could suggest a neutral version of a heated comment for its author to approve.",
     "caption": "The Tatoxa training and rewriting process.",
     "abstract": "Text detoxification, the automated detection and mitigation of abusive and harmful content, is essential for ensuring the safety of online communities and protecting users. However, low resource languages such as Tatar have received little research attention. In this paper we present Tatoxa, a novel state-of-the-art system for text detoxification in the Tatar language. Comparative experiments show that the proposed approach outperforms existing open source and proprietary commercial LLMs on key quality metrics. We also introduce a new dataset for text detoxification in Tatar, designed for fine tuning and evaluation in low resource settings. Finally, cross lingual transfer experiments indicate that transfer from other languages, including the culturally close Russian, performs significantly worse than training on native Tatar data even when a large Russian corpus is available.",
-    "source": "https://aclanthology.org/2026.starsem-conference.17/"
+    "source": "https://aclanthology.org/2026.starsem-conference.17/",
+    "method": "Tatoxa"
   },
   "2026-processing-inconsistency-predicts-language-competence": {
     "contribution": "Can the way a model processes a language reveal how well it understands it? The study compares internal signals with accuracy in languages where labeled tests are scarce.",
@@ -229,7 +325,11 @@
     "application": "A multilingual evaluation team could use these estimates to prioritize languages for new human assessments.",
     "caption": "Prediction errors show how far estimated language performance falls from measured accuracy.",
     "abstract": "Most languages lack labeled evaluation benchmarks for large language models (LLMs). Creating such benchmarks requires native speakers, domain expertise, and answer annotation—resources unavailable for the vast majority of languages. We investigate whether a model’s internal processing signals—such as generation entropy and tokenizer statistics—correlate with its actual accuracy on a language, with the long-term goal of estimating language competence without labeled data. Our key observation is that for languages a model does not know, both tokenizer segmentation and generation entropy become highly variable across questions, whereas for known languages they remain consistent. We call this the inconsistency hypothesis and test it on 11 instruction-tuned LLMs (1B–70B parameters) across 14 language–script varieties (12 Turkic plus English and Russian controls). We extract over 25 processing features per model–language pair; individually, even the strongest correlate only moderately with accuracy (Pearson |r| up to 0.55). Yet combining just three complementary features—a tokenizer coverage ratio, entropy variability, and the model’s English/Russian benchmark score—explains 75% of accuracy variance in leave-one-language-out evaluation, nearly doubling the 44% explained by a model-mean baseline. The variability of processing signals (standard deviation) consistently outperforms mean values as a predictor across all five model families, but only for greedy-pass measures; sampling-based measures show no such pattern.",
-    "source": "https://aclanthology.org/2026.acl-srw.94/"
+    "source": "https://aclanthology.org/2026.acl-srw.94/",
+    "related": [
+      "2026-pluramath",
+      "2024-mera"
+    ]
   },
   "2026-evolutionary-search-for-automated-design-of-uncertainty-quantification": {
     "contribution": "The authors ask a language model to write programs that score uncertainty. An evolutionary search tests these programs and revises the most promising ones.",
@@ -245,7 +345,15 @@
     "application": "An auditor could test whether a comparison tool highlights a new exception buried in an otherwise familiar paragraph.",
     "caption": "LegDiff starts from revised legal provisions and identifies the text that carries each change.",
     "abstract": "Frequent revisions of complex regulatory documents in large organizations often introduce inconsistencies and contradictions that are difficult for lawyers and auditors to detect manually. Existing tools rely on character-level diffs and therefore miss paraphrases and semantic shifts. We introduce LegDiff, a novel benchmark for evaluating span-aware semantic comparison of legal texts, and use it to investigate the ability of large language models to detect semantic changes beyond token- and character-level matching. LegDiff comprises manually annotated pairs of legal paragraphs drawn from different documents. In addition, we present a pipeline to generate synthetic training data that aligns with the manual annotations and mirrors the structure and label distribution of the manually curated benchmark, and a visualization tool for clearly displaying detected differences and inconsistencies. The dataset, code, and a visualization tool are publicly available to facilitate reproducibility and further research (https://github.com/s-nlp/SLeDoC).",
-    "source": "https://aclanthology.org/2026.acl-srw.86/"
+    "source": "https://aclanthology.org/2026.acl-srw.86/",
+    "method": "LegDiff",
+    "links": {
+      "GitHub": "https://github.com/s-nlp/SLeDoC"
+    },
+    "related": [
+      "2026-sledoc",
+      "2026-drift-inspector"
+    ]
   },
   "2026-anatomy-of-unlearning": {
     "contribution": "DUAL connects Wikidata facts to popularity estimates so researchers can track how training history affects a model’s ability to forget.",
@@ -253,7 +361,19 @@
     "application": "A team evaluating deletion requests could test separately for information learned during pretraining and facts introduced in a later update.",
     "caption": "The study compares unlearning across levels of popularity and stages of training.",
     "abstract": "Machine Unlearning (MU) enables Large Language Models (LLMs) to remove unsafe or outdated information. However, existing work assumes that all facts are equally forgettable and largely ignores whether the forgotten knowledge originates from pretraining or supervised fine-tuning (SFT). In this paper, we introduce DUAL (Dual Unlearning Evaluation across Training Stages), a benchmark of 28.6k Wikidata-derived triplets annotated with fact popularity using Wikipedia link counts and LLM-based salience scores. Our experiments show that pretrained and SFT models respond differently to unlearning. An SFT step on the forget data yields smoother forgetting, more stable tuning, and 10–50% higher retention, while direct unlearning on pretrained models remains unstable and prone to relearning or catastrophic forgetting.",
-    "source": "https://aclanthology.org/2026.findings-acl.1287/"
+    "source": "https://aclanthology.org/2026.findings-acl.1287/",
+    "aclCopy": {
+      "source": "https://aclanthology.org/2026.findings-acl.1287.pdf",
+      "sha256": "647b81a943b71bd0ab5bc03722b99ecdea6cf2f45d2d9f250b260103ffcb5f71"
+    },
+    "method": "DUAL",
+    "aliases": "DUET unlearning",
+    "related": [
+      "2026-the-silence-of-the-facts",
+      "2026-k-forge",
+      "2026-thesis-proposal"
+    ],
+    "venue": "Findings of ACL"
   },
   "2026-the-chronicles-of-ridic": {
     "contribution": "RiDiC collects facts about 3,000 rivers, natural disasters and car models. The authors use structured records to check individual claims in long answers.",
@@ -261,7 +381,11 @@
     "application": "A geography tutor could be tested on whether it invents tributaries for less familiar rivers.",
     "caption": "The dataset starts with a Wikidata query that retrieves entities and facts.",
     "abstract": "We present a configurable pipeline and the associated code that can be used to generate multilingual sets of entities with specified characteristics, such as domain, geographical location and popularity, using data from Wikipedia and Wikidata. These datasets are intended for evaluating the factuality of LLMs’ long-form generation, thereby complementing evaluation based on short-form QA datasets. We present the RiDiC dataset as an example of this approach. RiDiC contains 3,000 entities from three domains – rivers, natural disasters, and car models – spanning different popularity tiers. Each entity is accompanied by its geographical location, English and Chinese names (if available) and relevant English and Chinese Wikipedia content, which is used to evaluate LLMs’ responses. Generations about RiDiC entities were obtained from three LLMs in English and Chinese. These were then evaluated using a third-party factuality checker, which showed that entities from our dataset caused even frontier models to hallucinate. The code, data and generation/evaluation scripts have been released to enable the approach to be extended to new LLMs, languages and domains.",
-    "source": "https://aclanthology.org/2026.lrec-1.776/"
+    "source": "https://aclanthology.org/2026.lrec-1.776/",
+    "related": [
+      "2026-factowl",
+      "2024-fact-checking-the-output-of-large-language-models"
+    ]
   },
   "2026-uncertainty-aware-abstention-in-medical-diagnosis-based": {
     "contribution": "A medical coding system can be confident about one diagnosis and uncertain about another in the same record. This study tests when the system should withhold a prediction.",
@@ -269,7 +393,11 @@
     "application": "A coding specialist could prioritize uncertain suggestions for review while keeping the rest of the record visible.",
     "caption": "Uncertainty estimates help determine which predictions need verification.",
     "abstract": "This study addresses the reliability of AI-assisted medical diagnosis through selective prediction, where models can abstain from decisions based on predictive uncertainty. Such selective prediction (or abstention) approaches are usually based on modeling the predictive uncertainty of the machine learning models involved. We systematically evaluate uncertainty quantification methods for medical text analysis across heterogeneous tasks and datasets, including binary mortality prediction from discharge summaries in MIMIC-III, multi-label ICD-10 code assignment in MIMIC-IV, multi-class diagnosis prediction from a private outpatient corpus, and mental health detection of depression and anxiety from essays, social media posts, and clinical narratives. In addition to comparing uncertainty methods, we propose HUQ-2, a new extension of the hybrid uncertainty quantification method that effectively combines aleatoric and epistemic uncertainty to support reliable selective prediction. Experiments demonstrate the effectiveness of HUQ-2 in capturing and evaluating uncertainty, paving the way for more reliable and interpretable applications in medical text analysis. For multi-label code prediction, we further introduce label-level rejection, allowing the model to abstain on individual codes rather than entire cases, which yields substantial gains in selective prediction performance and highlights a promising direction for safer medical NLP systems.",
-    "source": "https://doi.org/10.1038/s44387-026-00097-z"
+    "source": "https://doi.org/10.1038/s44387-026-00097-z",
+    "related": [
+      "2026-uncertainty-guardrails-for-llm-based-medical-diagnostic-systems",
+      "2025-ruccod"
+    ]
   },
   "2026-emergent-misalignment-via-in-context-learning": {
     "contribution": "The authors test whether examples in a prompt can change a model’s behavior beyond the task those examples illustrate.",
@@ -277,12 +405,23 @@
     "application": "An evaluator could check whether examples supplied for one task influence answers to unrelated safety questions.",
     "caption": "The experiment tests how behavior changes after a narrow set of in-context examples.",
     "abstract": "Recent work has shown that narrow finetuning can produce broadly misaligned LLMs, a phenomenon termed emergent misalignment (EM). While concerning, these findings were limited to finetuning and activation steering, leaving out in-context learning (ICL). We therefore ask: does EM emerge in ICL? We find that it does: across four model families (Gemini, Kimi-K2, Grok, and Qwen), narrow in-context examples cause models to produce misaligned responses to benign, unrelated queries. With 16 in-context examples, EM rates range from 1% to 24% depending on model and domain, appearing with as few as 2 examples. Neither larger model scale nor explicit reasoning provides reliable protection, and larger models are typically even more susceptible. Next, we formulate and test a hypothesis, which explains in-context EM as conflict between safety objectives and context-following behavior. Consistent with this, instructing models to prioritize safety reduces EM while prioritizing context-following increases it. These findings establish ICL as a previously underappreciated vector for emergent misalignment that resists simple scaling-based solutions.",
-    "source": "https://aclanthology.org/2026.acl-long.1770/"
+    "source": "https://aclanthology.org/2026.acl-long.1770/",
+    "related": [
+      "2026-what-does-uncertainty-lens-tell-us-about-emergent",
+      "2026-obfuscated-activations-bypass-llm-latent-space-defenses",
+      "2026-harnessing-non-adversarial-robustness-in-large-language-models"
+    ]
   },
   "2026-dimabsa": {
     "highlight": "paper-dimabsa",
     "abstract": "Aspect-Based Sentiment Analysis (ABSA) focuses on extracting sentiment at a fine-grained aspect level and has been widely applied across real-world domains. However, existing ABSA research relies on coarse-grained categorical labels (e.g., positive, negative), which limits its ability to capture nuanced affective states. To address this limitation, we adopt a dimensional approach that represents sentiment with continuous valence–arousal (VA) scores, enabling fine-grained analysis at both the aspect and sentiment levels. To this end, we introduce DimABSA, the first multilingual, dimensional ABSA resource annotated with both traditional ABSA elements (aspect terms, aspect categories, and opinion terms) and newly introduced VA scores. This resource contains 76,958 aspect instances across 42,590 sentences, spanning six languages and four domains. We further introduce three subtasks that combine VA scores with different ABSA elements, providing a bridge from traditional ABSA to dimensional ABSA. Given that these subtasks involve both categorical and continuous outputs, we propose a new unified metric, continuous F1 (cF1), which incorporates VA prediction error into standard F1. We provide a comprehensive benchmark using both prompted and fine-tuned large language models across all subtasks. Our results show that DimABSA is a challenging benchmark and provides a foundation for advancing multilingual dimensional ABSA. We publicly released the DimABSA dataset, which was used for Track A of SemEval-2026 Task 3, attracting over 300 participants.",
-    "source": "https://aclanthology.org/2026.acl-long.1881/"
+    "source": "https://aclanthology.org/2026.acl-long.1881/",
+    "method": "DimABSA",
+    "related": [
+      "2026-semeval-2026-task-3",
+      "2025-brighter",
+      "2025-semeval-2025-task-11"
+    ]
   },
   "2026-obfuscated-activations-bypass-llm-latent-space-defenses": {
     "contribution": "This study tests whether a monitor that reads a language model’s internal activations can still recognize harmful behavior when the representation of that behavior changes.",
@@ -296,7 +435,8 @@
     "contribution": "The workshop study examines two influences on forgetting. How familiar is the fact, and at what point in training did the model learn it?",
     "impact": "Evaluating these influences together helps explain why the same unlearning procedure can preserve unrelated knowledge in one setting and damage it in another.",
     "application": "A researcher could track answers to related questions before and after removing a popular fact.",
-    "caption": "Question–answer pairs carry popularity information so researchers can compare groups of facts."
+    "caption": "Question–answer pairs carry popularity information so researchers can compare groups of facts.",
+    "published": "2026-anatomy-of-unlearning"
   },
   "2026-smurfcat-at-shroom-visions": {
     "contribution": "SmurfCat creates extra examples of errors in answers to questions about images. It gives special attention to rare error types and to cases where annotators disagree.",
@@ -320,7 +460,11 @@
     "application": "An instructor could pair a lesson on attention with a lab measuring memory use as the input grows.",
     "caption": "The curriculum connects foundational models with modern language model systems.",
     "abstract": "Modern LLM education is increasingly centered on system building: grounding generation with retrieval, enabling tool use, and deploying models under latency and cost constraints. We present an updated release of our open course on Transformer-based LLMs and multimodal models (Nikishina et al, 2024).The update introduces topics which became importance since the first edition, namely session on Retrieval Augmented Generation (RAG), a hands-on session on tool-using agents, an API-based track for applied work with LLM, and practical local inference with vLLM.We also add a dedicated session on multimodal dialog models with a focus on dialog grounding. We enriched the course with a discussion on long-context transformers, focusing on KV-cache efficiency along with the related models and benchmarks. All materials are released online.",
-    "source": "https://aclanthology.org/2026.teachingnlp-1.8/"
+    "source": "https://aclanthology.org/2026.teachingnlp-1.8/",
+    "related": [
+      "2024-industry-vs-academia",
+      "2025-beyond-detection"
+    ]
   },
   "2026-acceleration-of-backpropagation-in-linear-layers-of-transformer": {
     "contribution": "SEBP speeds up fine-tuning by exploiting rows of the gradient that contribute little to the update of a linear layer.",
@@ -336,7 +480,13 @@
     "application": "A developer could try a hallucination detector on sample replies before integrating it into a chatbot.",
     "caption": "An annotated PsiloQA example marks the particular span containing an error.",
     "abstract": "This paper introduces DeepPavlov 1.1, a new version of an open-source library for natural language processing (NLP). DeepPavlov 1.1 supports both traditional NLP tasks (like named entity recognition, sentiment classification) and new tasks needed to enhance LLMs truthfulness and reliability. These tools include: a hallucination detection model, an evergreen question classifier, and a toxicity classifier. The library is easy to use, flexible, and works with many languages. It is designed to help researchers and developers build better, safer AI systems that use language. It is publicly available under the Apache 2.0 license and includes access to an interactive online demo.",
-    "source": "https://aclanthology.org/2026.eacl-demo.2/"
+    "source": "https://aclanthology.org/2026.eacl-demo.2/",
+    "method": "DeepPavlov 1.1",
+    "related": [
+      "2025-when-models-lie-we-learn",
+      "2025-will-it-still-be-true-tomorrow-multilingual-evergreen",
+      "2023-lm-polygraph"
+    ]
   },
   "2026-detecting-overflow-in-compressed-token-representations-for-retrieval": {
     "contribution": "Compressing a passage can erase information needed by one question but leave enough for another. The authors train detectors to predict when that happens.",
@@ -352,7 +502,12 @@
     "application": "A team releasing a Russian-language model could identify which kinds of inputs still require targeted evaluation.",
     "caption": "MERA Multi organizes tasks and capabilities within a shared evaluation framework.",
     "abstract": "Multimodal large language models (MLLMs) are currently at the center of research attention, showing rapid progress in scale and capabilities, yet their intelligence, limitations, and risks remain insufficiently understood. To address these issues, particularly in the context of the Russian language, where no multimodal benchmarks currently exist, we introduce MERA Multi, an open multimodal evaluation framework for Russian-spoken architectures. The benchmark is instruction-based and encompasses default text, image, audio, and video modalities, comprising 18 newly constructed evaluation tasks for both general-purpose models and modality-specific architectures (image-to-text, video-to-text, and audio-to-text). Our contributions include: (i) a universal taxonomy of multimodal abilities; (ii) 18 datasets created entirely from scratch with attention to Russian cultural and linguistic specificity, unified prompts, and metrics; (iii) baseline results for both closed-source and open-source models; (iv) a methodology for preventing benchmark leakage, including watermarking for private sets. While our current focus is on Russian, the proposed benchmark provides a replicable methodology for constructing multimodal benchmarks in typologically diverse languages, particularly within the Slavic language family.",
-    "source": "https://aclanthology.org/2026.eacl-long.94/"
+    "source": "https://aclanthology.org/2026.eacl-long.94/",
+    "method": "MERA Multi",
+    "related": [
+      "2024-mera",
+      "2024-omnidialog"
+    ]
   },
   "2026-large-language-models-for-creation-enrichment-and-evaluation": {
     "contribution": "The study examines whether language models can build a hierarchy of concepts, extend it with new terms and repair incorrect links.",
@@ -360,7 +515,12 @@
     "application": "An editor could use suggested parent categories to review a batch of new technical terms.",
     "caption": "Examples show the inputs and expected outputs for different operations on a taxonomy.",
     "abstract": "Taxonomies play a crucial role in organizing knowledge for various natural language processing tasks. Recent advancements in large language models (LLMs) have opened new avenues for automating taxonomy-related tasks with greater accuracy. In this paper, we explore the potential of contemporary LLMs in learning, evaluating and predicting taxonomic relations across multiple lexical semantic tasks. We propose novel method for creation of taxonomy-based instruction datasets. With the use of this dataset based on WordNet we build TaxoLLaMA, a unified model fine-tuned designed to handle a wide range of taxonomy-related tasks such as taxonomy construction and enrichment, hypernym discovery, and lexical entailment. The experimental results demonstrate that our model achieves state-of-the-art performance on 11 out of 16 tasks and ranked second on 4 other tasks. We also explore LLM ability for constructed taxonomies graph refinement and present comprehensive ablation study and thorough error analysis supported by both manual and automated techniques.",
-    "source": "https://doi.org/10.1177/22104968251404186"
+    "source": "https://doi.org/10.1177/22104968251404186",
+    "related": [
+      "2024-taxollama",
+      "2024-are-large-language-models-good-at-lexical-semantics",
+      "2022-taxfree"
+    ]
   },
   "2026-structural-signatures-of-correct-mathematical-reasoning-traces": {
     "contribution": "The authors compare several solutions to a mathematics problem by finding intermediate statements that recur across different reasoning paths.",
@@ -382,7 +542,9 @@
     "contribution": "This work looks inside a language model as it writes. Some attention heads change their behavior around invented details, providing clues about when an answer deserves closer inspection.",
     "impact": "The study combines those clues with token confidence in a single pass, reducing the need to generate multiple answers to estimate uncertainty.",
     "application": "A researcher with access to model internals could compare attention patterns on correct and incorrect answers to the same question.",
-    "caption": "The model’s attention changes sharply when it invents a detail about a portrait of Henry VIII."
+    "caption": "The model’s attention changes sharply when it invents a detail about a portrait of Henry VIII.",
+    "method": "RAUQ",
+    "published": "2026-efficient-hallucination-detection-for-llms-using-uncertainty-aware"
   },
   "2025-a-head-to-predict-and-a-head": {
     "contribution": "The authors add a small component to a language model that learns to estimate uncertainty alongside its ordinary predictions.",
@@ -390,7 +552,17 @@
     "application": "A developer could add a confidence estimate to a model response without repeatedly sampling alternative answers.",
     "caption": "An auxiliary prediction head reads the model’s internal representation to estimate uncertainty.",
     "abstract": "LLMs have the tendency to hallucinate, i.e., to sporadically generate false or fabricated information, and users generally lack the tools to detect when this happens. Uncertainty quantification (UQ) provides a framework for assessing the reliability of model outputs, aiding in the identification of potential hallucinations. In this work, we introduce pre-trained UQ heads: supervised auxiliary modules for LLMs that substantially enhance their ability to capture uncertainty compared to unsupervised UQ methods. Their strong performance stems from the transformer architecture in their design, in the form of informative features derived from LLM attention maps and logits. Our experiments show that these heads are highly robust and achieve state-of-the-art performance in claim-level hallucination detection across both in-domain and out-of-domain prompts. Moreover, these modules demonstrate strong generalization to languages they were not explicitly trained on. We pre-train a collection of UQ heads for popular LLM series, including Mistral, Llama, and Gemma. We publicly release both the code and the pre-trained heads.",
-    "source": "https://aclanthology.org/2025.emnlp-main.1809/"
+    "source": "https://aclanthology.org/2025.emnlp-main.1809/",
+    "aclCopy": {
+      "source": "https://aclanthology.org/2025.emnlp-main.1809.pdf",
+      "sha256": "d0951469cfd895672909d45aa79742df303dd3fea3b9c6c8334528ed243d25fd"
+    },
+    "method": "Supervised uncertainty quantification heads",
+    "related": [
+      "2026-efficient-hallucination-detection-for-llms-using-uncertainty-aware",
+      "2024-fact-checking-the-output-of-large-language-models",
+      "2025-benchmarking-uncertainty-quantification-methods-for-large-language-mod"
+    ]
   },
   "2025-when-models-lie-we-learn": {
     "contribution": "PsiloQA marks the specific parts of multilingual answers that contain hallucinations. Its construction process generates fine-grained annotations at scale.",
@@ -398,7 +570,22 @@
     "application": "A reviewer could check a highlighted name or date while reading the rest of an answer in context.",
     "caption": "The four stages of building and annotating PsiloQA.",
     "abstract": "Hallucination detection remains a fundamental challenge for the safe and reliable deployment of large language models (LLMs), especially in applications requiring factual accuracy. Existing hallucination benchmarks often operate at the sequence level and are limited to English, lacking the fine-grained, multilingual supervision needed for comprehensive evaluation. In this work, we introduce PsiloQA, a large-scale, multilingual dataset annotated with span-level hallucinations across 14 languages. PsiloQA is constructed through an automated three-stage pipeline: generating question–answer pairs from Wikipedia using GPT-4o, eliciting potentially hallucinated answers from diverse LLMs in a no-context setting, and automatically annotating hallucinated spans using GPT-4o by comparing against golden answers and retrieved context. We evaluate a wide range of hallucination detection methods-including uncertainty quantification, LLM-based tagging, and fine-tuned encoder models-and show that encoder-based models achieve the strongest performance across languages. Furthermore, PsiloQA demonstrates effective cross-lingual generalization and supports robust knowledge transfer to other benchmarks, all while being significantly more cost-efficient than human-annotated datasets. Our dataset and results advance the development of scalable, fine-grained hallucination detection in multilingual settings.",
-    "source": "https://aclanthology.org/2025.findings-emnlp.626/"
+    "source": "https://aclanthology.org/2025.findings-emnlp.626/",
+    "aclCopy": {
+      "source": "https://aclanthology.org/2025.findings-emnlp.626.pdf",
+      "sha256": "3cb110c51570400d20a46e0b2cadab00aaecfc8da39b99d9c2e0ca7f86fd66cc"
+    },
+    "method": "PsiloQA",
+    "related": [
+      "2024-fact-checking-the-output-of-large-language-models",
+      "2026-toolhace",
+      "2026-factowl"
+    ],
+    "dataset": [
+      "s-nlp/PsiloQA"
+    ],
+    "venue": "Findings of EMNLP",
+    "citeAs": "dataset"
   },
   "2025-when-punctuation-matters": {
     "contribution": "A punctuation change can alter a model’s answer even when a request means exactly the same thing. This study compares four ways to stabilize predictions.",
@@ -406,7 +593,11 @@
     "application": "A team could replay its evaluation prompts with minor formatting changes before choosing a model.",
     "caption": "A common evaluation setup makes comparisons across robustness methods possible.",
     "abstract": "Large Language Models (LLMs) are highly sensitive to subtle, non-semantic variations in prompt phrasing and formatting. In this work, we present the first systematic evaluation of 4 methods for improving prompt robustness within a unified experimental framework. We benchmark these techniques on 8 models from Llama, Qwen and Gemma families across 52 tasks from Natural Instructions dataset. Our evaluation covers robustness methods from both fine-tuned and in-context learning paradigms, and tests their generalization against multiple types of distribution shifts. Finally, we extend our analysis to GPT-4.1 and DeepSeek V3 to assess frontier models’ current robustness to format perturbations. Our findings offer actionable insights into the relative effectiveness of these robustness methods, enabling practitioners to make informed decisions when aiming for stable and reliable LLM performance in real-world applications. Code: https://github.com/AIRI-Institute/when-punctuation-matters.",
-    "source": "https://aclanthology.org/2025.findings-emnlp.1109/"
+    "source": "https://aclanthology.org/2025.findings-emnlp.1109/",
+    "links": {
+      "GitHub": "https://github.com/AIRI-Institute/when-punctuation-matters"
+    },
+    "venue": "Findings of EMNLP"
   },
   "2025-will-it-still-be-true-tomorrow-multilingual-evergreen": {
     "contribution": "EverGreenQA distinguishes questions with stable answers from ones whose answers may change. It covers this distinction in multiple languages.",
@@ -414,7 +605,21 @@
     "application": "An exam curator could flag questions about current officeholders for regular updates.",
     "caption": "The examples contrast stable facts with answers that depend on the date.",
     "abstract": "Large Language Models (LLMs) often hallucinate in question answering (QA) tasks. A key yet underexplored factor contributing to this is the temporality of questions – whether they are evergreen (answers remain stable over time) or mutable (answers change). In this work, we introduce EverGreenQA, the first multilingual QA dataset with evergreen labels, supporting both evaluation and training. Using EverGreenQA, we benchmark 12 modern LLMs to assess whether they encode question temporality explicitly (via verbalized judgments) or implicitly (via uncertainty signals). We also train EG-E5, a lightweight multilingual classifier that achieves SoTA performance on this task. Finally, we demonstrate the practical utility of evergreen classification across three applications: improving self-knowledge estimation, filtering QA datasets, and explaining GPT-4o’s retrieval behavior.",
-    "source": "https://aclanthology.org/2025.emnlp-main.434/"
+    "source": "https://aclanthology.org/2025.emnlp-main.434/",
+    "aclCopy": {
+      "source": "https://aclanthology.org/2025.emnlp-main.434.pdf",
+      "sha256": "f46e2bfb8fc1caa193aa2dbdb22231e54355340e931d140ad7001c7ded3497c9"
+    },
+    "method": "EverGreenQA · EG-E5",
+    "aliases": "evergreen question classification",
+    "related": [
+      "2026-efficient-adaptive-retrieval-augmented-generation-via-temporal-questio",
+      "2025-llm-independent-adaptive-rag",
+      "2025-adaptive-retrieval-without-self-knowledge-bringing-uncertainty-back"
+    ],
+    "dataset": [
+      "s-nlp/EverGreen-Multilingual"
+    ]
   },
   "2025-llm-independent-adaptive-rag": {
     "contribution": "The authors test 27 features for deciding whether a question needs external evidence before asking a large language model to answer it.",
@@ -422,7 +627,11 @@
     "application": "A search service could reserve retrieval for questions where the extra evidence is likely to help.",
     "caption": "The comparison plots the computational cost of retrieval decisions against answer errors.",
     "abstract": "Large Language Models (LLMs) are prone to hallucinations, and Retrieval-Augmented Generation (RAG) helps mitigate this, but at a high computational cost while risking misinformation. Adaptive retrieval aims to retrieve only when necessary, but existing approaches rely on LLM-based uncertainty estimation, which remains inefficient and impractical. In this study, we introduce lightweight LLM-independent adaptive retrieval methods based on external information. We investigated 27 features, organized into 7 groups, and their hybrid combinations. We evaluated these methods on 6 QA datasets, assessing the QA performance and efficiency. The results show that our approach matches the performance of complex LLM-based methods while achieving significant efficiency gains, demonstrating the potential of external information for adaptive retrieval.",
-    "source": "https://aclanthology.org/2025.emnlp-main.439/"
+    "source": "https://aclanthology.org/2025.emnlp-main.439/",
+    "aclCopy": {
+      "source": "https://aclanthology.org/2025.emnlp-main.439.pdf",
+      "sha256": "82948ccd8e53287313f29d2b5e39d4eb5a7e4ea6bba1ecd349e4ebf7152f4e2a"
+    }
   },
   "2025-unconditional-truthfulness": {
     "contribution": "TAD learns how confidence in one generated token depends on earlier tokens. It uses attention patterns to trace those dependencies.",
@@ -438,17 +647,45 @@
     "application": "A moderation team could check its annotation guide against its own policy before deploying a classifier.",
     "caption": "HatePRISM connects definitions of harmful content to possible moderation responses.",
     "abstract": "Despite regulations imposed by nations and social media platforms, e.g. (Government of India, 2021; European Parliament and Council of the European Union, 2022), inter alia, hateful content persists as a significant challenge. Existing approaches primarily rely on reactive measures such as blocking or suspending offensive messages, with emerging strategies focusing on proactive measurements like detoxification and counterspeech. In our work, which we call HATEPRISM, we conduct a comprehensive examination of hate speech regulations and strategies from three perspectives: country regulations, social platform policies, and NLP research datasets. Our findings reveal significant inconsistencies in hate speech definitions and moderation practices across jurisdictions and platforms, alongside a lack of alignment with research efforts. Based on these insights, we suggest ideas and research direction for further exploration of a unified framework for automated hate speech moderation incorporating diverse strategies.",
-    "source": "https://aclanthology.org/2025.findings-acl.824/"
+    "source": "https://aclanthology.org/2025.findings-acl.824/",
+    "method": "HatePRISM",
+    "venue": "Findings of ACL"
   },
   "2025-brighter": {
     "highlight": "paper-brighter",
     "abstract": "People worldwide use language in subtle and complex ways to express emotions. Although emotion recognition–an umbrella term for several NLP tasks–impacts various applications within NLP and beyond, most work in this area has focused on high-resource languages. This has led to significant disparities in research efforts and proposed solutions, particularly for under-resourced languages, which often lack high-quality annotated datasets. In this paper, we present BRIGHTER–a collection of multi-labeled, emotion-annotated datasets in 28 different languages and across several domains. BRIGHTER primarily covers low-resource languages from Africa, Asia, Eastern Europe, and Latin America, with instances labeled by fluent speakers. We highlight the challenges related to the data collection and annotation processes, and then report experimental results for monolingual and crosslingual multi-label emotion identification, as well as emotion intensity recognition. We analyse the variability in performance across languages and text domains, both with and without the use of LLMs, and show that the BRIGHTER datasets represent a meaningful step towards addressing the gap in text-based emotion recognition.",
-    "source": "https://aclanthology.org/2025.acl-long.436/"
+    "source": "https://aclanthology.org/2025.acl-long.436/",
+    "aclCopy": {
+      "source": "https://aclanthology.org/2025.acl-long.436.pdf",
+      "sha256": "8d5e75d064dd7f10d8fde9265dcf9ff77535a744d2129ef093babe6513434106"
+    },
+    "method": "BRIGHTER",
+    "aliases": "emotion categories emotion intensity multilingual multilabel",
+    "related": [
+      "2025-semeval-2025-task-11",
+      "2026-dimabsa"
+    ],
+    "dataset": [
+      "brighter-dataset/BRIGHTER-emotion-categories",
+      "eng"
+    ],
+    "citeAs": "dataset"
   },
   "2025-adaptive-retrieval-without-self-knowledge-bringing-uncertainty-back": {
     "highlight": "paper-retrieval",
     "abstract": "Retrieval Augmented Generation (RAG) improves correctness of Question Answering (QA) and addresses hallucinations in Large Language Models (LLMs), yet greatly increase computational costs. Besides, RAG is not always needed as may introduce irrelevant information. Recent adaptive retrieval methods integrate LLMs’ intrinsic knowledge with external information appealing to LLM self-knowledge, but they often neglect efficiency evaluations and comparisons with uncertainty estimation techniques. We bridge this gap by conducting a comprehensive analysis of 35 adaptive retrieval methods, including 8 recent approaches and 27 uncertainty estimation techniques, across 6 datasets using 10 metrics for QA performance, self-knowledge, and efficiency. Our findings show that uncertainty estimation techniques often outperform complex pipelines in terms of efficiency and self-knowledge, while maintaining comparable QA performance.",
-    "source": "https://aclanthology.org/2025.acl-long.319/"
+    "source": "https://aclanthology.org/2025.acl-long.319/",
+    "aclCopy": {
+      "source": "https://aclanthology.org/2025.acl-long.319.pdf",
+      "sha256": "3868de62fe2487308917237c82ffdc0283768167ae1ba877dd1f64fc38dfe7f1"
+    },
+    "method": "AdaRAGUE",
+    "aliases": "adaptive RAG",
+    "related": [
+      "2025-llm-independent-adaptive-rag",
+      "2025-will-it-still-be-true-tomorrow-multilingual-evergreen",
+      "2026-efficient-adaptive-retrieval-augmented-generation-via-temporal-questio"
+    ]
   },
   "2025-skipclm": {
     "contribution": "SkipCLM trains a translation model to bring representations of matching sentences in different languages closer together.",
@@ -456,7 +693,11 @@
     "application": "A translation researcher could check which language pairs benefit from adding an alignment objective.",
     "caption": "The extra training objective rewards agreement between corresponding sentences.",
     "abstract": "This paper proposes SkipCLM, a novel method for improving multilingual machine translation in Decoder Transformers. We augment contrastive learning for cross-lingual alignment with a trainable skip connection to preserve information crucial for accurate target language generation. Experiments with XGLM-564M on the Flores-101 benchmark demonstrate improved performance, particularly for en-de and en-zh direction translations, compared to direct sequence-to-sequence training and existing contrastive learning methods. Code is available at: https://github.com/s-nlp/skipclm.",
-    "source": "https://aclanthology.org/2025.naacl-srw.50/"
+    "source": "https://aclanthology.org/2025.naacl-srw.50/",
+    "method": "SkipCLM",
+    "links": {
+      "GitHub": "https://github.com/s-nlp/skipclm"
+    }
   },
   "2025-spy-enhancing-privacy-with-synthetic-pii-detection-dataset": {
     "contribution": "SPY supplies synthetic examples for testing whether a system can locate personally identifying information in context.",
@@ -464,7 +705,12 @@
     "application": "A privacy team could check whether a redaction tool misses names or contact details in unusual sentence patterns.",
     "caption": "The frequency of different identifiers in an existing dataset illustrates the coverage problem.",
     "abstract": "We introduce SPY Dataset: a novel synthetic dataset for the task of Personal Identifiable Information (PII) detection, underscoring the significance of protecting PII in modern data processing. Our research innovates by leveraging Large Language Models (LLMs) to generate a dataset that emulates real-world PII scenarios. Through evaluation, we validate the dataset’s quality, providing a benchmark for PII detection. Comparative analyses reveal that while PII and Named Entity Recognition (NER) share similarities, dedicated NER models exhibit limitations when applied to PII-specific contexts. This work contributes to the field by making the generation methodology and the generated dataset publicly, thereby enabling further research and development in this field.",
-    "source": "https://aclanthology.org/2025.naacl-srw.23/"
+    "source": "https://aclanthology.org/2025.naacl-srw.23/",
+    "method": "SPY",
+    "related": [
+      "2023-beyond-plain-toxic",
+      "2025-hateprism"
+    ]
   },
   "2025-through-the-looking-glass": {
     "contribution": "Through the Looking Glass breaks image descriptions into individual facts and uses them to detect scenes that violate common sense.",
@@ -480,7 +726,8 @@
     "application": "A team updating a product assistant could test general questions alongside new product facts.",
     "caption": "The plot tracks existing capabilities as the number of newly learned facts increases.",
     "abstract": "The performance of Large Language Models (LLMs) on many tasks is greatly limited by the knowledge learned during pre-training and stored in the model’s parameters. Low-rank adaptation (LoRA) is a popular and efficient training technique for updating or domain-specific adaptation of LLMs. In this study, we investigate how new facts can be incorporated into the LLM using LoRA without compromising the previously learned knowledge. We fine-tuned Llama-3.1-8B-instruct using LoRA with varying amounts of new knowledge. Our experiments have shown that the best results are obtained when the training data contains a mixture of known and new facts. However, this approach is still potentially harmful because the model’s performance on external question-answering benchmarks declines after such fine-tuning. When the training data is biased towards certain entities, the model tends to regress to few overrepresented answers. In addition, we found that the model becomes more confident and refuses to provide an answer in only few cases. These findings highlight the potential pitfalls of LoRA-based LLM updates and underscore the importance of training data composition and tuning parameters to balance new knowledge integration and general model capabilities.",
-    "source": "https://aclanthology.org/2025.findings-naacl.243/"
+    "source": "https://aclanthology.org/2025.findings-naacl.243/",
+    "venue": "Findings of NAACL"
   },
   "2025-synthdetoxm": {
     "contribution": "SynthDetoxM uses language models to create pairs of offensive sentences and neutral rewrites in multiple languages.",
@@ -488,7 +735,14 @@
     "application": "A team with limited annotation funds could generate candidate pairs and ask native speakers to review a sample.",
     "caption": "The pipeline collects source texts and generates neutral alternatives.",
     "abstract": "Existing approaches to multilingual text detoxification are hampered by the scarcity of parallel multilingual datasets. In this work, we introduce a pipeline for the generation of multilingual parallel detoxification data. We also introduce SynthDetoxM, a manually collected and synthetically generated multilingual parallel text detoxification dataset comprising 16,000 high-quality detoxification sentence pairs across German, French, Spanish and Russian. The data was sourced from different toxicity evaluation datasets and then rewritten with nine modern open-source LLMs in few-shot setting. Our experiments demonstrate that models trained on the produced synthetic datasets have superior performance to those trained on the human-annotated MultiParaDetox dataset even in data limited setting. Models trained on SynthDetoxM outperform all evaluated LLMs in few-shot setting. We release our dataset and code to help further research in multilingual text detoxification.",
-    "source": "https://aclanthology.org/2025.naacl-long.294/"
+    "source": "https://aclanthology.org/2025.naacl-long.294/",
+    "method": "SynthDetoxM",
+    "related": [
+      "2024-multiparadetox",
+      "2022-paradetox",
+      "2024-llms-to-replace-crowdsourcing-for-parallel-data-creation"
+    ],
+    "citeAs": "dataset"
   },
   "2025-overview-of-pan-2025-ecir": {
     "contribution": "The PAN 2025 overview introduces shared tests for authorship, generated writing and multilingual text rewriting.",
@@ -503,7 +757,15 @@
     "application": "A team could screen many versions of a search assistant and reserve human review for close decisions.",
     "caption": "RURAGE compares ways to evaluate answers generated from retrieved evidence.",
     "abstract": "The advent of Large Language Models (LLMs) has significantly propelled the popularity and demand for Question Answering (QA), particularly the Retrieval-Augmented Generation (RAG) approach for a plephora of business needs and applications, most notably for user support and assistance of various kinds. Such industrial NLP systems enable the scaling and optimization of business processes, driving efficiency and innovation. Given the pivotal roles of information retrieval and generation in RAG, the need for swift, continuous evaluation of system performance becomes crucial. We introduce the open-source RURAGE framework, designed to assess the quality of QA responses through a combination of straightforward lexical analysis, model-based assessments, and uncertainty metrics. Our empirical findings demonstrate that RURAGE’s ensemble of features achieves comparable outcomes to more resource-intensive evaluations utilizing LLM-as-a-judge, facilitating rapid development in industry settings (https://github.com/mts-ai/rurage).",
-    "source": "https://doi.org/10.1007/978-3-031-88720-8_23"
+    "source": "https://doi.org/10.1007/978-3-031-88720-8_23",
+    "method": "RURAGE",
+    "links": {
+      "GitHub": "https://github.com/mts-ai/rurage"
+    },
+    "related": [
+      "2025-adaptive-retrieval-without-self-knowledge-bringing-uncertainty-back",
+      "2025-llm-independent-adaptive-rag"
+    ]
   },
   "2025-beyond-detection": {
     "contribution": "The paper asks what students lose when a system does the writing for them. It draws on research into how composing text supports learning.",
@@ -515,7 +777,16 @@
   "2025-benchmarking-uncertainty-quantification-methods-for-large-language-mod": {
     "highlight": "paper-67",
     "abstract": "The rapid proliferation of large language models (LLMs) has stimulated researchers to seek effective and efficient approaches to deal with LLM hallucinations and low-quality outputs. Uncertainty quantification (UQ) is a key element of machine learning applications in dealing with such challenges. However, research to date on UQ for LLMs has been fragmented in terms of techniques and evaluation methodologies. In this work, we address this issue by introducing a novel benchmark that implements a collection of state-of-the-art UQ baselines and offers an environment for controllable and consistent evaluation of novel UQ techniques over various text generation tasks. Our benchmark also supports the assessment of confidence normalization methods in terms of their ability to provide interpretable scores. Using our benchmark, we conduct a large-scale empirical investigation of UQ and normalization techniques across eleven tasks, identifying the most effective approaches.",
-    "source": "https://aclanthology.org/2025.tacl-1.11/"
+    "source": "https://aclanthology.org/2025.tacl-1.11/",
+    "method": "LM-Polygraph",
+    "aliases": "UQ benchmark",
+    "related": [
+      "2023-lm-polygraph",
+      "2025-adaptive-retrieval-without-self-knowledge-bringing-uncertainty-back",
+      "2026-efficient-hallucination-detection-for-llms-using-uncertainty-aware"
+    ],
+    "implementation": "lm-polygraph",
+    "citeAs": "benchmark"
   },
   "2025-multilingual-and-explainable-text-detoxification-with-parallel-corpora": {
     "contribution": "The authors expand the collection of offensive sentences paired with neutral rewrites and investigate how descriptions of offensive language can guide rewriting.",
@@ -538,7 +809,11 @@
     "application": "A journalist could look for an earlier debunking of a claim circulating in a new language.",
     "caption": "Two retrieval routes feed a shared ranking stage.",
     "abstract": "The proliferation of multilingual misinformation demands robust systems for crosslingual fact-checked claim retrieval. This paper addresses SemEval-2025 Shared Task 7, which challenges participants to retrieve fact-checks for social media posts across 14 languages, even when posts and fact-checks are in different languages. We propose a hybrid retrieval pipeline that combines sparse lexical matching (BM25, BGE-m3) and dense semantic retrieval (pretrained and fine-tuned BGE-m3) with dynamic fusion and curriculum-trained rerankers. Our system achieves 67.2% crosslingual and 86.01% monolingual accuracy on the Shared Task MultiClaim dataset.",
-    "source": "https://aclanthology.org/2025.semeval-1.284/"
+    "source": "https://aclanthology.org/2025.semeval-1.284/",
+    "related": [
+      "2023-multiverse",
+      "2021-cross-lingual-evidence-improves-monolingual-fake-news-detection"
+    ]
   },
   "2025-tabaqa-at-semeval-2025-task-8": {
     "contribution": "TabaQA first selects the table columns relevant to a question. A language model drafts an answer using those columns and then revises it.",
@@ -553,7 +828,16 @@
     "impact": "Controlled graph inputs let researchers test whether a model can use the relationships it receives to answer a question.",
     "application": "A benchmark designer could vary the length of a reasoning path and measure when a model starts missing connections.",
     "abstract": "In this work, we release the Shortest Path subgraph Question Answering (ShortPathQA) dataset, the first dataset that provides textual questions with pre-computed relevant subgraphs retrieved from the Wikidata Knowledge Graph (KG), standardizing the evaluation framework for Knowledge Graph Question Answering (KGQA). For this purpose, we utilize the Mintaka dataset for both training and testing and additionally create a manual question-answering subset for testing. Our baseline experiments with both supervised approaches and unsupervised Large Language Model (LLM) inference indicate that even a simplified KGQA formulation with given KG subgraphs and candidate answers remains challenging. Our analysis has shown that LLMs are unable to correctly process and utilize graph data structures without detailed prompt engineering or model tuning. This limitation highlights the need for the creation of this dataset as a training ground for the development of methods that enable LLMs to work more effectively with graph data.",
-    "source": "https://doi.org/10.1007/978-3-031-97141-9_7"
+    "source": "https://doi.org/10.1007/978-3-031-97141-9_7",
+    "method": "ShortPathQA",
+    "related": [
+      "2025-the-benefits-of-query-based-kgqa-systems-nldb",
+      "2024-konstruktor",
+      "2026-reranking-answers-of-large-language-models-with-knowledge"
+    ],
+    "dataset": [
+      "s-nlp/ShortPathQA"
+    ]
   },
   "2025-the-benefits-of-query-based-kgqa-systems-nldb": {
     "contribution": "The authors turn a natural-language question into a structured Wikidata query in stages. They focus on questions that involve dates or several linked facts.",
@@ -561,14 +845,18 @@
     "application": "A researcher could ask which office someone held during a particular event and inspect the date constraints used.",
     "caption": "The system translates the question into steps that can be executed against Wikidata.",
     "abstract": "Large language models excel in question-answering (QA) but struggle with multi-hop reasoning and temporal questions. Query-based knowledge graph QA (KGQA) offers a modular alternative by generating executable queries instead of direct answers. We explore multi-stage query-based framework for WikiData QA, proposing multi-stage approach that enhances performance on challenging multi-hop and temporal benchmarks. Through generalization and rejection studies, we evaluate robustness across multi-hop and temporal QA datasets. Additionally, we introduce a novel entity linking and predicate matching method using CoT reasoning. Our results demonstrate the potential of query-based multi-stage KGQA framework for improving multi-hop and temporal QA with small language models. Code: https://github.com/ar2max/NLDB-KGQA-System.",
-    "source": "https://doi.org/10.1007/978-3-031-97141-9_29"
+    "source": "https://doi.org/10.1007/978-3-031-97141-9_29",
+    "links": {
+      "GitHub": "https://github.com/ar2max/NLDB-KGQA-System"
+    }
   },
   "2025-large-language-models-for-creation-enrichment-and-evaluation": {
     "contribution": "The authors study whether language models can infer which concepts are broader or narrower, then use those judgments to extend and revise a taxonomy.",
     "impact": "Evaluating proposed links individually and as part of a graph exposes mistakes that only become visible when several relationships interact.",
     "application": "A terminology database could suggest a broader category for a new entry and flag conflicting placements.",
     "caption": "Examples illustrate how the expected model output changes with the taxonomy task.",
-    "version": "Journal article"
+    "version": "Journal article",
+    "published": "2026-large-language-models-for-creation-enrichment-and-evaluation"
   },
   "2025-nikita-sushko-at-textdetox-clef-2025": {
     "contribution": "This TextDetox system combines training for paraphrasing, toxicity detection and preservation of meaning. Synthetic examples supplement scarce annotations across 15 languages.",
@@ -602,7 +890,15 @@
     "application": "An assistant could reconsider the arguments it supplied to a calendar service after a rejected request.",
     "caption": "The system revisits its choice of tool and the arguments used in the call.",
     "abstract": "While open-source large language models (LLMs) have advanced in leveraging third-party tools, significant challenges remain in real-world API usage, where behavior is unpredictable or poorly specified. Existing benchmarks often fail to capture this complexity. We propose ToolReflection, a novel method that improves LLMs’ ability to self-correct API calls by utilizing real-time API feedback. We also introduce new datasets specifically designed to test model performance under realistic conditions. In ToolReflection, models undergo instruction tuning on a dataset augmented with self-generated errors and corrections. Our evaluation across ToolAlpaca, ToolBench benchmarks, and three newly developed datasets (GPT4Tools-OOD, GPT4Tools-OOD-Hard, and Multistep-100) demonstrates its effectiveness. ToolReflection boosts overall success rates by 25.4% on GPT4Tools-OOD, 56.2% on GPT4Tools-OOD-Hard, and 4% on Multistep-100, outperforming original models. On ToolAlpaca, we show a 14% improvement in the “Simulated” setting and 10.5% in the “Real-world” scenario. Our error analysis highlights ToolReflection significantly enhances recovery from incorrect tool calls, even with incomplete or erroneous API documentation. We have released the code, prompts, and data at https://github.com/polgrisha/ToolReflection.",
-    "source": "https://aclanthology.org/2025.realm-1.14/"
+    "source": "https://aclanthology.org/2025.realm-1.14/",
+    "method": "ToolReflection",
+    "links": {
+      "GitHub": "https://github.com/polgrisha/ToolReflection"
+    },
+    "related": [
+      "2025-self-taught-self-correction-for-small-language-models",
+      "2026-toolhace"
+    ]
   },
   "2025-smurfcat-at-shroom-cap-chomps": {
     "contribution": "SmurfCat checks multilingual scientific writing for two kinds of problems. A sentence may state a false fact or express a valid claim awkwardly.",
@@ -615,7 +911,15 @@
   "2025-semeval-2025-task-11": {
     "highlight": "paper-81",
     "abstract": "We present our shared task on text-based emotion detection, covering more than 30 languages from seven distinct language families. These languages are predominantly low-resource and spoken across various continents. The data instances are multi-labeled into six emotional classes, with additional datasets in 11 languages annotated for emotion intensity. Participants were asked to predict labels in three tracks: (a) emotion labels in monolingual settings, (b) emotion intensity scores, and (c) emotion labels in cross-lingual settings.",
-    "source": "https://aclanthology.org/2025.semeval-1.327/"
+    "source": "https://aclanthology.org/2025.semeval-1.327/",
+    "method": "BRIGHTER · SemEval 2025 Task 11",
+    "aliases": "SemEval 2025 task 11 multilingual emotion detection",
+    "related": [
+      "2025-brighter",
+      "2026-dimabsa"
+    ],
+    "implementation": "brighter",
+    "citeAs": "shared task"
   },
   "2025-think-so-lets-replace-this-phrase-with-insult": {
     "contribution": "The authors start with neutral text and generate offensive counterparts to train a system to reverse that transformation.",
@@ -630,7 +934,8 @@
     "impact": "The comparison helps explain why a detector trained under one definition may miss cases that a different policy covers.",
     "application": "A researcher could map disagreements between annotators to the specific rules they were asked to apply.",
     "caption": "The framework relates different types of harmful speech to possible interventions.",
-    "version": "Related Findings of ACL paper"
+    "version": "Related Findings of ACL paper",
+    "published": "2025-hateprism"
   },
   "2025-ragulator": {
     "contribution": "RAGulator answers questions about regulations by finding relevant passages before drafting a response.",
@@ -661,7 +966,8 @@
     "impact": "An explicit query separates errors in interpreting a question from errors in following links and dates in the knowledge graph.",
     "application": "A student could trace how the system connects a historical figure to an event through several Wikidata records.",
     "caption": "The query pipeline makes intermediate reasoning steps visible.",
-    "version": "Related NLDB paper"
+    "version": "Related NLDB paper",
+    "published": "2025-the-benefits-of-query-based-kgqa-systems-nldb"
   },
   "2025-don-t-fight-hallucinations-use-them": {
     "contribution": "An image description model sometimes invents a more plausible scene than the one pictured. The authors use that discrepancy as a clue that the image violates common sense.",
@@ -677,7 +983,12 @@
     "application": "A literature search tool could use the representation to connect mentions of the same biomedical concept across articles.",
     "caption": "Relevant sections of a knowledge graph are paired with biomedical text during training.",
     "abstract": "In recent years, there has been substantial progress in using pretrained Language Models (LMs) on a range of tasks aimed at improving the understanding of biomedical texts. Nonetheless, existing biomedical LLMs show limited comprehension of complex, domain-specific concept structures and the factual information encoded in biomedical Knowledge Graphs (KGs). In this work, we propose BALI (Biomedical Knowledge Graph and Language Model Alignment), a novel joint LM and KG pre-training method that augments an LM with external knowledge by the simultaneous learning of a dedicated KG encoder and aligning the representations of both the LM and the graph. For a given textual sequence, we link biomedical concept mentions to the Unified Medical Language System (UMLS) KG and utilize local KG subgraphs as cross-modal positive samples for these mentions. Our empirical findings indicate that implementing our method on several leading biomedical LMs, such as PubMedBERT and BioLinkBERT, improves their performance on a range of language understanding tasks and the quality of entity representations, even with minimal pre-training on a small alignment dataset sourced from PubMed scientific abstracts.",
-    "source": "https://arxiv.org/abs/2509.07588"
+    "source": "https://arxiv.org/abs/2509.07588",
+    "method": "BALI",
+    "related": [
+      "2023-graph-enriched-biomedical-language-models",
+      "2025-ruccod"
+    ]
   },
   "2025-toolreflection": {
     "contribution": "ToolReflection teaches a model to examine a failed tool call and correct its next attempt.",
@@ -685,7 +996,15 @@
     "application": "An assistant could reconsider the arguments it supplied to a calendar service after a rejected request.",
     "caption": "The system revisits its choice of tool and the arguments used in the call.",
     "abstract": "While open-source large language models (LLMs) have advanced in leveraging third-party tools, significant challenges remain in real-world API usage, where behavior is unpredictable or poorly specified. Existing benchmarks often fail to capture this complexity. We propose ToolReflection, a novel method that improves LLMs’ ability to self-correct API calls by utilizing real-time API feedback. We also introduce new datasets specifically designed to test model performance under realistic conditions. In ToolReflection, models undergo instruction tuning on a dataset augmented with self-generated errors and corrections. Our evaluation across ToolAlpaca, ToolBench benchmarks, and three newly developed datasets (GPT4Tools-OOD, GPT4Tools-OOD-Hard, and Multistep-100) demonstrates its effectiveness. ToolReflection boosts overall success rates by 25.4% on GPT4Tools-OOD, 56.2% on GPT4Tools-OOD-Hard, and 4% on Multistep-100, outperforming original models. On ToolAlpaca, we show a 14% improvement in the “Simulated” setting and 10.5% in the “Real-world” scenario. Our error analysis highlights ToolReflection significantly enhances recovery from incorrect tool calls, even with incomplete or erroneous API documentation. We have released the code, prompts, and data at https://github.com/polgrisha/ToolReflection.",
-    "source": "https://aclanthology.org/2025.realm-1.14/"
+    "source": "https://aclanthology.org/2025.realm-1.14/",
+    "method": "ToolReflection",
+    "links": {
+      "GitHub": "https://github.com/polgrisha/ToolReflection"
+    },
+    "related": [
+      "2025-self-taught-self-correction-for-small-language-models",
+      "2026-toolhace"
+    ]
   },
   "2025-self-taught-self-correction-for-small-language-models": {
     "contribution": "STaSC trains small models to revise their own answers using examples of attempted corrections.",
@@ -693,7 +1012,12 @@
     "application": "A tutor could prompt a small local model to revisit a calculation before displaying an answer.",
     "caption": "The comparison shows where the training procedure introduces a chance to revise an answer.",
     "abstract": "Although large language models (LLMs) have achieved remarkable performance across various tasks, they remain prone to errors. A key challenge is enabling them to self-correct. While prior research has relied on external tools or large proprietary models, this work explores self-correction in small language models (SLMs) through iterative fine-tuning using solely self-generated data. We introduce the Self-Taught Self-Correction (STaSC) algorithm, which incorporates multiple algorithmic design choices. Experimental results on a question-answering task demonstrate that STaSC effectively learns self-correction, leading to significant performance improvements. Our analysis further provides insights into the mechanisms of self-correction and the impact of different design choices on learning dynamics and overall performance. To support future research, we release our user-friendly codebase and lightweight models.",
-    "source": "https://arxiv.org/abs/2503.08681"
+    "source": "https://arxiv.org/abs/2503.08681",
+    "method": "STaSC",
+    "related": [
+      "2025-toolreflection-realm",
+      "2026-toolhace"
+    ]
   },
   "2025-challenges-of-multi-modal-coreset-selection-for-depth": {
     "contribution": "Can a carefully chosen subset of training examples teach a model to estimate depth? The study adapts a data selection method to examples containing multiple kinds of information.",
@@ -709,7 +1033,17 @@
     "application": "A clinical coding team could use the annotated examples to test a suggestion tool before expert review.",
     "caption": "Diagnosis prediction and code assignment use different inputs and targets.",
     "abstract": "This study investigates the feasibility of automating clinical coding in Russian, a language with limited biomedical resources. We present a new dataset for ICD coding, which includes diagnosis fields from electronic health records (EHRs) annotated with over 10,000 entities and more than 1,500 unique ICD codes. This dataset serves as a benchmark for several state-of-the-art models, including BERT, LLaMA with LoRA, and RAG, with additional experiments examining transfer learning across domains (from PubMed abstracts to medical diagnosis) and terminologies (from UMLS concepts to ICD codes). We then apply the best-performing model to label an in-house EHR dataset containing patient histories from 2017 to 2021. Our experiments, conducted on a carefully curated test set, demonstrate that training with the automated predicted codes leads to a significant improvement in accuracy compared to manually annotated data from physicians. We believe our findings offer valuable insights into the potential for automating clinical coding in resource-limited languages like Russian, which could enhance clinical efficiency and data accuracy in these contexts. Our code and dataset are available at https://github.com/auto-icd-coding/ruccod.",
-    "source": "https://aclanthology.org/2025.emnlp-main.129/"
+    "source": "https://aclanthology.org/2025.emnlp-main.129/",
+    "aclCopy": {
+      "source": "https://aclanthology.org/2025.emnlp-main.129.pdf",
+      "sha256": "dc313ee5701415337eaa810fdb197c07678a5150cc83f5c7f0da871cdcc15782"
+    },
+    "method": "RuCCoD",
+    "related": [
+      "2025-bali",
+      "2026-uncertainty-guardrails-for-llm-based-medical-diagnostic-systems",
+      "2026-uncertainty-aware-abstention-in-medical-diagnosis-based"
+    ]
   },
   "2025-gift-sw": {
     "contribution": "GIFT-SW focuses fine-tuning on a small set of influential weights and introduces Gaussian noise during training.",
@@ -737,7 +1071,18 @@
     "application": "A language community could collect and validate its own examples before adapting a rewriting model.",
     "caption": "Contributors propose and check neutral alternatives to offensive sentences.",
     "abstract": "Text detoxification is a textual style transfer (TST) task where a text is paraphrased from a toxic surface form, e.g. featuring rude words, to the neutral register. Recently, text detoxification methods found their applications in various task such as detoxification of Large Language Models (LLMs) (Leong et al., 2023; He et al., 2024; Tang et al., 2023) and toxic speech combating in social networks (Deng et al., 2023; Mun et al., 2023; Agarwal et al., 2023). All these applications are extremely important to ensure safe communication in modern digital worlds. However, the previous approaches for parallel text detoxification corpora collection—ParaDetox (Logacheva et al., 2022) and APPADIA (Atwell et al., 2022)—were explored only in monolingual setup. In this work, we aim to extend ParaDetox pipeline to multiple languages presenting MultiParaDetox to automate parallel detoxification corpus collection for potentially any language. Then, we experiment with different text detoxification models—from unsupervised baselines to LLMs and fine-tuned models on the presented parallel corpora—showing the great benefit of parallel corpus presence to obtain state-of-the-art text detoxification models for any language.",
-    "source": "https://aclanthology.org/2024.naacl-short.12/"
+    "source": "https://aclanthology.org/2024.naacl-short.12/",
+    "aclCopy": {
+      "source": "https://aclanthology.org/2024.naacl-short.12.pdf",
+      "sha256": "0383d8f5e7dcb9f897be2d8f44758fd39a1e263fd1c97ead1706b782ce17688d"
+    },
+    "method": "MultiParaDetox",
+    "aliases": "multilingual parallel corpus",
+    "related": [
+      "2022-paradetox",
+      "2025-synthdetoxm",
+      "2026-evaluating-text-style-transfer"
+    ]
   },
   "2024-overview-of-pan-2024-ecir": {
     "contribution": "The PAN 2024 organizers define four challenges covering changes in authorship, offensive language, opposing narratives and AI-generated text.",
@@ -760,7 +1105,8 @@
     "application": "A team could compare adaptation methods on a GPU with a fixed memory limit.",
     "caption": "The diagrams compare how signals pass through ordinary and selectively updated layers.",
     "abstract": "The performance of Transformer models has been enhanced by increasing the number of parameters and the length of the processed text. Consequently, fine-tuning the entire model becomes a memory-intensive process. High-performance methods for parameter-efficient fine-tuning (PEFT) typically work with Attention blocks and often overlook MLP blocks, which contain about half of the model parameters. We propose a new selective PEFT method, namely SparseGrad, that performs well on MLP blocks. We transfer layer gradients to a space where only about 1% of the layer’s elements remain significant. By converting gradients into a sparse structure, we reduce the number of updated parameters. We apply SparseGrad to fine-tune BERT and RoBERTa for the NLU task and LLaMa-2 for the Question-Answering task. In these experiments, with identical memory requirements, our method outperforms LoRA and MeProp, robust popular state-of-the-art PEFT approaches.",
-    "source": "https://aclanthology.org/2024.emnlp-main.831/"
+    "source": "https://aclanthology.org/2024.emnlp-main.831/",
+    "method": "SparseGrad"
   },
   "2024-llms-to-replace-crowdsourcing-for-parallel-data-creation": {
     "contribution": "The authors test whether open language models can produce pairs of offensive sentences and neutral paraphrases normally collected from crowd workers.",
@@ -768,7 +1114,8 @@
     "application": "A dataset team could generate draft rewrites and focus human effort on checking difficult cases.",
     "caption": "The proposed workflow replaces several manual collection steps with model-generated paraphrases.",
     "abstract": "The lack of high-quality training data remains a significant challenge in NLP. Manual annotation methods, such as crowdsourcing, are costly, require intricate task design skills, and, if used incorrectly, may result in poor data quality. From the other hand, LLMs have demonstrated proficiency in many NLP tasks, including zero-shot and few-shot data annotation. However, they often struggle with text detoxification due to alignment constraints and fail to generate the required detoxified text. This work explores the potential of modern open source LLMs to annotate parallel data for text detoxification. Using the recent technique of activation patching, we generate a pseudo-parallel detoxification dataset based on ParaDetox. The detoxification model trained on our generated data shows comparable performance to the original dataset in automatic detoxification evaluation metrics and superior quality in manual evaluation and side-by-side comparisons.",
-    "source": "https://aclanthology.org/2024.findings-emnlp.839/"
+    "source": "https://aclanthology.org/2024.findings-emnlp.839/",
+    "venue": "Findings of EMNLP"
   },
   "2024-xcomet-lite": {
     "contribution": "xCOMET-lite transfers knowledge from a large translation evaluator into a smaller model.",
@@ -776,22 +1123,50 @@
     "application": "A translation platform could score more candidate translations before asking a human reviewer to resolve close calls.",
     "caption": "Distillation transfers evaluation behavior from a larger model to a compact one.",
     "abstract": "State-of-the-art trainable machine translation evaluation metrics like xCOMET achieve high correlation with human judgment but rely on large encoders (up to 10.7B parameters), making them computationally expensive and inaccessible to researchers with limited resources. To address this issue, we investigate whether the knowledge stored in these large encoders can be compressed while maintaining quality. We employ distillation, quantization, and pruning techniques to create efficient xCOMET alternatives and introduce a novel data collection pipeline for efficient black-box distillation. Our experiments show that, using quantization, xCOMET can be compressed up to three times with no quality degradation. Additionally, through distillation, we create an 278M-sized xCOMET-lite metric, which has only 2.6% of xCOMET-XXL parameters, but retains 92.1% of its quality. Besides, it surpasses strong small-scale metrics like COMET-22 and BLEURT-20 on the WMT22 metrics challenge dataset by 6.4%, despite using 50% fewer parameters. All code, dataset, and models are available online.",
-    "source": "https://aclanthology.org/2024.emnlp-main.1223/"
+    "source": "https://aclanthology.org/2024.emnlp-main.1223/",
+    "related": [
+      "2023-semantically-informed-regressive-encoder-score",
+      "2023-team-nllg-submission-for-eval4nlp-2023-shared-task"
+    ]
   },
   "2024-taxollama": {
     "highlight": "paper-taxollama",
     "abstract": "In this paper, we explore the capabilities of LLMs in capturing lexical-semantic knowledge from WordNet on the example of the LLaMA-2-7b model and test it on multiple lexical semantic tasks. As the outcome of our experiments, we present TaxoLLaMA, the “all-in-one” model for taxonomy-related tasks, lightweight due to 4-bit quantization and LoRA. TaxoLLaMA achieves 11 SOTA results, and 4 top-2 results out of 16 tasks on the Taxonomy Enrichment, Hypernym Discovery, Taxonomy Construction, and Lexical Entailment tasks. Moreover, it demonstrates a very strong zero-shot performance on Lexical Entailment and Taxonomy Construction with no fine-tuning. We also explore its hidden multilingual and domain adaptation capabilities with a little tuning or few-shot learning. All datasets, code, and pre-trained models are available online (code: https://github.com/VityaVitalich/TaxoLLaMA)",
-    "source": "https://aclanthology.org/2024.acl-long.127/"
+    "source": "https://aclanthology.org/2024.acl-long.127/",
+    "aclCopy": {
+      "source": "https://aclanthology.org/2024.acl-long.127.pdf",
+      "sha256": "b1dc597a46987842bac93b9918e99dd48f3a512086233c5c6ccc2f1b95603125"
+    },
+    "method": "TaxoLLaMA",
+    "related": [
+      "2022-taxfree",
+      "2020-russe2020",
+      "2026-large-language-models-for-creation-enrichment-and-evaluation"
+    ]
   },
   "2024-fact-checking-the-output-of-large-language-models": {
     "highlight": "paper-102",
     "abstract": "Large language models (LLMs) are notorious for hallucinating, i.e., producing erroneous claims in their output. Such hallucinations can be dangerous, as occasional factual inaccuracies in the generated text might be obscured by the rest of the output being generally factually correct, making it extremely hard for the users to spot them. Current services that leverage LLMs usually do not provide any means for detecting unreliable generations. Here, we aim to bridge this gap. In particular, we propose a novel fact-checking and hallucination detection pipeline based on token-level uncertainty quantification. Uncertainty scores leverage information encapsulated in the output of a neural network or its layers to detect unreliable predictions, and we show that they can be used to fact-check the atomic claims in the LLM output. Moreover, we present a novel token-level uncertainty quantification method that removes the impact of uncertainty about what claim to generate on the current step and what surface form to use. Our method Claim Conditioned Probability (CCP) measures only the uncertainty of a particular claim value expressed by the model. Experiments on the task of biography generation demonstrate strong improvements for CCP compared to the baselines for seven different LLMs and four languages. Human evaluation reveals that the fact-checking pipeline based on uncertainty quantification is competitive with a fact-checking tool that leverages external knowledge.",
-    "source": "https://aclanthology.org/2024.findings-acl.558/"
+    "source": "https://aclanthology.org/2024.findings-acl.558/",
+    "aclCopy": {
+      "source": "https://aclanthology.org/2024.findings-acl.558.pdf",
+      "sha256": "8625e02887775b80193308ada7e49e79cd459b5743065896ffc96888276c0600"
+    },
+    "method": "CCP · Claim-Conditioned Probability",
+    "aliases": "CCP claim conditioned probability token level fact checking",
+    "related": [
+      "2026-efficient-hallucination-detection-for-llms-using-uncertainty-aware",
+      "2025-when-models-lie-we-learn",
+      "2026-factowl"
+    ],
+    "implementation": "lm-polygraph",
+    "venue": "Findings of ACL"
   },
   "2024-mera": {
     "highlight": "paper-mera",
     "abstract": "Over the past few years, one of the most notable advancements in AI research has been in foundation models (FMs), headlined by the rise of language models (LMs). However, despite researchers’ attention and the rapid growth in LM application, the capabilities, limitations, and associated risks still need to be better understood. To address these issues, we introduce a new instruction benchmark, MERA, oriented towards the FMs’ performance on the Russian language. The benchmark encompasses 21 evaluation tasks for generative models covering 10 skills and is supplied with private answer scoring to prevent data leakage. The paper introduces a methodology to evaluate FMs and LMs in fixed zero- and few-shot instruction settings that can be extended to other modalities. We propose an evaluation methodology, an open-source code base for the MERA assessment, and a leaderboard with a submission system. We evaluate open LMs as baselines and find they are still far behind the human level. We publicly release MERA to guide forthcoming research, anticipate groundbreaking model features, standardize the evaluation procedure, and address potential ethical concerns and drawbacks.",
-    "source": "https://aclanthology.org/2024.acl-long.534/"
+    "source": "https://aclanthology.org/2024.acl-long.534/",
+    "method": "MERA"
   },
   "2024-of-models-and-men": {
     "contribution": "A nearby noun can mislead readers about which verb form agrees with the subject. The authors give language models the same controlled sentences used in experiments with people.",
@@ -799,7 +1174,11 @@
     "application": "A linguist could vary one noun ending at a time to test competing explanations of agreement errors.",
     "caption": "Eight variants of a sentence isolate the grammatical features under study.",
     "abstract": "Interpretability studies have played an important role in the field of NLP. They focus on the problems of how models encode information or, for instance, whether linguistic capabilities allow them to prefer grammatical sentences to ungrammatical. Recently, several studies examined whether the models demonstrate patterns similar to humans and whether they are sensitive to the phenomena of interference like humans’ grammaticality judgements, including the phenomenon of agreement attraction. In this paper, we probe BERT and GPT models on the syntactic phenomenon of agreement attraction in Russian using the psycholinguistic data with syncretism. Working on the language with syncretism between some plural and singular forms allows us to differentiate between the effects of the surface form and of the underlying grammatical feature. Thus we can further investigate models’ sensitivity to this phenomenon and examine if the patterns of their behaviour are similar to human patterns. Moreover, we suggest a new way of comparing models’ and humans’ responses via statistical testing. We show that there are some similarities between models’ and humans’ results, while GPT is somewhat more aligned with human responses than BERT. Finally, preliminary results suggest that surface form syncretism influences attraction, perhaps more so than grammatical form syncretism.",
-    "source": "https://aclanthology.org/2024.conll-1.22/"
+    "source": "https://aclanthology.org/2024.conll-1.22/",
+    "related": [
+      "2021-documents-representation-via-generalized-coupled-tensor-chain",
+      "2020-rst-discourse-parser-for-russian"
+    ]
   },
   "2024-are-large-language-models-good-at-lexical-semantics": {
     "contribution": "The authors test whether large language models can recover relationships such as “a robin is a bird” and use them to build taxonomies.",
@@ -815,7 +1194,13 @@
     "application": "A reader choosing between two cameras could compare arguments about battery life separately from image quality.",
     "caption": "CAM 2.0 extracts the objects and aspects of a comparison before searching for arguments.",
     "abstract": "Comparative Question Answering (CompQA) is a Natural Language Processing task that combines Question Answering and Argument Mining approaches to answer subjective comparative questions in an efficient argumentative manner. In this paper, we present an end-to-end (full pipeline) system for answering comparative questions called CAM 2.0 as well as a public leaderboard called CompUGE that unifies the existing datasets under a single easy-to-use evaluation suite. As compared to previous web-form-based CompQA systems, it features question identification, object and aspect labeling, stance classification, and summarization using up-to-date models. We also select the most time- and memory-effective pipeline by comparing separately fine-tuned Transformer Encoder models which show state-of-the-art performance on the subtasks with Generative LLMs in few-shot and LoRA setups. We also conduct a user study for a whole-system evaluation.",
-    "source": "https://aclanthology.org/2024.lrec-main.238/"
+    "source": "https://aclanthology.org/2024.lrec-main.238/",
+    "method": "CAM 2.0",
+    "related": [
+      "2019-targer",
+      "2022-retrieving-comparative-arguments-using-deep-language-models",
+      "2020-answering-comparative-questions-with-arguments"
+    ]
   },
   "2024-s3-a-simple-strong-sample-effective-multimodal-dialog": {
     "contribution": "S3 builds a visual dialogue model on a strong language model using a relatively small collection of multimodal examples.",
@@ -831,7 +1216,8 @@
     "application": "A question about where a writer was born could be checked for confusion between birthplace and residence.",
     "caption": "Konstruktor links the named entity to a candidate relationship and retrieves the answer.",
     "abstract": "While being one of the most popular question types, simple questions such as “Who is the author of Cinderella?”, are still not completely solved. Surprisingly, even most powerful modern Large Language Models (LLMs) are prone to errors when dealing with such questions, especially when dealing with rare entities. At the same time, as an answer may be one hop away from the question entity, one can try to develop a method that uses structured knowledge graphs (KGs) to answer such questions. In this paper, we introduce Konstruktor -- an efficient and robust approach that breaks down the problem into three steps: (i) entity extraction and entity linking, (ii) relation prediction, and (iii) querying the knowledge graph. Our approach integrates language models and knowledge graphs, exploiting the power of the former and the interpretability of the latter. We experiment with two named entity recognition and entity linking methods and several relation detection techniques. We show that for relation detection, the most challenging step of the workflow, a combination of relation classification/generation and ranking outperforms other methods. On four datasets, we report the strong performance of Konstruktor.",
-    "source": "https://doi.org/10.1007/978-3-031-70242-6_11"
+    "source": "https://doi.org/10.1007/978-3-031-70242-6_11",
+    "method": "Konstruktor"
   },
   "2024-analysis-of-images-social-networks-and-texts-11th": {
     "contribution": "The 11th AIST conference in Yerevan brought together work on visual data, social networks and language. This volume contains revised selections.",
@@ -873,7 +1259,11 @@
     "application": "A developer could test whether an unrelated picture distracts an assistant from a user’s earlier request.",
     "caption": "Example conversations show how different kinds of evidence enter the dialogue.",
     "abstract": "We introduce OmniDialog — the first trimodal comprehensive benchmark grounded in a knowledge graph (Wikidata) to evaluate the generalization of Large Multimodal Models (LMMs) across three modalities. Our benchmark consists of more than 4,000 dialogues, each averaging 10 turns, all annotated and cross-validated by human experts. The dialogues in our dataset are designed to prevent shortcut learning by incorporating various formats and misleading or irrelevant multimodal cues. We also evaluate both multimodal and unimodal models to gain insights into how they process modality inputs introduced in the conversation.",
-    "source": "https://aclanthology.org/2024.genbench-1.12/"
+    "source": "https://aclanthology.org/2024.genbench-1.12/",
+    "related": [
+      "2026-multimodal-evaluation-of-russian-language-architectures",
+      "2026-a-multimodal-corpus-for-natural-language-understanding"
+    ]
   },
   "2024-recent-trends-in-analysis-of-images-social-networks": {
     "contribution": "This companion volume presents further research from AIST in Yerevan on images, social networks and text.",
@@ -896,7 +1286,8 @@
     "application": "A researcher could remove selected edges to see which relationships a model needs to answer correctly.",
     "caption": "Each candidate comes with a graph that the answering system can inspect.",
     "abstract": "This paper describes the results of the Knowledge Graph Question Answering (KGQA) shared task that was co-located with the TextGraphs 2024 workshop. In this task, given a textual question and a list of entities with the corresponding KG subgraphs, the participating system should choose the entity that correctly answers the question. Our competition attracted thirty teams, four of which outperformed our strong ChatGPT-based zero-shot baseline. In this paper, we overview the participating systems and analyze their performance according to a large-scale automatic evaluation. To the best of our knowledge, this is the first competition aimed at the KGQA problem using the interaction between large language models (LLMs) and knowledge graphs.",
-    "source": "https://aclanthology.org/2024.textgraphs-1.9/"
+    "source": "https://aclanthology.org/2024.textgraphs-1.9/",
+    "doi": "10.18653/v1/2024.textgraphs-1.9"
   },
   "2024-industry-vs-academia": {
     "contribution": "The authors compare teaching a course on Transformers four times in industry and twice at a university.",
@@ -904,7 +1295,8 @@
     "application": "An instructor could adapt the balance of theory and hands-on exercises to students’ experience.",
     "caption": "Maria Tikhonova teaching a session of the course.",
     "abstract": "This paper presents a course on neural networks based on the Transformer architecture targeted at diverse groups of people from academia and industry with experience in Python, Machine Learning, and Deep Learning but little or no experience with Transformers. The course covers a comprehensive overview of the Transformers NLP applications and their use for other data types. The course features 15 sessions, each consisting of a lecture and a practical part, and two homework assignments organized as CodaLab competitions. The first six sessions of the course are devoted to the Transformer and the variations of this architecture (e.g., encoders, decoders, encoder-decoders) as well as different techniques of model tuning. Subsequent sessions are devoted to multilingualism, multimodality (e.g., texts and images), efficiency, event sequences, and tabular data. We ran the course for different audiences: academic students and people from industry. The first run was held in 2022. During the subsequent iterations until 2024, it was constantly updated and extended with recently emerged findings on GPT-4, LLMs, RLHF, etc. Overall, it has been ran six times (four times in industry and twice in academia) and received positive feedback from academic and industry students.",
-    "source": "https://aclanthology.org/2024.teachingnlp-1.3/"
+    "source": "https://aclanthology.org/2024.teachingnlp-1.3/",
+    "doi": "10.18653/v1/2024.teachingnlp-1.3"
   },
   "2024-super-donors-and-super-recipients": {
     "contribution": "The study pairs 158 languages with abundant training data with 31 languages that have very little. It asks which pairings transfer useful knowledge.",
@@ -925,12 +1317,25 @@
   "2023-lm-polygraph": {
     "highlight": "paper-122",
     "abstract": "Recent advancements in the capabilities of large language models (LLMs) have paved the way for a myriad of groundbreaking applications in various fields. However, a significant challenge arises as these models often “hallucinate”, i.e., fabricate facts without providing users an apparent means to discern the veracity of their statements. Uncertainty estimation (UE) methods are one path to safer, more responsible, and more effective use of LLMs. However, to date, research on UE methods for LLMs has been focused primarily on theoretical rather than engineering contributions. In this work, we tackle this issue by introducing LM-Polygraph, a framework with implementations of a battery of state-of-the-art UE methods for LLMs in text generation tasks, with unified program interfaces in Python. Additionally, it introduces an extendable benchmark for consistent evaluation of UE techniques by researchers, and a demo web application that enriches the standard chat dialog with confidence scores, empowering end-users to discern unreliable responses. LM-Polygraph is compatible with the most recent LLMs, including BLOOMz, LLaMA-2, ChatGPT, and GPT-4, and is designed to support future releases of similarly-styled LMs.",
-    "source": "https://aclanthology.org/2023.emnlp-demo.41/"
+    "source": "https://aclanthology.org/2023.emnlp-demo.41/",
+    "aclCopy": {
+      "source": "https://aclanthology.org/2023.emnlp-demo.41.pdf",
+      "sha256": "2141cc1268f3f1d87d109f1d7c895a3ddaf236bc1580118a2ba549983e21f4b2"
+    },
+    "method": "LM-Polygraph",
+    "aliases": "UQ toolkit",
+    "related": [
+      "2025-benchmarking-uncertainty-quantification-methods-for-large-language-mod",
+      "2024-fact-checking-the-output-of-large-language-models",
+      "2026-efficient-hallucination-detection-for-llms-using-uncertainty-aware"
+    ],
+    "citeAs": "toolkit"
   },
   "2023-kandinsky": {
     "highlight": "paper-123",
     "abstract": "Text-to-image generation is a significant domain in modern computer vision and achieved substantial improvements through the evolution of generative architectures. Among these, diffusion-based models demonstrated essential quality enhancements. These models generally split into two categories: pixel-level and latent-level approaches. We present Kandinsky – a novel exploration of latent diffusion architecture, combining the principles of image prior models with latent diffusion techniques. The image prior model, is trained separately to map CLIP text and image embeddings. Another distinct feature of the proposed model is the modified MoVQ implementation, which serves as the image autoencoder component. Overall the designed model contains 3.3B parameters. We also deployed a user-friendly demo system that supports diverse generative modes such as text-to-image generation, image fusion, text and image fusion, image variations generation and text-guided inpainting/outpainting. Additionally we released the source code and checkpoints for Kandinsky models. Experimental evaluations demonstrate FID score of 8.03 on the COCO-30K dataset, marking our model as the top open source performer in terms of measurable image generation quality.",
-    "source": "https://aclanthology.org/2023.emnlp-demo.25/"
+    "source": "https://aclanthology.org/2023.emnlp-demo.25/",
+    "method": "Kandinsky"
   },
   "2023-a-system-for-answering-simple-questions-in-multiple": {
     "contribution": "M3M answers multilingual questions whose answer is one link away in a knowledge graph. It ranks the relations that could connect the named entity to the answer.",
@@ -943,7 +1348,8 @@
   "2023-efficient-out-of-domain-detection-for-sequence": {
     "highlight": "paper-domain",
     "abstract": "Sequence-to-sequence (seq2seq) models based on the Transformer architecture have become a ubiquitous tool applicable not only to classical text generation tasks such as machine translation and summarization but also to any other task where an answer can be represented in a form of a finite text fragment (e.g., question answering). However, when deploying a model in practice, we need not only high performance but also an ability to determine cases where the model is not applicable. Uncertainty estimation (UE) techniques provide a tool for identifying out-of-domain (OOD) input where the model is susceptible to errors. State-of-the-art UE methods for seq2seq models rely on computationally heavyweight and impractical deep ensembles. In this work, we perform an empirical investigation of various novel UE methods for large pre-trained seq2seq models T5 and BART on three tasks: machine translation, text summarization, and question answering. We apply computationally lightweight density-based UE methods to seq2seq models and show that they often outperform heavyweight deep ensembles on the task of OOD detection.",
-    "source": "https://aclanthology.org/2023.findings-acl.93/"
+    "source": "https://aclanthology.org/2023.findings-acl.93/",
+    "venue": "Findings of ACL"
   },
   "2023-hybrid-uncertainty-quantification-for-selective-text-classification": {
     "highlight": "paper-hybrid-uq",
@@ -988,7 +1394,8 @@
     "application": "A terminology editor could look for missing subtypes of “vehicle” or find where to attach a newly coined term.",
     "caption": "Two versions of the task ask the model to extend a taxonomy in opposite directions.",
     "abstract": "In this paper, we explore the ability of the generative transformers to predict objects in IS-A (hypo-hypernym) relations. We solve the task for both directions of the relations: we learn to predict hypernyms given the input word and hyponyms, given the input concept and its neighbourhood from the taxonomy. To the best of our knowledge, this is the first paper which provides a comprehensive analysis of transformer-based models for the task of hypernymy extraction. Apart from the standard finetuning of various generative models, we experiment with different input formats and prefixes, zeroand few-shot learning strategies, and generation parameters. Results show that higher performance on both subtasks can be achieved by generative transformers with no additional data (like definitions or lemma names). Such models have phenomenally high abilities at the task given a little training and proper prompts in comparison to specialized rule-based and statistical methods as well as encoder-based transformer models.",
-    "source": "https://aclanthology.org/2023.findings-ijcnlp.12/"
+    "source": "https://aclanthology.org/2023.findings-ijcnlp.12/",
+    "venue": "Findings of IJCNLP"
   },
   "2023-graph-enriched-biomedical-language-models": {
     "contribution": "This research proposal asks how structured biomedical knowledge could help a language model reason about unfamiliar entities and relationships.",
@@ -1009,7 +1416,12 @@
   "2023-dont-lose-the-message-while-paraphrasing": {
     "highlight": "paper-dialogue",
     "abstract": "Text style transfer techniques are gaining popularity in natural language processing allowing paraphrasing text in the required form: from toxic to neural, from formal to informal, from old to the modern English language, etc. Solving the task is not sufficient to generate some neural/informal/modern text, but it is important to preserve the original content unchanged. This requirement becomes even more critical in some applications such as style transfer of goal-oriented dialogues where the factual information shall be kept to preserve the original message, e.g. ordering a certain type of pizza to a certain address at a certain time. The aspect of content preservation is critical for real-world applications of style transfer studies, but it has received little attention. To bridge this gap we perform a comparison of various style transfer models on the example of the formality transfer domain. To perform a study of the content preservation abilities of various style transfer methods we create a parallel dataset of formal vs. informal task-oriented dialogues. The key difference between our dataset and the existing ones like GYAFC [17] is the presence of goal-oriented dialogues with predefined semantic slots essential to be kept during paraphrasing, e.g. named entities. This additional annotation allowed us to conduct a precise comparative study of several state-of-the-art techniques for style transfer. Another result of our study is a modification of the unsupervised method LEWIS [19] which yields a substantial improvement over the original method and all evaluated baselines on the proposed task.",
-    "source": "https://arxiv.org/abs/2308.09055"
+    "source": "https://arxiv.org/abs/2308.09055",
+    "method": "PreserveDialogue",
+    "related": [
+      "2023-detecting-text-formality",
+      "2022-rupaws"
+    ]
   },
   "2023-text-augmentation-for-semantic-frame-induction-and-parsing": {
     "contribution": "Semantic frames describe situations such as buying or selling. The authors expand annotated examples by replacing a word with alternatives that evoke the same situation.",
@@ -1017,12 +1429,18 @@
     "application": "A lexicographer could propose additional verbs for a frame and check how each behaves in context.",
     "caption": "Colored spans identify the words and roles associated with a frame.",
     "abstract": "Semantic frames are formal structures describing situations, actions or events, e.g.,Commerce buy,Kidnapping, orExchange. Each frame provides a set of frame elements or semantic roles corresponding to participants of the situation and lexical units (LUs)—words and phrases that can evoke this particular frame in texts. For example, for the frameKidnapping, two key roles arePerpetratorand theVictim, and this frame can be evoked with lexical unitsabduct, kidnap, orsnatcher. While formally sound, the scarce availability of semantic frame resources and their limited lexical coverage hinders the wider adoption of frame semantics across languages and domains. To tackle this problem, firstly, we propose a method that takes as input a few frame-annotated sentences and generates alternative lexical realizations of lexical units and semantic roles matching the original frame definition. Secondly, we show that the obtained synthetically generated semantic frame annotated examples help to improve the quality of frame-semantic parsing. To evaluate our proposed approach, we decompose our work into two parts. In the first part of text augmentation for LUs and roles, we experiment with various types of models such as distributional thesauri, non-contextualized word embeddings (word2vec, fastText, GloVe), and Transformer-based contextualized models, such as BERT or XLNet. We perform the intrinsic evaluation of these induced lexical substitutes using FrameNet gold annotations. Models based on Transformers show overall superior performance, however, they do not always outperform simpler models (based on static embeddings) unless information about the target word is suitably injected. However, we observe that non-contextualized models also show comparable performance on the task of LU expansion. We also show that combining substitutes of individual models can significantly improve the quality of final substitutes. Because intrinsic evaluation scores are highly dependent on the gold dataset and the frame preservation, and cannot be ensured by an automatic evaluation mechanism because of the incompleteness of gold datasets, we also carried out experiments with manual evaluation on sample datasets to further analyze the usefulness of our approach. The results show that the manual evaluation framework significantly outperforms automatic evaluation for lexical substitution. For extrinsic evaluation, the second part of this work assesses the utility of these lexical substitutes for the improvement of frame-semantic parsing. We took a small set of frame-annotated sentences and augmented them by replacing corresponding target words with their closest substitutes, obtained from best-performing models. Our extensive experiments on the original and augmented set of annotations with two semantic parsers show that our method is effective for improving the downstream parsing task by training set augmentation, as well as for quickly building FrameNet-like resources for new languages or subject domains.",
-    "source": "https://doi.org/10.1007/s10579-023-09679-8"
+    "source": "https://doi.org/10.1007/s10579-023-09679-8",
+    "related": [
+      "2020-generating-lexical-representations-of-frames-using-lexical-substitutio",
+      "2020-always-keep-your-target-in-mind"
+    ]
   },
   "2023-beyond-plain-toxic": {
     "contribution": "The authors build datasets for recognizing sensitive subjects and judging when a statement is inappropriate in its context.",
     "impact": "A classifier that only looks for insults can miss problematic statements expressed in ordinary language. The datasets make that distinction testable.",
-    "application": "A dialogue system evaluator could check whether a reply is suitable for the situation even when it contains no offensive words."
+    "application": "A dialogue system evaluator could check whether a reply is suitable for the situation even when it contains no offensive words.",
+    "abstract": "Toxicity on the Internet is an acknowledged problem. It includes a wide range of actions from the use of obscene words to offenses and hate speech toward particular users or groups of people. However, there also exist other types of inappropriate messages which are usually not viewed as toxic as they do not contain swear words or explicit offenses. Such messages can contain covert toxicity or generalizations, incite harmful actions (crime, suicide, drug use), and provoke “heated” discussions. These messages are often related to particular sensitive topics, e.g. politics, sexual minorities, or social injustice. Such topics tend to yield toxic emotional reactions more often than other topics, e.g. cars or computing. At the same time, not all messages within “flammable” topics are inappropriate. This work focuses on automatically detecting inappropriate language in natural texts. This is crucial for monitoring user-generated content and developing dialogue systems and AI assistants. While many works focus on toxicity detection, we highlight the fact that texts can be harmful without being toxic or containing obscene language. Blind censorship based on keywords is a common approach to address these issues, but it limits a system’s functionality. This work proposes a safe and effective solution to serve broad user needs and develop necessary resources and tools. Thus, machinery for inappropriateness detection could be useful (i) for making communication on the Internet safer, more productive, and inclusive by flagging truly inappropriate content while not banning messages blindly by topic; (ii) for detection of inappropriate messages generated by automatic systems, e.g. neural chatbots, due to biases in training data; (iii) for debiasing training data for language models (e.g. BERT and GPT-2). Towards this end, in this work, we present two text collections labeled according to a binary notion of inappropriateness (124,597 samples) and a multinomial notion of sensitive topic (33,904 samples). Assuming that the notion of inappropriateness is common among people of the same culture, we base our approach on a human intuitive understanding of what is not acceptable and harmful. To devise an objective view of inappropriateness, we define it in a data-driven way through crowdsourcing. Namely, we run a large-scale annotation study asking workers if a given chatbot-generated utterance could harm the reputation of the company that created this chatbot. High values of inter-annotator agreement suggest that the notion of inappropriateness exists and can be uniformly understood by different people. To define the notion of a sensitive topic in an objective way we use guidelines suggested by specialists in the Legal and PR departments of a large company. We use the collected datasets to train inappropriateness and sensitive topic classifiers employing both classic and Transformer-based models.",
+    "source": "https://doi.org/10.1007/s10579-023-09682-z"
   },
   "2023-transformers-compression": {
     "contribution": "The study compares ways of replacing large Transformer weight matrices with smaller factors. One method uses Fisher information to prioritize important parameters.",
@@ -1046,7 +1464,11 @@
     "application": "A search index could distinguish a person mentioned as a composer from the same person mentioned as a conductor.",
     "caption": "The example shows how the central word of a mention leads to candidate types.",
     "abstract": "The lack of annotated data is one of the challenging issues in an ultra-fine entity typing, which is the task to assign semantic types for a given entity mention. Hence, automatic type generation is receiving increased interest, typically to be used as distant supervision data. In this study, we investigate an unsupervised way based on distributionally induced word senses. The types or labels are obtained by selecting the appropriate sense cluster for a mention. Experimental results on an ultrafine entity typing task demonstrate that combining our predictions with the predictions of an existing neural model leads to a slight improvement over the ultra-fine types for mentions that are not pronouns.",
-    "source": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2023-sevgilietal-ufet-aist.pdf"
+    "source": "https://www.inf.uni-hamburg.de/en/inst/ab/lt/publications/2023-sevgilietal-ufet-aist.pdf",
+    "related": [
+      "2022-neural-entity-linking",
+      "2019-improving-neural-entity-disambiguation-with-graph-embeddings"
+    ]
   },
   "2023-multiverse": {
     "contribution": "Multiverse looks for coverage of a news claim in other languages and combines that evidence with clues in the original text.",
@@ -1054,7 +1476,8 @@
     "application": "A fact-checker could follow a video across languages to see when its caption or claimed origin changed.",
     "caption": "A circulating video illustrates the importance of checking the original context.",
     "abstract": "The rapid spread of deceptive information on the internet can have severe and irreparable consequences. As a result, it is important to develop technology that can detect fake news. Although significant progress has been made in this area, current methods are limited because they focus only on one language and do not incorporate multilingual information. In this work, we propose Multiverse—a new feature based on multilingual evidence that can be used for fake news detection and improve existing approaches. Our hypothesis that cross-lingual evidence can be used as a feature for fake news detection is supported by manual experiments based on a set of true (legit) and fake news. Furthermore, we compared our fake news classification system based on the proposed feature with several baselines on two multi-domain datasets of general-topic news and one fake COVID-19 news dataset, showing that (in combination with linguistic features) it yields significant improvements over the baseline models, bringing additional useful signals to the classifier.",
-    "source": "https://doi.org/10.3390/jimaging9040077"
+    "source": "https://doi.org/10.3390/jimaging9040077",
+    "method": "Multiverse"
   },
   "2023-on-isotropy-of-multimodal-embeddings": {
     "contribution": "The authors study whether image and text representations spread evenly across their mathematical space or concentrate in a few directions.",
@@ -1078,7 +1501,8 @@
     "application": "A translation team could compare alternative phrasings and investigate low scores caused by changes in meaning.",
     "caption": "The architecture distinguishes components kept fixed from those trained for scoring.",
     "abstract": "Machine translation is natural language generation (NLG) problem of translating source text from one language to another. As every task in machine learning domain it requires to have evaluation metric. The most obvious one is human evaluation but it is expensive in case of money and time consumption. In last years with appearing of pretrained transformer architectures and large language models (LLMs) state-of-the-art results in automatic machine translation evaluation got a huge quality step in terms of correlation with expert assessment. We introduce MRE-Score, seMantically-informed Regression Encoder Score, the approach with constructing automatic machine translation evaluation system based on regression encoder and contrastive pretraining for downstream problem.",
-    "source": "https://aclanthology.org/2023.wmt-1.69/"
+    "source": "https://aclanthology.org/2023.wmt-1.69/",
+    "method": "MRE-Score"
   },
   "2023-answer-candidate-type-selection": {
     "contribution": "The authors use the expected type of an answer to choose among candidates from a text model and a knowledge graph.",
@@ -1093,7 +1517,8 @@
     "impact": "Repeated offerings let the instructors compare the needs of working practitioners with those of university students as the field changed.",
     "application": "A course designer could reuse the core architecture lessons and update the applied sessions as new models appear.",
     "caption": "An instructor introduces course material during a lecture.",
-    "version": "Related 2024 teaching paper"
+    "version": "Related 2024 teaching paper",
+    "published": "2024-industry-vs-academia"
   },
   "2023-detecting-text-formality": {
     "contribution": "The authors compare models for detecting formal and informal writing within a language, across languages and after multilingual training.",
@@ -1101,7 +1526,11 @@
     "application": "A writing assistant could check whether a translated business message retains the tone of the original.",
     "caption": "The statistics describe the examples available in the GYAFC formality corpus.",
     "abstract": "Formality is one of the important characteristics of text documents. The automatic detection of the formality level of a text is potentially beneficial for various natural language processing tasks. Before, two large-scale datasets were introduced for multiple languages featuring formality annotation—GYAFC and X-FORMAL. However, they were primarily used for the training of style transfer models. At the same time, the detection of text formality on its own may also be a useful application. This work proposes the first to our knowledge systematic study of formality detection methods based on statistical, neural-based, and Transformer-based machine learning methods and delivers the best-performing models for public usage. We conducted three types of experiments – monolingual, multilingual, and cross-lingual. The study shows the overcome of Char BiLSTM model over Transformer-based ones for the monolingual and multilingual formality classification task, while Transformer-based classifiers are more stable to cross-lingual knowledge transfer.",
-    "source": "https://aclanthology.org/2023.ranlp-1.31/"
+    "source": "https://aclanthology.org/2023.ranlp-1.31/",
+    "related": [
+      "2023-dont-lose-the-message-while-paraphrasing",
+      "2022-studying-the-role-of-named-entities-for-content"
+    ]
   },
   "2023-a-computational-study-of-matrix-decomposition-methods": {
     "contribution": "This computational study compares ways to split a Transformer’s large weight matrices into smaller components.",
@@ -1113,7 +1542,12 @@
   "2022-neural-entity-linking": {
     "highlight": "paper-147",
     "abstract": "This survey presents a comprehensive description of recent neural entity linking (EL) systems developed since 2015 as a result of the \"deep learning revolution\" in natural language processing. Its goal is to systemize design features of neural entity linking systems and compare their performance to the remarkable classic methods on common benchmarks. This work distills a generic architecture of a neural EL system and discusses its components, such as candidate generation, mention-context encoding, and entity ranking, summarizing prominent methods for each of them. The vast variety of modifications of this general architecture are grouped by several common themes: joint entity mention detection and disambiguation, models for global linking, domain-independent techniques including zero-shot and distant supervision methods, and cross-lingual approaches. Since many neural models take advantage of entity and mention/context embeddings to represent their meaning, this work also overviews prominent entity embedding techniques. Finally, the survey touches on applications of entity linking, focusing on the recently emerged use-case of enhancing deep pre-trained masked language models based on the Transformer architecture.",
-    "source": "https://arxiv.org/abs/2006.00575"
+    "source": "https://arxiv.org/abs/2006.00575",
+    "related": [
+      "2019-improving-neural-entity-disambiguation-with-graph-embeddings",
+      "2023-unsupervised-ultra-fine-entity-typing-with-distributionally-induced",
+      "2013-a-graph-based-approach-to-skill-extraction-from"
+    ]
   },
   "2022-taxonomy-enrichment-with-text-and-graph-vector-representations": {
     "contribution": "The authors combine evidence from text with existing graph links to decide where a new word belongs in a taxonomy.",
@@ -1134,7 +1568,12 @@
     "application": "An archive could prioritize the documents most useful for training a summarizer.",
     "caption": "A synthetic example illustrates how the selection strategy chooses documents.",
     "abstract": "Construction of human-curated annotated datasets for abstractive text summarization (ATS) is very time-consuming and expensive because creating each instance requires a human annotator to read a long document and compose a shorter summary that would preserve the key information relayed by the original document. Active Learning (AL) is a technique developed to reduce the amount of annotation required to achieve a certain level of machine learning model performance. In information extraction and text classification, AL can reduce the amount of labor up to multiple times. Despite its potential for aiding expensive annotation, as far as we know, there were no effective AL query strategies for ATS. This stems from the fact that many AL strategies rely on uncertainty estimation, while as we show in our work, uncertain instances are usually noisy, and selecting them can degrade the model performance compared to passive annotation. We address this problem by proposing the first effective query strategy for AL in ATS based on diversity principles. We show that given a certain annotation budget, using our strategy in AL annotation helps to improve the model performance in terms of ROUGE and consistency scores. Additionally, we analyze the effect of self-learning and show that it can additionally increase the performance of the model.",
-    "source": "https://aclanthology.org/2022.findings-emnlp.377/"
+    "source": "https://aclanthology.org/2022.findings-emnlp.377/",
+    "related": [
+      "2021-active-learning-for-sequence-tagging-with-deep-pre",
+      "2019-active-learning-with-deep-pre-trained-models"
+    ],
+    "venue": "Findings of EMNLP"
   },
   "2022-error-syntax-aware-augmentation-of-feedback-comment-generation": {
     "contribution": "The GenChal entry uses the grammar of a learner’s mistake to generate more examples of feedback on similar errors.",
@@ -1142,7 +1581,8 @@
     "application": "A language teacher could draft individualized feedback for several variations of the same error.",
     "caption": "The workflow starts from a marked error and produces a feedback message.",
     "venue": "INLG",
-    "version": "Published shared task paper"
+    "version": "Published shared task paper",
+    "published": "2023-error-syntax-aware-augmentation-of-feedback-comment-generation"
   },
   "2022-taxfree": {
     "contribution": "TaxFree lets editors explore a taxonomy visually and proposes new terms without requiring a prepared list of candidates.",
@@ -1157,7 +1597,13 @@
       "label": "Figure 2",
       "source": "https://aclanthology.org/2022.aacl-demo.5.pdf#page=3",
       "caption": "TaxFree shows the WordNet entry for “dog” alongside related concepts and a photograph."
-    }
+    },
+    "method": "TaxFree",
+    "related": [
+      "2024-taxollama",
+      "2022-cross-modal-contextualized-hidden-state-projection-method",
+      "2023-predicting-terms-in-is-a-relations-with-pre"
+    ]
   },
   "2022-russe-2022": {
     "contribution": "RUSSE-2022 compares systems that rewrite offensive Russian sentences using pairs of original texts and neutral alternatives.",
@@ -1257,7 +1703,18 @@
   "2022-paradetox": {
     "highlight": "paper-164",
     "abstract": "We present a novel pipeline for the collection of parallel data for the detoxification task. We collect non-toxic paraphrases for over 10,000 English toxic sentences. We also show that this pipeline can be used to distill a large existing corpus of paraphrases to get toxic-neutral sentence pairs. We release two parallel corpora which can be used for the training of detoxification models. To the best of our knowledge, these are the first parallel datasets for this task. We describe our pipeline in detail to make it fast to set up for a new language or domain, thus contributing to faster and easier development of new parallel resources. We train several detoxification models on the collected data and compare them with several baselines and state-of-the-art unsupervised approaches. We conduct both automatic and manual evaluations. All models trained on parallel data outperform the state-of-the-art unsupervised models by a large margin. This suggests that our novel datasets can boost the performance of detoxification systems.",
-    "source": "https://aclanthology.org/2022.acl-long.469/"
+    "source": "https://aclanthology.org/2022.acl-long.469/",
+    "method": "ParaDetox",
+    "aliases": "toxicity rewriting",
+    "related": [
+      "2024-multiparadetox",
+      "2025-synthdetoxm",
+      "2026-evaluating-text-style-transfer"
+    ],
+    "dataset": [
+      "s-nlp/paradetox"
+    ],
+    "citeAs": "dataset"
   },
   "2022-uncertainty-estimation-of-transformer-predictions-for-misclassificatio": {
     "highlight": "paper-165",
@@ -1281,7 +1738,12 @@
     "impact": "Simple baselines struggle even with training examples. The dataset exposes how much a model relies on word order and grammar when recognizing paraphrases.",
     "application": "A search engine could be tested on whether it distinguishes “Anna called Ivan” from “Ivan called Anna.”",
     "abstract": "Paraphrase identification task can be easily challenged by changing word order, e.g. as in “Can a good person become bad?”. While for English this problem was tackled by the PAWS dataset (Zhang et al., 2019), datasets for Russian paraphrase detection lack non-paraphrase examples with high lexical overlap. We present RuPAWS, the first adversarial dataset for Russian paraphrase identification. Our dataset consists of examples from PAWS translated to the Russian language and manually annotated by native speakers. We compare it to the largest available dataset for Russian ParaPhraser and show that the best available paraphrase identifiers for the Russian language fail on the RuPAWS dataset. At the same time, the state-of-the-art paraphrasing model RuBERT trained on both RuPAWS and ParaPhraser obtains high performance on the RuPAWS dataset while maintaining its accuracy on the ParaPhraser benchmark. We also show that RuPAWS can measure the sensitivity of models to word order and syntax structure since simple baselines fail even when given RuPAWS training samples.",
-    "source": "https://aclanthology.org/2022.lrec-1.610/"
+    "source": "https://aclanthology.org/2022.lrec-1.610/",
+    "method": "RuPAWS",
+    "related": [
+      "2023-dont-lose-the-message-while-paraphrasing",
+      "2023-detecting-text-formality"
+    ]
   },
   "2021-methods-for-detoxification-of-texts-for-the-russian-journal-articles": {
     "highlight": "paper-ru-detox",
@@ -1297,7 +1759,12 @@
   "2021-text-detoxification-using-large-pre-trained-neural-models": {
     "highlight": "paper-169",
     "abstract": "We present two novel unsupervised methods for eliminating toxicity in text. Our first method combines two recent ideas: (1) guidance of the generation process with small style-conditional language models and (2) use of paraphrasing models to perform style transfer. We use a well-performing paraphraser guided by style-trained language models to keep the text content and remove toxicity. Our second method uses BERT to replace toxic words with their non-offensive synonyms. We make the method more flexible by enabling BERT to replace mask tokens with a variable number of words. Finally, we present the first large-scale comparative study of style transfer models on the task of toxicity removal. We compare our models with a number of methods for style transfer. The models are evaluated in a reference-free way using a combination of unsupervised style transfer metrics. Both methods we suggest yield new SOTA results.",
-    "source": "https://aclanthology.org/2021.emnlp-main.629/"
+    "source": "https://aclanthology.org/2021.emnlp-main.629/",
+    "related": [
+      "2022-paradetox",
+      "2021-methods-for-detoxification-of-texts-for-the-russian-journal-articles",
+      "2022-exploring-cross-lingual-text-detoxification-with-large-multilingual"
+    ]
   },
   "2021-documents-representation-via-generalized-coupled-tensor-chain": {
     "contribution": "The authors represent words and documents as matrices so that changing the order of words can change the document representation.",
@@ -1305,7 +1772,8 @@
     "application": "A classifier could distinguish passages containing the same vocabulary but describing different sequences of events.",
     "caption": "Several views of a document collection supply information for the representation.",
     "abstract": "Continuous representations of linguistic structures are an important part of modern natural language processing systems. Despite the diversity, most of the existing log-multilinear embedding models are organized under vector operations. However, these operations can not precisely represent the compositionality of natural language due to a lack of order-preserving properties. In this work, we focus on one of the promising alternatives based on the embedding of documents and words in the rotation group through the generalization of the coupled tensor chain decomposition to the exponential family of the probability distributions. In this model, documents and words are represented as matrices, and n-grams representations are combined from word representations by matrix multiplication. The proposed model is optimized via noise-contrastive estimation. We show empirically that capturing word order and higher-order word interactions allows our model to achieve the best results in several document classification benchmarks.",
-    "source": "https://aclanthology.org/2021.findings-acl.146/"
+    "source": "https://aclanthology.org/2021.findings-acl.146/",
+    "venue": "Findings of ACL"
   },
   "2021-cross-lingual-evidence-improves-monolingual-fake-news-detection": {
     "contribution": "The authors search for evidence in other languages to help assess a news item written in a single language.",
@@ -1313,7 +1781,11 @@
     "application": "A verification desk could look for earlier coverage of a translated story before investigating its source.",
     "caption": "The system gathers evidence from several languages to evaluate the original report.",
     "abstract": "Misleading information spreads on the Internet at an incredible speed, which can lead to irreparable consequences in some cases. Therefore, it is becoming essential to develop fake news detection technologies. While substantial work has been done in this direction, one of the limitations of the current approaches is that these models are focused only on one language and do not use multilingual information. In this work, we propose a new technique based on cross-lingual evidence (CE) that can be used for fake news detection and improve existing approaches. The hypothesis of the usage of cross-lingual evidence as a feature for fake news detection is confirmed, firstly, by manual experiment based on a set of known true and fake news. Besides, we compared our fake news classification system based on the proposed feature with several strong baselines on two multi-domain datasets of general-topic news and one newly fake COVID-19 news dataset showing that combining cross-lingual evidence with strong baselines such as RoBERTa yields significant improvements in fake news detection.",
-    "source": "https://aclanthology.org/2021.acl-srw.32/"
+    "source": "https://aclanthology.org/2021.acl-srw.32/",
+    "related": [
+      "2023-multiverse",
+      "2020-fake-news-detection-using-multilingual-evidence"
+    ]
   },
   "2021-methods-for-detoxification-of-texts-for-the-russian": {
     "contribution": "This early study of Russian text detoxification compares ways to preserve a message while removing offensive expressions.",
@@ -1397,7 +1869,8 @@
     "impact": "The task requires checking two properties together. Deleting the entire sentence would remove the offense but also erase the message.",
     "application": "A forum could let a writer compare the suggested alternative with the original comment before posting.",
     "caption": "Examples show settings in which a neutral rewrite may be useful.",
-    "venue": "NLP4PI"
+    "venue": "NLP4PI",
+    "published": "2021-methods-for-detoxification-of-texts-for-the-russian-journal-articles"
   },
   "2021-detecting-inappropriate-messages-on-sensitive-topics-that-could": {
     "contribution": "The authors release two Russian datasets, one identifying the topic of a message and another judging whether the message is appropriate.",
@@ -1413,7 +1886,13 @@
     "impact": "The authors trace disagreements with human annotators through to the final estimates of semantic change. Difficult sense distinctions can affect the apparent historical trend.",
     "application": "A lexicographer could inspect the disputed examples before treating a change in usage as a new meaning.",
     "abstract": "In this paper, we describe our solution of the Lexical Semantic Change Detection (LSCD) problem. It is based on a WordinContext (WiC) model detecting whether two occurrences of a particular word carry the same meaning. We propose and compare several WiC architectures and training schemes, and also different ways to convert WiC predictions into final word scores estimating the degree of semantic change. We participated in the RuShiftEval LSCD competition for the Russian language, where our model achieved 2nd best result during the competition. During postevaluation experiments we improved the WiC model and man aged to outperform the best system. An important part of this paper is detailed error analysis where we study the discrepancies between WiC predictions and human annotations and their effect on the LSCD results.",
-    "source": "https://dialogue-conf.org/media/5491/arefyevnplusetal133.pdf"
+    "source": "https://dialogue-conf.org/media/5491/arefyevnplusetal133.pdf",
+    "method": "DeepMistake",
+    "related": [
+      "2018-russe2018",
+      "2019-combining-lexical-substitutes-in-neural-word-sense-induction",
+      "2016-making-sense-of-word-embeddings"
+    ]
   },
   "2020-the-9th-international-conference-on-analysis-of-images": {
     "contribution": "This volume brings together selected studies from the ninth AIST conference in Moscow, including experiments on the structure of Russian discourse.",
@@ -1477,7 +1956,11 @@
     "contribution": "The authors evaluate neural parsers that divide a Russian document into units and identify rhetorical connections between them.",
     "impact": "A discourse analysis can capture whether a passage gives a reason, adds background or contrasts with an earlier claim. Ordinary sentence boundaries leave those connections implicit.",
     "application": "A summarizer could use these relationships to keep the main claim together with its supporting explanation.",
-    "venue": "AIST"
+    "venue": "AIST",
+    "related": [
+      "2018-building-a-web-scale-dependency-parsed-corpus-from",
+      "2024-of-models-and-men"
+    ]
   },
   "2020-fake-news-detection-using-multilingual-evidence": {
     "contribution": "The paper asks whether reports in other languages provide useful evidence for judging a news item.",
@@ -1555,7 +2038,13 @@
     "caption": "Local clustering separates meanings before the global step groups related senses.",
     "venue": "Computational Linguistics",
     "abstract": "We present a detailed theoretical and computational analysis of the Watset meta-algorithm for fuzzy graph clustering, which has been found to be widely applicable in a variety of domains. This algorithm creates an intermediate representation of the input graph, which reflects the “ambiguity” of its nodes. Then, it uses hard clustering to discover clusters in this “disambiguated” intermediate graph. After outlining the approach and analyzing its computational complexity, we demonstrate that Watset shows competitive results in three applications: unsupervised synset induction from a synonymy graph, unsupervised semantic frame induction from dependency triples, and unsupervised semantic class induction from a distributional thesaurus. Our algorithm is generic and can also be applied to other networks of linguistic data.",
-    "source": "https://aclanthology.org/J19-3002/"
+    "source": "https://aclanthology.org/J19-3002/",
+    "method": "Watset",
+    "related": [
+      "2017-watset",
+      "2016-making-sense-of-word-embeddings",
+      "2018-unsupervised-semantic-frame-induction-using-triclustering"
+    ]
   },
   "2019-on-the-compositionality-prediction-of-noun-phrases-using": {
     "contribution": "The authors combine evidence from word usage with hierarchical information encoded in Poincaré embeddings to predict how literally a noun phrase should be read.",
@@ -1576,12 +2065,23 @@
   "2019-every-child-should-have-parents": {
     "highlight": "paper-taxonomy-parent",
     "abstract": "We introduce the use of Poincaré embeddings to improve existing state-of-the-art approaches to domain-specific taxonomy induction from text as a signal for both relocating wrong hyponym terms within a (pre-induced) taxonomy as well as for attaching disconnected terms in a taxonomy. This method substantially improves previous state-of-the-art results on the SemEval-2016 Task 13 on taxonomy extraction. We demonstrate the superiority of Poincaré embeddings over distributional semantic representations, supporting the hypothesis that they can better capture hierarchical lexical-semantic relationships than embeddings in the Euclidean space.",
-    "source": "https://aclanthology.org/P19-1474/"
+    "source": "https://aclanthology.org/P19-1474/",
+    "related": [
+      "2020-russe2020",
+      "2020-studying-taxonomy-enrichment-on-diachronic-wordnet-versions",
+      "2024-taxollama"
+    ]
   },
   "2019-targer": {
     "highlight": "paper-205",
     "abstract": "We present TARGER, an open source neural argument mining framework for tagging arguments in free input texts and for keyword-based retrieval of arguments from an argument-tagged web-scale corpus. The currently available models are pre-trained on three recent argument mining datasets and enable the use of neural argument mining without any reproducibility effort on the user’s side. The open source code ensures portability to other domains and use cases.",
-    "source": "https://aclanthology.org/P19-3031/"
+    "source": "https://aclanthology.org/P19-3031/",
+    "method": "TARGER",
+    "related": [
+      "2024-end-to-end-open-domain-comparative-question-answering",
+      "2022-ruarg-2022",
+      "2022-retrieving-comparative-arguments-using-deep-language-models"
+    ]
   },
   "2019-improving-neural-entity-disambiguation-with-graph-embeddings": {
     "highlight": "paper-entities",
@@ -1681,7 +2181,12 @@
   "2018-unsupervised-semantic-frame-induction-using-triclustering": {
     "highlight": "paper-frames",
     "abstract": "We use dependency triples automatically extracted from a Web-scale corpus to perform unsupervised semantic frame induction. We cast the frame induction problem as a triclustering problem that is a generalization of clustering for triadic data. Our replicable benchmarks demonstrate that the proposed graph-based approach, Triframes, shows state-of-the art results on this task on a FrameNet-derived dataset and performing on par with competitive methods on a verb class clustering task.",
-    "source": "https://aclanthology.org/P18-2010/"
+    "source": "https://aclanthology.org/P18-2010/",
+    "related": [
+      "2019-watset",
+      "2017-watset",
+      "2018-enriching-frame-representations-with-distributionally-induced-senses"
+    ]
   },
   "2018-russe2018": {
     "highlight": "paper-russe-wsi",
@@ -1700,7 +2205,12 @@
   "2018-building-a-web-scale-dependency-parsed-corpus-from": {
     "highlight": "paper-depcc",
     "abstract": "We present DEPCC, the largest-to-date linguistically analyzed corpus in English including 365 million documents, composed of 252 billion tokens and 7.5 billion of named entity occurrences in 14.3 billion sentences from a web-scale crawl of the COMMON CRAWL project. The sentences are processed with a dependency parser and with a named entity tagger and contain provenance information, enabling various applications ranging from training syntax-based word embeddings to open information extraction and question answering. We built an index of all sentences and their linguistic meta-data enabling quick search across the corpus. We demonstrate the utility of this corpus on the verb similarity task by showing that a distributional model trained on our corpus yields better results than models trained on smaller corpora, like Wikipedia. This distributional model outperforms the state of art models of verb similarity trained on smaller corpora on the SimVerb3500 dataset.",
-    "source": "https://aclanthology.org/L18-1286/"
+    "source": "https://aclanthology.org/L18-1286/",
+    "method": "DepCC",
+    "related": [
+      "2020-rst-discourse-parser-for-russian",
+      "2014-neologisms-on-facebook"
+    ]
   },
   "2018-an-unsupervised-word-sense-disambiguation-system-for-under": {
     "contribution": "Watasense identifies the intended meaning of Russian words in context without requiring manually labeled training examples.",
@@ -1755,7 +2265,13 @@
   "2017-watset": {
     "highlight": "paper-watset",
     "abstract": "This paper presents a new graph-based approach that induces synsets using synonymy dictionaries and word embeddings. First, we build a weighted graph of synonyms extracted from commonly available resources, such as Wiktionary. Second, we apply word sense induction to deal with ambiguous words. Finally, we cluster the disambiguated version of the ambiguous input graph into synsets. Our meta-clustering approach lets us use an efficient hard clustering algorithm to perform a fuzzy clustering of the graph. Despite its simplicity, our approach shows excellent results, outperforming five competitive state-of-the-art methods in terms of F-score on three gold standard datasets for English and Russian derived from large-scale manually constructed lexical resources.",
-    "source": "https://aclanthology.org/P17-1145/"
+    "source": "https://aclanthology.org/P17-1145/",
+    "method": "Watset",
+    "related": [
+      "2019-watset",
+      "2016-making-sense-of-word-embeddings",
+      "2018-unsupervised-semantic-frame-induction-using-triclustering"
+    ]
   },
   "2017-negative-sampling-improves-hypernymy-extraction-based-on-projection": {
     "highlight": "paper-negatives",
@@ -1832,7 +2348,11 @@
     "application": "A reporter could investigate where two organizations are mentioned together and read the passages before drawing conclusions.",
     "caption": "The toolkit connects information extraction with a visual workspace for journalists.",
     "abstract": "We present new/s/leak, a novel tool developed for and with the help of journalists, which enables the automatic analysis and discovery of newsworthy stories from large textual datasets. We rely on different NLP preprocessing steps such named entity tagging, extraction of time expressions, entity networks, relations and metadata. The system features an intuitive web-based user interface based on network visualization combined with data exploring methods and various search and faceting mechanisms. We report the current state of the software and exemplify it with the WikiLeaks PlusD (Cablegate) data.",
-    "source": "https://aclanthology.org/P16-4028/"
+    "source": "https://aclanthology.org/P16-4028/",
+    "related": [
+      "2016-new-s-leak-a-tool-for-visual-exploration",
+      "2026-drift-inspector"
+    ]
   },
   "2016-best-of-both-worlds": {
     "contribution": "The authors connect mathematical representations of word senses to named concepts in BabelNet so that a person can interpret them.",
@@ -1851,14 +2371,23 @@
   "2016-making-sense-of-word-embeddings": {
     "highlight": "paper-301",
     "abstract": "We present a simple yet effective approach for learning word sense embeddings. In contrast to existing techniques, which either directly learn sense representations from corpora or rely on sense inventories from lexical resources, our approach can induce a sense inventory from existing word embeddings via clustering of ego-networks of related words. An integrated WSD mechanism enables labeling of words in context with learned sense vectors, which gives rise to downstream applications. Experiments show that the performance of our method is comparable to state-of-the-art unsupervised WSD systems.",
-    "source": "https://aclanthology.org/W16-1620/"
+    "source": "https://aclanthology.org/W16-1620/",
+    "related": [
+      "2019-watset",
+      "2017-watset",
+      "2021-deepmistake"
+    ]
   },
   "2016-new-s-leak-a-tool-for-visual-exploration": {
     "contribution": "The new/s/leak prototype gives journalists an interactive way to explore names, places and organizations in large text archives.",
     "impact": "Its visual data model connects an extracted relationship to the underlying documents, so readers can investigate why two names appear together.",
     "application": "A newsroom could start with a person of interest and narrow the archive to documents mentioning a particular organization.",
     "caption": "Unstructured documents are converted into entities and connections that readers can explore.",
-    "venue": "VIS"
+    "venue": "VIS",
+    "related": [
+      "2016-new-s-leak-information-extraction-and-visualization",
+      "2026-drift-inspector"
+    ]
   },
   "2016-taxi-at-semeval-2016-task-13": {
     "highlight": "paper-302",
@@ -1883,7 +2412,11 @@
   "2015-russe": {
     "highlight": "paper-303",
     "abstract": "The paper gives an overview of the Russian Semantic Similarity Evaluation (RUSSE) shared task held in conjunction with the Dialogue 2015 conference. There exist a lot of comparative studies on semantic similarity, yet no analysis of such measures was ever performed for the Russian language. Exploring this problem for the Russian language is even more interesting, because this language has features, such as rich morphology and free word order, which make it significantly different from English, German, and other well-studied languages. We attempt to bridge this gap by proposing a shared task on the semantic similarity of Russian nouns. Our key contribution is an evaluation methodology based on four novel benchmark datasets for the Russian language. Our analysis of the 105 submissions from 19 teams reveals that successful approaches for English, such as distributional and skip-gram models, are directly applicable to Russian as well. On the one hand, the best results in the contest were obtained by sophisticated supervised models that combine evidence from different sources. On the other hand, completely unsupervised approaches, such as a skip-gram model estimated on a large-scale corpus, were able score among the top 5 systems.",
-    "source": "https://dialogue-conf.org/digests/dialog2015/materials/pdf/PanchenkoAetal.pdf"
+    "source": "https://dialogue-conf.org/digests/dialog2015/materials/pdf/PanchenkoAetal.pdf",
+    "related": [
+      "2016-human-and-machine-judgements-about-russian-semantic-relatedness",
+      "2013-serelex"
+    ]
   },
   "2015-evaluating-three-corpus-based-semantic-similarity-systems": {
     "highlight": "paper-russian",
@@ -1903,7 +2436,11 @@
     "caption": "Daily post counts show how much text contributes to each point in the time series.",
     "venue": "Dialogue",
     "abstract": "A sentiment index measures the average emotional level in a corpus. We introduce four such indexes and use them to gauge average \"positiveness\" of a population during some period based on posts in a social network. This article for the first time presents a text-, rather than word-based sentiment index. Furthermore, this study presents the first large-scale study of the sentiment index of the Russian-speaking Facebook. Our results are consistent with the prior experiments for the English language.",
-    "source": "https://arxiv.org/abs/1808.07851"
+    "source": "https://arxiv.org/abs/1808.07851",
+    "related": [
+      "2026-semeval-2026-task-3",
+      "2026-dimabsa"
+    ]
   },
   "2014-neologisms-on-facebook": {
     "contribution": "The authors examine millions of Russian-language Facebook posts from 2006 to 2013 for frequent words missing from an existing dictionary.",
@@ -1912,7 +2449,10 @@
     "caption": "The table describes the Russian-language posts and comments used in the study.",
     "venue": "Dialogue",
     "abstract": "In this paper, we present a study of neologisms and loan words frequently occurring in Facebook user posts. We have analyzed a dataset of several million publically available posts written during 2006-2013 by Russian-speaking Facebook users. From these, we have built a vocabulary of most frequent lemmatized words missing from the OpenCorpora dictionary the assumption being that many such words have entered common use only recently. This assumption is certainly not true for all the words extracted in this way; for that reason, we manually filtered the automatically obtained list in order to exclude non-Russian or incorrectly lemmatized words, as well as words recorded by other dictionaries or those occurring in texts from the Russian National Corpus. The result is a list of 168 words that can potentially be considered neologisms. We present an attempt at an etymological classification of these neologisms (unsurprisingly, most of them have recently been borrowed from English, but there are also quite a few new words composed of previously borrowed stems) and identify various derivational patterns. We also classify words into several large thematic areas, \"internet\", \"marketing\", and \"multimedia\" being among those with the largest number of words. We believe that, together with the word base collected in the process, they can serve as a starting point in further studies of neologisms and lexical processes that lead to their acceptance into the mainstream language.",
-    "source": "https://arxiv.org/abs/1804.05831"
+    "source": "https://arxiv.org/abs/1804.05831",
+    "related": [
+      "2018-building-a-web-scale-dependency-parsed-corpus-from"
+    ]
   },
   "2014-gender-detection-by-full-name": {
     "contribution": "This study evaluates how well patterns in Russian full names predict the gender labels in a dataset.",
@@ -1921,7 +2461,12 @@
     "venue": "AIST"
   },
   "2013-similarity-measures-for-semantic-relation-extraction-phd-thesis": {
-    "highlight": "paper-thesis"
+    "highlight": "paper-thesis",
+    "related": [
+      "2013-serelex",
+      "2012-a-semantic-similarity-measure-based-on-lexico-syntactic",
+      "2016-human-and-machine-judgements-about-russian-semantic-relatedness"
+    ]
   },
   "2013-recherche-et-visualization-de-mots-semantiquement-lies": {
     "contribution": "The authors adapt a method for finding semantically related words and use it to build the Serelex search and visualization tool.",
@@ -1936,10 +2481,19 @@
     "contribution": "The study examines whether linguistic clues in filenames can help investigators prioritize possible child sexual abuse material for review.",
     "impact": "It treats filename classification as one source of evidence. A label inferred from a name alone cannot establish what a file contains.",
     "application": "A forensic research team could measure false alarms on approved test data before considering a triage system.",
-    "venue": "ECIR"
+    "venue": "ECIR",
+    "related": [
+      "2012-detection-of-child-sexual-abuse-media-on-p2p"
+    ]
   },
   "2013-serelex": {
-    "highlight": "paper-serelex"
+    "highlight": "paper-serelex",
+    "method": "Serelex",
+    "related": [
+      "2016-human-and-machine-judgements-about-russian-semantic-relatedness",
+      "2015-russe",
+      "2012-a-semantic-similarity-measure-based-on-lexico-syntactic"
+    ]
   },
   "2013-a-graph-based-approach-to-skill-extraction-from": {
     "highlight": "paper-305",
@@ -1970,7 +2524,10 @@
     "caption": "The language analysis module separates filename processing from classification.",
     "venue": "LREC workshop",
     "abstract": "The goal of the iCOP project is to build a system detecting the originators of pedophile content on P2P networks such as BitTorrent, eDonkey, or Kad. This paper outlines the key functions of the language processing in the iCOP system. Next, we describe the architecture of the language analysis module and its key components – filename classifier, term extractor, and filename normalizer. The language resources used in each component are discussed. The paper is also presenting the first experiments with the module on the standard porn data (used in the preliminary tests as a substitute of child pornography data). Our results show that the module is able to separate titles of the pornographic galleries and videos from the titles of encyclopaedia articles with accuracy up to 97%. Finally, we discuss the directions for the future research and developments of the iCOP language analysis module.",
-    "source": "https://www.lrec-conf.org/proceedings/lrec2012/workshops/23.LREC%202012%20Public%20Security%20Proceedings.pdf#page=32"
+    "source": "https://www.lrec-conf.org/proceedings/lrec2012/workshops/23.LREC%202012%20Public%20Security%20Proceedings.pdf#page=32",
+    "related": [
+      "2013-towards-detection-of-child-sexual-abuse-media"
+    ]
   },
   "2012-extraction-of-semantic-relations-between-concepts-with-knn": {
     "contribution": "The authors use two similarity measures to identify relationships among concepts described in Wikipedia abstracts.",
@@ -2008,6 +2565,10 @@
     "contribution": "This graduation thesis studies the automatic construction of a thesaurus, a resource that connects words to related terms and concepts.",
     "impact": "The central problem is deciding which words belong together and what kind of link should connect them. A synonym and a broader category serve different purposes in search.",
     "application": "A librarian could use candidate links to suggest additional search terms to readers who do not know the vocabulary of a collection.",
-    "venue": "BMSTU"
+    "venue": "BMSTU",
+    "related": [
+      "2016-human-and-machine-judgements-about-russian-semantic-relatedness",
+      "2013-serelex"
+    ]
   }
 }

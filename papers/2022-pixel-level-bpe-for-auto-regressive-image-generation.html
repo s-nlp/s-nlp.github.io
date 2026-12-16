@@ -2,14 +2,14 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pixel-Level BPE for Auto-Regressive Image Generation · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2022-pixel-level-bpe-for-auto-regressive-image-generation.html">
-<meta name="description" content="The authors use byte pair encoding to shorten pixel sequences for autoregressive image generation.">
+<meta name="description" content="The authors apply byte pair encoding to pixels. Recurring patterns are merged so that an image becomes a shorter sequence for a Transformer to process.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2022-pixel-level-bpe-for-auto-regressive-image-generation.html">
 <meta property="og:title" content="Pixel-Level BPE for Auto-Regressive Image Generation">
-<meta property="og:description" content="The authors use byte pair encoding to shorten pixel sequences for autoregressive image generation.">
+<meta property="og:description" content="The authors apply byte pair encoding to pixels. Recurring patterns are merged so that an image becomes a shorter sequence for a Transformer to process.">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Pixel-Level BPE for Auto-Regressive Image Generation","url":"https://s-nlp.github.io/papers/2022-pixel-level-bpe-for-auto-regressive-image-generation.html","description":"The authors use byte pair encoding to shorten pixel sequences for autoregressive image generation.","@type":"ScholarlyArticle","datePublished":"2022","author":[{"@type":"Person","name":"Razzhigaev, Anton"},{"@type":"Person","name":"Voronov, Anton"},{"@type":"Person","name":"Kaznacheev, Andrey"},{"@type":"Person","name":"Kuznetsov, Andrey"},{"@type":"Person","name":"Dimitrov, Denis"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the First Workshop on Performance and Interpretability Evaluations of Multimodal, Multipurpose, Massive-Scale Models"},"about":["Multilingual and multimodal NLP","Image generation and visual reasoning"],"sameAs":"https://aclanthology.org/2022.mmmpie-1.4/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Pixel-Level BPE for Auto-Regressive Image Generation","url":"https://s-nlp.github.io/papers/2022-pixel-level-bpe-for-auto-regressive-image-generation.html","description":"The authors apply byte pair encoding to pixels. Recurring patterns are merged so that an image becomes a shorter sequence for a Transformer to process.","@type":"ScholarlyArticle","datePublished":"2022","author":[{"@type":"Person","name":"Razzhigaev, Anton"},{"@type":"Person","name":"Voronov, Anton"},{"@type":"Person","name":"Kaznacheev, Andrey"},{"@type":"Person","name":"Kuznetsov, Andrey"},{"@type":"Person","name":"Dimitrov, Denis"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the First Workshop on Performance and Interpretability Evaluations of Multimodal, Multipurpose, Massive-Scale Models"},"about":["Multilingual and multimodal NLP","Image generation and visual reasoning"],"sameAs":"https://aclanthology.org/2022.mmmpie-1.4/"}</script>
 <meta name="citation_title" content="Pixel-Level BPE for Auto-Regressive Image Generation">
 <meta name="citation_publication_date" content="2022">
 <meta name="citation_author" content="Razzhigaev, Anton">
@@ -21,22 +21,23 @@
 <meta name="citation_conference_title" content="Proceedings of the First Workshop on Performance and Interpretability Evaluations of Multimodal, Multipurpose, Massive-Scale Models">
 <meta name="citation_firstpage" content="26">
 <meta name="citation_lastpage" content="30">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2022.mmmpie-1.4.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2022 – MMMPie</p><div class="shortcuts"><a href="https://aclanthology.org/2022.mmmpie-1.4.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2022 – MMMPie</p><div class="shortcuts"><a href="https://aclanthology.org/2022.mmmpie-1.4/">Original paper</a> <a href="https://aclanthology.org/2022.mmmpie-1.4.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/2022.mmmpie-1.4/">Pixel-Level BPE for Auto-Regressive Image Generation</a></h1>
 <p class="meta authors">Anton Razzhigaev, Anton Voronov, Andrey Kaznacheev, Andrey Kuznetsov, Denis Dimitrov, Alexander Panchenko</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2022.mmmpie-1.4/">ACL Anthology</a></div>
+<p>Pixel-level autoregression with Transformer models (Image GPT or iGPT) is one of the recent approaches to image generation that has not received massive attention and elaboration due to quadratic complexity of attention as it imposes huge memory requirements and thus restricts the resolution of the generated images. In this paper, we propose to tackle this problem by adopting Byte-Pair-Encoding (BPE) originally proposed for text processing to the image domain to drastically reduce the length of the modeled sequence. The obtained results demonstrate that it is possible to decrease the amount of computation required to generate images pixel-by-pixel while preserving their quality and the expressiveness of the features extracted from the model. Our results show that there is room for improvement for iGPT-like models with more thorough research on the way to the optimal sequence encoding techniques for images.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> The authors apply byte pair encoding to pixels. Recurring patterns are merged so that an image becomes a shorter sequence for a Transformer to process.</p>
 <p><strong>Research impact.</strong> The experiments examine how the choice of visual units affects what an image model learns and how much computation it needs.</p>
 <p><strong>Potential application.</strong> A researcher could compare alternative encodings before training a model on larger images.</p>
 </div>
 
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2022.mmmpie-1.4/">ACL Anthology</a></div>
-<p>Pixel-level autoregression with Transformer models (Image GPT or iGPT) is one of the recent approaches to image generation that has not received massive attention and elaboration due to quadratic complexity of attention as it imposes huge memory requirements and thus restricts the resolution of the generated images. In this paper, we propose to tackle this problem by adopting Byte-Pair-Encoding (BPE) originally proposed for text processing to the image domain to drastically reduce the length of the modeled sequence. The obtained results demonstrate that it is possible to decrease the amount of computation required to generate images pixel-by-pixel while preserving their quality and the expressiveness of the features extracted from the model. Our results show that there is room for improvement for iGPT-like models with more thorough research on the way to the optimal sequence encoding techniques for images.</p></section>
+
+<p class="compare-more"><a href="../research/image-generation.html">Image generation and visual reasoning · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Anton Razzhigaev, Anton Voronov, Andrey Kaznacheev, Andrey Kuznetsov, Denis Dimitrov, Alexander Panchenko (2022): Pixel-Level BPE for Auto-Regressive Image Generation. Proceedings of the First Workshop on Performance and Interpretability Evaluations of Multimodal, Multipurpose, Massive-Scale Models. 2022.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2022.mmmpie-1.4.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{razzhigaev-etal-2022-pixel,
@@ -56,7 +57,10 @@
     pages = "26--30"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2026-do-i-look-like-a-cat-n-01.html">Do I look like a &quot;cat.n.01&quot; to you? A Taxonomy Image Generation Benchmark</a> <small>2026 · KONVENS</small><p>Can an image generator illustrate a particular dictionary sense of a word? This benchmark tests whether pictures match concepts in WordNet as well as whether they look convincing.</p></li>
+<li><a href="../papers/2023-kandinsky.html">Kandinsky: an Improved Text-to-Image Synthesis with Image Prior and Latent Diffusion</a> <small>2023 · EMNLP</small><p>Kandinsky maps a text prompt or reference image into an image representation. A diffusion decoder turns that representation into a picture. Combining representations lets the same model blend images or vary a composition.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#generation">Image generation and visual reasoning</a> <a href="../publications.html">All publications</a></div>
 </main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

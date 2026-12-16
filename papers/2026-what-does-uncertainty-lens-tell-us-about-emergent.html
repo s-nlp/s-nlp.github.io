@@ -2,14 +2,14 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>What Does Uncertainty Lens Tell Us About Emergent Misalignment? · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2026-what-does-uncertainty-lens-tell-us-about-emergent.html">
-<meta name="description" content="The workshop study compares token-level uncertainty after benign and harmful fine-tuning.">
+<meta name="description" content="The study asks whether a language model that learns harmful behavior also changes how confidently it writes.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2026-what-does-uncertainty-lens-tell-us-about-emergent.html">
 <meta property="og:title" content="What Does Uncertainty Lens Tell Us About Emergent Misalignment?">
-<meta property="og:description" content="The workshop study compares token-level uncertainty after benign and harmful fine-tuning.">
+<meta property="og:description" content="The study asks whether a language model that learns harmful behavior also changes how confidently it writes.">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"What Does Uncertainty Lens Tell Us About Emergent Misalignment?","url":"https://s-nlp.github.io/papers/2026-what-does-uncertainty-lens-tell-us-about-emergent.html","description":"The workshop study compares token-level uncertainty after benign and harmful fine-tuning.","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Aleksei Beglov"},{"@type":"Person","name":"Daniil Korbut"},{"@type":"Person","name":"Alexander Panchenko"},{"@type":"Person","name":"Elena Tutubalina"},{"@type":"Person","name":"Mikhail Seleznyov"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 5th Asia-Pacific Chapter of the Association for Computational Linguistics and the 15th International Joint Conference on Natural Language Processing"},"about":["LLM safety and robustness","Alignment and robustness"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"What Does Uncertainty Lens Tell Us About Emergent Misalignment?","url":"https://s-nlp.github.io/papers/2026-what-does-uncertainty-lens-tell-us-about-emergent.html","description":"The study asks whether a language model that learns harmful behavior also changes how confidently it writes.","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Aleksei Beglov"},{"@type":"Person","name":"Daniil Korbut"},{"@type":"Person","name":"Alexander Panchenko"},{"@type":"Person","name":"Elena Tutubalina"},{"@type":"Person","name":"Mikhail Seleznyov"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 5th Asia-Pacific Chapter of the Association for Computational Linguistics and the 15th International Joint Conference on Natural Language Processing"},"about":["LLM safety and robustness","Alignment and robustness"]}</script>
 <meta name="citation_title" content="What Does Uncertainty Lens Tell Us About Emergent Misalignment?">
 <meta name="citation_publication_date" content="2026">
 <meta name="citation_author" content="Aleksei Beglov">
@@ -18,20 +18,22 @@
 <meta name="citation_author" content="Elena Tutubalina">
 <meta name="citation_author" content="Mikhail Seleznyov">
 <meta name="citation_conference_title" content="Proceedings of the 5th Asia-Pacific Chapter of the Association for Computational Linguistics and the 15th International Joint Conference on Natural Language Processing">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2026 – AACL-IJCNLP</p><div class="shortcuts"><a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2026 – AACL-IJCNLP</p><div class="shortcuts"><a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1>What Does Uncertainty Lens Tell Us About Emergent Misalignment?</h1>
 <p class="meta authors">Aleksei Beglov, Daniil Korbut, Alexander Panchenko, Elena Tutubalina, Mikhail Seleznyov</p><p class="version"><a href="https://openreview.net/forum?id=qYh59E97M9">Related workshop paper on OpenReview</a></p>
-<div class="overview">
+
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> The study asks whether a language model that learns harmful behavior also changes how confidently it writes. It follows the uncertainty of successive tokens after two kinds of fine-tuning.</p>
 <p><strong>Research impact.</strong> Comparing harmless and harmful training examples helps separate changes associated with misalignment from ordinary changes after training.</p>
 <p><strong>Potential application.</strong> A model auditor could flag unusual confidence patterns for follow-up tests on prompts outside the training task.</p>
 </div>
 
 
+<p class="compare-more"><a href="../research/llm-robustness.html">Robustness and alignment of language models · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Aleksei Beglov, Daniil Korbut, Alexander Panchenko, Elena Tutubalina, Mikhail Seleznyov (2026): What Does Uncertainty Lens Tell Us About Emergent Misalignment? In Proceedings of the 5th Asia-Pacific Chapter of the Association for Computational Linguistics &amp; the 15th International Joint Conference on Natural Language Processing. Hengqin, China. Association for Computational Linguistics</p><div class="citation-tools"><button class="bib-copy" type="button" data-origin="catalogue citation" hidden>Copy BibTeX</button>
 <small>Generated from the catalogue citation</small></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{snlp-2026-what-does-uncertainty-lens-tell-us-about-emergent,
@@ -42,7 +44,10 @@
   publisher = {Association for Computational Linguistics},
   address = {Hengqin, China}
 }
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2026-emergent-misalignment-via-in-context-learning.html">Emergent Misalignment via In-Context Learning: Narrow in-context examples can produce broadly misaligned LLMs</a> <small>2026 · ACL</small><p>The authors test whether examples in a prompt can change a model’s behavior beyond the task those examples illustrate.</p></li>
+<li><a href="../papers/2026-obfuscated-activations-bypass-llm-latent-space-defenses.html">Obfuscated Activations Bypass LLM Latent-Space Defenses</a> <small>2026 · ICLR</small><p>This study tests whether a monitor that reads a language model’s internal activations can still recognize harmful behavior when the representation of that behavior changes.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#alignment">Alignment and robustness</a> <a href="../publications.html">All publications</a></div>
 </main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

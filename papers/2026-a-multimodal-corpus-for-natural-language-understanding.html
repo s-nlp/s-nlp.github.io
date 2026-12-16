@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A Multimodal Corpus for Natural Language Understanding in Russian and Tatar · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2026-a-multimodal-corpus-for-natural-language-understanding.html">
-<meta name="description" content="The authors evaluate language understanding in Russian and Tatar using text and native-speaker recordings, including a pipeline that transcribes speech before…">
+<meta name="description" content="This corpus pairs Russian and Tatar text with native-speaker recordings. A system has to infer the speaker’s goal and extract details such as a place or date.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2026-a-multimodal-corpus-for-natural-language-understanding.html">
 <meta property="og:title" content="A Multimodal Corpus for Natural Language Understanding in Russian and Tatar">
-<meta property="og:description" content="The authors evaluate language understanding in Russian and Tatar using text and native-speaker recordings, including a pipeline that transcribes speech before…">
+<meta property="og:description" content="This corpus pairs Russian and Tatar text with native-speaker recordings. A system has to infer the speaker’s goal and extract details such as a place or date.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p008-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"A Multimodal Corpus for Natural Language Understanding in Russian and Tatar","url":"https://s-nlp.github.io/papers/2026-a-multimodal-corpus-for-natural-language-understanding.html","description":"The authors evaluate language understanding in Russian and Tatar using text and native-speaker recordings, including a pipeline that transcribes speech before…","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Khabirzyanova, Alsu"},{"@type":"Person","name":"Damashova, Zaryana"},{"@type":"Person","name":"Alimova, Ilseyar"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 9th International Conference on Natural Language and Speech Processing (ICNLSP-2026)"},"about":["Multilingual and multimodal NLP","Multimodal learning and dialogue"],"sameAs":"https://aclanthology.org/2026.icnlsp-1.28/","image":"https://s-nlp.github.io/assets/figures/full/p008-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"A Multimodal Corpus for Natural Language Understanding in Russian and Tatar","url":"https://s-nlp.github.io/papers/2026-a-multimodal-corpus-for-natural-language-understanding.html","description":"This corpus pairs Russian and Tatar text with native-speaker recordings. A system has to infer the speaker’s goal and extract details such as a place or date.","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Khabirzyanova, Alsu"},{"@type":"Person","name":"Damashova, Zaryana"},{"@type":"Person","name":"Alimova, Ilseyar"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 9th International Conference on Natural Language and Speech Processing (ICNLSP-2026)"},"about":["Multilingual and multimodal NLP","Multimodal learning and dialogue"],"sameAs":"https://aclanthology.org/2026.icnlsp-1.28/","image":"https://s-nlp.github.io/assets/figures/full/p008-fig1.webp"}</script>
 <meta name="citation_title" content="A Multimodal Corpus for Natural Language Understanding in Russian and Tatar">
 <meta name="citation_publication_date" content="2026">
 <meta name="citation_author" content="Khabirzyanova, Alsu">
@@ -20,15 +20,16 @@
 <meta name="citation_isbn" content="979-8-89176-458-3">
 <meta name="citation_firstpage" content="297">
 <meta name="citation_lastpage" content="309">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2026.icnlsp-1.28.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2026 – IJCNLP</p><div class="shortcuts"><a href="https://aclanthology.org/2026.icnlsp-1.28.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2026 – IJCNLP</p><div class="shortcuts"><a href="https://aclanthology.org/2026.icnlsp-1.28/">Original paper</a> <a href="https://aclanthology.org/2026.icnlsp-1.28.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/2026.icnlsp-1.28/">A Multimodal Corpus for Natural Language Understanding in Russian and Tatar</a></h1>
 <p class="meta authors">Khabirzyanova A., Damashova Z., and Alimova I.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2026.icnlsp-1.28/">ACL Anthology</a></div>
+<p>Task-oriented dialogue systems rely on natural language understanding (NLU) to map utterances to intents and slot values. Although voice assistants are widely deployed, Russian and — especially — Tatar remain low-resource for NLU: annotated corpora are scarce and manual cultural adaptation is costly. To address this gap, we construct parallel Russian and Tatar NLU resources based on the xSID benchmark: test and validation splits are manually translated and culturally adapted; the training set is machine-translated with large language models (LLMs) and manually corrected. We additionally record native-speaker audio for both languages and evaluate spoken NLU through automatic speech recognition (ASR)→NLU. In-language training substantially outperforms English-only fine-tuning; typologically close pivot languages transfer better than distant ones on slot filling; and instruction-tuned generative models achieve strong intent scores but trail fine-tuned encoders on slot extraction.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> This corpus pairs Russian and Tatar text with native-speaker recordings. A system has to infer the speaker’s goal and extract details such as a place or date.</p>
 <p><strong>Research impact.</strong> Generative models were strong at recognizing intent, but fine-tuned encoders recovered the individual details more accurately. Training in the target language helped both tasks.</p>
 <p><strong>Potential application.</strong> A voice assistant team could check whether a weather request failed during transcription or when the system tried to identify the city.</p>
@@ -37,8 +38,8 @@
 <a class="figure-button" href="../assets/figures/full/p008-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p008-fig1.webp" alt="Russian and Tatar weather requests annotated with the speaker’s intent and the details to extract."></a>
 <figcaption><a href="https://aclanthology.org/2026.icnlsp-1.28.pdf#page=1">Figure 1</a>. Russian and Tatar weather requests annotated with the speaker’s intent and the details to extract.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2026.icnlsp-1.28/">ACL Anthology</a></div>
-<p>Task-oriented dialogue systems rely on natural language understanding (NLU) to map utterances to intents and slot values. Although voice assistants are widely deployed, Russian and — especially — Tatar remain low-resource for NLU: annotated corpora are scarce and manual cultural adaptation is costly. To address this gap, we construct parallel Russian and Tatar NLU resources based on the xSID benchmark: test and validation splits are manually translated and culturally adapted; the training set is machine-translated with large language models (LLMs) and manually corrected. We additionally record native-speaker audio for both languages and evaluate spoken NLU through automatic speech recognition (ASR)→NLU. In-language training substantially outperforms English-only fine-tuning; typologically close pivot languages transfer better than distant ones on slot filling; and instruction-tuned generative models achieve strong intent scores but trail fine-tuned encoders on slot extraction.</p></section>
+
+<p class="compare-more"><a href="../research/multimodal-dialogue.html">Multimodal learning and dialogue · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Khabirzyanova A., Damashova Z., and Alimova I. (2026): A Multimodal Corpus for Natural Language Understanding in Russian and Tatar. In Proceedings of International Conference on Natural Language and Speech Processing (ICNLSP). Trento, Italy.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2026.icnlsp-1.28.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{khabirzyanova-etal-2026-multimodal,
@@ -58,7 +59,10 @@
     ISBN = "979-8-89176-458-3"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2024-omnidialog.html">OmniDialog: A Multimodal Benchmark for Generalization Across Text, Visual, and Audio Modalities</a> <small>2024 · GenBench @ EMNLP</small><p>OmniDialog tests whether a conversational model can use evidence supplied in different formats as a dialogue unfolds.</p></li>
+<li><a href="../papers/2026-multimodal-evaluation-of-russian-language-architectures.html">Multimodal Evaluation of Russian-language Architectures</a> <small>2026 · EACL</small><p>MERA Multi brings several kinds of multimodal evaluation into a common Russian-language benchmark.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#multimodal">Multimodal learning and dialogue</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

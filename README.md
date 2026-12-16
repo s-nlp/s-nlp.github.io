@@ -27,7 +27,7 @@ This is a static GitHub Pages site. Open `index.html` locally or run `python3 -m
 5. Stage the generated files, inspect the staged diff, then publish. GitHub Pages deploys from `main`. Changes to the spreadsheet alone do not trigger a deployment.
 
    ```sh
-   git add assets/publications.js assets/bibtex.js tools/catalogue-edits.json tools/paper-notes.json tools/publication-coverage.csv papers/ sitemap.xml *.html
+   git add assets/publications.js assets/bibtex.js assets/paper-search.js tools/catalogue-edits.json tools/paper-notes.json tools/research.json tools/publication-coverage.csv papers/ research/ sitemap.xml *.html
    git diff --cached --stat
    git commit -m "Refresh S-NLP publications"
    git push origin main
@@ -80,11 +80,50 @@ For a featured paper, the `highlight` field points to the article ID in `top-pap
 
 ## Publication URLs and search metadata
 
-Click a record’s year to open its permanent page. The importer writes a static HTML file under `papers/` for each record and adds links for visitors without JavaScript. Keep the existing `assets/publications.js` in the checkout when importing. It preserves assigned filenames across row reordering and new additions. The importer reuses an existing filename for a citation correction when the year, venue and title identify a unique record.
+Click a record’s title or year to open its permanent page. The importer writes a static HTML file under `papers/` for each record and adds links for visitors without JavaScript. Keep the existing `assets/publications.js` in the checkout when importing. It preserves assigned filenames across row reordering and new additions. The importer reuses an existing filename for a citation correction when the year, venue and title identify a unique record.
 
 For title, venue or year corrections, set the optional `Permalink` column to the previous filename without `papers/` or `.html` before importing. Use lowercase letters, digits and hyphens. Check the original and updated records before using `--allow-removals`. The importer leaves retired files on disk to protect published links. Review any retired page separately if it needs a redirect or removal.
 
 `tools/publication_pages.py` generates page descriptions, canonical URLs, Open Graph tags, JSON-LD and scholarly citation tags. The sitemap lists the main pages and one canonical page per publication when multiple archive appearances share an official BibTeX source. `robots.txt` points crawlers to the sitemap. If the domain changes, update `BASE` and `robots.txt`, then rerun the importer.
+
+## Publication discovery
+
+A title on Publications, Findings or Top papers opens the permanent S-NLP page. The archive also offers an **Original paper** link. If the external link is a preprint, workshop presentation or another edition, retain that description. Keep the underlying publication URL in the workbook and in the Findings reading list. On import, the builder preserves it in `data-source` and uses it to classify the paper even when the displayed link points to a local page. To correct an imported link, update its `data-source` and its catalogue URL together. For a new item, use the plain external link shown under Maintaining Findings.
+
+The archive also has a [static index](https://s-nlp.github.io/publication-index.html) and a separate search file, `assets/paper-search.js`. It includes contributions, method aliases, abstracts and publication identifiers. Only the search page loads the complete text. The homepage, Resources and Findings use the smaller catalogue.
+
+The `tools/paper-notes.json` fields below are optional. Identify a paper by its permanent filename stem and a resource by its article ID.
+
+- `method` supplies the method or dataset name. `aliases` adds spellings or acronyms for search. The workbook columns **Method** and **Aliases** take precedence when filled.
+- `related` is an ordered list of paper filename stems. By default the builder uses the paper’s specific Findings subtopic. It omits matching titles and URLs, shows up to three suggestions and uses each paper’s contribution to explain its relevance. Use an empty list to suppress suggestions when a topic has no natural follow-up.
+- `published` links an earlier appearance to a reviewed publication. Never assign a later abstract, DOI or BibTeX to the earlier venue solely because the title matches.
+- `doi` records a separately verified DOI when the original export omits it. This adds a citation tag without rewriting the verified BibTeX.
+- The builder matches resource cards by their original paper URL and copies direct tool, dataset and demo links. Use `resourcePaper` for an alternate URL on the resource card, `implementation` to reference another paper’s tool, `links` for additional named URLs and `citeAs` to distinguish a toolkit, task, benchmark or dataset. An optional `dataset` array supplies the Hugging Face dataset ID and configuration for a Python example. Test it against an actual training row.
+- `aclCopy` identifies an unchanged PDF licensed by the Association for Computational Linguistics under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The 13 copies included in this release are attributed on their individual paper pages. Check the paper’s own copyright notice and [Anthology terms](https://aclanthology.org/) before adding a file. Place the original beside the HTML page under the same stem, with extension `.pdf`. Save its exact ACL Anthology PDF URL as `source` and the file’s SHA-256 digest as `sha256`. The importer checks both before emitting a local `citation_pdf_url`. For external papers use ordinary links. The [Scholar guidelines](https://scholar.google.com/intl/en/scholar/inclusion.html) require the PDF metadata link to point to the same subdirectory.
+
+### Research guides
+
+Each key in `tools/research.json` is a Findings topic ID. Keep its `path` stable. The builder writes `research/<path>.html`, updates the sitemap and adds a comparison link in Findings. Specify the introduction, evaluation advice, three column headings and rows. Each row gives the source paper stem or external study URL, name, evidence and interpretation. Clearly distinguish measurements from different evaluations. Optional `citations` describe what each paper supports, and `example` selects a paper’s first figure. The reading list follows the same reviewed assignments as the archive. Add new comparisons deliberately after reading the study. Avoid editing generated pages by hand.
+
+### Keeping repository and dataset citations consistent
+
+After rebuilding the website, export a Markdown section for a project README or Hugging Face card. These examples use the archival BRIGHTER citation and the ICML publication of RAUQ.
+
+```sh
+python3 tools/project_citations.py 2025-brighter
+python3 tools/project_citations.py 2026-efficient-hallucination-detection-for-llms-using-uncertainty-aware
+```
+
+The exporter checks the public page against the catalogue and reports the citation source. The BRIGHTER data and SemEval evaluation have different citations, as do the LM-Polygraph toolkit and benchmark. Choose the appropriate reference on Resources. In an implementation table, retain attribution to the specific method.
+
+To update the preferred paper in a project’s existing CFF 1.2 file, install PyYAML and save the proposed file separately for review.
+
+```sh
+python3 -m pip install PyYAML
+python3 tools/project_citations.py 2025-brighter --cff /path/to/project/CITATION.cff > proposed.cff
+```
+
+This preserves the project metadata and sets the preferred citation from a reviewed ACL Anthology or DBLP entry. Check author name order and formatting before publishing. The commands leave the other repository unchanged. Review generated citations when a venue publishes a final version or a verified export replaces a provisional citation.
 
 ## Maintaining BibTeX
 
@@ -131,7 +170,7 @@ Each topic in `findings.html` has an article ID, a link from the research index 
 4. Give each paper one primary placement. Repeated appearances sharing a URL use the same item. Two venue versions can share one item with a second link in its `<small>` element. Keep cross-references, preprints outside the catalogue and background reading outside the expandable list. For work published before April 2019, append `<span class="history">Before S-NLP</span>` inside the list item.
 5. Rerun the importer and check the coverage report before committing. A new archive paper can appear while its editorial placement is pending. The importer warns about unmatched links and stops on duplicate assignments, invalid link formats, broken internal anchors or inconsistent list counts. It checks the stored URLs offline and does not check remote site availability.
 
-Keep existing IDs stable. When adding a topic, include its article and exactly one index link under the appropriate area heading. Link the article back to its archive results with `publications.html?finding=ARTICLE_ID#matches`. The mobile selector and search index follow the research index automatically. The homepage features three selected topics. Update those links and any corresponding resource links if you rename a topic.
+Keep existing IDs stable. When adding a topic, include its article and exactly one index link under the appropriate area heading. Link the article back to its archive results with `publications.html?finding=ARTICLE_ID#matches`. The mobile selector and search index follow the research index automatically. The homepage links to three selected research guides. Update those links and any corresponding resource links if you rename a topic.
 
 ## Maintaining Resources
 

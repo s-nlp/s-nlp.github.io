@@ -2,14 +2,14 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RST Discourse Parser for Russian: Experimental Study of Deep Learning Models · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2020-rst-discourse-parser-for-russian.html">
-<meta name="description" content="The authors evaluate deep learning models for analyzing the rhetorical structure of Russian texts.">
+<meta name="description" content="The authors evaluate neural parsers that divide a Russian document into units and identify rhetorical connections between them.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2020-rst-discourse-parser-for-russian.html">
 <meta property="og:title" content="RST Discourse Parser for Russian: Experimental Study of Deep Learning Models">
-<meta property="og:description" content="The authors evaluate deep learning models for analyzing the rhetorical structure of Russian texts.">
+<meta property="og:description" content="The authors evaluate neural parsers that divide a Russian document into units and identify rhetorical connections between them.">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"RST Discourse Parser for Russian: Experimental Study of Deep Learning Models","url":"https://s-nlp.github.io/papers/2020-rst-discourse-parser-for-russian.html","description":"The authors evaluate deep learning models for analyzing the rhetorical structure of Russian texts.","@type":"ScholarlyArticle","datePublished":"2020","author":[{"@type":"Person","name":"Elena Chistova"},{"@type":"Person","name":"Artem Shelmanov"},{"@type":"Person","name":"Dina Pisarevskaya"},{"@type":"Person","name":"Maria Kobozeva"},{"@type":"Person","name":"Vadim Isakov"},{"@type":"Person","name":"Alexander Panchenko"},{"@type":"Person","name":"Svetlana Toldova"},{"@type":"Person","name":"Ivan V. Smirnov"}],"isPartOf":{"@type":"Book","name":"Analysis of Images, Social Networks and Texts - 9th International Conference, AIST 2020, Skolkovo, Moscow, Russia, October 15-16, 2020, Revised Selected Papers"},"identifier":"https://doi.org/10.1007/978-3-030-72610-2_8","about":["Information extraction and applied NLP","Corpora and linguistic structure"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"RST Discourse Parser for Russian: Experimental Study of Deep Learning Models","url":"https://s-nlp.github.io/papers/2020-rst-discourse-parser-for-russian.html","description":"The authors evaluate neural parsers that divide a Russian document into units and identify rhetorical connections between them.","@type":"ScholarlyArticle","datePublished":"2020","author":[{"@type":"Person","name":"Elena Chistova"},{"@type":"Person","name":"Artem Shelmanov"},{"@type":"Person","name":"Dina Pisarevskaya"},{"@type":"Person","name":"Maria Kobozeva"},{"@type":"Person","name":"Vadim Isakov"},{"@type":"Person","name":"Alexander Panchenko"},{"@type":"Person","name":"Svetlana Toldova"},{"@type":"Person","name":"Ivan V. Smirnov"}],"isPartOf":{"@type":"Book","name":"Analysis of Images, Social Networks and Texts - 9th International Conference, AIST 2020, Skolkovo, Moscow, Russia, October 15-16, 2020, Revised Selected Papers"},"identifier":"https://doi.org/10.1007/978-3-030-72610-2_8","about":["Information extraction and applied NLP","Corpora and linguistic structure"]}</script>
 <meta name="citation_title" content="RST Discourse Parser for Russian: Experimental Study of Deep Learning Models">
 <meta name="citation_publication_date" content="2020">
 <meta name="citation_author" content="Elena Chistova">
@@ -25,20 +25,22 @@
 <meta name="citation_doi" content="10.1007/978-3-030-72610-2_8">
 <meta name="citation_firstpage" content="105">
 <meta name="citation_lastpage" content="119">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2020 – AIST</p><div class="shortcuts"><a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2020 – AIST</p><div class="shortcuts"><a href="https://doi.org/10.1007/978-3-030-72610-2_8">Original paper</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://doi.org/10.1007/978-3-030-72610-2_8">RST Discourse Parser for Russian: Experimental Study of Deep Learning Models</a></h1>
 <p class="meta authors">Chistova, E., Shelmanov, A., Pisarevskaya, D., Kobozeva, M., Toldova, S., Panchenko, A., and Smirnov I.</p>
-<div class="overview">
+
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> The authors evaluate neural parsers that divide a Russian document into units and identify rhetorical connections between them.</p>
 <p><strong>Research impact.</strong> A discourse analysis can capture whether a passage gives a reason, adds background or contrasts with an earlier claim. Ordinary sentence boundaries leave those connections implicit.</p>
 <p><strong>Potential application.</strong> A summarizer could use these relationships to keep the main claim together with its supporting explanation.</p>
 </div>
 
 
+<p class="compare-more"><a href="../research/linguistic-corpora.html">Corpora and linguistic structure · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Chistova, E., Shelmanov, A., Pisarevskaya, D., Kobozeva, M., Toldova, S., Panchenko, A., and Smirnov I. (2020): RST Discourse Parser for Russian: Experimental Study of Deep Learning Models. In Proceedings of the 9-th International Conference on Analysis of Images, Social Networks, and Texts (AIST-2020). Springer Lecture Notes in Computer Science (LNCS). Moscow, Russia.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://api.dblp.org/v1/rec/conf/aist/ChistovaSPKIPTS20.bib">BibTeX from DBLP</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{DBLP:conf/aist/ChistovaSPKIPTS20,
@@ -82,7 +84,10 @@
   bibsource    = {dblp computer science bibliography, https://dblp.org}
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2018-building-a-web-scale-dependency-parsed-corpus-from.html">Building a Web-Scale Dependency-Parsed Corpus from Common Crawl</a> <small>2018 · Conference</small><p>The DepCC project removed duplicate documents from Common Crawl and annotated English text with parts of speech, named entities and grammatical dependencies.</p></li>
+<li><a href="../papers/2024-of-models-and-men.html">Of Models and Men: Probing Neural Networks for Agreement Attraction with Psycholinguistic Data</a> <small>2024 · CoNLL</small><p>A nearby noun can mislead readers about which verb form agrees with the subject. The authors give language models the same controlled sentences used in experiments with people.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#corpora">Corpora and linguistic structure</a> <a href="../publications.html">All publications</a></div>
 </main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

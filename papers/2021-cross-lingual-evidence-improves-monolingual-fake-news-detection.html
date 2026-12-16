@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cross-lingual Evidence Improves Monolingual Fake News Detection · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2021-cross-lingual-evidence-improves-monolingual-fake-news-detection.html">
-<meta name="description" content="“In this work, we propose a new technique based on cross-lingual evidence (CE) that can be used for fake news detection and improve existing…”">
+<meta name="description" content="The authors search for evidence in other languages to help assess a news item written in a single language.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2021-cross-lingual-evidence-improves-monolingual-fake-news-detection.html">
 <meta property="og:title" content="Cross-lingual Evidence Improves Monolingual Fake News Detection">
-<meta property="og:description" content="“In this work, we propose a new technique based on cross-lingual evidence (CE) that can be used for fake news detection and improve existing…”">
+<meta property="og:description" content="The authors search for evidence in other languages to help assess a news item written in a single language.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p171-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Cross-lingual Evidence Improves Monolingual Fake News Detection","url":"https://s-nlp.github.io/papers/2021-cross-lingual-evidence-improves-monolingual-fake-news-detection.html","description":"“In this work, we propose a new technique based on cross-lingual evidence (CE) that can be used for fake news detection and improve existing…”","@type":"ScholarlyArticle","datePublished":"2021","author":[{"@type":"Person","name":"Dementieva, Daryna"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing: Student Research Workshop"},"identifier":"https://doi.org/10.18653/v1/2021.acl-srw.32","about":["Factuality and uncertainty estimation","Fact-checking and propaganda"],"sameAs":"https://aclanthology.org/2021.acl-srw.32/","image":"https://s-nlp.github.io/assets/figures/full/p171-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Cross-lingual Evidence Improves Monolingual Fake News Detection","url":"https://s-nlp.github.io/papers/2021-cross-lingual-evidence-improves-monolingual-fake-news-detection.html","description":"The authors search for evidence in other languages to help assess a news item written in a single language.","@type":"ScholarlyArticle","datePublished":"2021","author":[{"@type":"Person","name":"Dementieva, Daryna"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing: Student Research Workshop"},"identifier":"https://doi.org/10.18653/v1/2021.acl-srw.32","about":["Factuality and uncertainty estimation","Fact-checking and propaganda"],"sameAs":"https://aclanthology.org/2021.acl-srw.32/","image":"https://s-nlp.github.io/assets/figures/full/p171-fig1.webp"}</script>
 <meta name="citation_title" content="Cross-lingual Evidence Improves Monolingual Fake News Detection">
 <meta name="citation_publication_date" content="2021">
 <meta name="citation_author" content="Dementieva, Daryna">
@@ -19,15 +19,16 @@
 <meta name="citation_doi" content="10.18653/v1/2021.acl-srw.32">
 <meta name="citation_firstpage" content="310">
 <meta name="citation_lastpage" content="320">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2021.acl-srw.32.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2021 – ACL</p><div class="shortcuts"><a href="https://aclanthology.org/2021.acl-srw.32.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2021 – ACL</p><div class="shortcuts"><a href="https://aclanthology.org/2021.acl-srw.32/">Original paper</a> <a href="https://aclanthology.org/2021.acl-srw.32.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/2021.acl-srw.32/">Cross-lingual Evidence Improves Monolingual Fake News Detection</a></h1>
 <p class="meta authors">Dementieva, D. and Panchenko, A.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2021.acl-srw.32/">ACL Anthology</a></div>
+<p>Misleading information spreads on the Internet at an incredible speed, which can lead to irreparable consequences in some cases. Therefore, it is becoming essential to develop fake news detection technologies. While substantial work has been done in this direction, one of the limitations of the current approaches is that these models are focused only on one language and do not use multilingual information. In this work, we propose a new technique based on cross-lingual evidence (CE) that can be used for fake news detection and improve existing approaches. The hypothesis of the usage of cross-lingual evidence as a feature for fake news detection is confirmed, firstly, by manual experiment based on a set of known true and fake news. Besides, we compared our fake news classification system based on the proposed feature with several strong baselines on two multi-domain datasets of general-topic news and one newly fake COVID-19 news dataset showing that combining cross-lingual evidence with strong baselines such as RoBERTa yields significant improvements in fake news detection.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> The authors search for evidence in other languages to help assess a news item written in a single language.</p>
 <p><strong>Research impact.</strong> Adding cross-language evidence improved strong text classifiers on both general news and COVID-19 news datasets.</p>
 <p><strong>Potential application.</strong> A verification desk could look for earlier coverage of a translated story before investigating its source.</p>
@@ -36,8 +37,8 @@
 <a class="figure-button" href="../assets/figures/full/p171-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p171-fig1.webp" alt="The system gathers evidence from several languages to evaluate the original report."></a>
 <figcaption><a href="https://aclanthology.org/2021.acl-srw.32.pdf#page=2">Figure 1</a>. The system gathers evidence from several languages to evaluate the original report.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2021.acl-srw.32/">ACL Anthology</a></div>
-<p>Misleading information spreads on the Internet at an incredible speed, which can lead to irreparable consequences in some cases. Therefore, it is becoming essential to develop fake news detection technologies. While substantial work has been done in this direction, one of the limitations of the current approaches is that these models are focused only on one language and do not use multilingual information. In this work, we propose a new technique based on cross-lingual evidence (CE) that can be used for fake news detection and improve existing approaches. The hypothesis of the usage of cross-lingual evidence as a feature for fake news detection is confirmed, firstly, by manual experiment based on a set of known true and fake news. Besides, we compared our fake news classification system based on the proposed feature with several strong baselines on two multi-domain datasets of general-topic news and one newly fake COVID-19 news dataset showing that combining cross-lingual evidence with strong baselines such as RoBERTa yields significant improvements in fake news detection.</p></section>
+
+<p class="compare-more"><a href="../research/fact-checking.html">Cross-lingual fact-checking and propaganda · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Dementieva, D. and Panchenko, A. (2021): Cross-lingual Evidence Improves Monolingual Fake News Detection. In Proceedings of the 59th Annual Meeting of the Association for Computational Linguistics and the 11th International Joint Conference on Natural Language Processing (ACL-IJCNLP): Student Research Workshop. Association for Computational Linguistics. Bangkok, Thailand (Online)</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2021.acl-srw.32.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{dementieva-panchenko-2021-cross,
@@ -58,7 +59,10 @@
     pages = "310--320"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2023-multiverse.html">Multiverse: Multilingual Evidence for Fake News Detection</a> <small>2023 · Imaging</small><p>Multiverse looks for coverage of a news claim in other languages and combines that evidence with clues in the original text.</p></li>
+<li><a href="../papers/2020-fake-news-detection-using-multilingual-evidence.html">Fake News Detection using Multilingual Evidence</a> <small>2020 · IEEE DSAA</small><p>The paper asks whether reports in other languages provide useful evidence for judging a news item.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#news">Fact-checking and propaganda</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

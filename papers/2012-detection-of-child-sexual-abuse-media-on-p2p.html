@@ -2,29 +2,31 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Detection of Child Sexual Abuse Media on P2P Networks: Normalization and Classification of Associated Filenames · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2012-detection-of-child-sexual-abuse-media-on-p2p.html">
-<meta name="description" content="The authors describe a language-processing module for peer-to-peer filenames and test it on proxy data.">
+<meta name="description" content="The authors study how to normalize and classify filenames as part of a forensic language analysis tool.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2012-detection-of-child-sexual-abuse-media-on-p2p.html">
 <meta property="og:title" content="Detection of Child Sexual Abuse Media on P2P Networks: Normalization and Classification of Associated Filenames">
-<meta property="og:description" content="The authors describe a language-processing module for peer-to-peer filenames and test it on proxy data.">
+<meta property="og:description" content="The authors study how to normalize and classify filenames as part of a forensic language analysis tool.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p262-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Detection of Child Sexual Abuse Media on P2P Networks: Normalization and Classification of Associated Filenames","url":"https://s-nlp.github.io/papers/2012-detection-of-child-sexual-abuse-media-on-p2p.html","description":"The authors describe a language-processing module for peer-to-peer filenames and test it on proxy data.","@type":"ScholarlyArticle","datePublished":"2012","author":[{"@type":"Person","name":"Panchenko, A."},{"@type":"Person","name":"Beaufort, R."},{"@type":"Person","name":"Fairon, C."}],"isPartOf":{"@type":"Book","name":"Proceedings of the Workshop on Language Resources for Public Security Applications at LREC 2012"},"about":["Text style transfer and moderation","Moderation, privacy and text forensics"],"image":"https://s-nlp.github.io/assets/figures/full/p262-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Detection of Child Sexual Abuse Media on P2P Networks: Normalization and Classification of Associated Filenames","url":"https://s-nlp.github.io/papers/2012-detection-of-child-sexual-abuse-media-on-p2p.html","description":"The authors study how to normalize and classify filenames as part of a forensic language analysis tool.","@type":"ScholarlyArticle","datePublished":"2012","author":[{"@type":"Person","name":"Panchenko, A."},{"@type":"Person","name":"Beaufort, R."},{"@type":"Person","name":"Fairon, C."}],"isPartOf":{"@type":"Book","name":"Proceedings of the Workshop on Language Resources for Public Security Applications at LREC 2012"},"about":["Text style transfer and moderation","Moderation, privacy and text forensics"],"image":"https://s-nlp.github.io/assets/figures/full/p262-fig1.webp"}</script>
 <meta name="citation_title" content="Detection of Child Sexual Abuse Media on P2P Networks: Normalization and Classification of Associated Filenames">
 <meta name="citation_publication_date" content="2012">
 <meta name="citation_author" content="Panchenko, A.">
 <meta name="citation_author" content="Beaufort, R.">
 <meta name="citation_author" content="Fairon, C.">
 <meta name="citation_conference_title" content="Proceedings of the Workshop on Language Resources for Public Security Applications at LREC 2012">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2012 – LREC workshop <span class="history">Before S-NLP</span></p><div class="shortcuts"><a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2012 – LREC workshop <span class="history">Before S-NLP</span></p><div class="shortcuts"><a href="https://www.lrec-conf.org/proceedings/lrec2012/workshops/23.LREC%202012%20Public%20Security%20Proceedings.pdf#page=32">Original paper</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://www.lrec-conf.org/proceedings/lrec2012/workshops/23.LREC%202012%20Public%20Security%20Proceedings.pdf#page=32">Detection of Child Sexual Abuse Media on P2P Networks: Normalization and Classification of Associated Filenames</a></h1>
 <p class="meta authors">Panchenko A, Beaufort R., Fairon C.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://www.lrec-conf.org/proceedings/lrec2012/workshops/23.LREC%202012%20Public%20Security%20Proceedings.pdf#page=32">Source</a></div>
+<p>The goal of the iCOP project is to build a system detecting the originators of pedophile content on P2P networks such as BitTorrent, eDonkey, or Kad. This paper outlines the key functions of the language processing in the iCOP system. Next, we describe the architecture of the language analysis module and its key components – filename classifier, term extractor, and filename normalizer. The language resources used in each component are discussed. The paper is also presenting the first experiments with the module on the standard porn data (used in the preliminary tests as a substitute of child pornography data). Our results show that the module is able to separate titles of the pornographic galleries and videos from the titles of encyclopaedia articles with accuracy up to 97%. Finally, we discuss the directions for the future research and developments of the iCOP language analysis module.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> The authors study how to normalize and classify filenames as part of a forensic language analysis tool.</p>
 <p><strong>Research impact.</strong> The evaluation uses adult-content titles and encyclopedia titles as proxy classes. Its results cannot establish accuracy on actual child sexual abuse material.</p>
 <p><strong>Potential application.</strong> A forensic evaluator could use the proxy task to study classification errors while documenting the limits of the test.</p>
@@ -33,8 +35,8 @@
 <a class="figure-button" href="../assets/figures/full/p262-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p262-fig1.webp" alt="The language analysis module separates filename processing from classification."></a>
 <figcaption><a href="https://www.lrec-conf.org/proceedings/lrec2012/workshops/23.LREC%202012%20Public%20Security%20Proceedings.pdf#page=33">Figure 1</a>. The language analysis module separates filename processing from classification.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://www.lrec-conf.org/proceedings/lrec2012/workshops/23.LREC%202012%20Public%20Security%20Proceedings.pdf#page=32">Source</a></div>
-<p>The goal of the iCOP project is to build a system detecting the originators of pedophile content on P2P networks such as BitTorrent, eDonkey, or Kad. This paper outlines the key functions of the language processing in the iCOP system. Next, we describe the architecture of the language analysis module and its key components – filename classifier, term extractor, and filename normalizer. The language resources used in each component are discussed. The paper is also presenting the first experiments with the module on the standard porn data (used in the preliminary tests as a substitute of child pornography data). Our results show that the module is able to separate titles of the pornographic galleries and videos from the titles of encyclopaedia articles with accuracy up to 97%. Finally, we discuss the directions for the future research and developments of the iCOP language analysis module.</p></section>
+
+<p class="compare-more"><a href="../research/content-moderation.html">Content moderation and privacy · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Panchenko A, Beaufort R., Fairon C. (2012): Detection of Child Sexual Abuse Media on P2P Networks: Normalization and Classification of Associated Filenames. In Proceedings of Workshop on Language Resources for Public Security Applications of the 8th International Conference on Language Resources and Evaluation (LREC). European Language Resources Association (ELRA)</p><div class="citation-tools"><button class="bib-copy" type="button" data-origin="catalogue citation" hidden>Copy BibTeX</button>
 <small>Generated from the catalogue citation</small></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{snlp-2012-detection-of-child-sexual-abuse-media-on-p2p,
@@ -45,7 +47,9 @@
   publisher = {European Language Resources Association (ELRA)},
   url = {https://www.lrec-conf.org/proceedings/lrec2012/workshops/23.LREC%202012%20Public%20Security%20Proceedings.pdf#page=32}
 }
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2013-towards-detection-of-child-sexual-abuse-media.html">Towards Detection of Child Sexual Abuse Media: Classification of the Associated Filenames</a> <small>2013 · ECIR</small><p>The study examines whether linguistic clues in filenames can help investigators prioritize possible child sexual abuse material for review.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#moderation">Moderation, privacy and text forensics</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

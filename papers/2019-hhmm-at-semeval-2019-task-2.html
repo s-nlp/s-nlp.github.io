@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HHMM at SemEval-2019 Task 2: Unsupervised Frame Induction using Contextualized Word Embeddings · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2019-hhmm-at-semeval-2019-task-2.html">
-<meta name="description" content="“We present our system for semantic frame induction that showed the best performance in Subtask B.1 and finished as the runner-up in Subtask A…”">
+<meta name="description" content="The HHMM system combines contextual word representations and grammar to group events and their participants without labeled training examples.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2019-hhmm-at-semeval-2019-task-2.html">
 <meta property="og:title" content="HHMM at SemEval-2019 Task 2: Unsupervised Frame Induction using Contextualized Word Embeddings">
-<meta property="og:description" content="“We present our system for semantic frame induction that showed the best performance in Subtask B.1 and finished as the runner-up in Subtask A…”">
+<meta property="og:description" content="The HHMM system combines contextual word representations and grammar to group events and their participants without labeled training examples.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p215-table1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"HHMM at SemEval-2019 Task 2: Unsupervised Frame Induction using Contextualized Word Embeddings","url":"https://s-nlp.github.io/papers/2019-hhmm-at-semeval-2019-task-2.html","description":"“We present our system for semantic frame induction that showed the best performance in Subtask B.1 and finished as the runner-up in Subtask A…”","@type":"ScholarlyArticle","datePublished":"2019","author":[{"@type":"Person","name":"Anwar, Saba"},{"@type":"Person","name":"Ustalov, Dmitry"},{"@type":"Person","name":"Arefyev, Nikolay"},{"@type":"Person","name":"Ponzetto, Simone Paolo"},{"@type":"Person","name":"Biemann, Chris"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 13th International Workshop on Semantic Evaluation"},"identifier":"https://doi.org/10.18653/v1/S19-2018","about":["Lexical semantics","Word senses and semantic frames"],"sameAs":"https://aclanthology.org/S19-2018/","image":"https://s-nlp.github.io/assets/figures/full/p215-table1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"HHMM at SemEval-2019 Task 2: Unsupervised Frame Induction using Contextualized Word Embeddings","url":"https://s-nlp.github.io/papers/2019-hhmm-at-semeval-2019-task-2.html","description":"The HHMM system combines contextual word representations and grammar to group events and their participants without labeled training examples.","@type":"ScholarlyArticle","datePublished":"2019","author":[{"@type":"Person","name":"Anwar, Saba"},{"@type":"Person","name":"Ustalov, Dmitry"},{"@type":"Person","name":"Arefyev, Nikolay"},{"@type":"Person","name":"Ponzetto, Simone Paolo"},{"@type":"Person","name":"Biemann, Chris"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 13th International Workshop on Semantic Evaluation"},"identifier":"https://doi.org/10.18653/v1/S19-2018","about":["Lexical semantics","Word senses and semantic frames"],"sameAs":"https://aclanthology.org/S19-2018/","image":"https://s-nlp.github.io/assets/figures/full/p215-table1.webp"}</script>
 <meta name="citation_title" content="HHMM at SemEval-2019 Task 2: Unsupervised Frame Induction using Contextualized Word Embeddings">
 <meta name="citation_publication_date" content="2019">
 <meta name="citation_author" content="Anwar, Saba">
@@ -23,15 +23,16 @@
 <meta name="citation_doi" content="10.18653/v1/S19-2018">
 <meta name="citation_firstpage" content="125">
 <meta name="citation_lastpage" content="129">
-<meta name="citation_pdf_url" content="https://aclanthology.org/S19-2018.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2019 – SemEval</p><div class="shortcuts"><a href="https://aclanthology.org/S19-2018.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2019 – SemEval</p><div class="shortcuts"><a href="https://aclanthology.org/S19-2018/">Original paper</a> <a href="https://aclanthology.org/S19-2018.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/S19-2018/">HHMM at SemEval-2019 Task 2: Unsupervised Frame Induction using Contextualized Word Embeddings</a></h1>
 <p class="meta authors">Anwar, S., Ustalov, D., Arefyev, N., Ponzetto, S.P., Biemann C. and Panchenko, A.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/S19-2018/">ACL Anthology</a></div>
+<p>We present our system for semantic frame induction that showed the best performance in Subtask B.1 and finished as the runner-up in Subtask A of the SemEval 2019 Task 2 on unsupervised semantic frame induction (Qasem-iZadeh et al., 2019). Our approach separates this task into two independent steps: verb clustering using word and their context embeddings and role labeling by combining these embeddings with syntactical features. A simple combination of these steps shows very competitive results and can be extended to process other datasets and languages.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> The HHMM system combines contextual word representations and grammar to group events and their participants without labeled training examples.</p>
 <p><strong>Research impact.</strong> It placed first in SemEval subtask B.1 and second in subtask A, showing that the same representations can support both tasks.</p>
 <p><strong>Potential application.</strong> A researcher could use these groups to draft a catalogue of recurring event types in a new corpus.</p>
@@ -40,8 +41,8 @@
 <a class="figure-button" href="../assets/figures/full/p215-table1.webp" aria-label="Enlarge Table 1"><img src="../assets/figures/full/p215-table1.webp" alt="The evaluation compares how consistently verbs are assigned to event types."></a>
 <figcaption><a href="https://aclanthology.org/S19-2018.pdf#page=2">Table 1</a>. The evaluation compares how consistently verbs are assigned to event types.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/S19-2018/">ACL Anthology</a></div>
-<p>We present our system for semantic frame induction that showed the best performance in Subtask B.1 and finished as the runner-up in Subtask A of the SemEval 2019 Task 2 on unsupervised semantic frame induction (Qasem-iZadeh et al., 2019). Our approach separates this task into two independent steps: verb clustering using word and their context embeddings and role labeling by combining these embeddings with syntactical features. A simple combination of these steps shows very competitive results and can be extended to process other datasets and languages.</p></section>
+
+<p class="compare-more"><a href="../research/word-sense-induction.html">Word senses and semantic frames · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Anwar, S., Ustalov, D., Arefyev, N., Ponzetto, S.P., Biemann C. and Panchenko, A. (2019): HHMM at SemEval-2019 Task 2: Unsupervised Frame Induction using Contextualized Word Embeddings. Proceedings of SemEval 2019, Minneapolis, MN, USA</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/S19-2018.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{anwar-etal-2019-hhmm,
@@ -68,7 +69,10 @@
     pages = "125--129"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2019-neural-granny-at-semeval-2019-task-2.html">Neural GRANNy at SemEval 2019 Task 2: A combined approach for better modeling of semantic relationships in semantic frame induction</a> <small>2019 · SemEval</small><p>Neural GRANNy groups verbs that describe similar situations and identifies the roles of the people and objects involved.</p></li>
+<li><a href="../papers/2018-unsupervised-semantic-frame-induction-using-triclustering.html">Unsupervised Semantic Frame Induction using Triclustering</a> <small>2018 · ACL-18</small><p>The method groups subjects, verbs and objects together to discover recurring situations in text. A group of verbs and their typical participants forms a candidate semantic frame.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#lexical">Word senses and semantic frames</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

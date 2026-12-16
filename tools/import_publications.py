@@ -19,6 +19,7 @@ import openpyxl
 
 from findings import assignments, paper_key
 import publication_pages
+import discovery
 
 # Keep historical ?topic= bookmarks working. Only Findings determines public labels.
 LEGACY_TOPICS = {
@@ -60,7 +61,7 @@ REQUIRED = {'type', 'year', 'rank', 'short', 'bibliographical information'}
 CITATION = 'bibliographical information'
 PAPER_FIELDS = {'contribution': 'contribution', 'research impact': 'impact',
                 'potential application': 'application', 'abstract': 'abstract',
-                'abstract source': 'source', 'figure caption': 'caption'}
+                'abstract source': 'source', 'figure caption': 'caption', 'method': 'method', 'aliases': 'aliases'}
 
 
 def clean(value):
@@ -265,17 +266,27 @@ def build(root, records, allow_removals=False):
     report = classify_and_report(records, previews, index, topics)
     publication_pages.assign_slugs(records, prior_records)
     copy_script = 'assets/cite.js?v=' + hashlib.sha256((root / 'assets/cite.js').read_bytes()).hexdigest()[:12]
-    outputs = publication_pages.generate(root, records, previews, identity,
+    library = discovery.Library(root, records, previews, identity)
+    outputs = publication_pages.generate(root, records, previews, identity, library,
                                          (root / 'publications.html').read_text(encoding='utf-8'), copy_script)
+    search = library.search_index()
+    outputs[root / 'assets/paper-search.js'] = search
     data = 'const publications = ' + json.dumps(records, ensure_ascii=False, indent=2) + ';\n'
     outputs.update({catalogue: data, root / "tools/publication-coverage.csv": report})
-    versions = {'publications.js': data.encode(), 'paper-previews.js': preview_path.read_bytes(),
+    versions = {'paper-search.js': search.encode(), 'publications.js': data.encode(), 'paper-previews.js': preview_path.read_bytes(),
                 'bibtex.js': (root / 'assets/bibtex.js').read_bytes(),
                 'cite.js': (root / 'assets/cite.js').read_bytes(),
                 'site.js': (root / 'assets/site.js').read_bytes()}
+    if (root / 'assets/findings.js').exists():
+        versions['findings.js'] = (root / 'assets/findings.js').read_bytes()
+    css = hashlib.sha256((root / 'assets/site.css').read_bytes()).hexdigest()[:12]
     for path in sorted(root.glob('*.html')):
+        if path in outputs:
+            continue
         html = path.read_text(encoding='utf-8')
         html = publication_pages.site_head(path.name, html)
+        html = library.route(path.name, html)
+        html = re.sub(r'href="assets/site\.css(?:\?v=[\w.-]+)?"', f'href="assets/site.css?v={css}"', html)
         if path.name == 'publications.html':
             # Link all records even when scripts or interactive pagination are unavailable.
             links = ''.join(f'<li><a href="papers/{r["slug"]}.html">{r["year"]} · {escape(r["title"])}</a></li>\n'

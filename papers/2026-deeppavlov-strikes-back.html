@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>DeepPavlov Strikes Back: A Toolkit for Improving LLM Reliability and Trustworthiness · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2026-deeppavlov-strikes-back.html">
-<meta name="description" content="“This paper introduces DeepPavlov 1.1, a new version of an open-source library for natural language processing (NLP).”">
+<meta name="description" content="DeepPavlov 1.1 brings language processing tools and methods for checking generated answers into an open-source toolkit.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2026-deeppavlov-strikes-back.html">
 <meta property="og:title" content="DeepPavlov Strikes Back: A Toolkit for Improving LLM Reliability and Trustworthiness">
-<meta property="og:description" content="“This paper introduces DeepPavlov 1.1, a new version of an open-source library for natural language processing (NLP).”">
+<meta property="og:description" content="DeepPavlov 1.1 brings language processing tools and methods for checking generated answers into an open-source toolkit.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p044-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"DeepPavlov Strikes Back: A Toolkit for Improving LLM Reliability and Trustworthiness","url":"https://s-nlp.github.io/papers/2026-deeppavlov-strikes-back.html","description":"“This paper introduces DeepPavlov 1.1, a new version of an open-source library for natural language processing (NLP).”","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Nikolaev, Evgenii"},{"@type":"Person","name":"Ionov, Timur"},{"@type":"Person","name":"Korzanova, Anna"},{"@type":"Person","name":"Konovalov, Vasily"},{"@type":"Person","name":"Savkin, Maksim"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 3: System Demonstrations)"},"identifier":"https://doi.org/10.18653/v1/2026.eacl-demo.2","about":["Factuality and uncertainty estimation","Uncertainty and hallucination detection"],"sameAs":"https://aclanthology.org/2026.eacl-demo.2/","image":"https://s-nlp.github.io/assets/figures/full/p044-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"DeepPavlov Strikes Back: A Toolkit for Improving LLM Reliability and Trustworthiness","url":"https://s-nlp.github.io/papers/2026-deeppavlov-strikes-back.html","description":"DeepPavlov 1.1 brings language processing tools and methods for checking generated answers into an open-source toolkit.","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Nikolaev, Evgenii"},{"@type":"Person","name":"Ionov, Timur"},{"@type":"Person","name":"Korzanova, Anna"},{"@type":"Person","name":"Konovalov, Vasily"},{"@type":"Person","name":"Savkin, Maksim"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 3: System Demonstrations)"},"identifier":"https://doi.org/10.18653/v1/2026.eacl-demo.2","about":["Factuality and uncertainty estimation","Uncertainty and hallucination detection"],"sameAs":"https://aclanthology.org/2026.eacl-demo.2/","keywords":"DeepPavlov 1.1","image":"https://s-nlp.github.io/assets/figures/full/p044-fig1.webp"}</script>
 <meta name="citation_title" content="DeepPavlov Strikes Back: A Toolkit for Improving LLM Reliability and Trustworthiness">
 <meta name="citation_publication_date" content="2026">
 <meta name="citation_author" content="Nikolaev, Evgenii">
@@ -23,15 +23,16 @@
 <meta name="citation_isbn" content="979-8-89176-382-1">
 <meta name="citation_firstpage" content="21">
 <meta name="citation_lastpage" content="32">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2026.eacl-demo.2.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2026 – EACL</p><div class="shortcuts"><a href="https://aclanthology.org/2026.eacl-demo.2.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
-<h1><a href="https://aclanthology.org/2026.eacl-demo.2/">DeepPavlov Strikes Back: A Toolkit for Improving LLM Reliability and Trustworthiness</a></h1>
+<div class="paper-heading"><p class="meta">2026 – EACL</p><div class="shortcuts"><a href="https://aclanthology.org/2026.eacl-demo.2/">Original paper</a> <a href="https://aclanthology.org/2026.eacl-demo.2.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
+<h1><a href="https://aclanthology.org/2026.eacl-demo.2/">DeepPavlov Strikes Back: A Toolkit for Improving LLM Reliability and Trustworthiness</a></h1><p class="method-name">DeepPavlov 1.1</p>
 <p class="meta authors">Evgenii Nikolaev, Timur Ionov, Anna Korzanova, Vasily Konovalov, and Maksim Savkin.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2026.eacl-demo.2/">ACL Anthology</a></div>
+<p>This paper introduces DeepPavlov 1.1, a new version of an open-source library for natural language processing (NLP). DeepPavlov 1.1 supports both traditional NLP tasks (like named entity recognition, sentiment classification) and new tasks needed to enhance LLMs truthfulness and reliability. These tools include: a hallucination detection model, an evergreen question classifier, and a toxicity classifier. The library is easy to use, flexible, and works with many languages. It is designed to help researchers and developers build better, safer AI systems that use language. It is publicly available under the Apache 2.0 license and includes access to an interactive online demo.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> DeepPavlov 1.1 brings language processing tools and methods for checking generated answers into an open-source toolkit.</p>
 <p><strong>Research impact.</strong> Shared implementations and an interactive demo make it easier to inspect errors at the level of individual phrases in an answer.</p>
 <p><strong>Potential application.</strong> A developer could try a hallucination detector on sample replies before integrating it into a chatbot.</p>
@@ -40,8 +41,8 @@
 <a class="figure-button" href="../assets/figures/full/p044-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p044-fig1.webp" alt="An annotated PsiloQA example marks the particular span containing an error."></a>
 <figcaption><a href="https://aclanthology.org/2026.eacl-demo.2.pdf#page=3">Figure 1</a>. An annotated PsiloQA example marks the particular span containing an error.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2026.eacl-demo.2/">ACL Anthology</a></div>
-<p>This paper introduces DeepPavlov 1.1, a new version of an open-source library for natural language processing (NLP). DeepPavlov 1.1 supports both traditional NLP tasks (like named entity recognition, sentiment classification) and new tasks needed to enhance LLMs truthfulness and reliability. These tools include: a hallucination detection model, an evergreen question classifier, and a toxicity classifier. The library is easy to use, flexible, and works with many languages. It is designed to help researchers and developers build better, safer AI systems that use language. It is publicly available under the Apache 2.0 license and includes access to an interactive online demo.</p></section>
+
+<p class="compare-more"><a href="../research/hallucination-detection.html">Hallucination detection and uncertainty estimation · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Evgenii Nikolaev, Timur Ionov, Anna Korzanova, Vasily Konovalov, and Maksim Savkin. (2026): DeepPavlov Strikes Back: A Toolkit for Improving LLM Reliability and Trustworthiness. In Proceedings of the 19th Conference of the European Chapter of the Association for Computational Linguistics (Volume 3: System Demonstrations), pages 21–32, Rabat, Marocco. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2026.eacl-demo.2.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{nikolaev-etal-2026-deeppavlov,
@@ -65,7 +66,11 @@
     ISBN = "979-8-89176-382-1"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2025-when-models-lie-we-learn.html">When Models Lie, We Learn: Multilingual Span-Level Hallucination Detection with PsiloQA</a> <small>2025 · Findings of EMNLP</small><p>PsiloQA marks the specific parts of multilingual answers that contain hallucinations. Its construction process generates fine-grained annotations at scale.</p></li>
+<li><a href="../papers/2025-will-it-still-be-true-tomorrow-multilingual-evergreen.html">Will It Still Be True Tomorrow? Multilingual Evergreen Question Classification to Improve Trustworthy QA</a> <small>2025 · EMNLP</small><p>EverGreenQA distinguishes questions with stable answers from ones whose answers may change. It covers this distinction in multiple languages.</p></li>
+<li><a href="../papers/2023-lm-polygraph.html">LM-Polygraph: Uncertainty Estimation for Language Models</a> <small>2023 · EMNLP</small><p>LM-Polygraph is an open-source toolkit for estimating uncertainty in language model outputs. Its interactive demo displays confidence scores alongside generated answers.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#uncertainty">Uncertainty and hallucination detection</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

@@ -7,7 +7,11 @@
   const jump = document.getElementById('find-jump');
   const status = document.getElementById('find-count');
   const mobile = matchMedia('(max-width: 650px)');
-  const normalize = text => text.toLowerCase().replace(/[-‐‑–—]/g, ' ');
+  const normalize = text => text.normalize('NFKD').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
+  const methods = new Map();
+  for (const paper of papers) {
+    if (paper.method) methods.set(paper.finding, (methods.get(paper.finding) || '') + ' ' + paper.method);
+  }
   const groups = [...document.querySelectorAll('.direction')].map((section, index) => {
     const heading = section.querySelector('h2');
     const list = section.querySelector('ul');
@@ -24,7 +28,7 @@
       const article = document.getElementById(link.hash.slice(1));
       group.append(new Option(link.textContent, link.hash));
       const content = [...article.children].filter(node => !node.classList.contains('topic-links'));
-      const text = normalize([label, link.textContent, ...content.map(node => node.textContent)].join(' '));
+      const text = normalize([label, link.textContent, methods.get(article.id), ...content.map(node => node.textContent)].join(' '));
       return { item: link.parentElement, article, text };
     });
     function expand(open) {

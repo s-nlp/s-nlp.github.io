@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Watset: Automatic Induction of Synsets from a Graph of Synonyms · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2017-watset.html">
-<meta name="description" content="“This paper presents a new graph-based approach that induces synsets using synonymy dictionaries and word embeddings.”">
+<meta name="description" content="Watset finds groups of synonyms even when one word belongs to several groups.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2017-watset.html">
 <meta property="og:title" content="Watset: Automatic Induction of Synsets from a Graph of Synonyms">
-<meta property="og:description" content="“This paper presents a new graph-based approach that induces synsets using synonymy dictionaries and word embeddings.”">
+<meta property="og:description" content="Watset finds groups of synonyms even when one word belongs to several groups.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p229-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Watset: Automatic Induction of Synsets from a Graph of Synonyms","url":"https://s-nlp.github.io/papers/2017-watset.html","description":"“This paper presents a new graph-based approach that induces synsets using synonymy dictionaries and word embeddings.”","@type":"ScholarlyArticle","datePublished":"2017","author":[{"@type":"Person","name":"Ustalov, Dmitry"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Biemann, Chris"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 55th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"},"identifier":"https://doi.org/10.18653/v1/P17-1145","about":["Lexical semantics","Word senses and semantic frames"],"sameAs":"https://aclanthology.org/P17-1145/","image":"https://s-nlp.github.io/assets/figures/full/p229-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Watset: Automatic Induction of Synsets from a Graph of Synonyms","url":"https://s-nlp.github.io/papers/2017-watset.html","description":"Watset finds groups of synonyms even when one word belongs to several groups.","@type":"ScholarlyArticle","datePublished":"2017","author":[{"@type":"Person","name":"Ustalov, Dmitry"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Biemann, Chris"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 55th Annual Meeting of the Association for Computational Linguistics (Volume 1: Long Papers)"},"identifier":"https://doi.org/10.18653/v1/P17-1145","about":["Lexical semantics","Word senses and semantic frames"],"sameAs":"https://aclanthology.org/P17-1145/","keywords":"Watset","image":"https://s-nlp.github.io/assets/figures/full/p229-fig1.webp"}</script>
 <meta name="citation_title" content="Watset: Automatic Induction of Synsets from a Graph of Synonyms">
 <meta name="citation_publication_date" content="2017">
 <meta name="citation_author" content="Ustalov, Dmitry">
@@ -20,15 +20,16 @@
 <meta name="citation_doi" content="10.18653/v1/P17-1145">
 <meta name="citation_firstpage" content="1579">
 <meta name="citation_lastpage" content="1590">
-<meta name="citation_pdf_url" content="https://aclanthology.org/P17-1145.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2017 – ACL – 60 citations <span class="history">Before S-NLP</span></p><div class="shortcuts"><a href="https://aclanthology.org/P17-1145.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2017 – ACL – 60 citations <span class="history">Before S-NLP</span></p><div class="shortcuts"><a href="https://aclanthology.org/P17-1145/">Original paper</a> <a href="https://aclanthology.org/P17-1145.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/P17-1145/">Watset: Automatic Induction of Synsets from a Graph of Synonyms</a></h1>
 <p class="meta authors">Ustalov D., Panchenko A., Biemann C.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/P17-1145/">ACL Anthology</a></div>
+<p>This paper presents a new graph-based approach that induces synsets using synonymy dictionaries and word embeddings. First, we build a weighted graph of synonyms extracted from commonly available resources, such as Wiktionary. Second, we apply word sense induction to deal with ambiguous words. Finally, we cluster the disambiguated version of the ambiguous input graph into synsets. Our meta-clustering approach lets us use an efficient hard clustering algorithm to perform a fuzzy clustering of the graph. Despite its simplicity, our approach shows excellent results, outperforming five competitive state-of-the-art methods in terms of F-score on three gold standard datasets for English and Russian derived from large-scale manually constructed lexical resources.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> Watset finds groups of synonyms even when one word belongs to several groups. It first separates meanings in each word’s neighborhood, then clusters the resulting senses across the graph.</p>
 <p><strong>Research impact.</strong> The method improved F1 over competing approaches on three English and Russian reference datasets. Splitting ambiguous words let the authors use ordinary clustering algorithms to build overlapping word groups.</p>
 <p><strong>Potential application.</strong> A thesaurus could offer different alternatives for “bank” in a river guide and a financial report.</p>
@@ -37,8 +38,8 @@
 <figure><button type="button" class="figure-button" aria-haspopup="dialog" aria-label="Enlarge Figure 1 from Watset: Automatic Induction of Synsets from a Graph of Synonyms"><img src="../assets/figures/full/p229-fig1.webp" width="2801" height="528" loading="lazy" alt="Watset separates local senses before clustering the entire graph"></button><figcaption><a href="https://aclanthology.org/P17-1145.pdf#page=3">Figure 1</a>. Watset separates local senses before clustering the entire graph.</figcaption></figure>
 <figure><button type="button" class="figure-button" aria-haspopup="dialog" aria-label="Enlarge Illustrative example from Watset: Automatic Induction of Synsets from a Graph of Synonyms"><img src="../assets/highlights/watset.svg" width="1600" height="880" loading="lazy" alt="Separate meanings before clustering"></button><figcaption><a href="https://aclanthology.org/P17-1145/">Illustrative example</a>. Separate meanings before clustering.</figcaption></figure>
 </div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/P17-1145/">ACL Anthology</a></div>
-<p>This paper presents a new graph-based approach that induces synsets using synonymy dictionaries and word embeddings. First, we build a weighted graph of synonyms extracted from commonly available resources, such as Wiktionary. Second, we apply word sense induction to deal with ambiguous words. Finally, we cluster the disambiguated version of the ambiguous input graph into synsets. Our meta-clustering approach lets us use an efficient hard clustering algorithm to perform a fuzzy clustering of the graph. Despite its simplicity, our approach shows excellent results, outperforming five competitive state-of-the-art methods in terms of F-score on three gold standard datasets for English and Russian derived from large-scale manually constructed lexical resources.</p></section>
+
+<p class="compare-more"><a href="../research/word-sense-induction.html">Word senses and semantic frames · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Ustalov D., Panchenko A., Biemann C. (2017): Watset: Automatic Induction of Synsets from a Graph of Synonyms. In Proceedings of the 55th Meeting of the Association for Computational Linguistics (ACL’2017). Vancouver, Canada. Association for Computational Linguistics</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/P17-1145.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{ustalov-etal-2017-watset,
@@ -58,7 +59,11 @@
     pages = "1579--1590"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2019-watset.html">Watset: Local-Global Graph Clustering with Applications in Sense and Frame Induction</a> <small>2019 · Computational Linguistics</small><p>Watset first separates the different meanings of each word in its local neighborhood and then clusters the resulting senses across the whole graph.</p></li>
+<li><a href="../papers/2016-making-sense-of-word-embeddings.html">Making Sense of Word Embeddings</a> <small>2016 · Workshop</small><p>The method separates a word’s meanings by clustering its neighbors in an existing embedding space. For “table”, furniture and data appear in different clusters, each with its own sense vector.</p></li>
+<li><a href="../papers/2018-unsupervised-semantic-frame-induction-using-triclustering.html">Unsupervised Semantic Frame Induction using Triclustering</a> <small>2018 · ACL-18</small><p>The method groups subjects, verbs and objects together to discover recurring situations in text. A group of verbs and their typical participants forms a candidate semantic frame.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../top-papers-3.html#paper-watset">Top papers</a> <a href="../findings.html#lexical">Word senses and semantic frames</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

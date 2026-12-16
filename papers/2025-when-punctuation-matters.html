@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>When Punctuation Matters: A Large-Scale Comparison of Prompt Robustness Methods for LLMs · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2025-when-punctuation-matters.html">
-<meta name="description" content="“In this work, we present the first systematic evaluation of 4 methods for improving prompt robustness within a unified experimental framework.”">
+<meta name="description" content="A punctuation change can alter a model’s answer even when a request means exactly the same thing. This study compares four ways to stabilize predictions.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2025-when-punctuation-matters.html">
 <meta property="og:title" content="When Punctuation Matters: A Large-Scale Comparison of Prompt Robustness Methods for LLMs">
-<meta property="og:description" content="“In this work, we present the first systematic evaluation of 4 methods for improving prompt robustness within a unified experimental framework.”">
+<meta property="og:description" content="A punctuation change can alter a model’s answer even when a request means exactly the same thing. This study compares four ways to stabilize predictions.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p052-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"When Punctuation Matters: A Large-Scale Comparison of Prompt Robustness Methods for LLMs","url":"https://s-nlp.github.io/papers/2025-when-punctuation-matters.html","description":"“In this work, we present the first systematic evaluation of 4 methods for improving prompt robustness within a unified experimental framework.”","@type":"ScholarlyArticle","datePublished":"2025","author":[{"@type":"Person","name":"Seleznyov, Mikhail"},{"@type":"Person","name":"Chaichuk, Mikhail"},{"@type":"Person","name":"Ershov, Gleb"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Tutubalina, Elena"},{"@type":"Person","name":"Somov, Oleg"}],"isPartOf":{"@type":"Book","name":"Findings of the Association for Computational Linguistics: EMNLP 2025"},"identifier":"https://doi.org/10.18653/v1/2025.findings-emnlp.1109","about":["LLM safety and robustness","Alignment and robustness"],"sameAs":"https://aclanthology.org/2025.findings-emnlp.1109/","image":"https://s-nlp.github.io/assets/figures/full/p052-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"When Punctuation Matters: A Large-Scale Comparison of Prompt Robustness Methods for LLMs","url":"https://s-nlp.github.io/papers/2025-when-punctuation-matters.html","description":"A punctuation change can alter a model’s answer even when a request means exactly the same thing. This study compares four ways to stabilize predictions.","@type":"ScholarlyArticle","datePublished":"2025","author":[{"@type":"Person","name":"Seleznyov, Mikhail"},{"@type":"Person","name":"Chaichuk, Mikhail"},{"@type":"Person","name":"Ershov, Gleb"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Tutubalina, Elena"},{"@type":"Person","name":"Somov, Oleg"}],"isPartOf":{"@type":"Book","name":"Findings of the Association for Computational Linguistics: EMNLP 2025"},"identifier":"https://doi.org/10.18653/v1/2025.findings-emnlp.1109","about":["LLM safety and robustness","Alignment and robustness"],"sameAs":"https://aclanthology.org/2025.findings-emnlp.1109/","image":"https://s-nlp.github.io/assets/figures/full/p052-fig1.webp"}</script>
 <meta name="citation_title" content="When Punctuation Matters: A Large-Scale Comparison of Prompt Robustness Methods for LLMs">
 <meta name="citation_publication_date" content="2025">
 <meta name="citation_author" content="Seleznyov, Mikhail">
@@ -24,15 +24,16 @@
 <meta name="citation_isbn" content="979-8-89176-335-7">
 <meta name="citation_firstpage" content="20370">
 <meta name="citation_lastpage" content="20385">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2025.findings-emnlp.1109.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2025 – EMNLP</p><div class="shortcuts"><a href="https://aclanthology.org/2025.findings-emnlp.1109.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2025 – Findings of EMNLP</p><div class="shortcuts"><a href="https://aclanthology.org/2025.findings-emnlp.1109/">Original paper</a> <a href="https://aclanthology.org/2025.findings-emnlp.1109.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a> <a href="https://github.com/AIRI-Institute/when-punctuation-matters">GitHub</a></div></div>
 <h1><a href="https://aclanthology.org/2025.findings-emnlp.1109/">When Punctuation Matters: A Large-Scale Comparison of Prompt Robustness Methods for LLMs</a></h1>
 <p class="meta authors">Mikhail Seleznyov, Mikhail Chaichuk, Gleb Ershov, Alexander Panchenko, Elena Tutubalina, Oleg Somov</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2025.findings-emnlp.1109/">ACL Anthology</a></div>
+<p>Large Language Models (LLMs) are highly sensitive to subtle, non-semantic variations in prompt phrasing and formatting. In this work, we present the first systematic evaluation of 4 methods for improving prompt robustness within a unified experimental framework. We benchmark these techniques on 8 models from Llama, Qwen and Gemma families across 52 tasks from Natural Instructions dataset. Our evaluation covers robustness methods from both fine-tuned and in-context learning paradigms, and tests their generalization against multiple types of distribution shifts. Finally, we extend our analysis to GPT-4.1 and DeepSeek V3 to assess frontier models’ current robustness to format perturbations. Our findings offer actionable insights into the relative effectiveness of these robustness methods, enabling practitioners to make informed decisions when aiming for stable and reliable LLM performance in real-world applications. Code: https://github.com/AIRI-Institute/when-punctuation-matters.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> A punctuation change can alter a model’s answer even when a request means exactly the same thing. This study compares four ways to stabilize predictions.</p>
 <p><strong>Research impact.</strong> Testing eight models across 52 tasks puts methods that require training and methods that change only the prompt on a common footing.</p>
 <p><strong>Potential application.</strong> A team could replay its evaluation prompts with minor formatting changes before choosing a model.</p>
@@ -41,8 +42,8 @@
 <a class="figure-button" href="../assets/figures/full/p052-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p052-fig1.webp" alt="A common evaluation setup makes comparisons across robustness methods possible."></a>
 <figcaption><a href="https://aclanthology.org/2025.findings-emnlp.1109.pdf#page=1">Figure 1</a>. A common evaluation setup makes comparisons across robustness methods possible.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2025.findings-emnlp.1109/">ACL Anthology</a></div>
-<p>Large Language Models (LLMs) are highly sensitive to subtle, non-semantic variations in prompt phrasing and formatting. In this work, we present the first systematic evaluation of 4 methods for improving prompt robustness within a unified experimental framework. We benchmark these techniques on 8 models from Llama, Qwen and Gemma families across 52 tasks from Natural Instructions dataset. Our evaluation covers robustness methods from both fine-tuned and in-context learning paradigms, and tests their generalization against multiple types of distribution shifts. Finally, we extend our analysis to GPT-4.1 and DeepSeek V3 to assess frontier models’ current robustness to format perturbations. Our findings offer actionable insights into the relative effectiveness of these robustness methods, enabling practitioners to make informed decisions when aiming for stable and reliable LLM performance in real-world applications. Code: https://github.com/AIRI-Institute/when-punctuation-matters.</p></section>
+
+<p class="compare-more"><a href="../research/llm-robustness.html">Robustness and alignment of language models · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Mikhail Seleznyov, Mikhail Chaichuk, Gleb Ershov, Alexander Panchenko, Elena Tutubalina, Oleg Somov (2025): When Punctuation Matters: A Large-Scale Comparison of Prompt Robustness Methods for LLMs. In Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing, Suzhou, China. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2025.findings-emnlp.1109.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{seleznyov-etal-2025-punctuation,
@@ -68,7 +69,9 @@
     ISBN = "979-8-89176-335-7"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2026-harnessing-non-adversarial-robustness-in-large-language-models.html">Harnessing Non-Adversarial Robustness in Large Language Models</a> <small>2026 · ICML</small><p>Why do two paraphrases of the same question produce different answers? The authors study how small wording changes systematically shift predictions and propose a correction.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#alignment">Alignment and robustness</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

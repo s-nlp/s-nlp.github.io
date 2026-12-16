@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SmurfCat at SHROOM-Visions: Synthetic Augmentation for Multilingual Span-Level Hallucination Detection · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2026-smurfcat-at-shroom-visions.html">
-<meta name="description" content="“We investigate a synthetic-data augmentation pipeline that combines annotator-agreement- and class-rarity-aware upsampling with controlled hallucination injection…">
+<meta name="description" content="SmurfCat creates extra examples of errors in answers to questions about images. It gives special attention to rare error types and to cases where annotators disagree.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2026-smurfcat-at-shroom-visions.html">
 <meta property="og:title" content="SmurfCat at SHROOM-Visions: Synthetic Augmentation for Multilingual Span-Level Hallucination Detection">
-<meta property="og:description" content="“We investigate a synthetic-data augmentation pipeline that combines annotator-agreement- and class-rarity-aware upsampling with controlled hallucination injection…">
+<meta property="og:description" content="SmurfCat creates extra examples of errors in answers to questions about images. It gives special attention to rare error types and to cases where annotators disagree.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p040-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"SmurfCat at SHROOM-Visions: Synthetic Augmentation for Multilingual Span-Level Hallucination Detection","url":"https://s-nlp.github.io/papers/2026-smurfcat-at-shroom-visions.html","description":"“We investigate a synthetic-data augmentation pipeline that combines annotator-agreement- and class-rarity-aware upsampling with controlled hallucination injection…","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Rattanajaratkul, Weerathep"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Rykov, Elisei"}],"isPartOf":{"@type":"Book","name":"The Proceedings of the Third Workshop on Uncertainty-Aware NLP"},"identifier":"https://doi.org/10.18653/2026.uncertainlp-main.53","about":["Factuality and uncertainty estimation","Uncertainty and hallucination detection"],"sameAs":"https://aclanthology.org/2026.uncertainlp-main.53/","image":"https://s-nlp.github.io/assets/figures/full/p040-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"SmurfCat at SHROOM-Visions: Synthetic Augmentation for Multilingual Span-Level Hallucination Detection","url":"https://s-nlp.github.io/papers/2026-smurfcat-at-shroom-visions.html","description":"SmurfCat creates extra examples of errors in answers to questions about images. It gives special attention to rare error types and to cases where annotators disagree.","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Rattanajaratkul, Weerathep"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Rykov, Elisei"}],"isPartOf":{"@type":"Book","name":"The Proceedings of the Third Workshop on Uncertainty-Aware NLP"},"identifier":"https://doi.org/10.18653/2026.uncertainlp-main.53","about":["Factuality and uncertainty estimation","Uncertainty and hallucination detection"],"sameAs":"https://aclanthology.org/2026.uncertainlp-main.53/","image":"https://s-nlp.github.io/assets/figures/full/p040-fig1.webp"}</script>
 <meta name="citation_title" content="SmurfCat at SHROOM-Visions: Synthetic Augmentation for Multilingual Span-Level Hallucination Detection">
 <meta name="citation_publication_date" content="2026">
 <meta name="citation_author" content="Rattanajaratkul, Weerathep">
@@ -21,15 +21,16 @@
 <meta name="citation_isbn" content="979-8-89176-486-6">
 <meta name="citation_firstpage" content="789">
 <meta name="citation_lastpage" content="796">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2026.uncertainlp-main.53.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2026 – UncertaiNLP</p><div class="shortcuts"><a href="https://aclanthology.org/2026.uncertainlp-main.53.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2026 – UncertaiNLP</p><div class="shortcuts"><a href="https://aclanthology.org/2026.uncertainlp-main.53/">Original paper</a> <a href="https://aclanthology.org/2026.uncertainlp-main.53.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/2026.uncertainlp-main.53/">SmurfCat at SHROOM-Visions: Synthetic Augmentation for Multilingual Span-Level Hallucination Detection</a></h1>
 <p class="meta authors">Weerathep Rattanajaratkul, Alexander Panchenko, Elisei Rykov</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2026.uncertainlp-main.53/">ACL Anthology</a></div>
+<p>In this paper, we present our system for the SHROOM-Visions shared task, which focuses on character-level hallucination localization and five-category classification in responses to image-grounded questions across four languages. We investigate a synthetic-data augmentation pipeline that combines annotator-agreement- and class-rarity-aware upsampling with controlled hallucination injection conditioned on image and response signals. We use the resulting data to fine-tune Qwen3-VL-8B-Instruct with LoRA to generate localized hallucination spans, confidence scores, and category labels as structured JSON. Conservative augmentation improves average validation IoU and Cor+Lbl over training on the original data, but outperforms the baseline on the test set only for Chinese, indicating substantial language-dependent effects. In the official Cor+Lbl ranking, our submissions placed 7th among 28 teams for English, 5th among 21 for French, 6th among 21 for Italian, and 5th among 22 for Chinese.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> SmurfCat creates extra examples of errors in answers to questions about images. It gives special attention to rare error types and to cases where annotators disagree.</p>
 <p><strong>Research impact.</strong> The effect of synthetic training examples varied across English, French, Italian and Chinese. The strongest setting depended on the language.</p>
 <p><strong>Potential application.</strong> A benchmark designer could add examples of a visual error that appears too rarely in a language’s training set.</p>
@@ -38,8 +39,8 @@
 <a class="figure-button" href="../assets/figures/full/p040-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p040-fig1.webp" alt="The training process combines selected real examples with synthetic mistakes."></a>
 <figcaption><a href="https://aclanthology.org/2026.uncertainlp-main.53.pdf#page=2">Figure 1</a>. The training process combines selected real examples with synthetic mistakes.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2026.uncertainlp-main.53/">ACL Anthology</a></div>
-<p>In this paper, we present our system for the SHROOM-Visions shared task, which focuses on character-level hallucination localization and five-category classification in responses to image-grounded questions across four languages. We investigate a synthetic-data augmentation pipeline that combines annotator-agreement- and class-rarity-aware upsampling with controlled hallucination injection conditioned on image and response signals. We use the resulting data to fine-tune Qwen3-VL-8B-Instruct with LoRA to generate localized hallucination spans, confidence scores, and category labels as structured JSON. Conservative augmentation improves average validation IoU and Cor+Lbl over training on the original data, but outperforms the baseline on the test set only for Chinese, indicating substantial language-dependent effects. In the official Cor+Lbl ranking, our submissions placed 7th among 28 teams for English, 5th among 21 for French, 6th among 21 for Italian, and 5th among 22 for Chinese.</p></section>
+
+<p class="compare-more"><a href="../research/hallucination-detection.html">Hallucination detection and uncertainty estimation · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Weerathep Rattanajaratkul, Alexander Panchenko, Elisei Rykov (2026): SmurfCat at SHROOM-Visions: Synthetic Augmentation for Multilingual Span-Level Hallucination Detection. In Proceedings of the third Workshop on Uncertainty-Aware NLP co-located with the 2026 Conference on Empirical Methods in Natural Language Processing (EMNLP). Budapest, Hungary. Association for Computational Linguistics</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2026.uncertainlp-main.53.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{rattanajaratkul-etal-2026-smurfcat,
@@ -70,7 +71,11 @@
     ISBN = "979-8-89176-486-6"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2026-toolhace.html">ToolHACE: A Dataset for Detecting Hallucinations in Tool-Based LLM Responses</a> <small>2026 · Findings of EMNLP</small><p>ToolHACE marks the exact words where an assistant misreports the output of a tool. The dataset distinguishes five kinds of error, including omitted details and unsupported claims.</p></li>
+<li><a href="../papers/2025-when-models-lie-we-learn.html">When Models Lie, We Learn: Multilingual Span-Level Hallucination Detection with PsiloQA</a> <small>2025 · Findings of EMNLP</small><p>PsiloQA marks the specific parts of multilingual answers that contain hallucinations. Its construction process generates fine-grained annotations at scale.</p></li>
+<li><a href="../papers/2025-smurfcat-at-semeval-2025-task-3.html">SmurfCat at SemEval-2025 Task 3: Bridging External Knowledge and Model Uncertainty for Enhanced Hallucination Detection</a> <small>2025 · SemEval</small><p>SmurfCat combines retrieved evidence with model uncertainty to mark the words responsible for hallucinations in multilingual answers.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#uncertainty">Uncertainty and hallucination detection</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

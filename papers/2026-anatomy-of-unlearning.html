@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anatomy of Unlearning: The Dual Impact of Fact Salience and Model Fine-Tuning · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2026-anatomy-of-unlearning.html">
-<meta name="description" content="DUAL links Wikidata facts to popularity estimates and evaluates unlearning across different stages of language-model training.">
+<meta name="description" content="DUAL connects Wikidata facts to popularity estimates so researchers can track how training history affects a model’s ability to forget.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2026-anatomy-of-unlearning.html">
 <meta property="og:title" content="Anatomy of Unlearning: The Dual Impact of Fact Salience and Model Fine-Tuning">
-<meta property="og:description" content="DUAL links Wikidata facts to popularity estimates and evaluates unlearning across different stages of language-model training.">
+<meta property="og:description" content="DUAL connects Wikidata facts to popularity estimates so researchers can track how training history affects a model’s ability to forget.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p033-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Anatomy of Unlearning: The Dual Impact of Fact Salience and Model Fine-Tuning","url":"https://s-nlp.github.io/papers/2026-anatomy-of-unlearning.html","description":"DUAL links Wikidata facts to popularity estimates and evaluates unlearning across different stages of language-model training.","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Borisiuk, Anna"},{"@type":"Person","name":"Savchenko, Andrey"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Tutubalina, Elena"}],"isPartOf":{"@type":"Book","name":"Findings of the Association for Computational Linguistics: ACL 2026"},"identifier":"https://doi.org/10.18653/v1/2026.findings-acl.1287","about":["LLM safety and robustness","Machine unlearning"],"sameAs":"https://aclanthology.org/2026.findings-acl.1287/","image":"https://s-nlp.github.io/assets/figures/full/p033-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Anatomy of Unlearning: The Dual Impact of Fact Salience and Model Fine-Tuning","url":"https://s-nlp.github.io/papers/2026-anatomy-of-unlearning.html","description":"DUAL connects Wikidata facts to popularity estimates so researchers can track how training history affects a model’s ability to forget.","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Borisiuk, Anna"},{"@type":"Person","name":"Savchenko, Andrey"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Tutubalina, Elena"}],"isPartOf":{"@type":"Book","name":"Findings of the Association for Computational Linguistics: ACL 2026"},"identifier":"https://doi.org/10.18653/v1/2026.findings-acl.1287","about":["LLM safety and robustness","Machine unlearning"],"sameAs":"https://aclanthology.org/2026.findings-acl.1287/","keywords":"DUAL","image":"https://s-nlp.github.io/assets/figures/full/p033-fig1.webp"}</script>
 <meta name="citation_title" content="Anatomy of Unlearning: The Dual Impact of Fact Salience and Model Fine-Tuning">
 <meta name="citation_publication_date" content="2026">
 <meta name="citation_author" content="Borisiuk, Anna">
@@ -22,15 +22,17 @@
 <meta name="citation_isbn" content="979-8-89176-395-1">
 <meta name="citation_firstpage" content="25846">
 <meta name="citation_lastpage" content="25859">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2026.findings-acl.1287.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<meta name="citation_pdf_url" content="https://s-nlp.github.io/papers/2026-anatomy-of-unlearning.pdf">
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2026 – ACL</p><div class="shortcuts"><a href="https://aclanthology.org/2026.findings-acl.1287.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="../resources.html#duet">Resources</a></div></div>
+<div class="paper-heading"><p class="meta">2026 – Findings of ACL</p><div class="shortcuts"><a href="https://aclanthology.org/2026.findings-acl.1287/">Original paper</a> <a href="2026-anatomy-of-unlearning.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a> <a href="https://huggingface.co/collections/SwetieePawsss/duet-anatomy-of-unlearning">Hugging Face</a> <a href="https://github.com/Anya-wUw/DUET">GitHub</a></div></div>
 <h1><a href="https://aclanthology.org/2026.findings-acl.1287/">Anatomy of Unlearning: The Dual Impact of Fact Salience and Model Fine-Tuning</a></h1>
 <p class="meta authors">Anna Borisiuk, Andrey Savchenko, Alexander Panchenko, Elena Tutubalina</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2026.findings-acl.1287/">ACL Anthology</a></div>
+<p>Machine Unlearning (MU) enables Large Language Models (LLMs) to remove unsafe or outdated information. However, existing work assumes that all facts are equally forgettable and largely ignores whether the forgotten knowledge originates from pretraining or supervised fine-tuning (SFT). In this paper, we introduce DUAL (Dual Unlearning Evaluation across Training Stages), a benchmark of 28.6k Wikidata-derived triplets annotated with fact popularity using Wikipedia link counts and LLM-based salience scores. Our experiments show that pretrained and SFT models respond differently to unlearning. An SFT step on the forget data yields smoother forgetting, more stable tuning, and 10–50% higher retention, while direct unlearning on pretrained models remains unstable and prone to relearning or catastrophic forgetting.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> DUAL connects Wikidata facts to popularity estimates so researchers can track how training history affects a model’s ability to forget.</p>
 <p><strong>Research impact.</strong> The authors observed smoother removal and better retention of other knowledge after fine-tuning. Direct removal from pretrained models was less stable.</p>
 <p><strong>Potential application.</strong> A team evaluating deletion requests could test separately for information learned during pretraining and facts introduced in a later update.</p>
@@ -39,8 +41,8 @@
 <a class="figure-button" href="../assets/figures/full/p033-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p033-fig1.webp" alt="The study compares unlearning across levels of popularity and stages of training."></a>
 <figcaption><a href="https://aclanthology.org/2026.findings-acl.1287.pdf#page=1">Figure 1</a>. The study compares unlearning across levels of popularity and stages of training.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2026.findings-acl.1287/">ACL Anthology</a></div>
-<p>Machine Unlearning (MU) enables Large Language Models (LLMs) to remove unsafe or outdated information. However, existing work assumes that all facts are equally forgettable and largely ignores whether the forgotten knowledge originates from pretraining or supervised fine-tuning (SFT). In this paper, we introduce DUAL (Dual Unlearning Evaluation across Training Stages), a benchmark of 28.6k Wikidata-derived triplets annotated with fact popularity using Wikipedia link counts and LLM-based salience scores. Our experiments show that pretrained and SFT models respond differently to unlearning. An SFT step on the forget data yields smoother forgetting, more stable tuning, and 10–50% higher retention, while direct unlearning on pretrained models remains unstable and prone to relearning or catastrophic forgetting.</p></section>
+
+<p class="compare-more"><a href="../research/machine-unlearning.html">Machine unlearning in language models · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Anna Borisiuk, Andrey Savchenko, Alexander Panchenko, Elena Tutubalina (2026): Anatomy of Unlearning: The Dual Impact of Fact Salience and Model Fine-Tuning. In Findings of the 64th Annual Meeting of the Association for Computational Linguistics, San Diego, California, United States. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2026.findings-acl.1287.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{borisiuk-etal-2026-anatomy,
@@ -64,9 +66,13 @@
     ISBN = "979-8-89176-395-1"
 }
 
-</pre></details></section>
+</pre></details>
+<p class="license"><a href="https://aclanthology.org/2026.findings-acl.1287.pdf">Original PDF</a> © Association for Computational Linguistics. Shared unchanged under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p></section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2026-the-silence-of-the-facts.html">The Silence of the Facts: Popularity as a Barrier to Machine Unlearning</a> <small>2026 · ACL</small><p>The authors test whether a model can forget a specified fact without losing related knowledge. They group facts by the popularity of the entities involved.</p></li>
+<li><a href="../papers/2026-k-forge.html">K-FORGE: Fisher-Guided Initialization for Preference-Based LLM Unlearning</a> <small>2026 · Findings of AACL-IJCNLP</small><p>K-FORGE uses examples a model should forget and examples it should retain to choose where to begin changing its parameters.</p></li>
+<li><a href="../papers/2026-thesis-proposal.html">Thesis Proposal: Localisation, Redundancy, and Safety Cost in LLM Unlearning</a> <small>2026 · AACL-IJCNLP</small><p>When a model stops answering a question, has it forgotten the fact or just lost one route to it? This thesis proposes tests for both explanations.</p></li></ul></section>
 </article>
-<div class="explore"><a href="../findings.html#unlearning">Machine unlearning</a> <a href="../publications.html">All publications</a></div>
+<div class="explore"><a href="../resources.html#duet">Resources</a> <a href="../findings.html#unlearning">Machine unlearning</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">
   <div class="viewer-panel">
     <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>

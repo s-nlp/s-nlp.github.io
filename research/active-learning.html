@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Active learning for NLP · S-NLP</title>
+<link rel="canonical" href="https://s-nlp.github.io/research/active-learning.html">
+<meta name="description" content="With a fixed annotation budget, the best next example depends on what a human has to produce. A sentence may take seconds to tag, whereas a document can take much longer to summarize.">
+<meta property="og:site_name" content="S-NLP research group">
+<meta property="og:url" content="https://s-nlp.github.io/research/active-learning.html">
+<meta property="og:title" content="Active learning for NLP">
+<meta property="og:description" content="With a fixed annotation budget, the best next example depends on what a human has to produce. A sentence may take seconds to tag, whereas a document can take much longer to summarize.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Active learning for NLP","url":"https://s-nlp.github.io/research/active-learning.html","description":"With a fixed annotation budget, the best next example depends on what a human has to produce. A sentence may take seconds to tag, whereas a document can take much longer to summarize.","@type":"CollectionPage"}</script>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"></head>
+<body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a aria-current="location" href="../findings.html">Findings</a><a href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
+<main id="main" class="guide wrap">
+<p class="meta"><a href="../findings.html#directions">Findings</a> · Efficient NLP and active learning</p>
+<h1>Active learning for NLP</h1>
+<p class="lead">With a fixed annotation budget, the best next example depends on what a human has to produce. A sentence may take seconds to tag, whereas a document can take much longer to summarize.</p>
+<div class="shortcuts"><a href="#papers">Reading list (3)</a>
+<a href="../findings.html#active">Research findings</a>
+<a href="../publications.html?finding=active#matches">Filter publications</a></div>
+<h2>Comparing approaches</h2>
+<p>Compare selection rules at the same annotation cost. Include random sampling and track quality across rounds so an early advantage is visible even if the final scores converge.</p>
+<div class="compare" tabindex="0" role="region" aria-label="Comparison of approaches"><table><thead><tr><th scope="col">Study</th><th scope="col">Human task</th><th scope="col">Selection problem</th></tr></thead><tbody><tr><th scope="row"><a href="../papers/2021-active-learning-for-sequence-tagging-with-deep-pre.html">Sequence tagging</a><small>2021 · EACL</small></th><td><span class="cell-label" aria-hidden="true">Human task</span>Label spans in sentences</td><td><span class="cell-label" aria-hidden="true">Selection problem</span>Which uncertain sentences help a pretrained tagger improve?</td></tr><tr><th scope="row"><a href="../papers/2019-active-learning-with-deep-pre-trained-models.html">Biomedical tagging</a><small>2019 · Conference</small></th><td><span class="cell-label" aria-hidden="true">Human task</span>Supply specialist labels for clinical or biomedical text</td><td><span class="cell-label" aria-hidden="true">Selection problem</span>Where does an expert annotation add the most information?</td></tr><tr><th scope="row"><a href="../papers/2022-active-learning-for-abstractive-text-summarization.html">Abstractive summarization</a><small>2022 · Findings of EMNLP</small></th><td><span class="cell-label" aria-hidden="true">Human task</span>Write a reference summary</td><td><span class="cell-label" aria-hidden="true">Selection problem</span>How much does selecting diverse documents help when labels are expensive?</td></tr></tbody></table></div>
+<figure class="example"><a href="../assets/highlights/active.svg" aria-label="Enlarge figure"><img loading="lazy" src="../assets/highlights/active.svg" alt=""></a><figcaption>The updated tagger selects the next batch for annotation. <a href="../papers/2021-active-learning-for-sequence-tagging-with-deep-pre.html">View study and figures</a></figcaption></figure>
+
+
+<h2 id="papers">Reading list</h2>
+<h3>Choosing diverse documents for summarization</h3><ul><li><a href="../papers/2022-active-learning-for-abstractive-text-summarization.html">Active Learning for Abstractive Text Summarization</a> <small>2022 · Findings of EMNLP · <a href="../papers/2022-active-learning-for-abstractive-text-summarization.html#cite">Cite</a></small></li></ul><h3>Sequence tagging and clinical annotation</h3><ul><li><a href="../papers/2021-active-learning-for-sequence-tagging-with-deep-pre.html">Active Learning for Sequence Tagging with Deep Pre-trained Models and Bayesian Uncertainty Estimates</a> <small>2021 · EACL · <a href="../papers/2021-active-learning-for-sequence-tagging-with-deep-pre.html#cite">Cite</a></small></li><li><a href="../papers/2019-active-learning-with-deep-pre-trained-models.html">Active learning with deep pre-trained models for sequence tagging of clinical and biomedical texts</a> <small>2019 · Conference · <a href="../papers/2019-active-learning-with-deep-pre-trained-models.html#cite">Cite</a></small></li></ul>
+<div class="shortcuts"><a href="#main">Back to comparison ↑</a><a href="../findings.html#directions">All research topics</a></div>
+</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

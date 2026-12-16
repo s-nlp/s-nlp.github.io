@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>On Reducing Factual Hallucinations in Graph-to-Text Generation Using Large Language Models · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2025-on-reducing-factual-hallucinations-in-graph-to-text.html">
-<meta name="description" content="“We provide step-by-step instructions on how to develop prompts for language models and a detailed analysis of potential factual errors in the generated text.”">
+<meta name="description" content="The authors study what goes wrong when a model turns a graph of facts into prose. They compare prompts and examine unsupported statements in the resulting descriptions.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2025-on-reducing-factual-hallucinations-in-graph-to-text.html">
 <meta property="og:title" content="On Reducing Factual Hallucinations in Graph-to-Text Generation Using Large Language Models">
-<meta property="og:description" content="“We provide step-by-step instructions on how to develop prompts for language models and a detailed analysis of potential factual errors in the generated text.”">
+<meta property="og:description" content="The authors study what goes wrong when a model turns a graph of facts into prose. They compare prompts and examine unsupported statements in the resulting descriptions.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p085-fig2.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"On Reducing Factual Hallucinations in Graph-to-Text Generation Using Large Language Models","url":"https://s-nlp.github.io/papers/2025-on-reducing-factual-hallucinations-in-graph-to-text.html","description":"“We provide step-by-step instructions on how to develop prompts for language models and a detailed analysis of potential factual errors in the generated text.”","@type":"ScholarlyArticle","datePublished":"2025","author":[{"@type":"Person","name":"Iarosh, Dmitrii"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Salnikov, Mikhail"}],"isPartOf":{"@type":"Book","name":"Proceedings of the Workshop on Generative AI and Knowledge Graphs (GenAIK)"},"about":["Factuality and uncertainty estimation","Uncertainty and hallucination detection"],"sameAs":"https://aclanthology.org/2025.genaik-1.5/","image":"https://s-nlp.github.io/assets/figures/full/p085-fig2.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"On Reducing Factual Hallucinations in Graph-to-Text Generation Using Large Language Models","url":"https://s-nlp.github.io/papers/2025-on-reducing-factual-hallucinations-in-graph-to-text.html","description":"The authors study what goes wrong when a model turns a graph of facts into prose. They compare prompts and examine unsupported statements in the resulting descriptions.","@type":"ScholarlyArticle","datePublished":"2025","author":[{"@type":"Person","name":"Iarosh, Dmitrii"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Salnikov, Mikhail"}],"isPartOf":{"@type":"Book","name":"Proceedings of the Workshop on Generative AI and Knowledge Graphs (GenAIK)"},"about":["Factuality and uncertainty estimation","Uncertainty and hallucination detection"],"sameAs":"https://aclanthology.org/2025.genaik-1.5/","image":"https://s-nlp.github.io/assets/figures/full/p085-fig2.webp"}</script>
 <meta name="citation_title" content="On Reducing Factual Hallucinations in Graph-to-Text Generation Using Large Language Models">
 <meta name="citation_publication_date" content="2025">
 <meta name="citation_author" content="Iarosh, Dmitrii">
@@ -19,15 +19,16 @@
 <meta name="citation_conference_title" content="Proceedings of the Workshop on Generative AI and Knowledge Graphs (GenAIK)">
 <meta name="citation_firstpage" content="43">
 <meta name="citation_lastpage" content="53">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2025.genaik-1.5.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2025 – COLING GenKG</p><div class="shortcuts"><a href="https://aclanthology.org/2025.genaik-1.5.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2025 – COLING GenKG</p><div class="shortcuts"><a href="https://aclanthology.org/2025.genaik-1.5/">Original paper</a> <a href="https://aclanthology.org/2025.genaik-1.5.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/2025.genaik-1.5/">On Reducing Factual Hallucinations in Graph-to-Text Generation Using Large Language Models</a></h1>
 <p class="meta authors">Dmitrii Iarosh, Alexander Panchenko, and Mikhail Salnikov.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2025.genaik-1.5/">ACL Anthology</a></div>
+<p>Recent work in Graph-to-Text generation has achieved impressive results, but it still suffers from hallucinations in some cases, despite extensive pretraining stages and various methods for working with graph data. While the commonly used metrics for evaluating the quality of Graph-to-Text models show almost perfect results, it makes it challenging to compare different approaches. This paper demonstrates the challenges of recent Graph-to-Text systems in terms of hallucinations and proposes a simple yet effective approach to using a general LLM, which has shown state-of-the-art results and reduced the number of factual hallucinations. We provide step-by-step instructions on how to develop prompts for language models and a detailed analysis of potential factual errors in the generated text.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> The authors study what goes wrong when a model turns a graph of facts into prose. They compare prompts and examine unsupported statements in the resulting descriptions.</p>
 <p><strong>Research impact.</strong> The analysis identifies factual errors that standard text similarity scores can overlook, such as assigning a relationship to the wrong entity.</p>
 <p><strong>Potential application.</strong> A publisher could check a generated profile against the original graph before releasing it.</p>
@@ -36,8 +37,8 @@
 <a class="figure-button" href="../assets/figures/full/p085-fig2.webp" aria-label="Enlarge Figure 2"><img src="../assets/figures/full/p085-fig2.webp" alt="The graph provides the facts that a generated description must preserve."></a>
 <figcaption><a href="https://aclanthology.org/2025.genaik-1.5.pdf#page=4">Figure 2</a>. The graph provides the facts that a generated description must preserve.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2025.genaik-1.5/">ACL Anthology</a></div>
-<p>Recent work in Graph-to-Text generation has achieved impressive results, but it still suffers from hallucinations in some cases, despite extensive pretraining stages and various methods for working with graph data. While the commonly used metrics for evaluating the quality of Graph-to-Text models show almost perfect results, it makes it challenging to compare different approaches. This paper demonstrates the challenges of recent Graph-to-Text systems in terms of hallucinations and proposes a simple yet effective approach to using a general LLM, which has shown state-of-the-art results and reduced the number of factual hallucinations. We provide step-by-step instructions on how to develop prompts for language models and a detailed analysis of potential factual errors in the generated text.</p></section>
+
+<p class="compare-more"><a href="../research/hallucination-detection.html">Hallucination detection and uncertainty estimation · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Dmitrii Iarosh, Alexander Panchenko, and Mikhail Salnikov. (2025): On Reducing Factual Hallucinations in Graph-to-Text Generation Using Large Language Models. In Proceedings of the Workshop on Generative AI and Knowledge Graphs (GenAIK), pages 43–53, Abu Dhabi, UAE. International Committee on Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2025.genaik-1.5.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{iarosh-etal-2025-reducing,
@@ -59,7 +60,11 @@
     pages = "43--53"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2026-a-meta-study-of-hallucination-detection-across-provenance.html">A Meta-Study of Hallucination Detection Across Provenance, Typology, and Granularities</a> <small>2026 · AIST</small><p>This review compares what hallucination benchmarks count as an error, what evidence annotators see and how precisely they mark each mistake.</p></li>
+<li><a href="../papers/2025-smurfcat-at-shroom-cap.html">SmurfCat at SHROOM-CAP: Factual but Awkward? Fluent but Wrong? Tackling Both in LLM Scientific QA</a> <small>2025 · CAP-CHOMPS</small><p>SmurfCat checks multilingual scientific writing for two kinds of problems. A sentence may state a false fact or express a valid claim awkwardly.</p></li>
+<li><a href="../papers/2024-smurfcat-at-semeval-2024-task-6.html">SmurfCat at SemEval-2024 Task 6: Leveraging Synthetic Data for Hallucination Detection</a> <small>2024 · SemEval</small><p>SmurfCat compares generated answers with reference material to detect hallucinations. The team tests individual classifiers and combinations of several models.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#uncertainty">Uncertainty and hallucination detection</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

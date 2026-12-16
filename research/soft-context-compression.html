@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Soft context compression · S-NLP</title>
+<link rel="canonical" href="https://s-nlp.github.io/research/soft-context-compression.html">
+<meta name="description" content="A compressed document might preserve the reason for a decision but lose its date. Whether the compression worked depends on what the reader will ask.">
+<meta property="og:site_name" content="S-NLP research group">
+<meta property="og:url" content="https://s-nlp.github.io/research/soft-context-compression.html">
+<meta property="og:title" content="Soft context compression">
+<meta property="og:description" content="A compressed document might preserve the reason for a decision but lose its date. Whether the compression worked depends on what the reader will ask.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Soft context compression","url":"https://s-nlp.github.io/research/soft-context-compression.html","description":"A compressed document might preserve the reason for a decision but lose its date. Whether the compression worked depends on what the reader will ask.","@type":"CollectionPage"}</script>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"></head>
+<body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a aria-current="location" href="../findings.html">Findings</a><a href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
+<main id="main" class="guide wrap">
+<p class="meta"><a href="../findings.html#directions">Findings</a> · Efficient NLP and active learning</p>
+<h1>Soft context compression</h1>
+<p class="lead">A compressed document might preserve the reason for a decision but lose its date. Whether the compression worked depends on what the reader will ask.</p>
+<div class="shortcuts"><a href="#papers">Reading list (2)</a>
+<a href="../findings.html#soft-compression">Research findings</a>
+<a href="../publications.html?finding=soft-compression#matches">Filter publications</a></div>
+<h2>Comparing approaches</h2>
+<p>Vary the question while holding the passage and compression level fixed. Compare each answer against a run with the full context to identify errors introduced by compression.</p>
+<div class="compare" tabindex="0" role="region" aria-label="Comparison of approaches"><table><thead><tr><th scope="col">Study</th><th scope="col">What to inspect</th><th scope="col">Decision</th></tr></thead><tbody><tr><th scope="row"><a href="../papers/2026-detecting-overflow-in-compressed-token-representations-for-retrieval.html">Overflow detection</a><small>2026 · EACL</small></th><td><span class="cell-label" aria-hidden="true">What to inspect</span>Whether a compressed passage retains the evidence for a particular question</td><td><span class="cell-label" aria-hidden="true">Decision</span>Estimate when the information loss will affect the answer.</td></tr><tr><th scope="row"><a href="../papers/2026-token-overflow.html">Pre-generation warning</a><small>2026 · AIST</small></th><td><span class="cell-label" aria-hidden="true">What to inspect</span>Signals available inside the model before decoding</td><td><span class="cell-label" aria-hidden="true">Decision</span>Decide when to restore more context before spending tokens on an answer.</td></tr></tbody></table></div>
+<figure class="example"><a href="../assets/figures/full/p045-fig1.webp" aria-label="Enlarge figure"><img loading="lazy" src="../assets/figures/full/p045-fig1.webp" alt=""></a><figcaption>The comparison tests alternative classifiers for detecting information loss. <a href="../papers/2026-detecting-overflow-in-compressed-token-representations-for-retrieval.html">View study and figures</a></figcaption></figure>
+
+
+<h2 id="papers">Reading list</h2>
+<h3>Soft context compression and token overflow</h3><ul><li><a href="../papers/2026-token-overflow.html">Token Overflow: Detecting and Mitigating Failures in Soft Context Compression</a> <small>2026 · AIST · <a href="../papers/2026-token-overflow.html#cite">Cite</a></small></li><li><a href="../papers/2026-detecting-overflow-in-compressed-token-representations-for-retrieval.html">Detecting Overflow in Compressed Token Representations for Retrieval-Augmented Generation</a> <small>2026 · EACL · <a href="../papers/2026-detecting-overflow-in-compressed-token-representations-for-retrieval.html#cite">Cite</a></small></li></ul>
+<div class="shortcuts"><a href="#main">Back to comparison ↑</a><a href="../findings.html#directions">All research topics</a></div>
+</main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Harnessing Non-Adversarial Robustness in Large Language Models · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2026-harnessing-non-adversarial-robustness-in-large-language-models.html">
-<meta name="description" content="The authors investigate whether language models can become more robust to meaning-preserving changes in prompt wording without retraining the entire model.">
+<meta name="description" content="Why do two paraphrases of the same question produce different answers? The authors study how small wording changes systematically shift predictions and propose a…">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2026-harnessing-non-adversarial-robustness-in-large-language-models.html">
 <meta property="og:title" content="Harnessing Non-Adversarial Robustness in Large Language Models">
-<meta property="og:description" content="The authors investigate whether language models can become more robust to meaning-preserving changes in prompt wording without retraining the entire model.">
+<meta property="og:description" content="Why do two paraphrases of the same question produce different answers? The authors study how small wording changes systematically shift predictions and propose a…">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p026-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Harnessing Non-Adversarial Robustness in Large Language Models","url":"https://s-nlp.github.io/papers/2026-harnessing-non-adversarial-robustness-in-large-language-models.html","description":"The authors investigate whether language models can become more robust to meaning-preserving changes in prompt wording without retraining the entire model.","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Zhou, Qinghua"},{"@type":"Person","name":"Aleshina, Ellina"},{"@type":"Person","name":"Lovyagin, Andrey"},{"@type":"Person","name":"Somov, Oleg"},{"@type":"Person","name":"Seleznyov, Mikhail"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Oseledets, Ivan"},{"@type":"Person","name":"Tutubalina, Elena"},{"@type":"Person","name":"Tyukin, Ivan Y"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 43rd International Conference on Machine Learning"},"about":["LLM safety and robustness","Alignment and robustness"],"image":"https://s-nlp.github.io/assets/figures/full/p026-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Harnessing Non-Adversarial Robustness in Large Language Models","url":"https://s-nlp.github.io/papers/2026-harnessing-non-adversarial-robustness-in-large-language-models.html","description":"Why do two paraphrases of the same question produce different answers? The authors study how small wording changes systematically shift predictions and propose a…","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Zhou, Qinghua"},{"@type":"Person","name":"Aleshina, Ellina"},{"@type":"Person","name":"Lovyagin, Andrey"},{"@type":"Person","name":"Somov, Oleg"},{"@type":"Person","name":"Seleznyov, Mikhail"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Oseledets, Ivan"},{"@type":"Person","name":"Tutubalina, Elena"},{"@type":"Person","name":"Tyukin, Ivan Y"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 43rd International Conference on Machine Learning"},"about":["LLM safety and robustness","Alignment and robustness"],"image":"https://s-nlp.github.io/assets/figures/full/p026-fig1.webp"}</script>
 <meta name="citation_title" content="Harnessing Non-Adversarial Robustness in Large Language Models">
 <meta name="citation_publication_date" content="2026">
 <meta name="citation_author" content="Zhou, Qinghua">
@@ -26,14 +26,16 @@
 <meta name="citation_volume" content="306">
 <meta name="citation_firstpage" content="164693">
 <meta name="citation_lastpage" content="164715">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2026 – ICML</p><div class="shortcuts"><a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhou26a/zhou26a.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2026 – ICML</p><div class="shortcuts"><a href="https://proceedings.mlr.press/v306/zhou26a.html">Original paper</a> <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhou26a/zhou26a.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://proceedings.mlr.press/v306/zhou26a.html">Harnessing Non-Adversarial Robustness in Large Language Models</a></h1>
 <p class="meta authors">Qinghua Zhou, Ellina Aleshina, Andrey Lovyagin, Oleg Somov, Mikhail Seleznyov, Alexander Panchenko, Ivan Oseledets, Elena Tutubalina, Ivan Y Tyukin</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://proceedings.mlr.press/v306/zhou26a.html">PMLR</a></div>
+<p>The work presents an approach for addressing the challenge of robustness in Large Language Models (LLMs) to alterations and potential errors caused by semantically similar but textually different prompts. Recent works have shown that these kinds of prompt variations can significantly impact the performance of LLMs on tasks. The central question is: can LLMs’ robustness to semantically-neutral prompt alterations be acquired without expensive retraining of the entire model? We address this question both theoretically and through experiments. Our theoretical analysis reveals a crucial factor impacting model robustness – a systematic expected shift or perturbation-induced bias in neural network module outputs. Motivated by this analysis, we show that robustness can be achieved via a simple fine-tuning process: debiasing for robustness. We identify conditions when debiasing helps and when it does not, and demonstrate, through both theory and extensive experiments, that debiasing for robustness may indeed be a quick and efficient tool to enhance robustness and provide certification against random prompt perturbations.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> Why do two paraphrases of the same question produce different answers? The authors study how small wording changes systematically shift predictions and propose a correction.</p>
 <p><strong>Research impact.</strong> They derive conditions under which the correction improves robustness and test how much stability it provides without extensive retraining.</p>
 <p><strong>Potential application.</strong> A help center could check whether customers who phrase the same request differently receive consistent instructions.</p>
@@ -42,8 +44,8 @@
 <a class="figure-button" href="../assets/figures/full/p026-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p026-fig1.webp" alt="Small changes to a prompt can move a prediction preferentially in one direction."></a>
 <figcaption><a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/zhou26a/zhou26a.pdf#page=2">Figure 1</a>. Small changes to a prompt can move a prediction preferentially in one direction.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://proceedings.mlr.press/v306/zhou26a.html">PMLR</a></div>
-<p>The work presents an approach for addressing the challenge of robustness in Large Language Models (LLMs) to alterations and potential errors caused by semantically similar but textually different prompts. Recent works have shown that these kinds of prompt variations can significantly impact the performance of LLMs on tasks. The central question is: can LLMs’ robustness to semantically-neutral prompt alterations be acquired without expensive retraining of the entire model? We address this question both theoretically and through experiments. Our theoretical analysis reveals a crucial factor impacting model robustness – a systematic expected shift or perturbation-induced bias in neural network module outputs. Motivated by this analysis, we show that robustness can be achieved via a simple fine-tuning process: debiasing for robustness. We identify conditions when debiasing helps and when it does not, and demonstrate, through both theory and extensive experiments, that debiasing for robustness may indeed be a quick and efficient tool to enhance robustness and provide certification against random prompt perturbations.</p></section>
+
+<p class="compare-more"><a href="../research/llm-robustness.html">Robustness and alignment of language models · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Qinghua Zhou, Ellina Aleshina, Andrey Lovyagin, Oleg Somov, Mikhail Seleznyov, Alexander Panchenko, Ivan Oseledets, Elena Tutubalina, Ivan Y Tyukin (2026): Harnessing Non-Adversarial Robustness in Large Language Models. In Proceedings of the 43-rd International Conference on Machine Learning (ICML). Seoul, South Korea. PMLR</p><div class="citation-tools"><button class="bib-copy" type="button" data-origin="ICML proceedings (PMLR)" hidden>Copy BibTeX</button>
 <small>Generated from the ICML proceedings (PMLR)</small></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{snlp-2026-harnessing-non-adversarial-robustness-in-large-language-models,
@@ -59,7 +61,10 @@
   url = {https://proceedings.mlr.press/v306/zhou26a.html},
   address = {Seoul, South Korea}
 }
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2025-when-punctuation-matters.html">When Punctuation Matters: A Large-Scale Comparison of Prompt Robustness Methods for LLMs</a> <small>2025 · Findings of EMNLP</small><p>A punctuation change can alter a model’s answer even when a request means exactly the same thing. This study compares four ways to stabilize predictions.</p></li>
+<li><a href="../papers/2026-emergent-misalignment-via-in-context-learning.html">Emergent Misalignment via In-Context Learning: Narrow in-context examples can produce broadly misaligned LLMs</a> <small>2026 · ACL</small><p>The authors test whether examples in a prompt can change a model’s behavior beyond the task those examples illustrate.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#alignment">Alignment and robustness</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

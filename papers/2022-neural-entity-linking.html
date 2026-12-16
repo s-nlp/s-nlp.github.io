@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Neural Entity Linking: A Survey of Models Based on Deep Learning · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2022-neural-entity-linking.html">
-<meta name="description" content="“Its goal is to systemize design features of neural entity linking systems and compare their performance to the remarkable classic methods on common benchmarks.”">
+<meta name="description" content="The survey breaks neural entity linking into three decisions. Which words name an entity? Which knowledge graph entries could they refer to? Which candidate best fits…">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2022-neural-entity-linking.html">
 <meta property="og:title" content="Neural Entity Linking: A Survey of Models Based on Deep Learning">
-<meta property="og:description" content="“Its goal is to systemize design features of neural entity linking systems and compare their performance to the remarkable classic methods on common benchmarks.”">
+<meta property="og:description" content="The survey breaks neural entity linking into three decisions. Which words name an entity? Which knowledge graph entries could they refer to? Which candidate best fits…">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p147-fig3.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Neural Entity Linking: A Survey of Models Based on Deep Learning","url":"https://s-nlp.github.io/papers/2022-neural-entity-linking.html","description":"“Its goal is to systemize design features of neural entity linking systems and compare their performance to the remarkable classic methods on common benchmarks.”","@type":"ScholarlyArticle","datePublished":"2022","author":[{"@type":"Person","name":"Özge Sevgili"},{"@type":"Person","name":"Artem Shelmanov"},{"@type":"Person","name":"Mikhail Y. Arkhipov"},{"@type":"Person","name":"Alexander Panchenko"},{"@type":"Person","name":"Chris Biemann"}],"isPartOf":{"@type":"Periodical","name":"Semantic Web"},"identifier":"https://doi.org/10.3233/SW-222986","about":["Information extraction and applied NLP","Entity linking and information extraction"],"image":"https://s-nlp.github.io/assets/figures/full/p147-fig3.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Neural Entity Linking: A Survey of Models Based on Deep Learning","url":"https://s-nlp.github.io/papers/2022-neural-entity-linking.html","description":"The survey breaks neural entity linking into three decisions. Which words name an entity? Which knowledge graph entries could they refer to? Which candidate best fits…","@type":"ScholarlyArticle","datePublished":"2022","author":[{"@type":"Person","name":"Özge Sevgili"},{"@type":"Person","name":"Artem Shelmanov"},{"@type":"Person","name":"Mikhail Y. Arkhipov"},{"@type":"Person","name":"Alexander Panchenko"},{"@type":"Person","name":"Chris Biemann"}],"isPartOf":{"@type":"Periodical","name":"Semantic Web"},"identifier":"https://doi.org/10.3233/SW-222986","about":["Information extraction and applied NLP","Entity linking and information extraction"],"image":"https://s-nlp.github.io/assets/figures/full/p147-fig3.webp"}</script>
 <meta name="citation_title" content="Neural Entity Linking: A Survey of Models Based on Deep Learning">
 <meta name="citation_publication_date" content="2022">
 <meta name="citation_author" content="Özge Sevgili">
@@ -24,14 +24,16 @@
 <meta name="citation_doi" content="10.3233/SW-222986">
 <meta name="citation_firstpage" content="527">
 <meta name="citation_lastpage" content="570">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2022 – Semantic Web – 322 citations</p><div class="shortcuts"><a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2022 – Semantic Web – 322 citations</p><div class="shortcuts"><a href="https://doi.org/10.3233/SW-222986">Original paper</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://doi.org/10.3233/SW-222986">Neural Entity Linking: A Survey of Models Based on Deep Learning</a></h1>
 <p class="meta authors">Sevgili, O., Shelmanov, A., Arkhipov, M., Panchenko, A., and Biemann, C.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://arxiv.org/abs/2006.00575">arXiv preprint</a></div>
+<p>This survey presents a comprehensive description of recent neural entity linking (EL) systems developed since 2015 as a result of the &quot;deep learning revolution&quot; in natural language processing. Its goal is to systemize design features of neural entity linking systems and compare their performance to the remarkable classic methods on common benchmarks. This work distills a generic architecture of a neural EL system and discusses its components, such as candidate generation, mention-context encoding, and entity ranking, summarizing prominent methods for each of them. The vast variety of modifications of this general architecture are grouped by several common themes: joint entity mention detection and disambiguation, models for global linking, domain-independent techniques including zero-shot and distant supervision methods, and cross-lingual approaches. Since many neural models take advantage of entity and mention/context embeddings to represent their meaning, this work also overviews prominent entity embedding techniques. Finally, the survey touches on applications of entity linking, focusing on the recently emerged use-case of enhancing deep pre-trained masked language models based on the Transformer architecture.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> The survey breaks neural entity linking into three decisions. Which words name an entity? Which knowledge graph entries could they refer to? Which candidate best fits the surrounding text?</p>
 <p><strong>Research impact.</strong> The comparison exposes a limit of ranking models. Even a perfect ranker cannot select the right entity if candidate retrieval left it out.</p>
 <p><strong>Potential application.</strong> A sports archive could check whether the shortlist for “Wales” includes the national team before investigating why a system linked a match report to the country.</p>
@@ -40,8 +42,8 @@
 <figure><button type="button" class="figure-button" aria-haspopup="dialog" aria-label="Enlarge figure 2 from Neural Entity Linking: A Survey of Models Based on Deep Learning"><img src="../assets/figures/top-147-2.webp" width="2267" height="492" alt="The same name can identify several people. Candidate generation builds a shortlist and a ranker scores it in context." loading="lazy"></button><figcaption><a href="https://arxiv.org/pdf/2006.00575#page=5">Figure 2</a>. The same name can identify several people. Candidate generation builds a shortlist and a ranker scores it in context.</figcaption></figure>
 <figure><button type="button" class="figure-button" aria-haspopup="dialog" aria-label="Enlarge figure 1 from Neural Entity Linking: A Survey of Models Based on Deep Learning"><img src="../assets/figures/top-147-1.webp" width="2300" height="474" alt="A football report illustrates the difference between spotting a name and linking it to the right entity." loading="lazy"></button><figcaption><a href="https://arxiv.org/pdf/2006.00575#page=4">Figure 1</a>. A football report illustrates the difference between spotting a name and linking it to the right entity.</figcaption></figure>
 </div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://arxiv.org/abs/2006.00575">arXiv preprint</a></div>
-<p>This survey presents a comprehensive description of recent neural entity linking (EL) systems developed since 2015 as a result of the &quot;deep learning revolution&quot; in natural language processing. Its goal is to systemize design features of neural entity linking systems and compare their performance to the remarkable classic methods on common benchmarks. This work distills a generic architecture of a neural EL system and discusses its components, such as candidate generation, mention-context encoding, and entity ranking, summarizing prominent methods for each of them. The vast variety of modifications of this general architecture are grouped by several common themes: joint entity mention detection and disambiguation, models for global linking, domain-independent techniques including zero-shot and distant supervision methods, and cross-lingual approaches. Since many neural models take advantage of entity and mention/context embeddings to represent their meaning, this work also overviews prominent entity embedding techniques. Finally, the survey touches on applications of entity linking, focusing on the recently emerged use-case of enhancing deep pre-trained masked language models based on the Transformer architecture.</p></section>
+
+<p class="compare-more"><a href="../research/entity-linking.html">Entity linking and information extraction · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Sevgili, O., Shelmanov, A., Arkhipov, M., Panchenko, A., and Biemann, C. (2022): Neural Entity Linking: A Survey of Models Based on Deep Learning. In Semantic Web journal. IOS Press.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://api.dblp.org/v1/rec/journals/semweb/SevgiliSAPB22.bib">BibTeX from DBLP</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@article{DBLP:journals/semweb/SevgiliSAPB22,
@@ -63,7 +65,11 @@
   bibsource    = {dblp computer science bibliography, https://dblp.org}
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2019-improving-neural-entity-disambiguation-with-graph-embeddings.html">Improving Neural Entity Disambiguation with Graph Embeddings</a> <small>2019 · ACL-19 SRW</small><p>The study combined text representations with vectors learned from Wikipedia hyperlinks. The system uses both local wording and relationships between candidate entities to resolve ambiguous names.</p></li>
+<li><a href="../papers/2023-unsupervised-ultra-fine-entity-typing-with-distributionally-induced.html">Unsupervised Ultra-Fine Entity Typing with Distributionally Induced Word Senses</a> <small>2023 · AIST</small><p>The study derives precise labels for entity mentions from the senses of words that occur in similar contexts.</p></li>
+<li><a href="../papers/2013-a-graph-based-approach-to-skill-extraction-from.html">A Graph-Based Approach to Skill Extraction from Text</a> <small>2013 · Workshop</small><p>The Elisit system links a document to Wikipedia articles and follows hyperlinks to infer skills from a LinkedIn vocabulary. It can suggest a skill even when the document never uses its exact name.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../top-papers.html#paper-147">Top papers</a> <a href="../findings.html#entities">Entity linking and information extraction</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

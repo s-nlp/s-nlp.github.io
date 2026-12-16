@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>TaxFree: a Visualization Tool for Candidate-free Taxonomy Enrichment · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2022-taxfree.html">
-<meta name="description" content="“In this paper, we present TaxFree, an open source system for taxonomy visualisation and automatic Taxonomy Enrichment without pre-defined candidates on the example…">
+<meta name="description" content="TaxFree lets editors explore a taxonomy visually and proposes new terms without requiring a prepared list of candidates.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2022-taxfree.html">
 <meta property="og:title" content="TaxFree: a Visualization Tool for Candidate-free Taxonomy Enrichment">
-<meta property="og:description" content="“In this paper, we present TaxFree, an open source system for taxonomy visualisation and automatic Taxonomy Enrichment without pre-defined candidates on the example…">
+<meta property="og:description" content="TaxFree lets editors explore a taxonomy visually and proposes new terms without requiring a prepared list of candidates.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p152-fig4.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"TaxFree: a Visualization Tool for Candidate-free Taxonomy Enrichment","url":"https://s-nlp.github.io/papers/2022-taxfree.html","description":"“In this paper, we present TaxFree, an open source system for taxonomy visualisation and automatic Taxonomy Enrichment without pre-defined candidates on the example…","@type":"ScholarlyArticle","datePublished":"2022","author":[{"@type":"Person","name":"Nikishina, Irina"},{"@type":"Person","name":"Andrianov, Ivan"},{"@type":"Person","name":"Vakhitova, Alsu"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 2nd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and the 12th International Joint Conference on Natural Language Processing: System Demonstrations"},"identifier":"https://doi.org/10.18653/v1/2022.aacl-demo.5","about":["Lexical semantics","Taxonomy induction and enrichment"],"sameAs":"https://aclanthology.org/2022.aacl-demo.5/","image":"https://s-nlp.github.io/assets/figures/full/p152-fig4.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"TaxFree: a Visualization Tool for Candidate-free Taxonomy Enrichment","url":"https://s-nlp.github.io/papers/2022-taxfree.html","description":"TaxFree lets editors explore a taxonomy visually and proposes new terms without requiring a prepared list of candidates.","@type":"ScholarlyArticle","datePublished":"2022","author":[{"@type":"Person","name":"Nikishina, Irina"},{"@type":"Person","name":"Andrianov, Ivan"},{"@type":"Person","name":"Vakhitova, Alsu"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 2nd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and the 12th International Joint Conference on Natural Language Processing: System Demonstrations"},"identifier":"https://doi.org/10.18653/v1/2022.aacl-demo.5","about":["Lexical semantics","Taxonomy induction and enrichment"],"sameAs":"https://aclanthology.org/2022.aacl-demo.5/","keywords":"TaxFree","image":"https://s-nlp.github.io/assets/figures/full/p152-fig4.webp"}</script>
 <meta name="citation_title" content="TaxFree: a Visualization Tool for Candidate-free Taxonomy Enrichment">
 <meta name="citation_publication_date" content="2022">
 <meta name="citation_author" content="Nikishina, Irina">
@@ -21,15 +21,16 @@
 <meta name="citation_doi" content="10.18653/v1/2022.aacl-demo.5">
 <meta name="citation_firstpage" content="39">
 <meta name="citation_lastpage" content="47">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2022.aacl-demo.5.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2022 – AACL</p><div class="shortcuts"><a href="https://aclanthology.org/2022.aacl-demo.5.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2022 – AACL</p><div class="shortcuts"><a href="https://aclanthology.org/2022.aacl-demo.5/">Original paper</a> <a href="https://aclanthology.org/2022.aacl-demo.5.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/2022.aacl-demo.5/">TaxFree: a Visualization Tool for Candidate-free Taxonomy Enrichment</a></h1>
 <p class="meta authors">Nikishina, I., Andrianov, I, Vakhitova, A. and Panchenko, A.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2022.aacl-demo.5/">ACL Anthology</a></div>
+<p>Taxonomies are widely used in a various number of downstream NLP tasks and, therefore, should be kept up-to-date. In this paper, we present TaxFree, an open source system for taxonomy visualisation and automatic Taxonomy Enrichment without pre-defined candidates on the example of WordNet-3.0. As oppose to the traditional task formulation (where the list of new words is provided beforehand), we provide an approach for automatic extension of a taxonomy using a large pre-trained language model. As an advantage to the existing visualisation tools of WordNet, TaxFree also integrates graphic representations of synsets from ImageNet. Such visualisation tool can be used for both updating taxonomies and inspecting them for the required modifications.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> TaxFree lets editors explore a taxonomy visually and proposes new terms without requiring a prepared list of candidates.</p>
 <p><strong>Research impact.</strong> Combining graph structure, text and images from ImageNet helps a reader inspect the meaning of a proposed addition in its neighborhood.</p>
 <p><strong>Potential application.</strong> A WordNet editor could browse the concepts around “crane” to check whether a suggestion belongs with birds or machines.</p>
@@ -42,8 +43,8 @@
 <a class="figure-button" href="../assets/figures/full/taxfree-dog.webp" aria-label="Enlarge Figure 2"><img src="../assets/figures/full/taxfree-dog.webp" alt="TaxFree shows the WordNet entry for “dog” alongside related concepts and a photograph."></a>
 <figcaption><a href="https://aclanthology.org/2022.aacl-demo.5.pdf#page=3">Figure 2</a>. TaxFree shows the WordNet entry for “dog” alongside related concepts and a photograph.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2022.aacl-demo.5/">ACL Anthology</a></div>
-<p>Taxonomies are widely used in a various number of downstream NLP tasks and, therefore, should be kept up-to-date. In this paper, we present TaxFree, an open source system for taxonomy visualisation and automatic Taxonomy Enrichment without pre-defined candidates on the example of WordNet-3.0. As oppose to the traditional task formulation (where the list of new words is provided beforehand), we provide an approach for automatic extension of a taxonomy using a large pre-trained language model. As an advantage to the existing visualisation tools of WordNet, TaxFree also integrates graphic representations of synsets from ImageNet. Such visualisation tool can be used for both updating taxonomies and inspecting them for the required modifications.</p></section>
+
+<p class="compare-more"><a href="../research/taxonomy-enrichment.html">Taxonomy induction and enrichment · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Nikishina, I., Andrianov, I, Vakhitova, A. and Panchenko, A. (2022): TaxFree: a Visualization Tool for Candidate-free Taxonomy Enrichment. In Proceedings the 2nd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics and the 12th International Joint Conference on Natural Language Processing (AACL-IJCNLP). Online. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2022.aacl-demo.5.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{nikishina-etal-2022-taxfree,
@@ -64,7 +65,11 @@
     pages = "39--47"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2024-taxollama.html">TaxoLLaMA: WordNet-based Model for Solving Multiple Lexical Semantic Tasks</a> <small>2024 · ACL</small><p>TaxoLLaMA trains a compact adapter on parent–child relations from WordNet. A common prediction task teaches a language model to propose a broader term for a given concept.</p></li>
+<li><a href="../papers/2022-cross-modal-contextualized-hidden-state-projection-method.html">Cross-Modal Contextualized Hidden State Projection Method for Expanding of Taxonomic Graphs</a> <small>2022 · TextGraphs</small><p>The authors ask a model to generate narrower concepts for a taxonomy without a fixed candidate list. They combine what it learns from text with the graph’s existing structure.</p></li>
+<li><a href="../papers/2023-predicting-terms-in-is-a-relations-with-pre.html">Predicting Terms in IS-A Relations with Pre-trained Transformers</a> <small>2023 · Findings of IJCNLP</small><p>The authors train generative models to supply a broader concept for a word or propose narrower terms for a category using its neighbors.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#taxonomy">Taxonomy induction and enrichment</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

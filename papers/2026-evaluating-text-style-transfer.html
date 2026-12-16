@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Evaluating Text Style Transfer: A Nine-language Benchmark for Text Detoxification · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2026-evaluating-text-style-transfer.html">
-<meta name="description" content="“In this paper, we present the first comprehensive multilingual benchmarking study of evaluation metrics for text detoxification evaluation across nine languages…">
+<meta name="description" content="The authors compare automatic scores with human judgments of text rewrites in nine languages.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2026-evaluating-text-style-transfer.html">
 <meta property="og:title" content="Evaluating Text Style Transfer: A Nine-language Benchmark for Text Detoxification">
-<meta property="og:description" content="“In this paper, we present the first comprehensive multilingual benchmarking study of evaluation metrics for text detoxification evaluation across nine languages…">
+<meta property="og:description" content="The authors compare automatic scores with human judgments of text rewrites in nine languages.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p041-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Evaluating Text Style Transfer: A Nine-language Benchmark for Text Detoxification","url":"https://s-nlp.github.io/papers/2026-evaluating-text-style-transfer.html","description":"“In this paper, we present the first comprehensive multilingual benchmarking study of evaluation metrics for text detoxification evaluation across nine languages…","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Protasov, Vitaly"},{"@type":"Person","name":"Babakov, Nikolay"},{"@type":"Person","name":"Dementieva, Daryna"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the Fifteenth Language Resources and Evaluation Conference"},"identifier":"https://doi.org/10.63317/539pqaksijax","about":["Text style transfer and moderation","Text detoxification"],"sameAs":"https://aclanthology.org/2026.lrec-1.358/","image":"https://s-nlp.github.io/assets/figures/full/p041-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Evaluating Text Style Transfer: A Nine-language Benchmark for Text Detoxification","url":"https://s-nlp.github.io/papers/2026-evaluating-text-style-transfer.html","description":"The authors compare automatic scores with human judgments of text rewrites in nine languages.","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Protasov, Vitaly"},{"@type":"Person","name":"Babakov, Nikolay"},{"@type":"Person","name":"Dementieva, Daryna"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the Fifteenth Language Resources and Evaluation Conference"},"identifier":"https://doi.org/10.63317/539pqaksijax","about":["Text style transfer and moderation","Text detoxification"],"sameAs":"https://aclanthology.org/2026.lrec-1.358/","image":"https://s-nlp.github.io/assets/figures/full/p041-fig1.webp"}</script>
 <meta name="citation_title" content="Evaluating Text Style Transfer: A Nine-language Benchmark for Text Detoxification">
 <meta name="citation_publication_date" content="2026">
 <meta name="citation_author" content="Protasov, Vitaly">
@@ -21,15 +21,16 @@
 <meta name="citation_doi" content="10.63317/539pqaksijax">
 <meta name="citation_firstpage" content="4560">
 <meta name="citation_lastpage" content="4574">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2026.lrec-1.358.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2026 – LREC</p><div class="shortcuts"><a href="https://aclanthology.org/2026.lrec-1.358.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2026 – LREC</p><div class="shortcuts"><a href="https://aclanthology.org/2026.lrec-1.358/">Original paper</a> <a href="https://aclanthology.org/2026.lrec-1.358.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/2026.lrec-1.358/">Evaluating Text Style Transfer: A Nine-language Benchmark for Text Detoxification</a></h1>
 <p class="meta authors">Vitaly Protasov, Nikolay Babakov, Daryna Dementieva, Alexander Panchenko</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2026.lrec-1.358/">ACL Anthology</a></div>
+<p>Despite notable advances in large language models (LLMs), reliable evaluation of text generation tasks such as text style transfer (TST) remains an open challenge. Existing research has shown that automatic metrics often correlate poorly with human judgments (Dementieva et al., 2024; Pauli et al., 2025), limiting our ability to assess model performance accurately. Furthermore, most prior work has focused primarily on English, while the evaluation of multilingual TST systems, particularly for text detoxification, remains largely underexplored. In this paper, we present the first comprehensive multilingual benchmarking study of evaluation metrics for text detoxification evaluation across nine languages: Arabic, Amharic, Chinese, English, German, Hindi, Russian, Spanish, Ukrainian. Drawing inspiration from machine translation evaluation, we compare neural-based automatic metrics with LLM-as-a-judge approaches together with experiments on task-specific fine-tuned models. Our analysis reveals that the proposed metrics achieve significantly higher correlation with human judgments compared to baseline approaches. We also provide actionable insights and practical guidelines for building robust and reliable multilingual evaluation pipelines for text detoxification and related TST tasks.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> The authors compare automatic scores with human judgments of text rewrites in nine languages. A rewrite needs to remove offensive language, preserve meaning and sound natural.</p>
 <p><strong>Research impact.</strong> Evaluating each property separately reveals where an automatic judge disagrees with people and whether that disagreement changes across languages.</p>
 <p><strong>Potential application.</strong> A developer could check that a moderation model preserves a complaint even when its fluency score improves.</p>
@@ -38,8 +39,8 @@
 <a class="figure-button" href="../assets/figures/full/p041-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p041-fig1.webp" alt="The plot compares automatic fluency scores with readers’ assessments."></a>
 <figcaption><a href="https://aclanthology.org/2026.lrec-1.358.pdf#page=5">Figure 1</a>. The plot compares automatic fluency scores with readers’ assessments.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2026.lrec-1.358/">ACL Anthology</a></div>
-<p>Despite notable advances in large language models (LLMs), reliable evaluation of text generation tasks such as text style transfer (TST) remains an open challenge. Existing research has shown that automatic metrics often correlate poorly with human judgments (Dementieva et al., 2024; Pauli et al., 2025), limiting our ability to assess model performance accurately. Furthermore, most prior work has focused primarily on English, while the evaluation of multilingual TST systems, particularly for text detoxification, remains largely underexplored. In this paper, we present the first comprehensive multilingual benchmarking study of evaluation metrics for text detoxification evaluation across nine languages: Arabic, Amharic, Chinese, English, German, Hindi, Russian, Spanish, Ukrainian. Drawing inspiration from machine translation evaluation, we compare neural-based automatic metrics with LLM-as-a-judge approaches together with experiments on task-specific fine-tuned models. Our analysis reveals that the proposed metrics achieve significantly higher correlation with human judgments compared to baseline approaches. We also provide actionable insights and practical guidelines for building robust and reliable multilingual evaluation pipelines for text detoxification and related TST tasks.</p></section>
+
+<p class="compare-more"><a href="../research/text-detoxification.html">Text detoxification · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Vitaly Protasov, Nikolay Babakov, Daryna Dementieva, Alexander Panchenko (2026): Evaluating Text Style Transfer: A Nine-language Benchmark for Text Detoxification. In Proceedings of the 2026 Joint International Conference on Computational Linguistics, Language Resources and Evaluation (LREC 2026). Palma, Mallorca (Spain). ELRA</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2026.lrec-1.358.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{protasov-etal-2026-evaluating,
@@ -64,7 +65,9 @@
     pages = "4560--4574"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2022-a-study-on-manual-and-automatic-evaluation.html">A Study on Manual and Automatic Evaluation for Text Style Transfer: The Case of Detoxification</a> <small>2022 · HumEval</small><p>This study checks how closely automatic text detoxification scores follow human judgments of a rewrite.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#detox">Text detoxification</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

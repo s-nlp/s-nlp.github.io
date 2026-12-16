@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The benefits of query-based KGQA systems for complex and temporal questions in LLM era · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2025-the-benefits-of-query-based-kgqa-systems-nldb.html">
-<meta name="description" content="“We explore multi-stage query-based framework for WikiData QA, proposing multi-stage approach that enhances performance on challenging multi-hop and temporal…">
+<meta name="description" content="The authors turn a natural-language question into a structured Wikidata query in stages. They focus on questions that involve dates or several linked facts.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2025-the-benefits-of-query-based-kgqa-systems-nldb.html">
 <meta property="og:title" content="The benefits of query-based KGQA systems for complex and temporal questions in LLM era">
-<meta property="og:description" content="“We explore multi-stage query-based framework for WikiData QA, proposing multi-stage approach that enhances performance on challenging multi-hop and temporal…">
+<meta property="og:description" content="The authors turn a natural-language question into a structured Wikidata query in stages. They focus on questions that involve dates or several linked facts.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p073-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"The benefits of query-based KGQA systems for complex and temporal questions in LLM era","url":"https://s-nlp.github.io/papers/2025-the-benefits-of-query-based-kgqa-systems-nldb.html","description":"“We explore multi-stage query-based framework for WikiData QA, proposing multi-stage approach that enhances performance on challenging multi-hop and temporal…","@type":"ScholarlyArticle","datePublished":"2025","author":[{"@type":"Person","name":"Artem Alekseev"},{"@type":"Person","name":"Mikhail Chaichuk"},{"@type":"Person","name":"Miron Butko"},{"@type":"Person","name":"Alexander Panchenko"},{"@type":"Person","name":"Elena Tutubalina"},{"@type":"Person","name":"Oleg Somov"}],"isPartOf":{"@type":"Book","name":"Natural Language Processing and Information Systems - 30th International Conference on Applications of Natural Language to Information Systems, NLDB 2025, Kanazawa, Japan, July 4-6, 2025, Proceedings, Part I"},"identifier":"https://doi.org/10.1007/978-3-031-97141-9_29","about":["Retrieval and question answering","Knowledge graph question answering"],"image":"https://s-nlp.github.io/assets/figures/full/p073-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"The benefits of query-based KGQA systems for complex and temporal questions in LLM era","url":"https://s-nlp.github.io/papers/2025-the-benefits-of-query-based-kgqa-systems-nldb.html","description":"The authors turn a natural-language question into a structured Wikidata query in stages. They focus on questions that involve dates or several linked facts.","@type":"ScholarlyArticle","datePublished":"2025","author":[{"@type":"Person","name":"Artem Alekseev"},{"@type":"Person","name":"Mikhail Chaichuk"},{"@type":"Person","name":"Miron Butko"},{"@type":"Person","name":"Alexander Panchenko"},{"@type":"Person","name":"Elena Tutubalina"},{"@type":"Person","name":"Oleg Somov"}],"isPartOf":{"@type":"Book","name":"Natural Language Processing and Information Systems - 30th International Conference on Applications of Natural Language to Information Systems, NLDB 2025, Kanazawa, Japan, July 4-6, 2025, Proceedings, Part I"},"identifier":"https://doi.org/10.1007/978-3-031-97141-9_29","about":["Retrieval and question answering","Knowledge graph question answering"],"image":"https://s-nlp.github.io/assets/figures/full/p073-fig1.webp"}</script>
 <meta name="citation_title" content="The benefits of query-based KGQA systems for complex and temporal questions in LLM era">
 <meta name="citation_publication_date" content="2025">
 <meta name="citation_author" content="Artem Alekseev">
@@ -24,14 +24,16 @@
 <meta name="citation_doi" content="10.1007/978-3-031-97141-9_29">
 <meta name="citation_firstpage" content="426">
 <meta name="citation_lastpage" content="441">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2025 – NLDB</p><div class="shortcuts"><a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2025 – NLDB</p><div class="shortcuts"><a href="https://doi.org/10.1007/978-3-031-97141-9_29">Original paper</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a> <a href="https://github.com/ar2max/NLDB-KGQA-System">GitHub</a></div></div>
 <h1><a href="https://doi.org/10.1007/978-3-031-97141-9_29">The benefits of query-based KGQA systems for complex and temporal questions in LLM era</a></h1>
 <p class="meta authors">Alexeev, A., Chaichuk, M., Butko, M., Panchenko, A., Tutubalina, E., Somov, O.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://doi.org/10.1007/978-3-031-97141-9_29">Source</a></div>
+<p>Large language models excel in question-answering (QA) but struggle with multi-hop reasoning and temporal questions. Query-based knowledge graph QA (KGQA) offers a modular alternative by generating executable queries instead of direct answers. We explore multi-stage query-based framework for WikiData QA, proposing multi-stage approach that enhances performance on challenging multi-hop and temporal benchmarks. Through generalization and rejection studies, we evaluate robustness across multi-hop and temporal QA datasets. Additionally, we introduce a novel entity linking and predicate matching method using CoT reasoning. Our results demonstrate the potential of query-based multi-stage KGQA framework for improving multi-hop and temporal QA with small language models. Code: https://github.com/ar2max/NLDB-KGQA-System.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> The authors turn a natural-language question into a structured Wikidata query in stages. They focus on questions that involve dates or several linked facts.</p>
 <p><strong>Research impact.</strong> The experiments show that smaller models can benefit from making the intermediate query explicit when reasoning over multiple relationships.</p>
 <p><strong>Potential application.</strong> A researcher could ask which office someone held during a particular event and inspect the date constraints used.</p>
@@ -40,8 +42,8 @@
 <a class="figure-button" href="../assets/figures/full/p073-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p073-fig1.webp" alt="The system translates the question into steps that can be executed against Wikidata."></a>
 <figcaption><a href="https://arxiv.org/pdf/2507.11954#page=5">Figure 1</a>. The system translates the question into steps that can be executed against Wikidata.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://doi.org/10.1007/978-3-031-97141-9_29">Source</a></div>
-<p>Large language models excel in question-answering (QA) but struggle with multi-hop reasoning and temporal questions. Query-based knowledge graph QA (KGQA) offers a modular alternative by generating executable queries instead of direct answers. We explore multi-stage query-based framework for WikiData QA, proposing multi-stage approach that enhances performance on challenging multi-hop and temporal benchmarks. Through generalization and rejection studies, we evaluate robustness across multi-hop and temporal QA datasets. Additionally, we introduce a novel entity linking and predicate matching method using CoT reasoning. Our results demonstrate the potential of query-based multi-stage KGQA framework for improving multi-hop and temporal QA with small language models. Code: https://github.com/ar2max/NLDB-KGQA-System.</p></section>
+
+<p class="compare-more"><a href="../research/knowledge-graph-question-answering.html">Knowledge graph question answering · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Alexeev, A., Chaichuk, M., Butko, M., Panchenko, A., Tutubalina, E., Somov, O. (2025): The benefits of query-based KGQA systems for complex and temporal questions in LLM era. In Proceedings of the 30th International Conference on Natural Language &amp; Information Systems (NLDB). Kanazawa, Japan. Lecture Notes in Computer Science, Springer-Nature.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://api.dblp.org/v1/rec/conf/nldb/AlekseevCBPTS25.bib">BibTeX from DBLP</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{DBLP:conf/nldb/AlekseevCBPTS25,
@@ -69,7 +71,11 @@
   bibsource    = {dblp computer science bibliography, https://dblp.org}
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2024-konstruktor.html">Konstruktor: A Strong Baseline for Simple Knowledge Graph Question Answering</a> <small>2024 · NLDB</small><p>Konstruktor answers questions that correspond to a single knowledge graph relationship. Its central challenge is identifying which relationship the user means.</p></li>
+<li><a href="../papers/2024-textgraphs-2024-shared-task-on-text-graph-representations.html">TextGraphs 2024 Shared Task on Text-Graph Representations for Knowledge Graph Question Answering</a> <small>2024 · TextGraphs @ ACL</small><p>In the TextGraphs shared task, teams received a question and several possible answers, each with a small knowledge graph. Their systems had to choose the right entity.</p></li>
+<li><a href="../papers/2023-a-system-for-answering-simple-questions-in-multiple.html">A System for Answering Simple Questions in Multiple Languages</a> <small>2023 · ACL</small><p>M3M answers multilingual questions whose answer is one link away in a knowledge graph. It ranks the relations that could connect the named entity to the answer.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#kgqa">Knowledge graph question answering</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

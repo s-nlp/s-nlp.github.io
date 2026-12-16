@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SmurfCat at SemEval-2024 Task 6: Leveraging Synthetic Data for Hallucination Detection · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2024-smurfcat-at-semeval-2024-task-6.html">
-<meta name="description" content="“In this paper, we present our novel systems developed for the SemEval-2024 hallucination detection task.”">
+<meta name="description" content="SmurfCat compares generated answers with reference material to detect hallucinations. The team tests individual classifiers and combinations of several models.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2024-smurfcat-at-semeval-2024-task-6.html">
 <meta property="og:title" content="SmurfCat at SemEval-2024 Task 6: Leveraging Synthetic Data for Hallucination Detection">
-<meta property="og:description" content="“In this paper, we present our novel systems developed for the SemEval-2024 hallucination detection task.”">
+<meta property="og:description" content="SmurfCat compares generated answers with reference material to detect hallucinations. The team tests individual classifiers and combinations of several models.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p121-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"SmurfCat at SemEval-2024 Task 6: Leveraging Synthetic Data for Hallucination Detection","url":"https://s-nlp.github.io/papers/2024-smurfcat-at-semeval-2024-task-6.html","description":"“In this paper, we present our novel systems developed for the SemEval-2024 hallucination detection task.”","@type":"ScholarlyArticle","datePublished":"2024","author":[{"@type":"Person","name":"Rykov, Elisei"},{"@type":"Person","name":"Shishkina, Yana"},{"@type":"Person","name":"Petrushina, Kseniia"},{"@type":"Person","name":"Titova, Kseniia"},{"@type":"Person","name":"Petrakov, Sergey"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 18th International Workshop on Semantic Evaluation (SemEval-2024)"},"identifier":"https://doi.org/10.18653/v1/2024.semeval-1.125","about":["Factuality and uncertainty estimation","Uncertainty and hallucination detection"],"sameAs":"https://aclanthology.org/2024.semeval-1.125/","image":"https://s-nlp.github.io/assets/figures/full/p121-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"SmurfCat at SemEval-2024 Task 6: Leveraging Synthetic Data for Hallucination Detection","url":"https://s-nlp.github.io/papers/2024-smurfcat-at-semeval-2024-task-6.html","description":"SmurfCat compares generated answers with reference material to detect hallucinations. The team tests individual classifiers and combinations of several models.","@type":"ScholarlyArticle","datePublished":"2024","author":[{"@type":"Person","name":"Rykov, Elisei"},{"@type":"Person","name":"Shishkina, Yana"},{"@type":"Person","name":"Petrushina, Kseniia"},{"@type":"Person","name":"Titova, Kseniia"},{"@type":"Person","name":"Petrakov, Sergey"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 18th International Workshop on Semantic Evaluation (SemEval-2024)"},"identifier":"https://doi.org/10.18653/v1/2024.semeval-1.125","about":["Factuality and uncertainty estimation","Uncertainty and hallucination detection"],"sameAs":"https://aclanthology.org/2024.semeval-1.125/","image":"https://s-nlp.github.io/assets/figures/full/p121-fig1.webp"}</script>
 <meta name="citation_title" content="SmurfCat at SemEval-2024 Task 6: Leveraging Synthetic Data for Hallucination Detection">
 <meta name="citation_publication_date" content="2024">
 <meta name="citation_author" content="Rykov, Elisei">
@@ -23,15 +23,16 @@
 <meta name="citation_doi" content="10.18653/v1/2024.semeval-1.125">
 <meta name="citation_firstpage" content="869">
 <meta name="citation_lastpage" content="880">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2024.semeval-1.125.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2024 – SemEval</p><div class="shortcuts"><a href="https://aclanthology.org/2024.semeval-1.125.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2024 – SemEval</p><div class="shortcuts"><a href="https://aclanthology.org/2024.semeval-1.125/">Original paper</a> <a href="https://aclanthology.org/2024.semeval-1.125.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/2024.semeval-1.125/">SmurfCat at SemEval-2024 Task 6: Leveraging Synthetic Data for Hallucination Detection</a></h1>
 <p class="meta authors">Rykov, E., Shishkina, Y., Petrushina, K., Titova, K., Petrakov, S. and Panchenko, A.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2024.semeval-1.125/">ACL Anthology</a></div>
+<p>In this paper, we present our novel systems developed for the SemEval-2024 hallucination detection task. Our investigation spans a range of strategies to compare model predictions with reference standards, encompassing diverse baselines, the refinement of pre-trained encoders through supervised learning, and an ensemble approaches utilizing several high-performing models. Through these explorations, we introduce three distinct methods that exhibit strong performance metrics. To amplify our training data, we generate additional training samples from unlabelled training subset. Furthermore, we provide a detailed comparative analysis of our approaches. Notably, our premier method achieved a commendable 9th place in the competition’s model-agnostic track and 20th place in model-aware track, highlighting its effectiveness and potential.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> SmurfCat compares generated answers with reference material to detect hallucinations. The team tests individual classifiers and combinations of several models.</p>
 <p><strong>Research impact.</strong> Its best submission ranked ninth in the track where the detector had no access to the generating model and twentieth in the model-aware track.</p>
 <p><strong>Potential application.</strong> A developer could test how well a detector works on answers from a service that exposes only its text.</p>
@@ -40,8 +41,8 @@
 <a class="figure-button" href="../assets/figures/full/p121-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p121-fig1.webp" alt="The classifier learns from examples that include synthetic data."></a>
 <figcaption><a href="https://aclanthology.org/2024.semeval-1.125.pdf#page=2">Figure 1</a>. The classifier learns from examples that include synthetic data.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2024.semeval-1.125/">ACL Anthology</a></div>
-<p>In this paper, we present our novel systems developed for the SemEval-2024 hallucination detection task. Our investigation spans a range of strategies to compare model predictions with reference standards, encompassing diverse baselines, the refinement of pre-trained encoders through supervised learning, and an ensemble approaches utilizing several high-performing models. Through these explorations, we introduce three distinct methods that exhibit strong performance metrics. To amplify our training data, we generate additional training samples from unlabelled training subset. Furthermore, we provide a detailed comparative analysis of our approaches. Notably, our premier method achieved a commendable 9th place in the competition’s model-agnostic track and 20th place in model-aware track, highlighting its effectiveness and potential.</p></section>
+
+<p class="compare-more"><a href="../research/hallucination-detection.html">Hallucination detection and uncertainty estimation · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Rykov, E., Shishkina, Y., Petrushina, K., Titova, K., Petrakov, S. and Panchenko, A. (2024): SmurfCat at SemEval-2024 Task 6: Leveraging Synthetic Data for Hallucination Detection. Proceedings of the 17th International Workshop on Semantic Evaluation (SemEval-2024). Co-located with NAACL-2024. Mexico City, Mexico. Association for Computational Linguistics</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2024.semeval-1.125.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{rykov-etal-2024-smurfcat,
@@ -68,7 +69,11 @@
     pages = "869--880"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2026-a-meta-study-of-hallucination-detection-across-provenance.html">A Meta-Study of Hallucination Detection Across Provenance, Typology, and Granularities</a> <small>2026 · AIST</small><p>This review compares what hallucination benchmarks count as an error, what evidence annotators see and how precisely they mark each mistake.</p></li>
+<li><a href="../papers/2025-smurfcat-at-shroom-cap.html">SmurfCat at SHROOM-CAP: Factual but Awkward? Fluent but Wrong? Tackling Both in LLM Scientific QA</a> <small>2025 · CAP-CHOMPS</small><p>SmurfCat checks multilingual scientific writing for two kinds of problems. A sentence may state a false fact or express a valid claim awkwardly.</p></li>
+<li><a href="../papers/2025-on-reducing-factual-hallucinations-in-graph-to-text.html">On Reducing Factual Hallucinations in Graph-to-Text Generation Using Large Language Models</a> <small>2025 · COLING GenKG</small><p>The authors study what goes wrong when a model turns a graph of facts into prose. They compare prompts and examine unsupported statements in the resulting descriptions.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#uncertainty">Uncertainty and hallucination detection</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

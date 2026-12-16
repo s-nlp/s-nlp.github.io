@@ -2,14 +2,14 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Serelex: Search and Visualization of Semantically Similar Words · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2013-serelex.html">
-<meta name="description" content="Serelex lets users search for semantically related words and explore the relationships visually.">
+<meta name="description" content="Serelex returns a ranked list of words related to an English query and visualizes the links between them.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2013-serelex.html">
 <meta property="og:title" content="Serelex: Search and Visualization of Semantically Similar Words">
-<meta property="og:description" content="Serelex lets users search for semantically related words and explore the relationships visually.">
+<meta property="og:description" content="Serelex returns a ranked list of words related to an English query and visualizes the links between them.">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Serelex: Search and Visualization of Semantically Similar Words","url":"https://s-nlp.github.io/papers/2013-serelex.html","description":"Serelex lets users search for semantically related words and explore the relationships visually.","@type":"ScholarlyArticle","datePublished":"2013","author":[{"@type":"Person","name":"Alexander Panchenko"},{"@type":"Person","name":"Pavel Romanov"},{"@type":"Person","name":"Olga Morozova"},{"@type":"Person","name":"Hubert Naets"},{"@type":"Person","name":"Andrey Philippovich"},{"@type":"Person","name":"Alexey Romanov"},{"@type":"Person","name":"Cédrick Fairon"}],"isPartOf":{"@type":"Book","name":"Advances in Information Retrieval - 35th European Conference on IR Research, ECIR 2013, Moscow, Russia, March 24-27, 2013. Proceedings"},"identifier":"https://doi.org/10.1007/978-3-642-36973-5_97","about":["Lexical semantics","Semantic similarity and relations"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Serelex: Search and Visualization of Semantically Similar Words","url":"https://s-nlp.github.io/papers/2013-serelex.html","description":"Serelex returns a ranked list of words related to an English query and visualizes the links between them.","@type":"ScholarlyArticle","datePublished":"2013","author":[{"@type":"Person","name":"Alexander Panchenko"},{"@type":"Person","name":"Pavel Romanov"},{"@type":"Person","name":"Olga Morozova"},{"@type":"Person","name":"Hubert Naets"},{"@type":"Person","name":"Andrey Philippovich"},{"@type":"Person","name":"Alexey Romanov"},{"@type":"Person","name":"Cédrick Fairon"}],"isPartOf":{"@type":"Book","name":"Advances in Information Retrieval - 35th European Conference on IR Research, ECIR 2013, Moscow, Russia, March 24-27, 2013. Proceedings"},"identifier":"https://doi.org/10.1007/978-3-642-36973-5_97","about":["Lexical semantics","Semantic similarity and relations"],"keywords":"Serelex"}</script>
 <meta name="citation_title" content="Serelex: Search and Visualization of Semantically Similar Words">
 <meta name="citation_publication_date" content="2013">
 <meta name="citation_author" content="Alexander Panchenko">
@@ -24,14 +24,15 @@
 <meta name="citation_doi" content="10.1007/978-3-642-36973-5_97">
 <meta name="citation_firstpage" content="837">
 <meta name="citation_lastpage" content="840">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2013 – ECIR – 37 citations <span class="history">Before S-NLP</span></p><div class="shortcuts"><a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2013 – ECIR – 37 citations <span class="history">Before S-NLP</span></p><div class="shortcuts"><a href="https://doi.org/10.1007/978-3-642-36973-5_97">Original paper</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://doi.org/10.1007/978-3-642-36973-5_97">Serelex: Search and Visualization of Semantically Similar Words</a></h1>
 <p class="meta authors">Panchenko A., Romanov P., Morozova O., Naets H., Romanov A., Philippovich A., Fairon C.</p>
-<div class="overview">
+
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> Serelex returns a ranked list of words related to an English query and visualizes the links between them. Its similarity measure learns from patterns in a large text corpus.</p>
 <p><strong>Research impact.</strong> The system performed comparably to dictionary-based alternatives without depending on WordNet. In the user study, participants reported complete satisfaction with 70% of query results.</p>
 <p><strong>Potential application.</strong> A writer could explore a topic through related words, then follow one branch to find more specific vocabulary.</p>
@@ -41,6 +42,7 @@
 <figure><button type="button" class="figure-button" aria-haspopup="dialog" aria-label="Enlarge Method overview from Serelex: Search and Visualization of Semantically Related Words"><img src="../assets/highlights/explore.svg" width="1600" height="880" loading="lazy" alt="Exploring a word network"></button><figcaption><a href="https://doi.org/10.1007/978-3-642-36973-5_97">Method overview</a>. Exploring a word network.</figcaption></figure>
 </div>
 
+<p class="compare-more"><a href="../research/semantic-similarity.html">Semantic similarity and relatedness · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Panchenko A., Romanov P., Morozova O., Naets H., Romanov A., Philippovich A., Fairon C. (2013): Serelex: Search and Visualization of Semantically Similar Words. In Proceedings of the 35th European Conference on Information Retrieval (ECIR’2013). Lecture Notes in Computer Science (LNCS) vol. 7814, pp. 837-840. Springer-Verlag Berlin Heidelberg</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://api.dblp.org/v1/rec/conf/ecir/PanchenkoRMNPRF13.bib">BibTeX from DBLP</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{DBLP:conf/ecir/PanchenkoRMNPRF13,
@@ -74,7 +76,11 @@
   bibsource    = {dblp computer science bibliography, https://dblp.org}
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2016-human-and-machine-judgements-about-russian-semantic-relatedness.html">Human and Machine Judgements about Russian Semantic Relatedness</a> <small>2016 · Conference</small><p>This study used four Russian evaluation datasets to select a model for building a fifth resource, a distributional thesaurus. Human judges then assessed the words it suggested as neighbors.</p></li>
+<li><a href="../papers/2015-russe.html">RUSSE: The First International Workshop on Russian Semantic Similarity</a> <small>2015 · Conference</small><p>RUSSE introduced four benchmarks for Russian nouns at Dialogue 2015. They measure human similarity judgments, lexical relations and word association.</p></li>
+<li><a href="../papers/2012-a-semantic-similarity-measure-based-on-lexico-syntactic.html">A Semantic Similarity Measure Based on Lexico-Syntactic Patterns</a> <small>2012 · Conference</small><p>The method estimates semantic similarity using recurring combinations of words and grammatical structures. Phrases such as “instruments such as violins” provide evidence that links two terms.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../top-papers-5.html#paper-serelex">Top papers</a> <a href="../findings.html#similarity">Semantic similarity and relations</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

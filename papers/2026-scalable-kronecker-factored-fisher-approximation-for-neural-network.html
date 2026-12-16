@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scalable Kronecker-Factored Fisher Approximation for Neural Network Parameter Sensitivity · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2026-scalable-kronecker-factored-fisher-approximation-for-neural-network.html">
-<meta name="description" content="“We introduce Matrix-free Fisher Factorization (MFF), a GPU-tractable algorithm that captures both diagonal and off-diagonal dependencies without materializing the…">
+<meta name="description" content="The Fisher information matrix estimates how sensitive a network is to changes in its parameters.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2026-scalable-kronecker-factored-fisher-approximation-for-neural-network.html">
 <meta property="og:title" content="Scalable Kronecker-Factored Fisher Approximation for Neural Network Parameter Sensitivity">
-<meta property="og:description" content="“We introduce Matrix-free Fisher Factorization (MFF), a GPU-tractable algorithm that captures both diagonal and off-diagonal dependencies without materializing the…">
+<meta property="og:description" content="The Fisher information matrix estimates how sensitive a network is to changes in its parameters.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p027-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Scalable Kronecker-Factored Fisher Approximation for Neural Network Parameter Sensitivity","url":"https://s-nlp.github.io/papers/2026-scalable-kronecker-factored-fisher-approximation-for-neural-network.html","description":"“We introduce Matrix-free Fisher Factorization (MFF), a GPU-tractable algorithm that captures both diagonal and off-diagonal dependencies without materializing the…","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Chekalina, Viktoriia A."},{"@type":"Person","name":"Moskovskiy, Daniil"},{"@type":"Person","name":"Matveeva, Tatyana"},{"@type":"Person","name":"Kuznetsov, Andrey"},{"@type":"Person","name":"Frolov, Evgeny"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 43rd International Conference on Machine Learning"},"about":["Efficient NLP and active learning","Model compression and fine-tuning"],"image":"https://s-nlp.github.io/assets/figures/full/p027-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Scalable Kronecker-Factored Fisher Approximation for Neural Network Parameter Sensitivity","url":"https://s-nlp.github.io/papers/2026-scalable-kronecker-factored-fisher-approximation-for-neural-network.html","description":"The Fisher information matrix estimates how sensitive a network is to changes in its parameters.","@type":"ScholarlyArticle","datePublished":"2026","author":[{"@type":"Person","name":"Chekalina, Viktoriia A."},{"@type":"Person","name":"Moskovskiy, Daniil"},{"@type":"Person","name":"Matveeva, Tatyana"},{"@type":"Person","name":"Kuznetsov, Andrey"},{"@type":"Person","name":"Frolov, Evgeny"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 43rd International Conference on Machine Learning"},"about":["Efficient NLP and active learning","Model compression and fine-tuning"],"image":"https://s-nlp.github.io/assets/figures/full/p027-fig1.webp"}</script>
 <meta name="citation_title" content="Scalable Kronecker-Factored Fisher Approximation for Neural Network Parameter Sensitivity">
 <meta name="citation_publication_date" content="2026">
 <meta name="citation_author" content="Chekalina, Viktoriia A.">
@@ -22,14 +22,16 @@
 <meta name="citation_volume" content="306">
 <meta name="citation_firstpage" content="13381">
 <meta name="citation_lastpage" content="13399">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2026 – ICML</p><div class="shortcuts"><a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/chekalina26a/chekalina26a.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2026 – ICML</p><div class="shortcuts"><a href="https://proceedings.mlr.press/v306/chekalina26a.html">Original paper</a> <a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/chekalina26a/chekalina26a.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://proceedings.mlr.press/v306/chekalina26a.html">Scalable Kronecker-Factored Fisher Approximation for Neural Network Parameter Sensitivity</a></h1>
 <p class="meta authors">Viktoriia Chekalina, Daniil Moskovskiy, Tatyana Matveeva, Andrey Kuznetsov, Evgeny Frolov</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://proceedings.mlr.press/v306/chekalina26a.html">PMLR</a></div>
+<p>The Fisher Information Matrix (FIM) provides a principled geometric framework for parameter sensitivity in neural networks, but directly computing and using the full FIM is infeasible in high-dimensional models. As a result, most existing methods rely on diagonal approximations that discard important correlation structure. We introduce Matrix-free Fisher Factorization (MFF), a GPU-tractable algorithm that captures both diagonal and off-diagonal dependencies without materializing the full matrix. For post-training neural network layer compression, we prove that under Matrix-Variate Normal assumptions, MFF yields GFWSVD, a unique closed-form linear layer decomposition that optimally minimizes the expected second-order loss increase. Experiments on controlled numerical benchmarks with large neural networks show that GFWSVD achieves up to 50% compression while matching or exceeding state-of-the-art diagonal and activation-based baselines across most tasks, and it reliably avoids collapse in dense architectures such as Llama 3. Moreover, when used to initialize existing optimization pipelines (e.g., Dobi-SVD), GFWSVD better preserves accuracy at 40% parameter reduction in regimes where standard methods substantially degrade. Together, these results position MFF and GFWSVD as foundational algorithmic primitives for scalable, second-order-aware neural network approximation and parameter sensitivity.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> The Fisher information matrix estimates how sensitive a network is to changes in its parameters. Matrix-free Fisher Factorization captures correlations without storing the enormous full matrix.</p>
 <p><strong>Research impact.</strong> The resulting approximation helps a compression algorithm decide which combinations of weights matter most when reducing a layer’s size.</p>
 <p><strong>Potential application.</strong> An engineer could compare compressed versions of a model under a fixed memory budget.</p>
@@ -38,8 +40,8 @@
 <a class="figure-button" href="../assets/figures/full/p027-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p027-fig1.webp" alt="Different weighting schemes change which errors a low-rank approximation prioritizes."></a>
 <figcaption><a href="https://raw.githubusercontent.com/mlresearch/v306/main/assets/chekalina26a/chekalina26a.pdf#page=3">Figure 1</a>. Different weighting schemes change which errors a low-rank approximation prioritizes.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://proceedings.mlr.press/v306/chekalina26a.html">PMLR</a></div>
-<p>The Fisher Information Matrix (FIM) provides a principled geometric framework for parameter sensitivity in neural networks, but directly computing and using the full FIM is infeasible in high-dimensional models. As a result, most existing methods rely on diagonal approximations that discard important correlation structure. We introduce Matrix-free Fisher Factorization (MFF), a GPU-tractable algorithm that captures both diagonal and off-diagonal dependencies without materializing the full matrix. For post-training neural network layer compression, we prove that under Matrix-Variate Normal assumptions, MFF yields GFWSVD, a unique closed-form linear layer decomposition that optimally minimizes the expected second-order loss increase. Experiments on controlled numerical benchmarks with large neural networks show that GFWSVD achieves up to 50% compression while matching or exceeding state-of-the-art diagonal and activation-based baselines across most tasks, and it reliably avoids collapse in dense architectures such as Llama 3. Moreover, when used to initialize existing optimization pipelines (e.g., Dobi-SVD), GFWSVD better preserves accuracy at 40% parameter reduction in regimes where standard methods substantially degrade. Together, these results position MFF and GFWSVD as foundational algorithmic primitives for scalable, second-order-aware neural network approximation and parameter sensitivity.</p></section>
+
+<p class="compare-more"><a href="../research/efficient-fine-tuning.html">Model compression and efficient fine-tuning · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Viktoriia Chekalina, Daniil Moskovskiy, Tatyana Matveeva, Andrey Kuznetsov, Evgeny Frolov (2026): Scalable Kronecker-Factored Fisher Approximation for Neural Network Parameter Sensitivity. In Proceedings of the 43-rd International Conference on Machine Learning (ICML). Seoul, South Korea. PMLR</p><div class="citation-tools"><button class="bib-copy" type="button" data-origin="ICML proceedings (PMLR)" hidden>Copy BibTeX</button>
 <small>Generated from the ICML proceedings (PMLR)</small></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{snlp-2026-scalable-kronecker-factored-fisher-approximation-for-neural-network,
@@ -55,7 +57,11 @@
   url = {https://proceedings.mlr.press/v306/chekalina26a.html},
   address = {Seoul, South Korea}
 }
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2025-memory-efficient-lm-compression-using-fisher-information-from.html">Memory Efficient LM Compression using Fisher Information from Low-Rank Representations</a> <small>2025 · NLDB</small><p>The study reduces the memory needed to compress a language model by estimating which parts of its weight matrices matter most.</p></li>
+<li><a href="../papers/2023-efficient-gpt-model-pre-training-using-tensor-train.html">Efficient GPT Model Pre-training using Tensor Train Matrix Representation</a> <small>2023 · PACLIC</small><p>This study replaces large weight matrices in GPT-2 with a sequence of smaller components called a tensor train.</p></li>
+<li><a href="../papers/2023-transformers-compression.html">Transformers compression: A study of matrix decomposition methods using Fisher information</a> <small>2023 · AIST</small><p>The study compares ways of replacing large Transformer weight matrices with smaller factors. One method uses Fisher information to prioritize important parameters.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#efficiency">Model compression and fine-tuning</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

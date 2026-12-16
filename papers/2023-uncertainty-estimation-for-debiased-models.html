@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Uncertainty Estimation for Debiased Models: Does Fairness Hurt Reliability? · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2023-uncertainty-estimation-for-debiased-models.html">
-<meta name="description" content="The study tests how debiasing a model interacts with uncertainty estimates used to assess the reliability of its predictions.">
+<meta name="description" content="Can a model still recognize its own mistakes after an intervention to reduce bias? The authors combine debiasing methods with uncertainty estimators.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2023-uncertainty-estimation-for-debiased-models.html">
 <meta property="og:title" content="Uncertainty Estimation for Debiased Models: Does Fairness Hurt Reliability?">
-<meta property="og:description" content="The study tests how debiasing a model interacts with uncertainty estimates used to assess the reliability of its predictions.">
+<meta property="og:description" content="Can a model still recognize its own mistakes after an intervention to reduce bias? The authors combine debiasing methods with uncertainty estimators.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p129-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Uncertainty Estimation for Debiased Models: Does Fairness Hurt Reliability?","url":"https://s-nlp.github.io/papers/2023-uncertainty-estimation-for-debiased-models.html","description":"The study tests how debiasing a model interacts with uncertainty estimates used to assess the reliability of its predictions.","@type":"ScholarlyArticle","datePublished":"2023","author":[{"@type":"Person","name":"Kuzmin, Gleb"},{"@type":"Person","name":"Vazhentsev, Artem"},{"@type":"Person","name":"Shelmanov, Artem"},{"@type":"Person","name":"Han, Xudong"},{"@type":"Person","name":"Suster, Simon"},{"@type":"Person","name":"Panov, Maxim"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Baldwin, Timothy"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 13th International Joint Conference on Natural Language Processing and the 3rd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)"},"identifier":"https://doi.org/10.18653/v1/2023.ijcnlp-main.48","about":["Factuality and uncertainty estimation","Uncertainty and hallucination detection"],"sameAs":"https://aclanthology.org/2023.ijcnlp-main.48/","image":"https://s-nlp.github.io/assets/figures/full/p129-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Uncertainty Estimation for Debiased Models: Does Fairness Hurt Reliability?","url":"https://s-nlp.github.io/papers/2023-uncertainty-estimation-for-debiased-models.html","description":"Can a model still recognize its own mistakes after an intervention to reduce bias? The authors combine debiasing methods with uncertainty estimators.","@type":"ScholarlyArticle","datePublished":"2023","author":[{"@type":"Person","name":"Kuzmin, Gleb"},{"@type":"Person","name":"Vazhentsev, Artem"},{"@type":"Person","name":"Shelmanov, Artem"},{"@type":"Person","name":"Han, Xudong"},{"@type":"Person","name":"Suster, Simon"},{"@type":"Person","name":"Panov, Maxim"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Baldwin, Timothy"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 13th International Joint Conference on Natural Language Processing and the 3rd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (Volume 1: Long Papers)"},"identifier":"https://doi.org/10.18653/v1/2023.ijcnlp-main.48","about":["Factuality and uncertainty estimation","Uncertainty and hallucination detection"],"sameAs":"https://aclanthology.org/2023.ijcnlp-main.48/","image":"https://s-nlp.github.io/assets/figures/full/p129-fig1.webp"}</script>
 <meta name="citation_title" content="Uncertainty Estimation for Debiased Models: Does Fairness Hurt Reliability?">
 <meta name="citation_publication_date" content="2023">
 <meta name="citation_author" content="Kuzmin, Gleb">
@@ -25,15 +25,16 @@
 <meta name="citation_doi" content="10.18653/v1/2023.ijcnlp-main.48">
 <meta name="citation_firstpage" content="744">
 <meta name="citation_lastpage" content="770">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2023.ijcnlp-main.48.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2023 – AACL</p><div class="shortcuts"><a href="https://aclanthology.org/2023.ijcnlp-main.48.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2023 – AACL</p><div class="shortcuts"><a href="https://aclanthology.org/2023.ijcnlp-main.48/">Original paper</a> <a href="https://aclanthology.org/2023.ijcnlp-main.48.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/2023.ijcnlp-main.48/">Uncertainty Estimation for Debiased Models: Does Fairness Hurt Reliability?</a></h1>
 <p class="meta authors">Kuzmin, G., Vazhentsev, A., Shelmanov, A., Han, X., Suster, S., Panov, M., Panchenko, A. and Baldwin, T.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2023.ijcnlp-main.48/">ACL Anthology</a></div>
+<p>When deploying a machine learning model, one should aim not only to optimize performance metrics such as accuracy but also care about model fairness and reliability. Fairness means that the model is prevented from learning spurious correlations between a target variable and socio-economic attributes, and is generally achieved by applying debiasing techniques. Model reliability stems from the ability to determine whether we can trust model predictions for the given data. This can be achieved using uncertainty estimation (UE) methods. Debiasing and UE techniques potentially interfere with each other, raising the question of whether we can achieve both reliability and fairness at the same time. This work aims to answer this question empirically based on an extensive series of experiments combining state-of-the-art UE and debiasing methods, and examining the impact on model performance, fairness, and reliability.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> Can a model still recognize its own mistakes after an intervention to reduce bias? The authors combine debiasing methods with uncertainty estimators.</p>
 <p><strong>Research impact.</strong> The comparisons examine fairness, predictive performance and the reliability of confidence scores together. Improvement on one measure alone leaves the other two open.</p>
 <p><strong>Potential application.</strong> An evaluator could check which groups receive the most deferred decisions after a model update.</p>
@@ -42,8 +43,8 @@
 <a class="figure-button" href="../assets/figures/full/p129-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p129-fig1.webp" alt="The plot compares fairness with the quality of decisions about when to abstain."></a>
 <figcaption><a href="https://aclanthology.org/2023.ijcnlp-main.48.pdf#page=4">Figure 1</a>. The plot compares fairness with the quality of decisions about when to abstain.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2023.ijcnlp-main.48/">ACL Anthology</a></div>
-<p>When deploying a machine learning model, one should aim not only to optimize performance metrics such as accuracy but also care about model fairness and reliability. Fairness means that the model is prevented from learning spurious correlations between a target variable and socio-economic attributes, and is generally achieved by applying debiasing techniques. Model reliability stems from the ability to determine whether we can trust model predictions for the given data. This can be achieved using uncertainty estimation (UE) methods. Debiasing and UE techniques potentially interfere with each other, raising the question of whether we can achieve both reliability and fairness at the same time. This work aims to answer this question empirically based on an extensive series of experiments combining state-of-the-art UE and debiasing methods, and examining the impact on model performance, fairness, and reliability.</p></section>
+
+<p class="compare-more"><a href="../research/hallucination-detection.html">Hallucination detection and uncertainty estimation · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Kuzmin, G., Vazhentsev, A., Shelmanov, A., Han, X., Suster, S., Panov, M., Panchenko, A. and Baldwin, T. (2023): Uncertainty Estimation for Debiased Models: Does Fairness Hurt Reliability?. In Proceedings of the 13th International Joint Conference on Natural Language Processing and the 3rd Conference of the Asia-Pacific Chapter of the Association for Computational Linguistics (AACL-IJCNLP). Nusa Dua, Bali, Indonesia. Association for Computational Linguistics</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2023.ijcnlp-main.48.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{kuzmin-etal-2023-uncertainty,
@@ -73,7 +74,11 @@
     pages = "744--770"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2023-efficient-out-of-domain-detection-for-sequence.html">Efficient Out-of-Domain Detection for Sequence to Sequence Models</a> <small>2023 · Findings of ACL</small><p>The study estimated whether an input resembles a sequence-to-sequence model’s training data. It used the density of learned representations to flag unfamiliar examples without running a separate ensemble of models.</p></li>
+<li><a href="../papers/2023-hybrid-uncertainty-quantification-for-selective-text-classification.html">Hybrid Uncertainty Quantification for Selective Text Classification in Ambiguous Tasks</a> <small>2023 · ACL</small><p>Hybrid Uncertainty Quantification combines two signals that can make a classifier unreliable. The model may have seen too few similar examples, or people may disagree about the correct label.</p></li>
+<li><a href="../papers/2022-uncertainty-estimation-of-transformer-predictions-for-misclassificatio.html">Uncertainty Estimation of Transformer Predictions for Misclassification Detection</a> <small>2022 · ACL-22</small><p>The study compared error detectors for text classification and named entity recognition. One method combines spectral normalization with Mahalanobis distance, which measures how unusual a representation is relative to each class.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#uncertainty">Uncertainty and hallucination detection</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

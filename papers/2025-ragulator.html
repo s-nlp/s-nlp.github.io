@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RAGulator: Effective RAG for Regulatory Question Answering · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2025-ragulator.html">
-<meta name="description" content="“Our proposed method employs a lightweight BM25 pre-filtering in retrieving relevant passages.”">
+<meta name="description" content="RAGulator answers questions about regulations by finding relevant passages before drafting a response.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2025-ragulator.html">
 <meta property="og:title" content="RAGulator: Effective RAG for Regulatory Question Answering">
-<meta property="og:description" content="“Our proposed method employs a lightweight BM25 pre-filtering in retrieving relevant passages.”">
+<meta property="og:description" content="RAGulator answers questions about regulations by finding relevant passages before drafting a response.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p084-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"RAGulator: Effective RAG for Regulatory Question Answering","url":"https://s-nlp.github.io/papers/2025-ragulator.html","description":"“Our proposed method employs a lightweight BM25 pre-filtering in retrieving relevant passages.”","@type":"ScholarlyArticle","datePublished":"2025","author":[{"@type":"Person","name":"Aushev, Islam"},{"@type":"Person","name":"Kratkov, Egor"},{"@type":"Person","name":"Nikolaev, Evgenii"},{"@type":"Person","name":"Glinskii, Andrei"},{"@type":"Person","name":"Krikunov, Vasilii"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Konovalov, Vasily"},{"@type":"Person","name":"Belikova, Julia"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 1st Regulatory NLP Workshop (RegNLP 2025)"},"about":["Retrieval and question answering","Adaptive retrieval"],"sameAs":"https://aclanthology.org/2025.regnlp-1.18/","image":"https://s-nlp.github.io/assets/figures/full/p084-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"RAGulator: Effective RAG for Regulatory Question Answering","url":"https://s-nlp.github.io/papers/2025-ragulator.html","description":"RAGulator answers questions about regulations by finding relevant passages before drafting a response.","@type":"ScholarlyArticle","datePublished":"2025","author":[{"@type":"Person","name":"Aushev, Islam"},{"@type":"Person","name":"Kratkov, Egor"},{"@type":"Person","name":"Nikolaev, Evgenii"},{"@type":"Person","name":"Glinskii, Andrei"},{"@type":"Person","name":"Krikunov, Vasilii"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Konovalov, Vasily"},{"@type":"Person","name":"Belikova, Julia"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 1st Regulatory NLP Workshop (RegNLP 2025)"},"about":["Retrieval and question answering","Adaptive retrieval"],"sameAs":"https://aclanthology.org/2025.regnlp-1.18/","image":"https://s-nlp.github.io/assets/figures/full/p084-fig1.webp"}</script>
 <meta name="citation_title" content="RAGulator: Effective RAG for Regulatory Question Answering">
 <meta name="citation_publication_date" content="2025">
 <meta name="citation_author" content="Aushev, Islam">
@@ -24,15 +24,16 @@
 <meta name="citation_conference_title" content="Proceedings of the 1st Regulatory NLP Workshop (RegNLP 2025)">
 <meta name="citation_firstpage" content="114">
 <meta name="citation_lastpage" content="120">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2025.regnlp-1.18.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2025 – COLING RIRAG</p><div class="shortcuts"><a href="https://aclanthology.org/2025.regnlp-1.18.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2025 – COLING RIRAG</p><div class="shortcuts"><a href="https://aclanthology.org/2025.regnlp-1.18/">Original paper</a> <a href="https://aclanthology.org/2025.regnlp-1.18.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/2025.regnlp-1.18/">RAGulator: Effective RAG for Regulatory Question Answering</a></h1>
 <p class="meta authors">Islam Aushev, Egor Kratkov, Evgenii Nikolaev, Andrei Glinskii, Vasilii Krikunov, Alexander Panchenko, Vasily Konovalov, and Julia Belikova.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2025.regnlp-1.18/">ACL Anthology</a></div>
+<p>Regulatory Natural Language Processing (RegNLP) is a multidisciplinary domain focused on facilitating access to and comprehension of regulatory regulations and requirements. This paper outlines our strategy for creating a system to address the Regulatory Information Retrieval and Answer Generation (RIRAG) challenge, which was conducted during the RegNLP 2025 Workshop. The objective of this competition is to design a system capable of efficiently extracting pertinent passages from regulatory texts (ObliQA) and subsequently generating accurate, cohesive responses to inquiries related to compliance and obligations. Our proposed method employs a lightweight BM25 pre-filtering in retrieving relevant passages. This technique efficiently shortlisting candidates for subsequent processing with Transformer-based embeddings, thereby optimizing the use of resources.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> RAGulator answers questions about regulations by finding relevant passages before drafting a response.</p>
 <p><strong>Research impact.</strong> A fast word-matching search narrows the list of passages that a more expensive neural model needs to compare.</p>
 <p><strong>Potential application.</strong> A compliance analyst could start with a question in everyday language and inspect the provisions behind the answer.</p>
@@ -41,8 +42,8 @@
 <a class="figure-button" href="../assets/figures/full/p084-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p084-fig1.webp" alt="The retrieval stage selects regulatory passages for the answer generator."></a>
 <figcaption><a href="https://aclanthology.org/2025.regnlp-1.18.pdf#page=7">Figure 1</a>. The retrieval stage selects regulatory passages for the answer generator.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2025.regnlp-1.18/">ACL Anthology</a></div>
-<p>Regulatory Natural Language Processing (RegNLP) is a multidisciplinary domain focused on facilitating access to and comprehension of regulatory regulations and requirements. This paper outlines our strategy for creating a system to address the Regulatory Information Retrieval and Answer Generation (RIRAG) challenge, which was conducted during the RegNLP 2025 Workshop. The objective of this competition is to design a system capable of efficiently extracting pertinent passages from regulatory texts (ObliQA) and subsequently generating accurate, cohesive responses to inquiries related to compliance and obligations. Our proposed method employs a lightweight BM25 pre-filtering in retrieving relevant passages. This technique efficiently shortlisting candidates for subsequent processing with Transformer-based embeddings, thereby optimizing the use of resources.</p></section>
+
+<p class="compare-more"><a href="../research/adaptive-retrieval.html">Adaptive retrieval for question answering · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Islam Aushev, Egor Kratkov, Evgenii Nikolaev, Andrei Glinskii, Vasilii Krikunov, Alexander Panchenko, Vasily Konovalov, and Julia Belikova. (2025): RAGulator: Effective RAG for Regulatory Question Answering. In Proceedings of the 1st Regulatory NLP Workshop (RegNLP 2025), pages 114–120, Abu Dhabi, UAE. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2025.regnlp-1.18.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{aushev-etal-2025-ragulator,
@@ -68,7 +69,10 @@
     pages = "114--120"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2025-tabaqa-at-semeval-2025-task-8.html">TabaQA at SemEval-2025 Task 8: Column Augmented Generation for Question Answering over Tabular Data</a> <small>2025 · SemEval</small><p>TabaQA first selects the table columns relevant to a question. A language model drafts an answer using those columns and then revises it.</p></li>
+<li><a href="../papers/2024-efficient-answer-retrieval-system-ears.html">Efficient Answer Retrieval System (EARS): Combining Local DB Search and Web Search for Generative QA</a> <small>2024 · EMNLP</small><p>EARS combines search over a local knowledge base with answers generated from retrieved passages. The authors evaluate whether the answers work when spoken aloud.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#retrieval">Adaptive retrieval</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

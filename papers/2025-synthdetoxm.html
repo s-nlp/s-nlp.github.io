@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SynthDetoxM: Modern LLMs are Few-Shot Parallel Detoxification Data Annotators · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2025-synthdetoxm.html">
-<meta name="description" content="“In this work, we introduce a pipeline for the generation of multilingual parallel detoxification data.”">
+<meta name="description" content="SynthDetoxM uses language models to create pairs of offensive sentences and neutral rewrites in multiple languages.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2025-synthdetoxm.html">
 <meta property="og:title" content="SynthDetoxM: Modern LLMs are Few-Shot Parallel Detoxification Data Annotators">
-<meta property="og:description" content="“In this work, we introduce a pipeline for the generation of multilingual parallel detoxification data.”">
+<meta property="og:description" content="SynthDetoxM uses language models to create pairs of offensive sentences and neutral rewrites in multiple languages.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p063-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"SynthDetoxM: Modern LLMs are Few-Shot Parallel Detoxification Data Annotators","url":"https://s-nlp.github.io/papers/2025-synthdetoxm.html","description":"“In this work, we introduce a pipeline for the generation of multilingual parallel detoxification data.”","@type":"ScholarlyArticle","datePublished":"2025","author":[{"@type":"Person","name":"Moskovskiy, Daniil"},{"@type":"Person","name":"Sushko, Nikita"},{"@type":"Person","name":"Pletenev, Sergey"},{"@type":"Person","name":"Tutubalina, Elena"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)"},"identifier":"https://doi.org/10.18653/v1/2025.naacl-long.294","about":["Text style transfer and moderation","Text detoxification"],"sameAs":"https://aclanthology.org/2025.naacl-long.294/","image":"https://s-nlp.github.io/assets/figures/full/p063-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"SynthDetoxM: Modern LLMs are Few-Shot Parallel Detoxification Data Annotators","url":"https://s-nlp.github.io/papers/2025-synthdetoxm.html","description":"SynthDetoxM uses language models to create pairs of offensive sentences and neutral rewrites in multiple languages.","@type":"ScholarlyArticle","datePublished":"2025","author":[{"@type":"Person","name":"Moskovskiy, Daniil"},{"@type":"Person","name":"Sushko, Nikita"},{"@type":"Person","name":"Pletenev, Sergey"},{"@type":"Person","name":"Tutubalina, Elena"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 2025 Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics: Human Language Technologies (Volume 1: Long Papers)"},"identifier":"https://doi.org/10.18653/v1/2025.naacl-long.294","about":["Text style transfer and moderation","Text detoxification"],"sameAs":"https://aclanthology.org/2025.naacl-long.294/","keywords":"SynthDetoxM","image":"https://s-nlp.github.io/assets/figures/full/p063-fig1.webp"}</script>
 <meta name="citation_title" content="SynthDetoxM: Modern LLMs are Few-Shot Parallel Detoxification Data Annotators">
 <meta name="citation_publication_date" content="2025">
 <meta name="citation_author" content="Moskovskiy, Daniil">
@@ -23,15 +23,16 @@
 <meta name="citation_isbn" content="979-8-89176-189-6">
 <meta name="citation_firstpage" content="5714">
 <meta name="citation_lastpage" content="5733">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2025.naacl-long.294.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2025 – NAACL</p><div class="shortcuts"><a href="https://aclanthology.org/2025.naacl-long.294.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="../resources.html#synthdetoxm">Resources</a></div></div>
+<div class="paper-heading"><p class="meta">2025 – NAACL</p><div class="shortcuts"><a href="https://aclanthology.org/2025.naacl-long.294/">Original paper</a> <a href="https://aclanthology.org/2025.naacl-long.294.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a> <a href="https://huggingface.co/datasets/s-nlp/synthdetoxm">Dataset</a> <a href="https://github.com/s-nlp/synthdetoxm">GitHub</a></div></div>
 <h1><a href="https://aclanthology.org/2025.naacl-long.294/">SynthDetoxM: Modern LLMs are Few-Shot Parallel Detoxification Data Annotators</a></h1>
 <p class="meta authors">Daniil Moskovskiy, Nikita Sushko, Sergey Pletenev, Elena Tutubalina, Alexander Panchenko</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2025.naacl-long.294/">ACL Anthology</a></div>
+<p>Existing approaches to multilingual text detoxification are hampered by the scarcity of parallel multilingual datasets. In this work, we introduce a pipeline for the generation of multilingual parallel detoxification data. We also introduce SynthDetoxM, a manually collected and synthetically generated multilingual parallel text detoxification dataset comprising 16,000 high-quality detoxification sentence pairs across German, French, Spanish and Russian. The data was sourced from different toxicity evaluation datasets and then rewritten with nine modern open-source LLMs in few-shot setting. Our experiments demonstrate that models trained on the produced synthetic datasets have superior performance to those trained on the human-annotated MultiParaDetox dataset even in data limited setting. Models trained on SynthDetoxM outperform all evaluated LLMs in few-shot setting. We release our dataset and code to help further research in multilingual text detoxification.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> SynthDetoxM uses language models to create pairs of offensive sentences and neutral rewrites in multiple languages.</p>
 <p><strong>Research impact.</strong> Models trained on the resulting examples outperformed the tested models given only a few examples in their prompts.</p>
 <p><strong>Potential application.</strong> A team with limited annotation funds could generate candidate pairs and ask native speakers to review a sample.</p>
@@ -40,8 +41,8 @@
 <a class="figure-button" href="../assets/figures/full/p063-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p063-fig1.webp" alt="The pipeline collects source texts and generates neutral alternatives."></a>
 <figcaption><a href="https://aclanthology.org/2025.naacl-long.294.pdf#page=2">Figure 1</a>. The pipeline collects source texts and generates neutral alternatives.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2025.naacl-long.294/">ACL Anthology</a></div>
-<p>Existing approaches to multilingual text detoxification are hampered by the scarcity of parallel multilingual datasets. In this work, we introduce a pipeline for the generation of multilingual parallel detoxification data. We also introduce SynthDetoxM, a manually collected and synthetically generated multilingual parallel text detoxification dataset comprising 16,000 high-quality detoxification sentence pairs across German, French, Spanish and Russian. The data was sourced from different toxicity evaluation datasets and then rewritten with nine modern open-source LLMs in few-shot setting. Our experiments demonstrate that models trained on the produced synthetic datasets have superior performance to those trained on the human-annotated MultiParaDetox dataset even in data limited setting. Models trained on SynthDetoxM outperform all evaluated LLMs in few-shot setting. We release our dataset and code to help further research in multilingual text detoxification.</p></section>
+
+<p class="compare-more"><a href="../research/text-detoxification.html">Text detoxification · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Daniil Moskovskiy, Nikita Sushko, Sergey Pletenev, Elena Tutubalina, Alexander Panchenko (2025): SynthDetoxM: Modern LLMs are Few-Shot Parallel Detoxification Data Annotators. In Proceedings of the NAACL-2025 Annual Conference of the Nations of the Americas Chapter of the Association for Computational Linguistics. Albuquerque, NM, USA. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2025.naacl-long.294.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{moskovskiy-etal-2025-synthdetoxm,
@@ -65,9 +66,13 @@
     ISBN = "979-8-89176-189-6"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2024-multiparadetox.html">MultiParaDetox: Extending Text Detoxification with Parallel Data to New Languages</a> <small>2024 · NAACL</small><p>MultiParaDetox extends a crowdsourcing process for pairing offensive sentences with neutral rewrites to several languages.</p></li>
+<li><a href="../papers/2022-paradetox.html">ParaDetox: Detoxification with Parallel Data</a> <small>2022 · ACL-22</small><p>ParaDetox pairs 12,610 offensive English sentences with 20,437 neutral rewrites. Separate groups of annotators proposed edits, checked whether the meaning survived and assessed the remaining toxicity.</p></li>
+<li><a href="../papers/2024-llms-to-replace-crowdsourcing-for-parallel-data-creation.html">LLMs to Replace Crowdsourcing For Parallel Data Creation: The Case of Text Detoxification</a> <small>2024 · Findings of EMNLP</small><p>The authors test whether open language models can produce pairs of offensive sentences and neutral paraphrases normally collected from crowd workers.</p></li></ul></section>
 </article>
-<div class="explore"><a href="../findings.html#detox">Text detoxification</a> <a href="../publications.html">All publications</a></div>
+<div class="explore"><a href="../resources.html#synthdetoxm">Resources</a> <a href="../findings.html#detox">Text detoxification</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">
   <div class="viewer-panel">
     <div class="viewer-bar"><strong id="viewer-title"></strong><button type="button" id="viewer-zoom">Actual size</button><button type="button" id="viewer-close" autofocus>Close</button></div>

@@ -66,6 +66,8 @@ class ReadingLists(HTMLParser):
             self.count += 1
             self.linked = False
         if tag == 'a':
+            # The displayed link leads to our summary. Classify by edition as before.
+            url = attrs.get('data-source', url)
             if not self.subtopic or urlsplit(url).scheme not in ('http', 'https') or not urlsplit(url).hostname:
                 raise ValueError(f'Invalid paper link or missing subtopic in {self.topic}: {url}')
             key = paper_key(url)

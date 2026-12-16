@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>PAN 2024 Multilingual TextDetox: Exploring Cross-lingual Transfer Using Large Language Models · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2024-pan-2024-multilingual-textdetox.html">
-<meta name="description" content="“This work explores various approaches to building a multilingual solution for different languages, with an emphasis on 9 languages in the Multilingual Text…">
+<meta name="description" content="This PAN submission compares training multilingual rewriting models on different combinations of real and synthetic data.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2024-pan-2024-multilingual-textdetox.html">
 <meta property="og:title" content="PAN 2024 Multilingual TextDetox: Exploring Cross-lingual Transfer Using Large Language Models">
-<meta property="og:description" content="“This work explores various approaches to building a multilingual solution for different languages, with an emphasis on 9 languages in the Multilingual Text…">
+<meta property="og:description" content="This PAN submission compares training multilingual rewriting models on different combinations of real and synthetic data.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p113-table1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"PAN 2024 Multilingual TextDetox: Exploring Cross-lingual Transfer Using Large Language Models","url":"https://s-nlp.github.io/papers/2024-pan-2024-multilingual-textdetox.html","description":"“This work explores various approaches to building a multilingual solution for different languages, with an emphasis on 9 languages in the Multilingual Text…","@type":"ScholarlyArticle","datePublished":"2024","author":[{"@type":"Person","name":"Vitaly Protasov"}],"isPartOf":{"@type":"Book","name":"Working Notes of the Conference and Labs of the Evaluation Forum (CLEF 2024), Grenoble, France, 9-12 September, 2024"},"about":["Text style transfer and moderation","Text detoxification"],"image":"https://s-nlp.github.io/assets/figures/full/p113-table1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"PAN 2024 Multilingual TextDetox: Exploring Cross-lingual Transfer Using Large Language Models","url":"https://s-nlp.github.io/papers/2024-pan-2024-multilingual-textdetox.html","description":"This PAN submission compares training multilingual rewriting models on different combinations of real and synthetic data.","@type":"ScholarlyArticle","datePublished":"2024","author":[{"@type":"Person","name":"Vitaly Protasov"}],"isPartOf":{"@type":"Book","name":"Working Notes of the Conference and Labs of the Evaluation Forum (CLEF 2024), Grenoble, France, 9-12 September, 2024"},"about":["Text style transfer and moderation","Text detoxification"],"image":"https://s-nlp.github.io/assets/figures/full/p113-table1.webp"}</script>
 <meta name="citation_title" content="PAN 2024 Multilingual TextDetox: Exploring Cross-lingual Transfer Using Large Language Models">
 <meta name="citation_publication_date" content="2024">
 <meta name="citation_author" content="Vitaly Protasov">
@@ -18,14 +18,16 @@
 <meta name="citation_volume" content="3740">
 <meta name="citation_firstpage" content="2852">
 <meta name="citation_lastpage" content="2857">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2024 – CLEF CEUR-WS</p><div class="shortcuts"><a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2024 – CLEF CEUR-WS</p><div class="shortcuts"><a href="https://ceur-ws.org/Vol-3740/paper-274.pdf">Original paper</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://ceur-ws.org/Vol-3740/paper-274.pdf">PAN 2024 Multilingual TextDetox: Exploring Cross-lingual Transfer Using Large Language Models</a></h1>
 <p class="meta authors">Vitaly Protasov</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://ceur-ws.org/Vol-3740/paper-274.pdf">Source</a></div>
+<p>Text detoxification is a text-to-text generation task that relies on available data for experiments. In recent years, this task has primarily focused on well-resourced languages while neglecting lower-resource languages. This work explores various approaches to building a multilingual solution for different languages, with an emphasis on 9 languages in the Multilingual Text Detoxification Task at PAN 2024. Throughout the experiments, we consider not only different model types but also employ fine-tuning on various combinations of datasets. As a result, we achieve third place in human evaluation and show promising progress towards developing a multilingual solution for the text detoxification task using large language models such as mT0 and XGLM. We also observe that fine-tuning on combinations of relatively similar languages is a promising direction—especially when real data for some languages is lacking.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> This PAN submission compares training multilingual rewriting models on different combinations of real and synthetic data.</p>
 <p><strong>Research impact.</strong> Combining data from related languages showed promise when a language had few examples of its own.</p>
 <p><strong>Potential application.</strong> A team expanding a writing assistant could test which existing language collection offers the most useful starting point.</p>
@@ -34,8 +36,8 @@
 <a class="figure-button" href="../assets/figures/full/p113-table1.webp" aria-label="Enlarge Table 1"><img src="../assets/figures/full/p113-table1.webp" alt="The results compare models trained on different mixtures of language data."></a>
 <figcaption><a href="https://ceur-ws.org/Vol-3740/paper-274.pdf#page=3">Table 1</a>. The results compare models trained on different mixtures of language data.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://ceur-ws.org/Vol-3740/paper-274.pdf">Source</a></div>
-<p>Text detoxification is a text-to-text generation task that relies on available data for experiments. In recent years, this task has primarily focused on well-resourced languages while neglecting lower-resource languages. This work explores various approaches to building a multilingual solution for different languages, with an emphasis on 9 languages in the Multilingual Text Detoxification Task at PAN 2024. Throughout the experiments, we consider not only different model types but also employ fine-tuning on various combinations of datasets. As a result, we achieve third place in human evaluation and show promising progress towards developing a multilingual solution for the text detoxification task using large language models such as mT0 and XGLM. We also observe that fine-tuning on combinations of relatively similar languages is a promising direction—especially when real data for some languages is lacking.</p></section>
+
+<p class="compare-more"><a href="../research/text-detoxification.html">Text detoxification · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Vitaly Protasov (2024): PAN 2024 Multilingual TextDetox: Exploring Cross-lingual Transfer Using Large Language Models. Working Notes of the Conference and Labs of the Evaluation Forum (CLEF 2024). Edited by Guglielmo Faggioli, Nicola Ferro, Petra Galuščáková, Alba García Seco de Herrera. pp. 2852-2857. CEUR-WS. Grenoble, France</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://api.dblp.org/v1/rec/conf/clef/Protasov24.bib">BibTeX from DBLP</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{DBLP:conf/clef/Protasov24,
@@ -59,7 +61,11 @@
   bibsource    = {dblp computer science bibliography, https://dblp.org}
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2025-nikita-sushko-at-textdetox-clef-2025.html">nikita.sushko at TextDetox CLEF 2025: Exploring A Sage-T5-Like Approach For Text Detoxification</a> <small>2025 · CLEF CEUR-WS</small><p>This TextDetox system combines training for paraphrasing, toxicity detection and preservation of meaning. Synthetic examples supplement scarce annotations across 15 languages.</p></li>
+<li><a href="../papers/2024-smurfcat-at-pan-2024-textdetox.html">SmurfCat at PAN 2024 TextDetox: Alignment of Multilingual Transformers for Text Detoxification</a> <small>2024 · CLEF CEUR-WS</small><p>The SmurfCat team trained multilingual models to remove offensive language while retaining the original message.</p></li>
+<li><a href="../papers/2024-somethingawful-at-pan-2024-textdetox.html">SomethingAwful at PAN 2024 TextDetox: Uncensored Llama 3 Helps to Censor Better</a> <small>2024 · CLEF CEUR-WS</small><p>The SomethingAwful team investigates how a Llama 3 model responds when asked to rewrite offensive text in several languages.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#detox">Text detoxification</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

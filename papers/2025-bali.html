@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BALI: Enhancing Biomedical Language Representations through Knowledge Graph and Language Model Alignment · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2025-bali.html">
-<meta name="description" content="BALI pretrains biomedical knowledge graph and language representations jointly.">
+<meta name="description" content="BALI teaches a biomedical model to connect passages from PubMed abstracts with nearby facts in a knowledge graph.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2025-bali.html">
 <meta property="og:title" content="BALI: Enhancing Biomedical Language Representations through Knowledge Graph and Language Model Alignment">
-<meta property="og:description" content="BALI pretrains biomedical knowledge graph and language representations jointly.">
+<meta property="og:description" content="BALI teaches a biomedical model to connect passages from PubMed abstracts with nearby facts in a knowledge graph.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p089-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"BALI: Enhancing Biomedical Language Representations through Knowledge Graph and Language Model Alignment","url":"https://s-nlp.github.io/papers/2025-bali.html","description":"BALI pretrains biomedical knowledge graph and language representations jointly.","@type":"ScholarlyArticle","datePublished":"2025","author":[{"@type":"Person","name":"Andrey Sakhovskiy"},{"@type":"Person","name":"Elena Tutubalina"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 48th International ACM SIGIR Conference on Research and Development in Information Retrieval, SIGIR 2025, Padua, Italy, July 13-18, 2025"},"identifier":"https://doi.org/10.1145/3726302.3729901","about":["Information extraction and applied NLP","Biomedical and clinical NLP"],"image":"https://s-nlp.github.io/assets/figures/full/p089-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"BALI: Enhancing Biomedical Language Representations through Knowledge Graph and Language Model Alignment","url":"https://s-nlp.github.io/papers/2025-bali.html","description":"BALI teaches a biomedical model to connect passages from PubMed abstracts with nearby facts in a knowledge graph.","@type":"ScholarlyArticle","datePublished":"2025","author":[{"@type":"Person","name":"Andrey Sakhovskiy"},{"@type":"Person","name":"Elena Tutubalina"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 48th International ACM SIGIR Conference on Research and Development in Information Retrieval, SIGIR 2025, Padua, Italy, July 13-18, 2025"},"identifier":"https://doi.org/10.1145/3726302.3729901","about":["Information extraction and applied NLP","Biomedical and clinical NLP"],"keywords":"BALI","image":"https://s-nlp.github.io/assets/figures/full/p089-fig1.webp"}</script>
 <meta name="citation_title" content="BALI: Enhancing Biomedical Language Representations through Knowledge Graph and Language Model Alignment">
 <meta name="citation_publication_date" content="2025">
 <meta name="citation_author" content="Andrey Sakhovskiy">
@@ -19,14 +19,16 @@
 <meta name="citation_doi" content="10.1145/3726302.3729901">
 <meta name="citation_firstpage" content="1152">
 <meta name="citation_lastpage" content="1164">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2025 – SIGIR</p><div class="shortcuts"><a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2025 – SIGIR</p><div class="shortcuts"><a href="https://doi.org/10.1145/3726302.3729901">Original paper</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://doi.org/10.1145/3726302.3729901">BALI: Enhancing Biomedical Language Representations through Knowledge Graph and Language Model Alignment</a></h1>
 <p class="meta authors">Andrey Sakhovskiy, Elena Tutubalina</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://arxiv.org/abs/2509.07588">arXiv preprint</a></div>
+<p>In recent years, there has been substantial progress in using pretrained Language Models (LMs) on a range of tasks aimed at improving the understanding of biomedical texts. Nonetheless, existing biomedical LLMs show limited comprehension of complex, domain-specific concept structures and the factual information encoded in biomedical Knowledge Graphs (KGs). In this work, we propose BALI (Biomedical Knowledge Graph and Language Model Alignment), a novel joint LM and KG pre-training method that augments an LM with external knowledge by the simultaneous learning of a dedicated KG encoder and aligning the representations of both the LM and the graph. For a given textual sequence, we link biomedical concept mentions to the Unified Medical Language System (UMLS) KG and utilize local KG subgraphs as cross-modal positive samples for these mentions. Our empirical findings indicate that implementing our method on several leading biomedical LMs, such as PubMedBERT and BioLinkBERT, improves their performance on a range of language understanding tasks and the quality of entity representations, even with minimal pre-training on a small alignment dataset sourced from PubMed scientific abstracts.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> BALI teaches a biomedical model to connect passages from PubMed abstracts with nearby facts in a knowledge graph.</p>
 <p><strong>Research impact.</strong> Even a small collection of aligned examples improved how the model represented entities and performed on language understanding tasks.</p>
 <p><strong>Potential application.</strong> A literature search tool could use the representation to connect mentions of the same biomedical concept across articles.</p>
@@ -35,8 +37,8 @@
 <a class="figure-button" href="../assets/figures/full/p089-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p089-fig1.webp" alt="Relevant sections of a knowledge graph are paired with biomedical text during training."></a>
 <figcaption><a href="https://arxiv.org/pdf/2509.07588#page=4">Figure 1</a>. Relevant sections of a knowledge graph are paired with biomedical text during training.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://arxiv.org/abs/2509.07588">arXiv preprint</a></div>
-<p>In recent years, there has been substantial progress in using pretrained Language Models (LMs) on a range of tasks aimed at improving the understanding of biomedical texts. Nonetheless, existing biomedical LLMs show limited comprehension of complex, domain-specific concept structures and the factual information encoded in biomedical Knowledge Graphs (KGs). In this work, we propose BALI (Biomedical Knowledge Graph and Language Model Alignment), a novel joint LM and KG pre-training method that augments an LM with external knowledge by the simultaneous learning of a dedicated KG encoder and aligning the representations of both the LM and the graph. For a given textual sequence, we link biomedical concept mentions to the Unified Medical Language System (UMLS) KG and utilize local KG subgraphs as cross-modal positive samples for these mentions. Our empirical findings indicate that implementing our method on several leading biomedical LMs, such as PubMedBERT and BioLinkBERT, improves their performance on a range of language understanding tasks and the quality of entity representations, even with minimal pre-training on a small alignment dataset sourced from PubMed scientific abstracts.</p></section>
+
+<p class="compare-more"><a href="../research/biomedical-nlp.html">Biomedical and clinical NLP · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Andrey Sakhovskiy, Elena Tutubalina (2025): BALI: Enhancing Biomedical Language Representations through Knowledge Graph and Language Model Alignment. In Proceedings of SIGIR &#x27;25: Proceedings of the 48th International ACM SIGIR Conference on Research and Development in Information Retrieval.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://api.dblp.org/v1/rec/conf/sigir/SakhovskiyT25.bib">BibTeX from DBLP</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{DBLP:conf/sigir/SakhovskiyT25,
@@ -63,7 +65,10 @@
   bibsource    = {dblp computer science bibliography, https://dblp.org}
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2023-graph-enriched-biomedical-language-models.html">Graph-Enriched Biomedical Language Models: A Research Proposal</a> <small>2023 · AACL</small><p>This research proposal asks how structured biomedical knowledge could help a language model reason about unfamiliar entities and relationships.</p></li>
+<li><a href="../papers/2025-ruccod.html">RuCCoD: Towards Automated ICD Coding in Russian</a> <small>2025 · EMNLP</small><p>RuCCoD links diagnoses written in Russian medical records to standardized ICD codes.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#medical">Biomedical and clinical NLP</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

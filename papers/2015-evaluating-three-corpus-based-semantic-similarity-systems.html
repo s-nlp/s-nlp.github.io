@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Evaluating Three Corpus-Based Semantic Similarity Systems for Russian · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2015-evaluating-three-corpus-based-semantic-similarity-systems.html">
-<meta name="description" content="The authors compare three corpus-based systems for estimating semantic similarity between Russian words in the RUSSE evaluation.">
+<meta name="description" content="Three systems estimated similarity between Russian words using lexical patterns, context windows from Google N-Grams and word2vec embeddings.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2015-evaluating-three-corpus-based-semantic-similarity-systems.html">
 <meta property="og:title" content="Evaluating Three Corpus-Based Semantic Similarity Systems for Russian">
-<meta property="og:description" content="The authors compare three corpus-based systems for estimating semantic similarity between Russian words in the RUSSE evaluation.">
+<meta property="og:description" content="Three systems estimated similarity between Russian words using lexical patterns, context windows from Google N-Grams and word2vec embeddings.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p249-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Evaluating Three Corpus-Based Semantic Similarity Systems for Russian","url":"https://s-nlp.github.io/papers/2015-evaluating-three-corpus-based-semantic-similarity-systems.html","description":"The authors compare three corpus-based systems for estimating semantic similarity between Russian words in the RUSSE evaluation.","@type":"ScholarlyArticle","datePublished":"2015","author":[{"@type":"Person","name":"Arefyev, N."},{"@type":"Person","name":"Panchenko, A."},{"@type":"Person","name":"Lukanin, A."},{"@type":"Person","name":"Lesota, O."},{"@type":"Person","name":"Romanov, P."}],"isPartOf":{"@type":"Book","name":"Proceedings of the 21st International Conference on Computational Linguistics and Intellectual Technologies (Dialogue 2015)"},"about":["Lexical semantics","Semantic similarity and relations"],"image":"https://s-nlp.github.io/assets/figures/full/p249-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Evaluating Three Corpus-Based Semantic Similarity Systems for Russian","url":"https://s-nlp.github.io/papers/2015-evaluating-three-corpus-based-semantic-similarity-systems.html","description":"Three systems estimated similarity between Russian words using lexical patterns, context windows from Google N-Grams and word2vec embeddings.","@type":"ScholarlyArticle","datePublished":"2015","author":[{"@type":"Person","name":"Arefyev, N."},{"@type":"Person","name":"Panchenko, A."},{"@type":"Person","name":"Lukanin, A."},{"@type":"Person","name":"Lesota, O."},{"@type":"Person","name":"Romanov, P."}],"isPartOf":{"@type":"Book","name":"Proceedings of the 21st International Conference on Computational Linguistics and Intellectual Technologies (Dialogue 2015)"},"about":["Lexical semantics","Semantic similarity and relations"],"image":"https://s-nlp.github.io/assets/figures/full/p249-fig1.webp"}</script>
 <meta name="citation_title" content="Evaluating Three Corpus-Based Semantic Similarity Systems for Russian">
 <meta name="citation_publication_date" content="2015">
 <meta name="citation_author" content="Arefyev, N.">
@@ -19,14 +19,16 @@
 <meta name="citation_author" content="Lesota, O.">
 <meta name="citation_author" content="Romanov, P.">
 <meta name="citation_conference_title" content="Proceedings of the 21st International Conference on Computational Linguistics and Intellectual Technologies (Dialogue 2015)">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2015 – Dialogue – 38 citations <span class="history">Before S-NLP</span></p><div class="shortcuts"><a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2015 – Dialogue – 38 citations <span class="history">Before S-NLP</span></p><div class="shortcuts"><a href="https://dialogue-conf.org/digests/dialog2015/materials/pdf/ArefyevNVetal.pdf">Original paper</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://dialogue-conf.org/digests/dialog2015/materials/pdf/ArefyevNVetal.pdf">Evaluating Three Corpus-Based Semantic Similarity Systems for Russian</a></h1>
 <p class="meta authors">Arefyev N., Panchenko A., Lukanin A., Lesota O., Romanov P.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://dialogue-conf.org/digests/dialog2015/materials/pdf/ArefyevNVetal.pdf">Source</a></div>
+<p>1C Company, Moscow, Russia This paper reports results of our participation in the first shared task on Russian Semantic Similarity Evaluation (RUSSE). We compare three corpus-based systems that measure semantic similarity between words. The first one uses lexico-syntactic patterns to retrieve sentences indicating a particular semantic relation between words. The second one builds traditional context window approach on the top of Google N-Grams data to take advantage of the huge corpora it was collected on. The third system uses word2vec trained on a huge lib.rus.ec book collection. word2vec is one of the state-of-the-art methods for English. Our initial experiments showed that it yields the best results for Russian as well, comparing to other two systems considered in this paper. Therefore, we focus on study of word2vec meta-parameters and investigate how the training corpus affects quality of produced word vectors. Finally, we propose a simple but useful technique for dealing with out-of-vocabulary words.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> Three systems estimated similarity between Russian words using lexical patterns, context windows from Google N-Grams and word2vec embeddings. The study varied the training corpus and model settings.</p>
 <p><strong>Research impact.</strong> The tuned word2vec system outperformed the other two approaches and ranked among the top five participating teams on every RUSSE metric. Even vectors trained on Russian Wikipedia gave strong results.</p>
 <p><strong>Potential application.</strong> A search team could test a small corpus of domain-specific documents before investing in a much larger collection.</p>
@@ -35,8 +37,8 @@
 <figure><button type="button" class="figure-button" aria-haspopup="dialog" aria-label="Enlarge Illustrative example from Evaluating Three Corpus-Based Semantic Similarity Systems for Russian"><img src="../assets/highlights/russian.svg" width="1600" height="880" loading="lazy" alt="How similar are two Russian words?"></button><figcaption><a href="https://dialogue-conf.org/digests/dialog2015/materials/pdf/ArefyevNVetal.pdf">Illustrative example</a>. How similar are two Russian words?.</figcaption></figure>
 <figure><button type="button" class="figure-button" aria-haspopup="dialog" aria-label="Enlarge Figure 1 from Evaluating Three Corpus-Based Semantic Similarity Systems for Russian"><img src="../assets/figures/full/p249-fig1.webp" width="2801" height="1486" loading="lazy" alt="How the context window affects word2vec similarity scores"></button><figcaption><a href="https://dialogue-conf.org/digests/dialog2015/materials/pdf/ArefyevNVetal.pdf#page=11">Figure 1</a>. How the context window affects word2vec similarity scores.</figcaption></figure>
 </div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://dialogue-conf.org/digests/dialog2015/materials/pdf/ArefyevNVetal.pdf">Source</a></div>
-<p>1C Company, Moscow, Russia This paper reports results of our participation in the first shared task on Russian Semantic Similarity Evaluation (RUSSE). We compare three corpus-based systems that measure semantic similarity between words. The first one uses lexico-syntactic patterns to retrieve sentences indicating a particular semantic relation between words. The second one builds traditional context window approach on the top of Google N-Grams data to take advantage of the huge corpora it was collected on. The third system uses word2vec trained on a huge lib.rus.ec book collection. word2vec is one of the state-of-the-art methods for English. Our initial experiments showed that it yields the best results for Russian as well, comparing to other two systems considered in this paper. Therefore, we focus on study of word2vec meta-parameters and investigate how the training corpus affects quality of produced word vectors. Finally, we propose a simple but useful technique for dealing with out-of-vocabulary words.</p></section>
+
+<p class="compare-more"><a href="../research/semantic-similarity.html">Semantic similarity and relatedness · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Arefyev N., Panchenko A., Lukanin A., Lesota O., Romanov P. (2015): Evaluating Three Corpus-Based Semantic Similarity Systems for Russian. In Proceedings of the 21st International Conference on Computational Linguistics and Intellectual Technologies (Dialogue’2015). Moscow, Russia. RGGU</p><div class="citation-tools"><button class="bib-copy" type="button" data-origin="catalogue citation" hidden>Copy BibTeX</button>
 <small>Generated from the catalogue citation</small></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{snlp-2015-evaluating-three-corpus-based-semantic-similarity-systems,
@@ -48,7 +50,11 @@
   publisher = {RGGU},
   url = {https://dialogue-conf.org/digests/dialog2015/materials/pdf/ArefyevNVetal.pdf}
 }
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2016-human-and-machine-judgements-about-russian-semantic-relatedness.html">Human and Machine Judgements about Russian Semantic Relatedness</a> <small>2016 · Conference</small><p>This study used four Russian evaluation datasets to select a model for building a fifth resource, a distributional thesaurus. Human judges then assessed the words it suggested as neighbors.</p></li>
+<li><a href="../papers/2015-russe.html">RUSSE: The First International Workshop on Russian Semantic Similarity</a> <small>2015 · Conference</small><p>RUSSE introduced four benchmarks for Russian nouns at Dialogue 2015. They measure human similarity judgments, lexical relations and word association.</p></li>
+<li><a href="../papers/2013-recherche-et-visualization-de-mots-semantiquement-lies.html">Recherche et visualization de mots sémantiquement liés</a> <small>2013 · TALN</small><p>The authors adapt a method for finding semantically related words and use it to build the Serelex search and visualization tool.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../top-papers-5.html#paper-russian">Top papers</a> <a href="../findings.html#similarity">Semantic similarity and relations</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

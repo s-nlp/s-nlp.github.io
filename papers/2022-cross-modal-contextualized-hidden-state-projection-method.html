@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cross-Modal Contextualized Hidden State Projection Method for Expanding of Taxonomic Graphs · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2022-cross-modal-contextualized-hidden-state-projection-method.html">
-<meta name="description" content="“We propose a method that combines graph-, and text-based contextualized representations from transformer networks to predict new entries to the taxonomy.”">
+<meta name="description" content="The authors ask a model to generate narrower concepts for a taxonomy without a fixed candidate list.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2022-cross-modal-contextualized-hidden-state-projection-method.html">
 <meta property="og:title" content="Cross-Modal Contextualized Hidden State Projection Method for Expanding of Taxonomic Graphs">
-<meta property="og:description" content="“We propose a method that combines graph-, and text-based contextualized representations from transformer networks to predict new entries to the taxonomy.”">
+<meta property="og:description" content="The authors ask a model to generate narrower concepts for a taxonomy without a fixed candidate list.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p157-fig2.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Cross-Modal Contextualized Hidden State Projection Method for Expanding of Taxonomic Graphs","url":"https://s-nlp.github.io/papers/2022-cross-modal-contextualized-hidden-state-projection-method.html","description":"“We propose a method that combines graph-, and text-based contextualized representations from transformer networks to predict new entries to the taxonomy.”","@type":"ScholarlyArticle","datePublished":"2022","author":[{"@type":"Person","name":"Nikishina, Irina"},{"@type":"Person","name":"Vakhitova, Alsu"},{"@type":"Person","name":"Tutubalina, Elena"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of TextGraphs-16: Graph-based Methods for Natural Language Processing"},"about":["Lexical semantics","Taxonomy induction and enrichment"],"sameAs":"https://aclanthology.org/2022.textgraphs-1.2/","image":"https://s-nlp.github.io/assets/figures/full/p157-fig2.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Cross-Modal Contextualized Hidden State Projection Method for Expanding of Taxonomic Graphs","url":"https://s-nlp.github.io/papers/2022-cross-modal-contextualized-hidden-state-projection-method.html","description":"The authors ask a model to generate narrower concepts for a taxonomy without a fixed candidate list.","@type":"ScholarlyArticle","datePublished":"2022","author":[{"@type":"Person","name":"Nikishina, Irina"},{"@type":"Person","name":"Vakhitova, Alsu"},{"@type":"Person","name":"Tutubalina, Elena"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of TextGraphs-16: Graph-based Methods for Natural Language Processing"},"about":["Lexical semantics","Taxonomy induction and enrichment"],"sameAs":"https://aclanthology.org/2022.textgraphs-1.2/","image":"https://s-nlp.github.io/assets/figures/full/p157-fig2.webp"}</script>
 <meta name="citation_title" content="Cross-Modal Contextualized Hidden State Projection Method for Expanding of Taxonomic Graphs">
 <meta name="citation_publication_date" content="2022">
 <meta name="citation_author" content="Nikishina, Irina">
@@ -20,15 +20,16 @@
 <meta name="citation_conference_title" content="Proceedings of TextGraphs-16: Graph-based Methods for Natural Language Processing">
 <meta name="citation_firstpage" content="11">
 <meta name="citation_lastpage" content="24">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2022.textgraphs-1.2.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2022 – TextGraphs</p><div class="shortcuts"><a href="https://aclanthology.org/2022.textgraphs-1.2.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2022 – TextGraphs</p><div class="shortcuts"><a href="https://aclanthology.org/2022.textgraphs-1.2/">Original paper</a> <a href="https://aclanthology.org/2022.textgraphs-1.2.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/2022.textgraphs-1.2/">Cross-Modal Contextualized Hidden State Projection Method for Expanding of Taxonomic Graphs</a></h1>
 <p class="meta authors">Nikishina, I., Vakhitova, A., Tutubalina, E., and Panchenko, A.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2022.textgraphs-1.2/">ACL Anthology</a></div>
+<p>Taxonomy is a graph of terms organized hierarchically using is-a (hypernymy) relations. We suggest novel candidate-free task formulation for the taxonomy enrichment task. To solve the task, we leverage lexical knowledge from the pre-trained models to predict new words missing in the taxonomic resource. We propose a method that combines graph-, and text-based contextualized representations from transformer networks to predict new entries to the taxonomy. We have evaluated the method suggested for this task against text-only baselines based on BERT and fastText representations. The results demonstrate that incorporation of graph embedding is beneficial in the task of hyponym prediction using contextualized models. We hope the new challenging task will foster further research in automatic text graph construction methods.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> The authors ask a model to generate narrower concepts for a taxonomy without a fixed candidate list. They combine what it learns from text with the graph’s existing structure.</p>
 <p><strong>Research impact.</strong> Including graph information helped predict specific terms that belong under a broader concept.</p>
 <p><strong>Potential application.</strong> An editor could find missing subcategories of an existing dictionary entry.</p>
@@ -37,8 +38,8 @@
 <a class="figure-button" href="../assets/figures/full/p157-fig2.webp" aria-label="Enlarge Figure 2"><img src="../assets/figures/full/p157-fig2.webp" alt="The model brings graph representations into the space used by a contextual language model."></a>
 <figcaption><a href="https://aclanthology.org/2022.textgraphs-1.2.pdf#page=4">Figure 2</a>. The model brings graph representations into the space used by a contextual language model.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2022.textgraphs-1.2/">ACL Anthology</a></div>
-<p>Taxonomy is a graph of terms organized hierarchically using is-a (hypernymy) relations. We suggest novel candidate-free task formulation for the taxonomy enrichment task. To solve the task, we leverage lexical knowledge from the pre-trained models to predict new words missing in the taxonomic resource. We propose a method that combines graph-, and text-based contextualized representations from transformer networks to predict new entries to the taxonomy. We have evaluated the method suggested for this task against text-only baselines based on BERT and fastText representations. The results demonstrate that incorporation of graph embedding is beneficial in the task of hyponym prediction using contextualized models. We hope the new challenging task will foster further research in automatic text graph construction methods.</p></section>
+
+<p class="compare-more"><a href="../research/taxonomy-enrichment.html">Taxonomy induction and enrichment · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Nikishina, I., Vakhitova, A., Tutubalina, E., and Panchenko, A. (2022): Cross-Modal Contextualized Hidden State Projection Method for Expanding of Taxonomic Graphs. In Proceedings of TextGraphs-16: Graph-based Methods for Natural Language Processing, pages 11–24, Gyeongju, Republic of Korea. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2022.textgraphs-1.2.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{nikishina-etal-2022-cross,
@@ -65,7 +66,11 @@
     pages = "11--24"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2022-taxonomy-enrichment-with-text-and-graph-vector-representations.html">Taxonomy Enrichment with Text and Graph Vector Representations</a> <small>2022 · SWJ</small><p>The authors combine evidence from text with existing graph links to decide where a new word belongs in a taxonomy.</p></li>
+<li><a href="../papers/2022-taxfree.html">TaxFree: a Visualization Tool for Candidate-free Taxonomy Enrichment</a> <small>2022 · AACL</small><p>TaxFree lets editors explore a taxonomy visually and proposes new terms without requiring a prepared list of candidates.</p></li>
+<li><a href="../papers/2021-exploring-graph-based-representations-for-taxonomy-enrichment.html">Exploring Graph-based Representations for Taxonomy Enrichment</a> <small>2021 · Global WordNet Conference</small><p>This study tests how a word’s position in a graph can help attach a new term to an existing lexical hierarchy.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#taxonomy">Taxonomy induction and enrichment</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

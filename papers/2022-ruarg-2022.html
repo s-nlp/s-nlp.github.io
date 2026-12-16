@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RuArg-2022: Argument Mining Evaluation · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2022-ruarg-2022.html">
-<meta name="description" content="The RuArg shared task evaluates stance detection and argument classification on Russian social media comments.">
+<meta name="description" content="RuArg collects 9,550 Russian social media sentences about vaccination, quarantine and masks. Annotators labeled both stance and argumentation.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2022-ruarg-2022.html">
 <meta property="og:title" content="RuArg-2022: Argument Mining Evaluation">
-<meta property="og:description" content="The RuArg shared task evaluates stance detection and argument classification on Russian social media comments.">
+<meta property="og:description" content="RuArg collects 9,550 Russian social media sentences about vaccination, quarantine and masks. Annotators labeled both stance and argumentation.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p154-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"RuArg-2022: Argument Mining Evaluation","url":"https://s-nlp.github.io/papers/2022-ruarg-2022.html","description":"The RuArg shared task evaluates stance detection and argument classification on Russian social media comments.","@type":"ScholarlyArticle","datePublished":"2022","author":[{"@type":"Person","name":"Kotelnikov, E."},{"@type":"Person","name":"Nikishina, I."},{"@type":"Person","name":"Panchenko, A."},{"@type":"Person","name":"Loukachevich, N."}],"isPartOf":{"@type":"Book","name":"Computational Linguistics and Intellectual Technologies: Proceedings of the International Conference Dialogue 2022"},"identifier":"https://doi.org/10.28995/2075-7182-2022-21-333-348","about":["Retrieval and question answering","Argument mining and comparative search"],"image":"https://s-nlp.github.io/assets/figures/full/p154-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"RuArg-2022: Argument Mining Evaluation","url":"https://s-nlp.github.io/papers/2022-ruarg-2022.html","description":"RuArg collects 9,550 Russian social media sentences about vaccination, quarantine and masks. Annotators labeled both stance and argumentation.","@type":"ScholarlyArticle","datePublished":"2022","author":[{"@type":"Person","name":"Kotelnikov, E."},{"@type":"Person","name":"Nikishina, I."},{"@type":"Person","name":"Panchenko, A."},{"@type":"Person","name":"Loukachevich, N."}],"isPartOf":{"@type":"Book","name":"Computational Linguistics and Intellectual Technologies: Proceedings of the International Conference Dialogue 2022"},"identifier":"https://doi.org/10.28995/2075-7182-2022-21-333-348","about":["Retrieval and question answering","Argument mining and comparative search"],"image":"https://s-nlp.github.io/assets/figures/full/p154-fig1.webp"}</script>
 <meta name="citation_title" content="RuArg-2022: Argument Mining Evaluation">
 <meta name="citation_publication_date" content="2022">
 <meta name="citation_author" content="Kotelnikov, E.">
@@ -21,14 +21,16 @@
 <meta name="citation_doi" content="10.28995/2075-7182-2022-21-333-348">
 <meta name="citation_firstpage" content="333">
 <meta name="citation_lastpage" content="348">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2022 – Dialogue</p><div class="shortcuts"><a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2022 – Dialogue</p><div class="shortcuts"><a href="https://doi.org/10.28995/2075-7182-2022-21-333-348">Original paper</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://doi.org/10.28995/2075-7182-2022-21-333-348">RuArg-2022: Argument Mining Evaluation</a></h1>
 <p class="meta authors">Kotelnikov, E., Nikishina, I., Panchenko, A., and Loukachevich, N.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://doi.org/10.28995/2075-7182-2022-21-333-348">Source</a></div>
+<p>Argumentation analysis is a field of computational linguistics that studies methods for extracting arguments from texts and the relationships between them, as well as building argumentation structure of texts. This paper is a report of the organizers on the first competition of argumentation analysis systems dealing with Russian language texts within the framework of the Dialogue conference. During the competition, the participants were offered two tasks: stance detection and argument classification. A corpus containing 9,550 sentences (comments on social media posts) on three topics related to the COVID-19 pandemic (vaccination, quarantine, and wearing masks) was prepared, annotated, and used for training and testing. The system that won the first place in both tasks used the NLI (Natural Language Inference) variant of the BERT architecture, automatic translation into English to apply a specialized BERT model, retrained on Twitter posts discussing COVID-19, as well as additional masking of target entities. This system showed the following results: for the stance detection task an F1-score of 0.6968, for the argument classification task an F1-score of 0.7404. We hope that the prepared dataset and baselines will help to foster further research on argument mining for the Russian language.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> RuArg collects 9,550 Russian social media sentences about vaccination, quarantine and masks. Annotators labeled both stance and argumentation.</p>
 <p><strong>Research impact.</strong> Separate tests distinguish identifying which side a writer supports from recognizing whether they give a reason.</p>
 <p><strong>Potential application.</strong> A social scientist could study how often commenters support their views with arguments across the three topics.</p>
@@ -37,8 +39,8 @@
 <a class="figure-button" href="../assets/figures/full/p154-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p154-fig1.webp" alt="The label counts show how common each type of response is."></a>
 <figcaption><a href="https://arxiv.org/pdf/2206.09249#page=7">Figure 1</a>. The label counts show how common each type of response is.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://doi.org/10.28995/2075-7182-2022-21-333-348">Source</a></div>
-<p>Argumentation analysis is a field of computational linguistics that studies methods for extracting arguments from texts and the relationships between them, as well as building argumentation structure of texts. This paper is a report of the organizers on the first competition of argumentation analysis systems dealing with Russian language texts within the framework of the Dialogue conference. During the competition, the participants were offered two tasks: stance detection and argument classification. A corpus containing 9,550 sentences (comments on social media posts) on three topics related to the COVID-19 pandemic (vaccination, quarantine, and wearing masks) was prepared, annotated, and used for training and testing. The system that won the first place in both tasks used the NLI (Natural Language Inference) variant of the BERT architecture, automatic translation into English to apply a specialized BERT model, retrained on Twitter posts discussing COVID-19, as well as additional masking of target entities. This system showed the following results: for the stance detection task an F1-score of 0.6968, for the argument classification task an F1-score of 0.7404. We hope that the prepared dataset and baselines will help to foster further research on argument mining for the Russian language.</p></section>
+
+<p class="compare-more"><a href="../research/argument-mining.html">Argument mining and comparative search · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Kotelnikov, E., Nikishina, I., Panchenko, A., and Loukachevich, N. (2022): RuArg-2022: Argument Mining Evaluation. In Proceedings of the Computational Linguistics and Intellectual Technologies: Proceedings of the International Conference “Dialogue 2022”. Moscow, Russia (Online)</p><div class="citation-tools"><button class="bib-copy" type="button" data-origin="catalogue citation" hidden>Copy BibTeX</button>
 <small>Generated from the catalogue citation</small></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{snlp-2022-ruarg-2022,
@@ -51,7 +53,9 @@
   url = {https://doi.org/10.28995/2075-7182-2022-21-333-348},
   doi = {10.28995/2075-7182-2022-21-333-348}
 }
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2019-targer.html">TARGER: Neural Argument Mining at Your Fingertips</a> <small>2019 · ACL-19 Demo</small><p>TARGER identifies claims and supporting premises in text. Its web interface lets readers annotate a passage or search a collection of passages already tagged by the system.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#arguments">Argument mining and comparative search</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

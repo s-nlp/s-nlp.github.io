@@ -2,14 +2,14 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>SmurfCat at SemEval-2025 Task 3: Bridging External Knowledge and Model Uncertainty for Enhanced Hallucination Detection · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2025-smurfcat-at-semeval-2025-task-3.html">
-<meta name="description" content="The team combines retrieved evidence with model uncertainty to detect hallucinated spans in multilingual model outputs.">
+<meta name="description" content="SmurfCat combines retrieved evidence with model uncertainty to mark the words responsible for hallucinations in multilingual answers.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2025-smurfcat-at-semeval-2025-task-3.html">
 <meta property="og:title" content="SmurfCat at SemEval-2025 Task 3: Bridging External Knowledge and Model Uncertainty for Enhanced Hallucination Detection">
-<meta property="og:description" content="The team combines retrieved evidence with model uncertainty to detect hallucinated spans in multilingual model outputs.">
+<meta property="og:description" content="SmurfCat combines retrieved evidence with model uncertainty to mark the words responsible for hallucinations in multilingual answers.">
 <meta property="og:type" content="article">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"SmurfCat at SemEval-2025 Task 3: Bridging External Knowledge and Model Uncertainty for Enhanced Hallucination Detection","url":"https://s-nlp.github.io/papers/2025-smurfcat-at-semeval-2025-task-3.html","description":"The team combines retrieved evidence with model uncertainty to detect hallucinated spans in multilingual model outputs.","@type":"ScholarlyArticle","datePublished":"2025","author":[{"@type":"Person","name":"Rykov, Elisei"},{"@type":"Person","name":"Olisov, Valerii"},{"@type":"Person","name":"Savkin, Maksim"},{"@type":"Person","name":"Vazhentsev, Artem"},{"@type":"Person","name":"Titova, Kseniia"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Konovalov, Vasily"},{"@type":"Person","name":"Belikova, Julia"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 19th International Workshop on Semantic Evaluation (SemEval-2025)"},"about":["Factuality and uncertainty estimation","Uncertainty and hallucination detection"],"sameAs":"https://aclanthology.org/2025.semeval-1.137/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"SmurfCat at SemEval-2025 Task 3: Bridging External Knowledge and Model Uncertainty for Enhanced Hallucination Detection","url":"https://s-nlp.github.io/papers/2025-smurfcat-at-semeval-2025-task-3.html","description":"SmurfCat combines retrieved evidence with model uncertainty to mark the words responsible for hallucinations in multilingual answers.","@type":"ScholarlyArticle","datePublished":"2025","author":[{"@type":"Person","name":"Rykov, Elisei"},{"@type":"Person","name":"Olisov, Valerii"},{"@type":"Person","name":"Savkin, Maksim"},{"@type":"Person","name":"Vazhentsev, Artem"},{"@type":"Person","name":"Titova, Kseniia"},{"@type":"Person","name":"Panchenko, Alexander"},{"@type":"Person","name":"Konovalov, Vasily"},{"@type":"Person","name":"Belikova, Julia"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 19th International Workshop on Semantic Evaluation (SemEval-2025)"},"about":["Factuality and uncertainty estimation","Uncertainty and hallucination detection"],"sameAs":"https://aclanthology.org/2025.semeval-1.137/"}</script>
 <meta name="citation_title" content="SmurfCat at SemEval-2025 Task 3: Bridging External Knowledge and Model Uncertainty for Enhanced Hallucination Detection">
 <meta name="citation_publication_date" content="2025">
 <meta name="citation_author" content="Rykov, Elisei">
@@ -24,22 +24,23 @@
 <meta name="citation_isbn" content="979-8-89176-273-2">
 <meta name="citation_firstpage" content="1034">
 <meta name="citation_lastpage" content="1045">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2025.semeval-1.137.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2025 – SemEval</p><div class="shortcuts"><a href="https://aclanthology.org/2025.semeval-1.137.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2025 – SemEval</p><div class="shortcuts"><a href="https://aclanthology.org/2025.semeval-1.137/">Original paper</a> <a href="https://aclanthology.org/2025.semeval-1.137.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/2025.semeval-1.137/">SmurfCat at SemEval-2025 Task 3: Bridging External Knowledge and Model Uncertainty for Enhanced Hallucination Detection</a></h1>
 <p class="meta authors">Elisei Rykov, Valerii Olisov, Maksim Savkin, Artem Vazhentsev, Kseniia Titova, Alexander Panchenko, Vasily Konovalov, Julia Belikova</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2025.semeval-1.137/">ACL Anthology</a></div>
+<p>The Multilingual shared-task on Hallucinations and Related Observable Overgeneration Mistakes in the SemEval-2025 competition aims to detect hallucination spans in the outputs of instruction-tuned LLMs in a multilingual context. In this paper, we address the detection of span hallucinations by applying an ensemble of approaches. In particular, we synthesized a PsiloQA dataset and fine-tuned LLM to detect hallucination spans. In addition, we combined this approach with a white-box method based on uncertainty quantification techniques. Using our combined pipeline, we achieved 3rd place in detecting span hallucinations in Arabic, Catalan, Finnish, Italian, and ranked within the top ten for the rest of the languages.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> SmurfCat combines retrieved evidence with model uncertainty to mark the words responsible for hallucinations in multilingual answers.</p>
 <p><strong>Research impact.</strong> The system placed third for Arabic, Catalan, Finnish and Italian in the SemEval span detection evaluation and in the top ten for the remaining languages.</p>
 <p><strong>Potential application.</strong> A reviewer could jump directly to a questionable phrase and compare it with retrieved evidence.</p>
 </div>
 
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2025.semeval-1.137/">ACL Anthology</a></div>
-<p>The Multilingual shared-task on Hallucinations and Related Observable Overgeneration Mistakes in the SemEval-2025 competition aims to detect hallucination spans in the outputs of instruction-tuned LLMs in a multilingual context. In this paper, we address the detection of span hallucinations by applying an ensemble of approaches. In particular, we synthesized a PsiloQA dataset and fine-tuned LLM to detect hallucination spans. In addition, we combined this approach with a white-box method based on uncertainty quantification techniques. Using our combined pipeline, we achieved 3rd place in detecting span hallucinations in Arabic, Catalan, Finnish, Italian, and ranked within the top ten for the rest of the languages.</p></section>
+
+<p class="compare-more"><a href="../research/hallucination-detection.html">Hallucination detection and uncertainty estimation · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Elisei Rykov, Valerii Olisov, Maksim Savkin, Artem Vazhentsev, Kseniia Titova, Alexander Panchenko, Vasily Konovalov, Julia Belikova (2025): SmurfCat at SemEval-2025 Task 3: Bridging External Knowledge and Model Uncertainty for Enhanced Hallucination Detection. Proceedings of the 19th International Workshop on Semantic Evaluation (SemEval-2025). 2025.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2025.semeval-1.137.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{rykov-etal-2025-smurfcat,
@@ -66,7 +67,11 @@
     ISBN = "979-8-89176-273-2"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2026-toolhace.html">ToolHACE: A Dataset for Detecting Hallucinations in Tool-Based LLM Responses</a> <small>2026 · Findings of EMNLP</small><p>ToolHACE marks the exact words where an assistant misreports the output of a tool. The dataset distinguishes five kinds of error, including omitted details and unsupported claims.</p></li>
+<li><a href="../papers/2026-smurfcat-at-shroom-visions.html">SmurfCat at SHROOM-Visions: Synthetic Augmentation for Multilingual Span-Level Hallucination Detection</a> <small>2026 · UncertaiNLP</small><p>SmurfCat creates extra examples of errors in answers to questions about images. It gives special attention to rare error types and to cases where annotators disagree.</p></li>
+<li><a href="../papers/2025-when-models-lie-we-learn.html">When Models Lie, We Learn: Multilingual Span-Level Hallucination Detection with PsiloQA</a> <small>2025 · Findings of EMNLP</small><p>PsiloQA marks the specific parts of multilingual answers that contain hallucinations. Its construction process generates fine-grained annotations at scale.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#uncertainty">Uncertainty and hallucination detection</a> <a href="../publications.html">All publications</a></div>
 </main><footer><div class="wrap bar"><strong>S-NLP research group</strong><div><a href="https://github.com/s-nlp/">GitHub</a><a href="https://huggingface.co/s-nlp">Hugging Face</a><a href="../contact.html">Contact</a></div></div></footer></body></html>

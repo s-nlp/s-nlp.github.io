@@ -338,3 +338,63 @@ header nav{gap:clamp(.65rem,1.8vw,1.65rem);white-space:nowrap}
   .paper .permalink{text-decoration:underline;text-underline-offset:.18em}
 }
 .publication .edition-year{font-size:.92rem;font-style:italic}
+
+/* Discovery links and research guides */
+.paper .paper-source{margin-right:.75em}
+.method-name{display:block;color:var(--ink);font-weight:650;margin:.3rem 0;font-size:.95rem}
+.publication .method-name{font-size:1.04rem;line-height:1.45;margin:.8rem 0 0}
+.publication #abstract{margin-top:0;border-top:0;padding:0}
+.publication #abstract p{line-height:1.52;max-width:100ch}
+.publication #abstract+.overview{padding-top:.6rem;border-top:1px solid var(--line);margin-top:1.35rem}
+.publication .overview{scroll-margin-top:1rem}
+.publication .compare-more{margin-top:1.1rem;font-weight:600}
+.publication .license,.publication #cite .license{font-size:.86rem}
+.publication #related p{font-size:.94rem;margin:.18rem 0 .85rem}
+.publication #related small,.guide small{color:var(--muted);font-size:.875rem}
+.publication #related ul,.guide ul{padding-left:1.15rem;max-width:96ch}
+.publication #related li::marker,.guide li::marker{color:var(--red)}
+.guide-link{font:500 .9rem/1.5 system-ui,sans-serif;letter-spacing:normal;text-transform:none;display:inline-block;margin-left:.85rem}
+.top-actions{font-size:.9rem;display:flex;gap:1.3rem;margin:.2rem 0 .5rem}
+.guide{padding-top:2rem;overflow-wrap:anywhere}
+.guide h1{max-width:30ch;font-size:clamp(2.15rem,4.2vw,3.55rem);text-wrap:balance;margin:.45rem 0}
+.guide .lead{font-size:1.13rem;line-height:1.55;max-width:76ch;color:var(--ink)}
+.guide h2{margin:2rem 0 .55rem;font-size:clamp(1.7rem,3vw,2.4rem);scroll-margin-top:1rem}
+.guide h3{margin:1.35rem 0 .4rem;color:var(--ink)}
+.guide p{max-width:86ch}
+.guide .shortcuts{margin-top:.95rem}
+.guide li{margin:.5rem 0}
+.guide li small{margin-left:.5em}
+.guide .compare{margin:1.25rem 0;overflow:auto}
+.guide table{width:100%;border-collapse:collapse;font-size:.965rem;line-height:1.48;text-align:left;table-layout:fixed}
+.guide :is(td,th){padding:.85rem 1rem;vertical-align:top;border-bottom:1px solid var(--line)}
+.guide thead th{background:var(--wash);border-top:2px solid var(--rule);color:var(--ink)}
+.guide tbody th{font-weight:600}
+.guide th:first-child{width:23%}
+.guide th:nth-child(2){width:34%}
+.guide td{color:var(--muted)}
+.guide th small{display:block;font-weight:450;margin-top:.3rem}
+.guide .example{margin:1.7rem 0;display:grid;grid-template-columns: minmax(0,1.55fr) minmax(0,1fr);align-items:center;gap:1.5rem;max-width:64rem}
+.guide .example img{display:block;width:100%;height:auto;max-height:18rem;object-fit:contain}
+.guide .example > a:first-child{padding:.75rem;border-radius:.4rem;border:1px solid var(--line)}
+.guide .example figcaption{line-height:1.55;color:var(--muted)}
+.guide .example figcaption a{display:block;margin-top:.5rem}
+.guide .implementations{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem 2rem}
+.guide .implementations .shortcuts{gap:.15rem .9rem;margin-top:.2rem}
+.guide .cell-label{display:none}
+@media(max-width:700px){
+  .guide{padding-top:1.2rem}
+  .guide .implementations,.guide .example{display:block}
+  .guide .example figcaption{margin-top:.55rem}
+  .guide table,.guide tbody,.guide tr,.guide td,.guide th:first-child{display:block;width:100%}
+  .guide thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .guide tr{margin-bottom:1rem}
+  .guide tbody th{background:var(--wash);border-top:2px solid var(--rule);padding:.6rem .75rem}
+  .guide th small{display:inline;margin-left:.6em}
+  .guide td{padding:.5rem .75rem}
+  .guide .cell-label{display:block;font-weight:650;color:var(--ink);font-size:.87rem}
+  .guide-link{margin-left:0;display:block;margin-top:.2rem}
+  .publication .shortcuts{gap:.25rem .8rem}
+}
+.resource-cites{display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin-top:.4rem;font-size:.92rem}
+.publication #example pre{background:var(--wash);max-width:60rem}
+.publication #example code{font-size:.92em}

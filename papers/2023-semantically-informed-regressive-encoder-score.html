@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Semantically-Informed Regressive Encoder Score · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2023-semantically-informed-regressive-encoder-score.html">
-<meta name="description" content="“We introduce MRE-Score, seMantically-informed Regression Encoder Score, the approach with constructing automatic machine translation evaluation system based on…">
+<meta name="description" content="MRE-Score learns to predict translation quality using an encoder trained to recognize differences in meaning.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2023-semantically-informed-regressive-encoder-score.html">
 <meta property="og:title" content="Semantically-Informed Regressive Encoder Score">
-<meta property="og:description" content="“We introduce MRE-Score, seMantically-informed Regression Encoder Score, the approach with constructing automatic machine translation evaluation system based on…">
+<meta property="og:description" content="MRE-Score learns to predict translation quality using an encoder trained to recognize differences in meaning.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p143-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Semantically-Informed Regressive Encoder Score","url":"https://s-nlp.github.io/papers/2023-semantically-informed-regressive-encoder-score.html","description":"“We introduce MRE-Score, seMantically-informed Regression Encoder Score, the approach with constructing automatic machine translation evaluation system based on…","@type":"ScholarlyArticle","datePublished":"2023","author":[{"@type":"Person","name":"Viskov, Vasiliy"},{"@type":"Person","name":"Kokush, George"},{"@type":"Person","name":"Larionov, Daniil"},{"@type":"Person","name":"Eger, Steffen"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the Eighth Conference on Machine Translation"},"identifier":"https://doi.org/10.18653/v1/2023.wmt-1.69","about":["Multilingual and multimodal NLP","Cross-lingual transfer and translation"],"sameAs":"https://aclanthology.org/2023.wmt-1.69/","image":"https://s-nlp.github.io/assets/figures/full/p143-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Semantically-Informed Regressive Encoder Score","url":"https://s-nlp.github.io/papers/2023-semantically-informed-regressive-encoder-score.html","description":"MRE-Score learns to predict translation quality using an encoder trained to recognize differences in meaning.","@type":"ScholarlyArticle","datePublished":"2023","author":[{"@type":"Person","name":"Viskov, Vasiliy"},{"@type":"Person","name":"Kokush, George"},{"@type":"Person","name":"Larionov, Daniil"},{"@type":"Person","name":"Eger, Steffen"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Proceedings of the Eighth Conference on Machine Translation"},"identifier":"https://doi.org/10.18653/v1/2023.wmt-1.69","about":["Multilingual and multimodal NLP","Cross-lingual transfer and translation"],"sameAs":"https://aclanthology.org/2023.wmt-1.69/","keywords":"MRE-Score","image":"https://s-nlp.github.io/assets/figures/full/p143-fig1.webp"}</script>
 <meta name="citation_title" content="Semantically-Informed Regressive Encoder Score">
 <meta name="citation_publication_date" content="2023">
 <meta name="citation_author" content="Viskov, Vasiliy">
@@ -22,15 +22,16 @@
 <meta name="citation_doi" content="10.18653/v1/2023.wmt-1.69">
 <meta name="citation_firstpage" content="815">
 <meta name="citation_lastpage" content="821">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2023.wmt-1.69.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2023 – WMT</p><div class="shortcuts"><a href="https://aclanthology.org/2023.wmt-1.69.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
-<h1><a href="https://aclanthology.org/2023.wmt-1.69/">Semantically-Informed Regressive Encoder Score</a></h1>
+<div class="paper-heading"><p class="meta">2023 – WMT</p><div class="shortcuts"><a href="https://aclanthology.org/2023.wmt-1.69/">Original paper</a> <a href="https://aclanthology.org/2023.wmt-1.69.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
+<h1><a href="https://aclanthology.org/2023.wmt-1.69/">Semantically-Informed Regressive Encoder Score</a></h1><p class="method-name">MRE-Score</p>
 <p class="meta authors">Viskov, V., Kokush, G., Larionov, D., Eger, S., and Panchenko, A.</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2023.wmt-1.69/">ACL Anthology</a></div>
+<p>Machine translation is natural language generation (NLG) problem of translating source text from one language to another. As every task in machine learning domain it requires to have evaluation metric. The most obvious one is human evaluation but it is expensive in case of money and time consumption. In last years with appearing of pretrained transformer architectures and large language models (LLMs) state-of-the-art results in automatic machine translation evaluation got a huge quality step in terms of correlation with expert assessment. We introduce MRE-Score, seMantically-informed Regression Encoder Score, the approach with constructing automatic machine translation evaluation system based on regression encoder and contrastive pretraining for downstream problem.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> MRE-Score learns to predict translation quality using an encoder trained to recognize differences in meaning.</p>
 <p><strong>Research impact.</strong> The approach separates learning how to represent semantic similarity from fitting a score for a translation.</p>
 <p><strong>Potential application.</strong> A translation team could compare alternative phrasings and investigate low scores caused by changes in meaning.</p>
@@ -39,8 +40,8 @@
 <a class="figure-button" href="../assets/figures/full/p143-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p143-fig1.webp" alt="The architecture distinguishes components kept fixed from those trained for scoring."></a>
 <figcaption><a href="https://aclanthology.org/2023.wmt-1.69.pdf#page=1">Figure 1</a>. The architecture distinguishes components kept fixed from those trained for scoring.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2023.wmt-1.69/">ACL Anthology</a></div>
-<p>Machine translation is natural language generation (NLG) problem of translating source text from one language to another. As every task in machine learning domain it requires to have evaluation metric. The most obvious one is human evaluation but it is expensive in case of money and time consumption. In last years with appearing of pretrained transformer architectures and large language models (LLMs) state-of-the-art results in automatic machine translation evaluation got a huge quality step in terms of correlation with expert assessment. We introduce MRE-Score, seMantically-informed Regression Encoder Score, the approach with constructing automatic machine translation evaluation system based on regression encoder and contrastive pretraining for downstream problem.</p></section>
+
+<p class="compare-more"><a href="../research/cross-lingual-transfer.html">Cross-lingual transfer and translation · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Viskov, V., Kokush, G., Larionov, D., Eger, S., and Panchenko, A. (2023): Semantically-Informed Regressive Encoder Score. Workshop on Statistical Machine Translation co-located with EMNLP-2023. Singapore, Singapore. Association for Computational Linguistics</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2023.wmt-1.69.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{viskov-etal-2023-semantically,
@@ -64,7 +65,9 @@
     pages = "815--821"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2023-team-nllg-submission-for-eval4nlp-2023-shared-task.html">Team NLLG submission for Eval4NLP 2023 Shared Task: Retrieval-Augmented In-Context Learning for NLG Evaluation</a> <small>2023 · Eval4NLP</small><p>Team NLLG retrieves relevant examples to show a language model how to judge translations and summaries without additional training.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#translation">Cross-lingual transfer and translation</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

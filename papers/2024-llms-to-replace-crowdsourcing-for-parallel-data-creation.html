@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LLMs to Replace Crowdsourcing For Parallel Data Creation: The Case of Text Detoxification · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2024-llms-to-replace-crowdsourcing-for-parallel-data-creation.html">
-<meta name="description" content="“This work explores the potential of modern open source LLMs to annotate parallel data for text detoxification.”">
+<meta name="description" content="The authors test whether open language models can produce pairs of offensive sentences and neutral paraphrases normally collected from crowd workers.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2024-llms-to-replace-crowdsourcing-for-parallel-data-creation.html">
 <meta property="og:title" content="LLMs to Replace Crowdsourcing For Parallel Data Creation: The Case of Text Detoxification">
-<meta property="og:description" content="“This work explores the potential of modern open source LLMs to annotate parallel data for text detoxification.”">
+<meta property="og:description" content="The authors test whether open language models can produce pairs of offensive sentences and neutral paraphrases normally collected from crowd workers.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p099-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"LLMs to Replace Crowdsourcing For Parallel Data Creation: The Case of Text Detoxification","url":"https://s-nlp.github.io/papers/2024-llms-to-replace-crowdsourcing-for-parallel-data-creation.html","description":"“This work explores the potential of modern open source LLMs to annotate parallel data for text detoxification.”","@type":"ScholarlyArticle","datePublished":"2024","author":[{"@type":"Person","name":"Moskovskiy, Daniil"},{"@type":"Person","name":"Pletenev, Sergey"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Findings of the Association for Computational Linguistics: EMNLP 2024"},"identifier":"https://doi.org/10.18653/v1/2024.findings-emnlp.839","about":["Text style transfer and moderation","Text detoxification"],"sameAs":"https://aclanthology.org/2024.findings-emnlp.839/","image":"https://s-nlp.github.io/assets/figures/full/p099-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"LLMs to Replace Crowdsourcing For Parallel Data Creation: The Case of Text Detoxification","url":"https://s-nlp.github.io/papers/2024-llms-to-replace-crowdsourcing-for-parallel-data-creation.html","description":"The authors test whether open language models can produce pairs of offensive sentences and neutral paraphrases normally collected from crowd workers.","@type":"ScholarlyArticle","datePublished":"2024","author":[{"@type":"Person","name":"Moskovskiy, Daniil"},{"@type":"Person","name":"Pletenev, Sergey"},{"@type":"Person","name":"Panchenko, Alexander"}],"isPartOf":{"@type":"Book","name":"Findings of the Association for Computational Linguistics: EMNLP 2024"},"identifier":"https://doi.org/10.18653/v1/2024.findings-emnlp.839","about":["Text style transfer and moderation","Text detoxification"],"sameAs":"https://aclanthology.org/2024.findings-emnlp.839/","image":"https://s-nlp.github.io/assets/figures/full/p099-fig1.webp"}</script>
 <meta name="citation_title" content="LLMs to Replace Crowdsourcing For Parallel Data Creation: The Case of Text Detoxification">
 <meta name="citation_publication_date" content="2024">
 <meta name="citation_author" content="Moskovskiy, Daniil">
@@ -20,15 +20,16 @@
 <meta name="citation_doi" content="10.18653/v1/2024.findings-emnlp.839">
 <meta name="citation_firstpage" content="14361">
 <meta name="citation_lastpage" content="14373">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2024.findings-emnlp.839.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2024 – EMNLP</p><div class="shortcuts"><a href="https://aclanthology.org/2024.findings-emnlp.839.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2024 – Findings of EMNLP</p><div class="shortcuts"><a href="https://aclanthology.org/2024.findings-emnlp.839/">Original paper</a> <a href="https://aclanthology.org/2024.findings-emnlp.839.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/2024.findings-emnlp.839/">LLMs to Replace Crowdsourcing For Parallel Data Creation: The Case of Text Detoxification</a></h1>
 <p class="meta authors">Daniil Moskovskiy, Sergey Pletenev, Alexander Panchenko</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2024.findings-emnlp.839/">ACL Anthology</a></div>
+<p>The lack of high-quality training data remains a significant challenge in NLP. Manual annotation methods, such as crowdsourcing, are costly, require intricate task design skills, and, if used incorrectly, may result in poor data quality. From the other hand, LLMs have demonstrated proficiency in many NLP tasks, including zero-shot and few-shot data annotation. However, they often struggle with text detoxification due to alignment constraints and fail to generate the required detoxified text. This work explores the potential of modern open source LLMs to annotate parallel data for text detoxification. Using the recent technique of activation patching, we generate a pseudo-parallel detoxification dataset based on ParaDetox. The detoxification model trained on our generated data shows comparable performance to the original dataset in automatic detoxification evaluation metrics and superior quality in manual evaluation and side-by-side comparisons.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> The authors test whether open language models can produce pairs of offensive sentences and neutral paraphrases normally collected from crowd workers.</p>
 <p><strong>Research impact.</strong> A system trained on the generated data matched the original on automatic measures and was preferred in human comparisons.</p>
 <p><strong>Potential application.</strong> A dataset team could generate draft rewrites and focus human effort on checking difficult cases.</p>
@@ -37,8 +38,8 @@
 <a class="figure-button" href="../assets/figures/full/p099-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p099-fig1.webp" alt="The proposed workflow replaces several manual collection steps with model-generated paraphrases."></a>
 <figcaption><a href="https://aclanthology.org/2024.findings-emnlp.839.pdf#page=1">Figure 1</a>. The proposed workflow replaces several manual collection steps with model-generated paraphrases.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2024.findings-emnlp.839/">ACL Anthology</a></div>
-<p>The lack of high-quality training data remains a significant challenge in NLP. Manual annotation methods, such as crowdsourcing, are costly, require intricate task design skills, and, if used incorrectly, may result in poor data quality. From the other hand, LLMs have demonstrated proficiency in many NLP tasks, including zero-shot and few-shot data annotation. However, they often struggle with text detoxification due to alignment constraints and fail to generate the required detoxified text. This work explores the potential of modern open source LLMs to annotate parallel data for text detoxification. Using the recent technique of activation patching, we generate a pseudo-parallel detoxification dataset based on ParaDetox. The detoxification model trained on our generated data shows comparable performance to the original dataset in automatic detoxification evaluation metrics and superior quality in manual evaluation and side-by-side comparisons.</p></section>
+
+<p class="compare-more"><a href="../research/text-detoxification.html">Text detoxification · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Daniil Moskovskiy, Sergey Pletenev, Alexander Panchenko (2024): LLMs to Replace Crowdsourcing For Parallel Data Creation: The Case of Text Detoxification. In Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing, Miami, Florida, USA. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2024.findings-emnlp.839.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{moskovskiy-etal-2024-llms,
@@ -59,7 +60,11 @@
     pages = "14361--14373"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2026-mixdetox.html">MixDetox: A Hybrid Data-Driven Approach to Text Detoxification for Low-Resource Languages</a> <small>2026 · AIST</small><p>MixDetox trains a rewriting system on a mixture of human edits, synthetic examples and translated pairs of offensive and neutral sentences.</p></li>
+<li><a href="../papers/2025-synthdetoxm.html">SynthDetoxM: Modern LLMs are Few-Shot Parallel Detoxification Data Annotators</a> <small>2025 · NAACL</small><p>SynthDetoxM uses language models to create pairs of offensive sentences and neutral rewrites in multiple languages.</p></li>
+<li><a href="../papers/2025-multilingual-and-explainable-text-detoxification-with-parallel-corpora.html">Multilingual and Explainable Text Detoxification with Parallel Corpora</a> <small>2025 · COLING</small><p>The authors expand the collection of offensive sentences paired with neutral rewrites and investigate how descriptions of offensive language can guide rewriting.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#detox">Text detoxification</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">

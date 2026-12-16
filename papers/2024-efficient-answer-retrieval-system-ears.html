@@ -2,15 +2,15 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Efficient Answer Retrieval System (EARS): Combining Local DB Search and Web Search for Generative QA · S-NLP</title>
 <link rel="canonical" href="https://s-nlp.github.io/papers/2024-efficient-answer-retrieval-system-ears.html">
-<meta name="description" content="“In this work, we propose an efficient answer retrieval system EARS: a production-ready, factual question answering (QA) system that combines local knowledge base…">
+<meta name="description" content="EARS combines search over a local knowledge base with answers generated from retrieved passages. The authors evaluate whether the answers work when spoken aloud.">
 <meta property="og:site_name" content="S-NLP research group">
 <meta property="og:url" content="https://s-nlp.github.io/papers/2024-efficient-answer-retrieval-system-ears.html">
 <meta property="og:title" content="Efficient Answer Retrieval System (EARS): Combining Local DB Search and Web Search for Generative QA">
-<meta property="og:description" content="“In this work, we propose an efficient answer retrieval system EARS: a production-ready, factual question answering (QA) system that combines local knowledge base…">
+<meta property="og:description" content="EARS combines search over a local knowledge base with answers generated from retrieved passages. The authors evaluate whether the answers work when spoken aloud.">
 <meta property="og:type" content="article">
 <meta property="og:image" content="https://s-nlp.github.io/assets/figures/full/p097-fig1.webp">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","name":"Efficient Answer Retrieval System (EARS): Combining Local DB Search and Web Search for Generative QA","url":"https://s-nlp.github.io/papers/2024-efficient-answer-retrieval-system-ears.html","description":"“In this work, we propose an efficient answer retrieval system EARS: a production-ready, factual question answering (QA) system that combines local knowledge base…","@type":"ScholarlyArticle","datePublished":"2024","author":[{"@type":"Person","name":"Krayko, Nikita"},{"@type":"Person","name":"Sidorov, Ivan"},{"@type":"Person","name":"Laputin, Fedor"},{"@type":"Person","name":"Galimzianova, Daria"},{"@type":"Person","name":"Konovalov, Vasily"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing: Industry Track"},"identifier":"https://doi.org/10.18653/v1/2024.emnlp-industry.116","about":["Retrieval and question answering","Adaptive retrieval"],"sameAs":"https://aclanthology.org/2024.emnlp-industry.116/","image":"https://s-nlp.github.io/assets/figures/full/p097-fig1.webp"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","name":"Efficient Answer Retrieval System (EARS): Combining Local DB Search and Web Search for Generative QA","url":"https://s-nlp.github.io/papers/2024-efficient-answer-retrieval-system-ears.html","description":"EARS combines search over a local knowledge base with answers generated from retrieved passages. The authors evaluate whether the answers work when spoken aloud.","@type":"ScholarlyArticle","datePublished":"2024","author":[{"@type":"Person","name":"Krayko, Nikita"},{"@type":"Person","name":"Sidorov, Ivan"},{"@type":"Person","name":"Laputin, Fedor"},{"@type":"Person","name":"Galimzianova, Daria"},{"@type":"Person","name":"Konovalov, Vasily"}],"isPartOf":{"@type":"Book","name":"Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing: Industry Track"},"identifier":"https://doi.org/10.18653/v1/2024.emnlp-industry.116","about":["Retrieval and question answering","Adaptive retrieval"],"sameAs":"https://aclanthology.org/2024.emnlp-industry.116/","image":"https://s-nlp.github.io/assets/figures/full/p097-fig1.webp"}</script>
 <meta name="citation_title" content="Efficient Answer Retrieval System (EARS): Combining Local DB Search and Web Search for Generative QA">
 <meta name="citation_publication_date" content="2024">
 <meta name="citation_author" content="Krayko, Nikita">
@@ -22,15 +22,16 @@
 <meta name="citation_doi" content="10.18653/v1/2024.emnlp-industry.116">
 <meta name="citation_firstpage" content="1584">
 <meta name="citation_lastpage" content="1594">
-<meta name="citation_pdf_url" content="https://aclanthology.org/2024.emnlp-industry.116.pdf">
-<link rel="stylesheet" href="../assets/site.css?v=1b5fbdcb9915"><script defer src="../assets/site.js?v=a02a3e1569bd"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
+<link rel="stylesheet" href="../assets/site.css?v=ac87bbd1db17"><script defer src="../assets/site.js?v=1806742ed496"></script><script defer src="../assets/cite.js?v=a368607b887c"></script></head>
 <body><a class="skip" href="#main">Skip to content</a><header><div class="wrap bar"><a class="brand" href="../index.html"><i aria-hidden="true">∿</i>S-NLP</a><nav aria-label="Main navigation"><a href="../index.html">Overview</a><a href="../findings.html">Findings</a><a aria-current="location" href="../publications.html">Publications</a><a href="../top-papers.html">Top papers</a><a href="../resources.html">Resources</a><a href="../events.html">Events</a><a href="../alumni.html">Alumni</a><a href="../courses.html">Courses</a><a href="../contact.html">Contact</a></nav></div></header>
 <main id="main" class="publication wrap">
 <article>
-<div class="paper-heading"><p class="meta">2024 – EMNLP</p><div class="shortcuts"><a href="https://aclanthology.org/2024.emnlp-industry.116.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a></div></div>
+<div class="paper-heading"><p class="meta">2024 – EMNLP</p><div class="shortcuts"><a href="https://aclanthology.org/2024.emnlp-industry.116/">Original paper</a> <a href="https://aclanthology.org/2024.emnlp-industry.116.pdf">PDF</a> <a href="#abstract">Abstract</a> <a href="#cite">Cite</a> <a href="#summary">Summary</a></div></div>
 <h1><a href="https://aclanthology.org/2024.emnlp-industry.116/">Efficient Answer Retrieval System (EARS): Combining Local DB Search and Web Search for Generative QA</a></h1>
 <p class="meta authors">Nikita Krayko, Ivan Sidorov, Fedor Laputin, Daria Galimzianova, Vasily Konovalov</p>
-<div class="overview">
+<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2024.emnlp-industry.116/">ACL Anthology</a></div>
+<p>In this work, we propose an efficient answer retrieval system EARS: a production-ready, factual question answering (QA) system that combines local knowledge base search with generative, context-based QA. To assess the quality of the generated content, we devise comprehensive metrics for both manual and automatic evaluation of the answers to questions. A distinctive feature of our system is the Ranker component, which ranks answer candidates based on their relevance. This feature enhances the effectiveness of local knowledge base retrieval by 23%. Another crucial aspect of our system is the LLM, which utilizes contextual information from a web search API to generate responses. This results in substantial 92.8% boost in the usefulness of voice-based responses. EARS is language-agnostic and can be applied to any data domain.</p></section>
+<div class="overview" id="summary">
 <p><strong>Contribution.</strong> EARS combines search over a local knowledge base with answers generated from retrieved passages. The authors evaluate whether the answers work when spoken aloud.</p>
 <p><strong>Research impact.</strong> A short spoken answer has to stand on its own because a listener cannot scan a list of search results. The study measures usefulness in that setting.</p>
 <p><strong>Potential application.</strong> A voice assistant could answer familiar factual questions locally and consult web evidence for questions outside its database.</p>
@@ -39,8 +40,8 @@
 <a class="figure-button" href="../assets/figures/full/p097-fig1.webp" aria-label="Enlarge Figure 1"><img src="../assets/figures/full/p097-fig1.webp" alt="EARS combines local search with retrieval from external sources."></a>
 <figcaption><a href="https://aclanthology.org/2024.emnlp-industry.116.pdf#page=1">Figure 1</a>. EARS combines local search with retrieval from external sources.</figcaption>
 </figure></div>
-<section id="abstract"><div class="section-title"><h2>Abstract</h2> <a href="https://aclanthology.org/2024.emnlp-industry.116/">ACL Anthology</a></div>
-<p>In this work, we propose an efficient answer retrieval system EARS: a production-ready, factual question answering (QA) system that combines local knowledge base search with generative, context-based QA. To assess the quality of the generated content, we devise comprehensive metrics for both manual and automatic evaluation of the answers to questions. A distinctive feature of our system is the Ranker component, which ranks answer candidates based on their relevance. This feature enhances the effectiveness of local knowledge base retrieval by 23%. Another crucial aspect of our system is the LLM, which utilizes contextual information from a web search API to generate responses. This results in substantial 92.8% boost in the usefulness of voice-based responses. EARS is language-agnostic and can be applied to any data domain.</p></section>
+
+<p class="compare-more"><a href="../research/adaptive-retrieval.html">Adaptive retrieval for question answering · Compare approaches →</a></p>
 <section id="cite"><h2>Citation</h2><p>Nikita Krayko, Ivan Sidorov, Fedor Laputin, Daria Galimzianova, Vasily Konovalov (2024): Efficient Answer Retrieval System (EARS): Combining Local DB Search and Web Search for Generative QA. In Proceedings of the 2024 Conference on Empirical Methods in Natural Language Processing, Miami, Florida, USA. Association for Computational Linguistics.</p><div class="citation-tools"><button class="bib-copy" type="button" hidden>Copy BibTeX</button>
 <a href="https://aclanthology.org/2024.emnlp-industry.116.bib">BibTeX from ACL Anthology</a></div>
 <details><summary>View BibTeX</summary><pre id="bib-entry">@inproceedings{krayko-etal-2024-efficient,
@@ -63,7 +64,10 @@
     pages = "1584--1594"
 }
 
-</pre></details></section>
+</pre></details>
+</section>
+<section id="related"><h2>Related research</h2><ul><li><a href="../papers/2025-tabaqa-at-semeval-2025-task-8.html">TabaQA at SemEval-2025 Task 8: Column Augmented Generation for Question Answering over Tabular Data</a> <small>2025 · SemEval</small><p>TabaQA first selects the table columns relevant to a question. A language model drafts an answer using those columns and then revises it.</p></li>
+<li><a href="../papers/2025-ragulator.html">RAGulator: Effective RAG for Regulatory Question Answering</a> <small>2025 · COLING RIRAG</small><p>RAGulator answers questions about regulations by finding relevant passages before drafting a response.</p></li></ul></section>
 </article>
 <div class="explore"><a href="../findings.html#retrieval">Adaptive retrieval</a> <a href="../publications.html">All publications</a></div>
 </main><dialog id="figure-viewer" aria-labelledby="viewer-title">
